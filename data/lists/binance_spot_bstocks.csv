@@ -93,7 +93,7 @@ RKLBBUSDT,RKLBB,USDT,RKLB,Rocket Lab,stock,RKLB,Rocket Lab Corporation - Common 
 SECZBUSDT,SECZB,USDT,SECZ,Securitize,stock,SECZ,Securitize Corp. Common Stock,stock,TRADING,1
 SHAZBUSDT,SHAZB,USDT,SHAZ,SharonAI,stock,SHAZ,"SharonAI Holdings, Inc. - Class A Common Stock",stock,TRADING,1
 SKDDBUSDT,SKDDB,USDT,SKDD,GraniteShares 2x Short SK Hynix Daily ETF,etf,SKDD,GraniteShares 2x Short SK Hynix Daily ETF,etf,TRADING,1
-SKHYBUSDT,SKHYB,USDT,SKHY,SK Hynix,stock,SKHY,SK hynix Inc. - American Depositary Shares,stock,TRADING,1
+SKHYBUSDT,SKHYB,USDT,SKHY,SK Hynix,stock,SKHY,SK hynix Inc. - American Depositary Shares,stock,TRADING,1.009126923205415225
 SKUUBUSDT,SKUUB,USDT,SKUU,GraniteShares 2x Long SK Hynix Daily ETF,etf,SKUU,GraniteShares 2x Long SK Hynix Daily ETF,etf,TRADING,1
 SMCIBUSDT,SMCIB,USDT,SMCI,Super Micro Computer,stock,SMCI,"Super Micro Computer, Inc. - Common Stock",stock,TRADING,1
 SMHBUSDT,SMHB,USDT,SMH,VanEck Semiconductor ETF,etf,SMH,VanEck Semiconductor ETF,etf,TRADING,1
@@ -110,6 +110,7 @@ TMFBUSDT,TMFB,USDT,TMF,Direxion Daily 20 Year Treasury Bull 3X ETF,etf,TMF,Direx
 TQQQBUSDT,TQQQB,USDT,TQQQ,ProShares UltraPro QQQ,etf,TQQQ,ProShares UltraPro QQQ,etf,TRADING,1.001347622058686173
 TSLABUSDT,TSLAB,USDT,TSLA,Tesla,stock,TSLA,"Tesla, Inc.  - Common Stock",stock,TRADING,1
 TSMBUSDT,TSMB,USDT,TSM,TSMC,stock,TSM,Taiwan Semiconductor Manufacturing Company Ltd.,stock,TRADING,1.002110464141050983
+TTWOBUSDT,TTWOB,USDT,TTWO,"Take-Two Interactive Software, Inc（bStocks）",stock,TTWO,"Take-Two Interactive Software, Inc. - Common Stock",stock,TRADING,1
 USARBUSDT,USARB,USDT,USAR,USA Rare Earth,stock,USAR,"USA Rare Earth, Inc. - Common Stock",stock,TRADING,1
 USDEBUSDT,USDEB,USDT,USDE,StablecoinX,stock,USDE,StablecoinX Inc. - Class A Common Stock,stock,TRADING,1
 UVXYBUSDT,UVXYB,USDT,UVXY,ProShares Ultra VIX Short-Term Futures ETF,etf,UVXY,ProShares Ultra VIX Short Term Futures ETF,etf,TRADING,1

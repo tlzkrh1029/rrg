@@ -1,4 +1,4 @@
-{"version":1,"updated":"2026-11-28T01:06:13Z","prev":"2026-11-27T01:06:33Z","counts":{"b":118,"p":236,"h":147},
+{"version":1,"updated":"2026-12-01T01:06:10Z","prev":"2026-11-28T01:06:13Z","counts":{"b":119,"p":236,"h":148},
 "state":{
 "b":{
 "AAOIBUSDT":{"u":"AAOI","lk":"AAOI","n":"Applied Optoelectronics","c":"stock","m":"US"},
@@ -112,6 +112,7 @@
 "TQQQBUSDT":{"u":"TQQQ","lk":"TQQQ","n":"ProShares UltraPro QQQ","c":"etf","m":"US"},
 "TSLABUSDT":{"u":"TSLA","lk":"TSLA","n":"Tesla","c":"stock","m":"US"},
 "TSMBUSDT":{"u":"TSM","lk":"TSM","n":"TSMC","c":"stock","m":"US"},
+"TTWOBUSDT":{"u":"TTWO","lk":"TTWO","n":"Take-Two Interactive Software, Inc","c":"stock","m":"US"},
 "USARBUSDT":{"u":"USAR","lk":"USAR","n":"USA Rare Earth","c":"stock","m":"US"},
 "USDEBUSDT":{"u":"USDE","lk":"USDE","n":"StablecoinX","c":"stock","m":"US"},
 "UVXYBUSDT":{"u":"UVXY","lk":"UVXY","n":"ProShares Ultra VIX Short-Term Futures ETF","c":"etf","m":"US"},
@@ -371,6 +372,7 @@
 "io:MU":{"u":"MU","lk":"MU","n":"Micron Technology, Inc.","c":"stock","m":"US","dex":"io"},
 "io:NBIS":{"u":"NBIS","lk":"NBIS","n":"Nebius Group N.V.","c":"stock","m":"US","dex":"io"},
 "io:NVDA":{"u":"NVDA","lk":"NVDA","n":"NVIDIA Corporation","c":"stock","m":"US","dex":"io"},
+"io:NVDL":{"u":"NVDL","lk":"NVDL","n":"","c":"unknown","m":"","dex":"io"},
 "io:SKHX":{"u":"SKHX","lk":"SKHX","n":"Leverage Shares 2X Long SK Hynix Daily ETF","c":"etf","m":"US","dex":"io"},
 "io:SNDK":{"u":"SNDK","lk":"SNDK","n":"Sandisk Corporation","c":"stock","m":"US","dex":"io"},
 "io:TCNT":{"u":"TCNT","lk":"TCNT","n":"TENCENT","c":"unknown","m":"","dex":"io"},
@@ -509,6 +511,8 @@
 }
 },
 "events":[
+{"v":"h","e":"add","s":"io:NVDL","u":"NVDL","lk":"NVDL","n":"","c":"unknown","m":"","d":"2026-12-01","x":0,"t0":"2026-11-28T01:06:13Z","t1":"2026-12-01T01:06:10Z","dex":"io"},
+{"v":"b","e":"add","s":"TTWOBUSDT","u":"TTWO","lk":"TTWO","n":"Take-Two Interactive Software, Inc","c":"stock","m":"US","d":"2026-12-01","x":0,"t0":"2026-11-28T01:06:13Z","t1":"2026-12-01T01:06:10Z"},
 {"v":"p","e":"add","s":"XIAOMIUSDT","u":"XIAOMI","lk":"XIAOMI","n":"","c":"unknown","m":"HK","d":"2026-11-27","x":1,"t0":"2026-11-26T01:06:12Z","t1":"2026-11-27T01:06:33Z"},
 {"v":"p","e":"add","s":"HK1888USDT","u":"HK1888","lk":"HK1888","n":"","c":"unknown","m":"HK","d":"2026-11-27","x":1,"t0":"2026-11-26T01:06:12Z","t1":"2026-11-27T01:06:33Z"},
 {"v":"b","e":"add","s":"SOXXBUSDT","u":"SOXX","lk":"SOXX","n":"iShares Semiconductor ETF","c":"etf","m":"US","d":"2026-11-26","x":0,"t0":"2026-11-25T01:06:00Z","t1":"2026-11-26T01:06:12Z"},

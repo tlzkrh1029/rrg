@@ -1,27 +1,36 @@
-🔔 섹터 전환 터미널 · 2026-11-27 종가 · 변화 12건
+🔔 섹터 전환 터미널 · 2026-11-30 종가 · 변화 18건
 1W 백분위 높은 순 · [1W/1M/3M/6M/12M 백분위] · RRG 는 벤치마크 대비 국면
 
-XHB 주택건설  [95/95/82/64/19]  Lagging vs XLY
-  · ↑ 백분위 31점 상승 (6개월 → 1개월)
-GNOM 유전체학  [91/27/55/100/95]  Weakening vs XLV
-  · ↓ 백분위 73점 하락 (6개월 → 1개월)
-XLC 커뮤니케이션  [82/86/50/32/10]  Improving vs SPY
-  · ↑ 백분위 54점 상승 (6개월 → 1개월)
-ARKG 유전체학 (액티브)  [73/5/23/91/90]  Weakening vs XLV
-  · ↓ 백분위 86점 하락 (6개월 → 1개월)
+DRAM 메모리반도체  [100/5/5/5/n/a]  N/A vs XLK
   · ≈ 1주 반등, 1개월 이상에서는 미확인
-XLY 경기소비재  [64/82/86/45/29]  Improving vs SPY
+  · 전환순 상위 3 진입 (점수 48)
+ARKG 유전체학 (액티브)  [95/0/27/95/95]  Weakening vs XLV
+  · ↓ 백분위 95점 하락 (6개월 → 1개월)
+SMH 반도체  [86/9/14/14/81]  Lagging vs XLK
+  · ≈ 1주 반등, 1개월 이상에서는 미확인
+GNOM 유전체학  [82/23/73/100/90]  Weakening vs XLV
+  · ↓ 백분위 77점 하락 (6개월 → 1개월)
+URA 우라늄  [77/14/0/0/0]  Lagging vs XLE
+  · ≈ 1주 반등, 1개월 이상에서는 미확인
+  · 전환순 상위 3 진입 (점수 46)
+XME 금속·광업  [73/27/9/9/5]  Lagging vs XLB
+  · ≈ 1주 반등, 1개월 이상에서는 미확인
+XLC 커뮤니케이션  [68/100/55/36/19]  Improving vs SPY
+  · ↑ 백분위 64점 상승 (6개월 → 1개월)
+ITA 항공우주·방산  [55/64/32/27/33]  Lagging vs XLI
+  · RRG Lagging → Improving (vs SPY)
   · ↑ 백분위 37점 상승 (6개월 → 1개월)
-  · 전환순 상위 3 진입 (점수 44)
-ITA 항공우주·방산  [59/64/32/23/33]  Lagging vs XLI
-  · ↑ 백분위 41점 상승 (6개월 → 1개월)
-MAGS 매그니피센트 7  [35/39/57/35/27]  Leading vs SPY
-  · ↗ SPY 비율 200일선 상향 돌파
-XLU 유틸리티  [27/77/91/50/24]  Improving vs SPY
+XLB 소재  [50/55/64/59/71]  Leading vs SPY
+  · RRG Improving → Leading (vs SPY)
+XLY 경기소비재  [41/95/86/50/29]  Leading vs SPY
+  · RRG Improving → Leading (vs SPY)
+  · ↑ 백분위 45점 상승 (6개월 → 1개월)
+XHB 주택건설  [32/77/82/45/10]  Lagging vs XLY
   · ↘ SPY 비율 200일선 하향 이탈
-KRE 지역은행  [23/41/45/59/57]  Lagging vs XLF
-  · ↘ SPY 비율 200일선 하향 이탈
-XLE 에너지  [14/36/73/73/100]  Leading vs SPY
-  · ↓ 백분위 37점 하락 (6개월 → 1개월)
+  · ↑ 백분위 32점 상승 (6개월 → 1개월)
+XLV 헬스케어  [23/59/95/91/67]  Leading vs SPY
+  · ↓ 백분위 32점 하락 (6개월 → 1개월)
+XLE 에너지  [14/32/50/73/100]  Leading vs SPY
+  · ↓ 백분위 41점 하락 (6개월 → 1개월)
 
 https://tlzkrh1029.github.io/rrg/#board

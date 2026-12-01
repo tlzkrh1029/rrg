@@ -1,15 +1,19 @@
 {
-  "generated_at": "2026-11-28T01:06:13Z",
+  "generated_at": "2026-12-01T01:06:10Z",
   "binance_equity_catalog_error": null,
   "binance_spot_bstocks": {
-    "count": 118,
+    "count": 119,
     "by_asset_class": {
       "etf": 28,
-      "stock": 90
+      "stock": 91
     },
     "exchange_info_source": "https://data-api.binance.vision/api/v3/exchangeInfo",
-    "bstocks_assets": 118,
-    "assets_without_spot_pair": [],
+    "bstocks_assets": 122,
+    "assets_without_spot_pair": [
+      "MINIMAXB",
+      "TENCENTB",
+      "ZHIPUB"
+    ],
     "only_in_TRD_GRP_261": [],
     "missing_from_TRD_GRP_261": []
   },
@@ -21,7 +25,7 @@
       "unknown": 10
     },
     "exchange_info_source": "https://www.binance.com",
-    "exchange_info_server_time": "2026-11-27T21:01:15Z",
+    "exchange_info_server_time": "2026-12-01T01:01:01Z",
     "trading_but_not_in_exchange_info": [],
     "by_underlying_type": {
       "CN_EQUITY": 2,
@@ -31,19 +35,21 @@
     }
   },
   "hyperliquid_hip3_stocks": {
-    "count": 147,
+    "count": 148,
     "by_asset_class": {
       "etf": 25,
       "stock": 119,
-      "unknown": 3
+      "unknown": 4
     },
     "uncategorized_coins": [
       "xyz:SOXS",
       "mkts:BVIV",
-      "io:EWY"
+      "io:EWY",
+      "io:NVDL"
     ],
     "uncategorized_kept": [
-      "xyz:SOXS"
+      "xyz:SOXS",
+      "io:NVDL"
     ],
     "manual_references": [
       "io:EWY"
@@ -51,7 +57,7 @@
     "dex_errors": {},
     "annotation_errors": [],
     "by_dex": {
-      "io": 16,
+      "io": 17,
       "para": 24,
       "xyz": 107
     }
@@ -60,7 +66,11 @@
     "binance_spot_bstocks": {
       "unknown": [],
       "nasdaq_vs_binance_catalog": [],
-      "assets_without_spot_pair": [],
+      "assets_without_spot_pair": [
+        "MINIMAXB",
+        "TENCENTB",
+        "ZHIPUB"
+      ],
       "only_in_TRD_GRP_261": [],
       "missing_from_TRD_GRP_261": []
     },
@@ -78,18 +88,23 @@
         "SKHYNIXUSDT"
       ],
       "nasdaq_vs_binance_catalog": [],
-      "us_ticker_not_confirmed": [],
+      "us_ticker_not_confirmed": [
+        "FRHCUSDT",
+        "SNXXUSDT"
+      ],
       "trading_but_not_in_exchange_info": []
     },
     "hyperliquid_hip3_stocks": {
       "unknown": [
+        "io:NVDL",
         "io:TCNT",
         "io:XIAOMI",
         "xyz:SOXS"
       ],
       "nasdaq_vs_binance_catalog": [],
       "uncategorized_kept": [
-        "xyz:SOXS"
+        "xyz:SOXS",
+        "io:NVDL"
       ],
       "dex_errors": {},
       "annotation_errors": []

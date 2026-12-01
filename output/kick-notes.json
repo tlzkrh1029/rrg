@@ -5301,21 +5301,281 @@
    "tries": 1,
    "at": "11/28 10:19 KST",
    "why": "기사 제목도 없고 검색에서 원인을 찾지 못함"
+  },
+  "E:DRAM:2026-11-30": {
+   "k": "메모리 반도체 랠리",
+   "ev": "SK hynix가 11% 오르고 Micron과 Seagate 등 저장장치주도 급등해 메모리 강세가 이어짐",
+   "src": [
+    {
+     "t": "24/7 Wall St. 메모리 랠리",
+     "u": "https://247wallst.com/investing/2026/11/30/sk-hynix-jumps-9-micron-surges-8-as-memory-rally-extends-ahead-of-jensen-huangs-congress-hearings-sandisk-climbs-5"
+    },
+    {
+     "t": "AP 11/30 시황",
+     "u": "https://news4jax.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street"
+    }
+   ],
+   "by": "claude",
+   "at": "12/01 10:20 KST"
+  },
+  "E:XBI:2026-11-30": {
+   "k": "Summit 폐암 임상",
+   "ev": "Summit Therapeutics가 폐암 3상에서 Keytruda 병용 대비 우위를 보여 92% 급등함",
+   "src": [
+    {
+     "t": "Stock Titan 11/30 시황",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026"
+    },
+    {
+     "t": "AP 11/30 시황",
+     "u": "https://news4jax.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street"
+    }
+   ],
+   "by": "claude",
+   "at": "12/01 10:20 KST"
+  },
+  "E:XLP:2026-11-30": {
+   "k": "Walmart 약세",
+   "ev": "사이버먼데이에 Walmart가 2.3% 내리고 방어주가 기술주 주도 장세에서 소외됨",
+   "src": [
+    {
+     "t": "AP 11/30 시황",
+     "u": "https://news4jax.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street"
+    }
+   ],
+   "by": "claude",
+   "at": "12/01 10:20 KST"
+  },
+  "E:XHB:2026-11-30": {
+   "k": "금리 인상 우려",
+   "ev": "2년 금리가 4.76%로 오르고 Fed 인상 재개 전망이 퍼져 주택건설주가 약세였음",
+   "src": [
+    {
+     "t": "AP 11/30 시황",
+     "u": "https://news4jax.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street"
+    },
+    {
+     "t": "Yahoo Finance Toll Brothers",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/toll-brothers-tol-stock-declines-214503563.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/01 10:20 KST"
+  },
+  "E:XLRE:2026-11-30": {
+   "k": "금리 인상 우려",
+   "ev": "2년 금리가 오르고 Fed의 인상 재개 전망이 커져 금리 민감 업종인 부동산이 부진했음",
+   "src": [
+    {
+     "t": "AP 11/30 시황",
+     "u": "https://news4jax.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street"
+    }
+   ],
+   "by": "claude",
+   "at": "12/01 10:20 KST"
+  },
+  "E:XLU:2026-11-30": {
+   "k": "방어주 소외",
+   "ev": "기술주 중심의 좁은 상승장에서 방어 업종이 뒤처지고 상승 종목보다 하락 종목이 많았음",
+   "src": [
+    {
+     "t": "AP 11/30 시황",
+     "u": "https://news4jax.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street"
+    }
+   ],
+   "by": "claude",
+   "at": "12/01 10:20 KST"
+  },
+  "E:XLB:2026-11-30": {
+   "k": "기술주 쏠림 장세",
+   "ev": "Nasdaq이 1.4% 오른 기술주 주도 장세에서 소재주는 상승에서 소외됨",
+   "src": [
+    {
+     "t": "AP 11/30 시황",
+     "u": "https://news4jax.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street"
+    }
+   ],
+   "by": "claude",
+   "at": "12/01 10:20 KST"
+  },
+  "E:XLF:2026-11-30": {
+   "k": "기술주 쏠림 장세",
+   "ev": "Nasdaq이 1.4% 오른 기술주 주도 장세에서 금융주는 인상 재개 전망 속에 상승에서 소외됨",
+   "src": [
+    {
+     "t": "AP 11/30 시황",
+     "u": "https://news4jax.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street"
+    }
+   ],
+   "by": "claude",
+   "at": "12/01 10:20 KST"
+  },
+  "E:XLV:2026-11-30": {
+   "k": "기술주 쏠림 장세",
+   "ev": "Nasdaq이 1.4% 오른 기술주 주도 장세에서 헬스케어는 지수 상승을 따라가지 못함",
+   "src": [
+    {
+     "t": "AP 11/30 시황",
+     "u": "https://news4jax.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street"
+    }
+   ],
+   "by": "claude",
+   "at": "12/01 10:20 KST"
+  },
+  "E:XLC:2026-11-30": {
+   "k": "Alphabet 급반등",
+   "ev": "AI 대형주로 자금이 돌아오며 Alphabet이 7.35% 올라 업종 지수를 끌어올림",
+   "src": [
+    {
+     "t": "Motley Fool 11/30 시황",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/01 10:20 KST"
+  },
+  "E:SMH:2026-11-30": {
+   "k": "메모리·AI칩 반등",
+   "ev": "Micron이 6.7%, Broadcom이 3.8% 오르는 등 AI 반도체와 메모리주가 함께 반등함",
+   "src": [
+    {
+     "t": "AP 11/30 시황",
+     "u": "https://news4jax.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street"
+    }
+   ],
+   "by": "claude",
+   "at": "12/01 10:20 KST"
+  },
+  "S:000660:2026-11-30": {
+   "k": "증시 안정기금 기대",
+   "ev": "Kospi가 6.2% 급등한 날 안정기금 조성과 자사주 매입 확대에 외국인이 순매수함",
+   "src": [
+    {
+     "t": "FinanceFeeds",
+     "u": "https://financefeeds.com/samsung-stock-up-7-04-and-sk-hynix-11-44-on-koreas-10-76-trillion-won-stabilization-fund-plan/"
+    },
+    {
+     "t": "IBTimes",
+     "u": "https://www.ibtimes.com.au/south-korea-kospi-surges-chip-stocks-foreign-buying-1879572"
+    }
+   ],
+   "by": "claude",
+   "at": "12/01 10:20 KST"
+  },
+  "S:PANW:2026-11-30": {
+   "k": "AI 암호 해독 루머",
+   "ev": "AI 연구소가 RSA 암호를 풀었다는 미확인 루머에 보안주가 함께 급등함",
+   "src": [
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-soars-10-ai-160219595.html"
+    },
+    {
+     "t": "The Company Chronicle",
+     "u": "https://thecompanychronicle.com/story/encryption-rsa-2048-rumor-anthropic-post-quantum-cybersecurity-stocks-cloudflare-palo-alto-november-30-2026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/01 10:20 KST"
+  },
+  "S:CRWD:2026-11-30": {
+   "k": "AI 암호 해독 루머",
+   "ev": "AI 연구소가 RSA 암호를 풀었다는 미확인 루머에 보안주가 함께 오르고 CrowdStrike가 8.3% 상승함",
+   "src": [
+    {
+     "t": "The Company Chronicle",
+     "u": "https://thecompanychronicle.com/story/encryption-rsa-2048-rumor-anthropic-post-quantum-cybersecurity-stocks-cloudflare-palo-alto-november-30-2026"
+    },
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-soars-10-ai-160219595.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/01 10:20 KST"
+  },
+  "S:GOOGL:2026-11-30": {
+   "k": "AI 대형주 복귀",
+   "ev": "11/25 52주 저점 뒤 AI 대형주로 자금이 돌아오며 Alphabet이 7.35% 오름",
+   "src": [
+    {
+     "t": "Motley Fool 11/30 시황",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/"
+    },
+    {
+     "t": "Motley Fool 기사",
+     "u": "https://www.fool.com/investing/2026/11/30/why-alphabet-stock-popped-today-and-why-it-could-win-out-in-an-ai-related-shakeout/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/01 10:20 KST"
+  },
+  "S:TSLA:2026-11-30": {
+   "k": "SpaceX 합병 보도",
+   "ev": "WSJ가 Tesla와 SpaceX의 전액 주식 합병 협상이 가까워졌다고 보도함",
+   "src": [
+    {
+     "t": "Bloomberg",
+     "u": "https://www.bloomberg.com/news/articles/2026-11-30/tesla-shares-rise-on-report-spacex-takeover-is-drawing-near"
+    },
+    {
+     "t": "Benzinga",
+     "u": "https://www.benzinga.com/markets/tech/26/11/63694184/what-is-going-on-with-tesla-stock-on-monday"
+    }
+   ],
+   "by": "claude",
+   "at": "12/01 10:20 KST"
+  },
+  "E:ARKG:2026-11-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/01 10:20 KST",
+   "why": "ARK 매매 기사와 Moderna 급등 기사까지 찾았으나 그날 ARKG 상승의 단일 원인은 확인하지 못함"
+  },
+  "E:GNOM:2026-11-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/01 10:20 KST",
+   "why": "유전체 업종 기사와 Moderna 상승 기사를 찾았으나 회사 뉴스 없는 상승이라 원인 불명확"
+  },
+  "E:URA:2026-11-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/01 10:20 KST",
+   "why": "Cameco 등 우라늄 11/30 기사를 검색했으나 그날 원인을 다룬 기사를 찾지 못함"
+  },
+  "E:XME:2026-11-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/01 10:20 KST",
+   "why": "금속·광업 업종 11/30 원인을 시황 기사에서 찾지 못함, 종목별 움직임도 작아 뚜렷한 계기 없음"
+  },
+  "S:TEM:2026-11-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/01 10:20 KST",
+   "why": "Tempus AI와 ARK 매매 기사만 있고 11/30 상승 원인을 다룬 기사를 찾지 못함"
+  },
+  "S:QCOM:2026-11-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/01 10:20 KST",
+   "why": "Qualcomm 11/30 하락 원인을 세 차례 검색했으나 자동 시세 글뿐이고 확인된 기사가 없음"
+  },
+  "S:BMRN:2026-11-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/01 10:20 KST",
+   "why": "BioMarin 11/30 하락을 검색했으나 회사 뉴스 없는 하락이라는 시세 알림만 있음"
+  },
+  "S:PLTR:2026-11-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/01 10:20 KST",
+   "why": "Palantir 11/30 하락을 검색했으나 원인을 밝힌 기사가 없고 소폭 하락 보도뿐임"
   }
  },
  "runs": [
-  [
-   "11/04 16:12 KST",
-   24,
-   5,
-   19,
-   "ok",
-   32,
-   3,
-   37,
-   "claude-sonnet-5-5",
-   0.796
-  ],
   [
    "11/05 10:18 KST",
    24,
@@ -5543,6 +5803,18 @@
    30,
    "claude-sonnet-5-5",
    0.739
+  ],
+  [
+   "12/01 10:20 KST",
+   24,
+   16,
+   8,
+   "ok",
+   23,
+   4,
+   29,
+   "claude-sonnet-5-5",
+   0.631
   ]
  ]
 }

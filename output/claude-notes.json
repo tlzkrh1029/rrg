@@ -1,132 +1,81 @@
 {
- "asof": "2026-11-27",
- "at": "11/28 10:19 KST",
+ "asof": "2026-11-30",
+ "at": "12/01 10:20 KST",
  "etfs": {
-  "XLP": {
-   "text": [
-    "10월 말부터 AI 관련주를 팔고 방어주를 사는 흐름이 이어졌고, FT는 MSCI 글로벌 필수소비재 지수의 10월 상승률(10.6%)이 1998년 이후 가장 컸다고 전했습니다.",
-    "WMT는 11/19 3분기 실적과 함께 올해 세 번째로 연간 전망을 올렸습니다."
-   ],
-   "src": [
-    {
-     "t": "European Business Magazine (FT 인용)",
-     "u": "https://europeanbusinessmagazine.com/consumer-staples-post-best-month/"
-    },
-    {
-     "t": "Supermarket News",
-     "u": "https://www.supermarketnews.com/finance/walmart-raises-full-year-outlook-after-strong-third-quarter-sales-ecommerce-growth"
-    }
-   ],
-   "kick": "AI 매도 속 방어주 선호"
-  },
   "XLC": {
    "text": [
-    "APP는 11/4 3분기에 매출이 55% 늘어난 21.8억 달러를 기록했고, 4분기 매출 전망이 시장 예상을 웃돌았으며 32억 달러 규모의 자사주 매입 한도도 늘렸습니다.",
-    "GOOGL은 10/28 실적 발표 뒤 AI 설비투자 부담과 마이너스 잉여현금흐름, 2027년 투자 확대 언급이 겹치면서 10/29에 급락했습니다."
+    "APP은 11/4 3분기 실적에서 매출이 55% 늘었고 4분기 가이던스가 시장 예상을 웃돌았으며, 이사회가 자사주 매입 승인 한도를 32억 달러 늘렸습니다. TTWO는 11/9 실적에서 회계연도 순예약 가이던스를 유지하면서 GTA VI 출시일 11/19를 재확인했고, 사전 주문이 전례 없는 수준이라고 밝혔습니다. 이 기간 AI 우려로 기술주가 흔들리는 가운데 이 두 종목의 실적이 XLC를 지탱했습니다."
    ],
    "src": [
     {
-     "t": "AppLovin 3분기 실적 보도자료(SEC 8-K)",
-     "u": "https://www.sec.gov/Archives/edgar/data/0001751008/000175100826000068/exhibit991-3q26earningspre.htm"
-    },
-    {
-     "t": "StockAnalysis, AppLovin 3분기",
+     "t": "StockAnalysis, AppLovin 3분기 실적",
      "u": "https://stockanalysis.com/news/applovin-q3-2026-earnings/"
     },
     {
-     "t": "Investinglive, Alphabet 실적",
-     "u": "https://investinglive.com/stocks/alphabet-slides-over-9-after-hours-as-search-miss-and-9bn-cash-burn-overshadow-cloud/"
+     "t": "Motley Fool, Take-Two 실적",
+     "u": "https://www.fool.com/investing/2026/11/10/why-take-two-stock-s-got-game-today/"
     }
    ],
-   "kick": "APP 실적, GOOGL 투자 부담"
+   "kick": "APP 실적·GTA6 일정 확정"
   },
-  "ARKG": {
+  "XLP": {
    "text": [
-    "ILMN은 10/29 3분기에 연간 전망을 올렸지만 매출이 예상에 못 미치고 연구용 소모품 부진이 드러나 10/30에 18.6% 하락했습니다.",
-    "11/2에는 뚜렷한 뉴스 없이 TXG, TWST, ABSI 등 유전체 도구주가 함께 급락했습니다. NTRA는 11/5 3분기 적자가 예상보다 크게 나오자 11/6에 14.6% 하락했습니다."
+    "월마트는 11/19 3분기 실적에서 올해 세 번째로 연간 전망을 올렸고, 미국 전자상거래 매출이 23% 늘었다고 밝혔습니다. 코스트코는 11/10 주당 30달러, 총 133억 달러 규모의 특별배당과 40억 달러 자사주 매입 재승인을 발표했고, 기준일은 11/24였습니다. 같은 시기 AI 관련주가 급락하면서 자금이 방어 업종으로 옮겨 간 흐름도 있었습니다."
    ],
    "src": [
     {
-     "t": "Trefis, Illumina",
-     "u": "https://www.trefis.com/stock/ilmn/articles/621870/what-sent-illumina-stock-lower/2026-11-01"
+     "t": "월마트 3분기 실적 보도",
+     "u": "https://finviz.com/news/425226/walmart-raises-fy2027-forecast-as-third-quarter-revenue-climbs-52-to-1888-billion"
     },
     {
-     "t": "TIKR, 유전체주 11/2 급락",
+     "t": "코스트코 8-K 보도자료",
+     "u": "https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000134/costex9918-k111026.htm"
+    },
+    {
+     "t": "investingLive, 코스트코 특별배당",
+     "u": "https://investinglive.com/stocks/costco-declares-30-special-dividend-worth-13-3-billion-renews-4-billion-buyback/"
+    }
+   ],
+   "kick": "월마트 상향·코스트코 특별배당"
+  },
+  "ARKG": {
+   "text": [
+    "11/2에는 10x Genomics, Twist, Absci 등 유전체 도구주가 회사 소식 없이 함께 급락했고, TIKR은 높은 밸류에이션 종목에서 차익 실현이 나온 것으로 풀이했습니다. TXG는 11/5 3분기에 매출이 거의 늘지 않았고 장비 매출이 줄었으며, TWST는 11/12 회계연도 실적에서 다음 해 매출 성장률 가이던스가 이번 해 말 성장률보다 낮다는 평가를 받았습니다. 두 종목이 ARKG 비중의 큰 부분을 차지해 낙폭이 펀드에 그대로 반영됐습니다."
+   ],
+   "src": [
+    {
+     "t": "TIKR, 유전체주 동반 하락",
      "u": "https://www.tikr.com/blog/10x-genomics-sinks-12-twist-down-15-pacbio-down-10-as-genomics-stocks-give-back-rebound"
     },
     {
-     "t": "Trefis, Natera",
-     "u": "https://www.trefis.com/stock/ntra/articles/623713/what-sent-natera-stock-lower/2026-11-07"
+     "t": "Twist 회계연도 실적 분석",
+     "u": "https://finviz.com/news/421897/twist-bioscience-beats-and-exits-fy26-at-28-growth-but-an-in-line-fy27-guide-implies-slower-growth-ahead"
+    },
+    {
+     "t": "10x Genomics 3분기 실적 분석",
+     "u": "https://finviz.com/news/417900/10x-genomics-beats-and-raises-on-margin-repair-but-flat-sales-and-collapsing-instrument-revenue-leave-atera-to-carry-the-story"
     }
    ],
    "kick": "유전체 도구주 동반 급락"
   },
-  "GNOM": {
+  "XME": {
    "text": [
-    "10/30 ILMN의 급락과 11/2 유전체 도구주 동반 하락 등 유전체 업종 전반이 약세를 보였습니다.",
-    "CRSP는 11/2 발표한 3분기에 CASGEVY 매출이 9,900만 달러로 늘었지만 손실이 예상보다 컸습니다."
+    "구리 가격이 11월에 파운드당 6.20달러까지 내려 4개월 만의 저점을 보였습니다. 연준 인사들의 매파적 발언으로 달러가 강해졌고, 데이터센터와 전력화 수요 전망을 다시 따지는 분위기가 겹친 영향으로 전해졌습니다. FCX는 11/16과 11/18에 각각 약 7% 떨어졌고, 구리 업종의 다른 대형주도 같은 날 함께 내렸습니다."
    ],
    "src": [
     {
-     "t": "Trefis, Illumina",
-     "u": "https://www.trefis.com/stock/ilmn/articles/621870/what-sent-illumina-stock-lower/2026-11-01"
+     "t": "Trefis, FCX 하락 배경",
+     "u": "https://www.trefis.com/stock/fcx/articles/625809/why-did-freeport-mcmoran-stock-fall-nearly-7/2026-11-17"
     },
     {
-     "t": "TIKR, 유전체주 11/2 급락",
-     "u": "https://www.tikr.com/blog/10x-genomics-sinks-12-twist-down-15-pacbio-down-10-as-genomics-stocks-give-back-rebound"
-    },
-    {
-     "t": "Zacks, CRSP 3분기",
-     "u": "https://zacks.com/stock/news/3021883/crsp-s-q3-loss-wider-than-expected-sales-beat-estimates"
+     "t": "Trading Economics, 구리 시세",
+     "u": "https://tradingeconomics.com/commodity/copper/news/600594"
     }
    ],
-   "kick": "유전체주 동반 급락"
-  },
-  "DRAM": {
-   "text": [
-    "SNDK는 10/29 실적이 예상을 웃돌았지만 AI 수요 지속성과 메모리 가격 상단에 대한 우려로 10/30에 급락했고, 11/10에는 NAND 점유율 하락 보고서가 나오며 다시 떨어졌습니다.",
-    "11월 중순에는 램 부족이 예상보다 일찍 끝나는지에 대한 의문이 커지면서 MU가 5거래일 동안 20% 넘게 내렸습니다."
-   ],
-   "src": [
-    {
-     "t": "Motley Fool, Sandisk 10/30",
-     "u": "https://www.fool.com/investing/2026/10/30/why-sandisk-stock-plunged-today/"
-    },
-    {
-     "t": "Fast Company",
-     "u": "https://www.fastcompany.com/91519078/micron-sandisk-western-digital-stocks-down-memory-chips-why-falling"
-    },
-    {
-     "t": "Motley Fool, Sandisk 11/10",
-     "u": "https://fool.com/investing/2026/11/10/why-sandisk-stock-dropped-again-on-tuesday"
-    }
-   ],
-   "kick": "메모리 공급부족 둔화 우려"
+   "kick": "구리 약세·달러 강세"
   }
  },
  "stocks": {
-  "META": {
-   "text": [
-    "Meta는 10/26 보통주 약 225억 달러와 6.50% 필수 전환 우선주 약 125억 달러를 합친 약 350억 달러 규모의 동시 증권 발행을 시작했습니다.",
-    "11/14에는 이탈리아 개인정보 당국이 안드로이드 사용자 사진 접근 문제로 8억 500만 유로 과징금을 부과했고 Meta는 불균형하다며 항소하겠다고 밝혔습니다. 11/17에는 아마존, 구글, 메타 등의 로비에도 중국산 데이터센터 장비를 규제하려는 미국 정부 계획이 계속 추진된다는 로이터 보도가 나왔으며, 이 시기가 11/16 주 −7.1%와 겹칩니다."
-   ],
-   "src": [
-    {
-     "t": "Finviz, Meta 증권 발행 발표",
-     "u": "https://finviz.com/news/407538/meta-announces-launch-of-offering-of-depositary-shares-representing-series-a-mandatory-convertible-preferred-stock-and-offering-of-class-a-common-stock-in-connection-with-forward-sale-agreements"
-    },
-    {
-     "t": "TIKR, 이탈리아 과징금",
-     "u": "https://www.tikr.com/blog/italy-fines-meta-e805-million-why-the-legal-route-matters-more-than-the-money"
-    },
-    {
-     "t": "Daily Guardian(로이터 기사 재게재)",
-     "u": "https://thedailyguardian.com/business/exclusive-trumps-china-data-center-curb-advances-despite-amazon-google-meta-lobbying-775621/"
-    }
-   ],
-   "asof": "2026-11-19",
-   "at": "11/20 10:29 KST"
-  },
   "XOM": {
    "text": [
     "XOM은 10/30에 3분기 실적을 발표해 예상을 웃돌았고 2027년 자사주 매입 200억 달러 계획도 밝혔습니다. 그 뒤 미국과 이란의 종전 협상 기대로 유가가 크게 내려 11/9로 끝난 한 주에 브렌트유가 16% 하락했고, XOM은 11/4에 4.6% 내리는 등 약세를 이어갔습니다. 11/19에는 모잠비크가 300억 달러 규모 로부마 LNG 계획을 승인했다는 소식도 있었습니다."
@@ -187,24 +136,6 @@
    "asof": "2026-11-23",
    "at": "11/24 10:20 KST"
   },
-  "TEM": {
-   "text": [
-    "Tempus AI는 11/2 장 시작 전 3분기 실적을 발표하며 연간 매출 전망을 16억~16.05억 달러로 올렸고 그날 주가는 8.7% 올랐습니다. 11/3에는 Jefferies가 투자의견을 Underperform에서 Hold로 올리고 목표가를 35달러에서 70달러로 높였습니다.",
-    "이후 주가는 11/10 주 −5.9%, 11/16 주 −16.7%로 밀렸고 11월 16일까지 5거래일 연속 하락해 누적 23.3% 내렸으나, 검색한 보도에서 하락의 구체적 원인은 확인하지 못했습니다. Personalis 인수는 11/30 Personalis 주주 승인 표결이 예정되어 있습니다."
-   ],
-   "src": [
-    {
-     "t": "Finviz, Tempus 3분기 실적 보도자료",
-     "u": "https://finviz.com/news/413037/tempus-reports-third-quarter-2026-results"
-    },
-    {
-     "t": "Trefis, TEM 5거래일 연속 하락",
-     "u": "https://www.trefis.com/stock/tem/articles/625588/5-red-days-in-a-row-tempus-ai-stock-is-down-23/2026-11-17"
-    }
-   ],
-   "asof": "2026-11-19",
-   "at": "11/20 10:29 KST"
-  },
   "AMZN": {
    "text": [
     "10/29 3분기 실적에서 AWS 매출이 39% 늘었지만 설비투자가 773억 달러에 이르러 AI 투자 부담이 부각됐고, 10/30 나스닥은 Amazon의 AI 지출과 Intel의 현금 소진 우려로 2.5% 하락했습니다.",
@@ -226,28 +157,6 @@
    ],
    "asof": "2026-11-23",
    "at": "11/24 10:20 KST"
-  },
-  "TTWO": {
-   "text": [
-    "Take-Two는 11/9 장 마감 후 회계 2분기 실적을 발표했고, 순예약액이 16억 달러로 18% 줄어 회사 가이던스를 소폭 밑돌았지만 연간 순예약액 80억~82억 달러 전망은 유지했습니다.",
-    "CEO Strauss Zelnick은 GTA VI 사전 주문이 회사 기대를 웃돈다고 밝혔고 주가는 다음 거래일 8.3% 올랐습니다. 11/19 GTA VI 출시를 앞둔 11/16 주에는 8.4% 내렸으며, 검색한 보도에서 그 하락의 구체적 원인은 확인하지 못했습니다."
-   ],
-   "src": [
-    {
-     "t": "GamesBeat",
-     "u": "https://gamesbeat.com/?p=338567"
-    },
-    {
-     "t": "Motley Fool 11/10",
-     "u": "https://www.fool.com/investing/2026/11/10/why-take-two-stock-s-got-game-today/"
-    },
-    {
-     "t": "Take-Two 2분기 실적 8-K 첨부",
-     "u": "https://www.sec.gov/Archives/edgar/data/0000946581/000162828026072175/ttwo2q27earningsrelease.htm"
-    }
-   ],
-   "asof": "2026-11-19",
-   "at": "11/20 10:29 KST"
   },
   "TSM": {
    "text": [
@@ -352,44 +261,6 @@
    "asof": "2026-11-25",
    "at": "11/27 10:18 KST"
   },
-  "MRNA": {
-   "text": [
-    "MRNA는 11/6 3분기 매출이 13.1억 달러로 29% 늘고 1.62억 달러 순이익을 냈으며, 2026년 매출 성장률 전망을 기존 최대 10%에서 15~25%로 올렸습니다. 같은 날 주가가 올랐고 11/2 주 +14.6%에 반영됐습니다. 11/13에는 임원의 퇴직·전환 서비스 계약을 담은 8-K가 제출됐고, 11/9 주와 11/16 주에는 각각 12.1%, 7.4% 내렸습니다."
-   ],
-   "src": [
-    {
-     "t": "MarketScale, MRNA 3분기",
-     "u": "https://www.marketscale.com/industries/healthcare/moderna-q3-2026-profit-raises-revenue-outlook.md"
-    },
-    {
-     "t": "Finviz, 실적 후 주가",
-     "u": "https://finviz.com/news/418355/moderna-shares-jump-10-as-q3-earnings-beat-forecasts-and-revenue-outlook-improves"
-    }
-   ],
-   "asof": "2026-11-17",
-   "at": "11/18 10:29 KST"
-  },
-  "WELL": {
-   "text": [
-    "WELL은 10/26 3분기 정규화 FFO가 주당 1.67달러(전년 대비 24.6% 증가)였고 시니어하우징 동일점포 매출이 9.1% 늘었다고 발표하며 연간 FFO 가이던스를 6.47~6.53달러로 올렸습니다. 매출은 예상보다 약간 적었고 다음 거래일 주가는 5.8% 내렸습니다. 이후 Evercore(11/2), RBC(11/10), Wells Fargo(11/16)가 목표가를 올렸고 11/2 주에는 4.4% 올랐습니다."
-   ],
-   "src": [
-    {
-     "t": "Finviz, Welltower 3분기 보도자료",
-     "u": "https://finviz.com/news/408031/welltower-reports-third-quarter-2026-results"
-    },
-    {
-     "t": "Zacks, WELL 3분기 FFO",
-     "u": "https://zacks.com/stock/news/3016413/well-s-q3-ffo-beat-estimates-on-strong-sho-portfolio-growth"
-    },
-    {
-     "t": "24/7 Wall St, WELL 3분기",
-     "u": "https://247wallst.com/cards/welltower-q3-2026-earnings-well-01m5wyxs2zgn4nnazk3fqrnpwh"
-    }
-   ],
-   "asof": "2026-11-17",
-   "at": "11/18 10:29 KST"
-  },
   "TWST": {
    "text": [
     "TWST는 11/5 Bear Cave 뉴스레터가 'Problems at Twist Bioscience'라는 제목의 보고서를 냈고, 이 보고서는 TWST가 동종 업체 가운데 가장 높은 배수로 거래되며 8월 이후 상승에 과열과 숏스퀴즈가 섞였다고 지적했습니다.",
@@ -412,123 +283,26 @@
    "asof": "2026-11-27",
    "at": "11/28 10:19 KST"
   },
-  "DIS": {
-   "text": [
-    "DIS 는 11/17 에 회계연도 4분기 매출 259억 달러(+16%)와 조정 EPS 1.77달러를 발표해 시장 예상을 웃돌았습니다. 체험 부문 영업이익은 20% 늘었고 스트리밍 매출은 19% 늘었으며, 회계연도에 53번째 주가 들어간 효과도 있었습니다. CFO 는 2029 회계연도까지 약 30억 달러를 절감하겠다고 밝히고 2027년 초에 추가 감원이 있을 것이라고 말했습니다. 11/18 에는 Needham 이 투자의견 Buy 를 유지하며 목표가를 135달러로 올렸습니다."
-   ],
-   "src": [
-    {
-     "t": "CNBC",
-     "u": "https://www.cnbc.com/2026/11/17/disney-dis-earnings-q-2026.html"
-    },
-    {
-     "t": "Deadline",
-     "u": "https://deadline.com/2026/11/disney-q4-earnings-streaming-movie-studio-theme-parks-1237226397/"
-    },
-    {
-     "t": "Disney 8-K 실적",
-     "u": "https://www.sec.gov/Archives/edgar/data/0001744489/000174448926000065/fy2026_q4xerxex991.htm"
-    }
-   ],
-   "asof": "2026-11-18",
-   "at": "11/19 10:18 KST"
-  },
   "PANW": {
    "text": [
-    "PANW 는 11/18 장 마감 후 회계연도 2027 1분기 매출 34억 4천만 달러(+39%)와 차세대 보안 ARR 97억 3천만 달러(+66%)를 발표했습니다. 같은 날 연간 매출 전망을 145억 2천만~145억 7천만 달러로 크게 올렸고 AI 모델 플랫폼 Applied Compute 인수 의사도 밝혔습니다. 11/4 에는 AI 보안 스타트업을 5억 달러에 인수하는 협상 중이라는 The Information 보도가 있었고, 11/5 에는 AI 매매 되돌림 속에 보안주가 함께 약했습니다."
+    "PANW는 11/18 장 마감 후 1분기 실적에서 시장 예상을 웃돌았고 연간 전망을 올렸으며, 45억 달러 규모의 AI 스타트업 Applied Compute 인수도 함께 발표했습니다. 다음 거래일인 11/19에 주가가 오르자 CrowdStrike 등 보안주도 같이 올랐습니다. 11/30에는 회사 소식 없이 AI가 암호를 깰 수 있다는 소문이 퍼지며 보안주가 급등했고, PANW는 10.1%, CrowdStrike는 8.3% 올랐습니다. 로이터는 Anthropic의 발표가 RSA 해독이 아니라 양자내성 암호의 안전성에 관한 것이라고 전했고, 규제 당국이나 연구소가 암호 해독을 공식 확인한 바는 없습니다."
    ],
    "src": [
     {
-     "t": "PANW 1분기 실적(8-K)",
-     "u": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm"
-    }
-   ],
-   "asof": "2026-11-18",
-   "at": "11/19 10:18 KST"
-  },
-  "BMRN": {
-   "text": [
-    "BMRN 은 11/2 장 마감 후 3분기 매출 10억 2,500만 달러(+32%)로 처음 10억 달러를 넘겼지만, 2026년 비GAAP EPS 전망을 4.90~5.10달러에서 2.80~3.10달러로 낮춰 다음 거래일 3.1% 내렸습니다. 인하분은 Alesta 인수와 BMN 450 라이선스에 따른 연구개발 비용이 대부분이고, Voxzogo 의 7천만 달러 주문이 4분기에서 내년 1분기로 넘어갈 수 있다는 점도 매출 전망 하향에 반영됐습니다. 이후 11/13 에 Morgan Stanley 가 목표가를 103달러로 낮췄고, 11/16 에는 Amicus 인수 약물의 매출 잠재력이 26억 달러라는 보도가 이어졌습니다."
-   ],
-   "src": [
-    {
-     "t": "BioMarin 가이던스 하향 보도",
-     "u": "https://finviz.com/news/413982/biomarin-beats-q3-revenue-forecasts-but-cuts-2026-outlook-on-voxzogo-timing-and-deal-costs"
+     "t": "TIKR, 실적과 45억 달러 인수",
+     "u": "https://www.tikr.com/blog/palo-alto-soars-6-on-guidance-hike-and-4-5-billion-ai-deal-an-unprecedented-threat-environment"
     },
     {
-     "t": "BioMarin 3분기 실적 보도자료",
-     "u": "https://finviz.com/news/413478/biomarin-reports-third-quarter-2026-financial-and-operating-results"
-    }
-   ],
-   "asof": "2026-11-18",
-   "at": "11/19 10:18 KST"
-  },
-  "TJX": {
-   "text": [
-    "TJX 는 11/18 장 시작 전 3분기 동일점포 매출이 4% 늘고 EPS 가 회사 계획을 웃돌았다고 발표했고, 주가는 그날 8.1% 올랐습니다. Marmaxx 는 2%, HomeGoods 는 5% 늘었고 연간 동일점포 매출 전망은 4%로 제시됐습니다. 4분기 동일점포 매출은 2~3% 증가로 안내했으며, 이 주에 앞서 UBS 와 BofA 가 목표가를 낮춘 바 있습니다."
-   ],
-   "src": [
-    {
-     "t": "TJX 3분기 보도자료(8-K)",
-     "u": "https://www.sec.gov/Archives/edgar/data/0000109198/000010919826000058/tjxq3fy27earningspressrele.htm"
-    }
-   ],
-   "asof": "2026-11-18",
-   "at": "11/19 10:18 KST"
-  },
-  "CRWD": {
-   "text": [
-    "CrowdStrike는 11/3 바르셀로나 Fal.Con Europe에서 폭주하는 AI 에이전트를 멈출 수 있다는 'AI Kill Switch'를 Falcon Guardian 기능으로 공개했고, CEO George Kurtz는 같은 날 CNBC 인터뷰에서 이를 설명했습니다.",
-    "이 발표는 11/2 주 −13.4% 하락 구간에 있었고, 이후 11/9 주 +4.5%, 11/16 주 +7.4%로 반등했습니다. 검색한 보도에서 주간 등락의 원인으로 지목된 단일 사건은 확인하지 못했습니다."
-   ],
-   "src": [
-    {
-     "t": "CrowdStrike 보도자료",
-     "u": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-introduces-ai-kill-switch-for-ai-safety/"
+     "t": "StockAnalysis, 11/30 보안주 급등",
+     "u": "https://stockanalysis.com/news/cybersecurity-stocks-rally-anthropic-encryption-finding/"
     },
     {
-     "t": "TechRadar",
-     "u": "https://techradar.com/pro/security/crowdstrike-launches-ai-kill-switch-it-claims-can-stop-rogue-agents-and-more"
+     "t": "Company Chronicle, 암호 소문 확인 여부",
+     "u": "https://thecompanychronicle.com/story/encryption-rsa-2048-rumor-anthropic-post-quantum-cybersecurity-stocks-cloudflare-palo-alto-november-30-2026"
     }
    ],
-   "asof": "2026-11-19",
-   "at": "11/20 10:29 KST"
-  },
-  "TGT": {
-   "text": [
-    "Target은 11/18 장 시작 전 3분기 실적을 발표했고, 동일 매장 매출이 5.6% 늘어 시장 예상 3.8%를 웃돌았으며 순매출은 271억 달러로 5년여 만에 가장 빠르게 늘었습니다.",
-    "회사는 연간 순매출 성장률 전망을 약 6%로 1%p 높였고, 분기 EPS 2.65달러에는 관세 환급 0.50달러가 포함되었습니다. 11/18 주가는 이날 4.0% 올랐고 11/16 주 수익률 +3.7%와 이어집니다."
-   ],
-   "src": [
-    {
-     "t": "CNBC",
-     "u": "https://www.cnbc.com/2026/11/18/target-tgt-q3-2026-earnings.html"
-    },
-    {
-     "t": "Target 3분기 실적 보도자료",
-     "u": "https://corporate.target.com/press/release/2026/11/target-corporation-reports-third-quarter-earnings"
-    }
-   ],
-   "asof": "2026-11-19",
-   "at": "11/20 10:29 KST"
-  },
-  "CVCO": {
-   "text": [
-    "Cavco는 10/29 장 마감 후 회계 2분기 실적을 발표했고, 순매출이 6억 5,640만 달러로 17.9% 늘고 희석 EPS가 7.17달러로 시장 예상 5.42달러를 웃돌아 다음 거래일 13.1% 올랐습니다.",
-    "수주잔고는 3억 4,800만 달러로 직전 분기보다 5,000만 달러 늘었고, 보험료 환급 700만 달러가 EPS를 0.70달러 끌어올린 일회성 요인으로 포함되었습니다. 이 반응이 10/26 주 +15.9%로 이어졌고 이후 주간 수익률은 +3.2%, +0.9%, +0.9%로 완만했습니다."
-   ],
-   "src": [
-    {
-     "t": "Cavco 2분기 실적 8-K 첨부",
-     "u": "https://www.sec.gov/Archives/edgar/data/0000278166/000162828026068294/cvco-20260926xex991.htm"
-    },
-    {
-     "t": "Finviz, Cavco 실적 분석",
-     "u": "https://finviz.com/news/412858/cavcos-record-quarter-beats-big-but-a-one-time-refund-and-steel-inflation-complicate-the-backlog-story"
-    }
-   ],
-   "asof": "2026-11-19",
-   "at": "11/20 10:29 KST"
+   "asof": "2026-11-30",
+   "at": "12/01 10:20 KST"
   },
   "WMT": {
    "text": [
@@ -948,22 +722,30 @@
    ],
    "asof": "2026-11-27",
    "at": "11/28 10:19 KST"
+  },
+  "QCOM": {
+   "text": [
+    "QCOM은 11/5 실적 발표에서 스마트폰 칩 판매 부진이 데이터센터 호조를 가렸고, 이 때문에 증권사 여덟 곳 이상이 목표가를 낮췄습니다. 11/16 주의 하락은 엔비디아 CEO 퇴진 소식으로 AI 관련주가 크게 흔들린 장세와 겹쳤습니다. 11/23에는 회사 실적이나 공시 없이 엔비디아 젠슨 황의 복귀 소식으로 반도체 업종이 일제히 올랐고, Trefis에 따르면 시가총액 20억 달러 이상 반도체 34개 종목이 모두 상승했으며 QCOM은 10.3% 올랐습니다. 11/24에는 임원 성과 연동 주식 보상을 승인했다는 8-K를 냈습니다."
+   ],
+   "src": [
+    {
+     "t": "Trefis, 11/23 QCOM 상승",
+     "u": "https://www.trefis.com/stock/qcom/articles/628621/what-sent-qualcomm-stock-higher/2026-11-25"
+    },
+    {
+     "t": "The Star(로이터), QCOM 11/5 실적",
+     "u": "https://www.thestar.com.my/tech/tech-news/2026/11/05/qualcomm-slumps-as-weak-smartphone-chip-sales-overshadow-data-center-momentum"
+    },
+    {
+     "t": "Honolulu Star-Advertiser(AP), 11/16 AI 우",
+     "u": "https://www.staradvertiser.com/2026/11/16/breaking-news/wall-street-tumbles-as-ai-jitters-hit-tech-stocks/"
+    }
+   ],
+   "asof": "2026-11-30",
+   "at": "12/01 10:20 KST"
   }
  },
  "runs": [
-  [
-   "11/04 16:12 KST",
-   0,
-   0,
-   1,
-   1,
-   "ok",
-   4,
-   1,
-   7,
-   "claude-sonnet-5-5",
-   0.124
-  ],
   [
    "11/05 10:18 KST",
    6,
@@ -1210,6 +992,19 @@
    39,
    "claude-sonnet-5-5",
    0.886
+  ],
+  [
+   "12/01 10:20 KST",
+   6,
+   4,
+   6,
+   2,
+   "ok",
+   37,
+   0,
+   39,
+   "claude-sonnet-5-5",
+   0.9
   ]
  ]
 }
