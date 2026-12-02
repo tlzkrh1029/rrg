@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:06:33Z",
+  "generated_at": "2026-12-02T22:40:57Z",
   "binance_equity_catalog_error": null,
   "binance_spot_bstocks": {
     "count": 122,
@@ -15,38 +15,41 @@
     "missing_from_TRD_GRP_261": []
   },
   "binance_futures_tradfi": {
-    "count": 236,
+    "count": 239,
     "by_asset_class": {
       "etf": 46,
       "stock": 180,
-      "unknown": 10
+      "unknown": 13
     },
     "exchange_info_source": "https://www.binance.com",
-    "exchange_info_server_time": "2026-12-02T01:01:01Z",
+    "exchange_info_server_time": "2026-12-02T15:17:14Z",
     "trading_but_not_in_exchange_info": [],
     "by_underlying_type": {
       "CN_EQUITY": 2,
       "EQUITY": 209,
       "HK_EQUITY": 17,
-      "KR_EQUITY": 8
+      "KR_EQUITY": 8,
+      "TW_EQUITY": 3
     }
   },
   "hyperliquid_hip3_stocks": {
-    "count": 148,
+    "count": 149,
     "by_asset_class": {
       "etf": 25,
       "stock": 119,
-      "unknown": 4
+      "unknown": 5
     },
     "uncategorized_coins": [
       "xyz:SOXS",
       "mkts:BVIV",
       "io:EWY",
-      "io:NVDL"
+      "io:NVDL",
+      "io:SOXL"
     ],
     "uncategorized_kept": [
       "xyz:SOXS",
-      "io:NVDL"
+      "io:NVDL",
+      "io:SOXL"
     ],
     "manual_references": [
       "io:EWY"
@@ -54,7 +57,7 @@
     "dex_errors": {},
     "annotation_errors": [],
     "by_dex": {
-      "io": 17,
+      "io": 18,
       "para": 24,
       "xyz": 107
     }
@@ -82,15 +85,21 @@
         "NAVERUSDT",
         "SAMSUNGEMUSDT",
         "SAMSUNGUSDT",
-        "SKHYNIXUSDT"
+        "SKHYNIXUSDT",
+        "ASEUSDT",
+        "FOXCONNUSDT",
+        "MEDIATEKUSDT"
       ],
       "nasdaq_vs_binance_catalog": [],
-      "us_ticker_not_confirmed": [],
+      "us_ticker_not_confirmed": [
+        "FRHCUSDT"
+      ],
       "trading_but_not_in_exchange_info": []
     },
     "hyperliquid_hip3_stocks": {
       "unknown": [
         "io:NVDL",
+        "io:SOXL",
         "io:TCNT",
         "io:XIAOMI",
         "xyz:SOXS"
@@ -98,7 +107,8 @@
       "nasdaq_vs_binance_catalog": [],
       "uncategorized_kept": [
         "xyz:SOXS",
-        "io:NVDL"
+        "io:NVDL",
+        "io:SOXL"
       ],
       "dex_errors": {},
       "annotation_errors": []

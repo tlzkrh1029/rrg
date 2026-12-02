@@ -1,4 +1,4 @@
-{"version":1,"updated":"2026-12-02T01:06:33Z","prev":"2026-12-01T01:06:10Z","counts":{"b":122,"p":236,"h":148},
+{"version":1,"updated":"2026-12-02T22:40:57Z","prev":"2026-12-02T01:06:33Z","counts":{"b":122,"p":239,"h":149},
 "state":{
 "b":{
 "AAOIBUSDT":{"u":"AAOI","lk":"AAOI","n":"Applied Optoelectronics","c":"stock","m":"US"},
@@ -145,6 +145,7 @@
 "APPUSDT":{"u":"APP","lk":"APP","n":"Applovin Corporation","c":"stock","m":"US","od":"2026-07-10"},
 "ARMUSDT":{"u":"ARM","lk":"ARM","n":"Arm Holdings plc","c":"stock","m":"US","od":"2026-05-26"},
 "ARTYUSDT":{"u":"ARTY","lk":"ARTY","n":"iShares Future AI & Tech ETF","c":"etf","m":"US","od":"2026-11-18"},
+"ASEUSDT":{"u":"ASE","lk":"ASE","n":"","c":"unknown","m":"","od":"2026-12-03"},
 "ASMLUSDT":{"u":"ASML","lk":"ASML","n":"ASML Holding N.V.","c":"stock","m":"US","od":"2026-06-11"},
 "ASTSUSDT":{"u":"ASTS","lk":"ASTS","n":"AST SpaceMobile, Inc.","c":"stock","m":"US","od":"2026-06-01"},
 "AVGOUSDT":{"u":"AVGO","lk":"AVGO","n":"Broadcom Inc.","c":"stock","m":"US","od":"2026-04-20"},
@@ -199,6 +200,7 @@
 "EWZUSDT":{"u":"EWZ","lk":"EWZ","n":"iShares MSCI Brazil ETF","c":"etf","m":"US","od":"2026-06-10"},
 "FLEXUSDT":{"u":"FLEX","lk":"FLEX","n":"Flex Ltd.","c":"stock","m":"US","od":"2026-07-02"},
 "FLNCUSDT":{"u":"FLNC","lk":"FLNC","n":"Fluence Energy, Inc.","c":"stock","m":"US","od":"2026-05-18"},
+"FOXCONNUSDT":{"u":"FOXCONN","lk":"FOXCONN","n":"","c":"unknown","m":"","od":"2026-12-03"},
 "FRHCUSDT":{"u":"FRHC","lk":"FRHC","n":"Freedom Holding Corp.","c":"stock","m":"US","od":"2026-11-12"},
 "FWDIUSDT":{"u":"FWDI","lk":"FWDI","n":"Forward Industries, Inc.","c":"stock","m":"US","od":"2026-07-09"},
 "GDXUSDT":{"u":"GDX","lk":"GDX","n":"VanEck Gold Miners ETF","c":"etf","m":"US","od":"2026-08-17"},
@@ -248,6 +250,7 @@
 "MCDUSDT":{"u":"MCD","lk":"MCD","n":"McDonald's Corporation","c":"stock","m":"US","od":"2026-10-06"},
 "MDBUSDT":{"u":"MDB","lk":"MDB","n":"MongoDB, Inc.","c":"stock","m":"US","od":"2026-09-02"},
 "MDTUSDT":{"u":"MDT","lk":"MDT","n":"Medtronic plc.","c":"stock","m":"US","od":"2026-10-21"},
+"MEDIATEKUSDT":{"u":"MEDIATEK","lk":"MEDIATEK","n":"","c":"unknown","m":"","od":"2026-12-03"},
 "MEITUANUSDT":{"u":"MEITUAN","lk":"HKEX:3690","n":"Meituan","c":"stock","m":"HK","od":"2026-08-11"},
 "MELIUSDT":{"u":"MELI","lk":"MELI","n":"MercadoLibre, Inc.","c":"stock","m":"US","od":"2026-10-29"},
 "METAUSDT":{"u":"META","lk":"META","n":"Meta Platforms, Inc.","c":"stock","m":"US","od":"2026-03-26"},
@@ -378,6 +381,7 @@
 "io:NVDL":{"u":"NVDL","lk":"NVDL","n":"","c":"unknown","m":"","dex":"io"},
 "io:SKHX":{"u":"SKHX","lk":"SKHX","n":"Leverage Shares 2X Long SK Hynix Daily ETF","c":"etf","m":"US","dex":"io"},
 "io:SNDK":{"u":"SNDK","lk":"SNDK","n":"Sandisk Corporation","c":"stock","m":"US","dex":"io"},
+"io:SOXL":{"u":"SOXL","lk":"SOXL","n":"","c":"unknown","m":"","dex":"io"},
 "io:TCNT":{"u":"TCNT","lk":"TCNT","n":"TENCENT","c":"unknown","m":"","dex":"io"},
 "io:XIAOMI":{"u":"XIAOMI","lk":"XIAOMI","n":"XIAOMI","c":"unknown","m":"","dex":"io"},
 "para:AAOI":{"u":"AAOI","lk":"AAOI","n":"Applied Optoelectronics, Inc.","c":"stock","m":"US","dex":"para"},
@@ -514,6 +518,10 @@
 }
 },
 "events":[
+{"v":"p","e":"add","s":"MEDIATEKUSDT","u":"MEDIATEK","lk":"MEDIATEK","n":"","c":"unknown","m":"","d":"2026-12-03","x":1,"t0":"2026-12-02T01:06:33Z","t1":"2026-12-02T22:40:57Z"},
+{"v":"p","e":"add","s":"FOXCONNUSDT","u":"FOXCONN","lk":"FOXCONN","n":"","c":"unknown","m":"","d":"2026-12-03","x":1,"t0":"2026-12-02T01:06:33Z","t1":"2026-12-02T22:40:57Z"},
+{"v":"p","e":"add","s":"ASEUSDT","u":"ASE","lk":"ASE","n":"","c":"unknown","m":"","d":"2026-12-03","x":1,"t0":"2026-12-02T01:06:33Z","t1":"2026-12-02T22:40:57Z"},
+{"v":"h","e":"add","s":"io:SOXL","u":"SOXL","lk":"SOXL","n":"","c":"unknown","m":"","d":"2026-12-03","x":0,"t0":"2026-12-02T01:06:33Z","t1":"2026-12-02T22:40:57Z","dex":"io"},
 {"v":"b","e":"add","s":"ZHIPUBUSDT","u":"02513","lk":"02513","n":"Z.AI (bStocks) - HK 02513","c":"unknown","m":"US","d":"2026-12-02","x":0,"t0":"2026-12-01T01:06:10Z","t1":"2026-12-02T01:06:33Z"},
 {"v":"b","e":"add","s":"TENCENTBUSDT","u":"00700","lk":"00700","n":"Tencent (bStocks) - HK 00700","c":"unknown","m":"US","d":"2026-12-02","x":0,"t0":"2026-12-01T01:06:10Z","t1":"2026-12-02T01:06:33Z"},
 {"v":"b","e":"add","s":"MINIMAXBUSDT","u":"00100","lk":"00100","n":"Minimax (bStocks) - HK 00100","c":"unknown","m":"US","d":"2026-12-02","x":0,"t0":"2026-12-01T01:06:10Z","t1":"2026-12-02T01:06:33Z"},

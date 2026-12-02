@@ -1,111 +1,82 @@
 {
- "asof": "2026-12-01",
- "at": "12/02 10:18 KST",
+ "asof": "2026-12-02",
+ "at": "12/03 07:54 KST",
  "etfs": {
   "XLC": {
    "text": [
-    "APP는 11/4 3분기 매출이 55% 늘어난 21.8억 달러로 컨센서스를 웃돌았고 4분기 매출 가이던스도 시장 예상보다 높게 제시했으며, 자사주 매입 한도를 36억 달러로 늘렸습니다.",
-    "TTWO는 11월 초 분기 실적과 함께 GTA VI의 11/19 출시 일정을 재확인했고 경영진이 사전 예약이 사상 최고 수준이라고 밝혔습니다."
+    "APP는 11/4 3분기 실적에서 매출이 55% 늘어난 21.8억 달러로 예상치를 웃돌았고, 4분기 매출 가이던스도 시장 예상보다 높게 제시했으며, 이사회가 자사주 매입 한도를 32억 달러 늘렸습니다.",
+    "TTWO는 11/9 분기 실적이 밋밋했지만 연간 순예약 가이던스 80억~82억 달러를 유지했고, GTA VI가 11/19에 출시될 예정이라는 점이 부각되어 다음 날 장중 최대 10.6% 올랐습니다."
    ],
    "src": [
     {
-     "t": "StockAnalysis APP 3분기 실적",
+     "t": "StockAnalysis, APP 3분기 실적",
      "u": "https://stockanalysis.com/news/applovin-q3-2026-earnings/"
     },
     {
-     "t": "TIKR APP 실적",
-     "u": "https://www.tikr.com/blog/applovin-soars-27-on-record-q3-beat-as-ceo-calls-last-quarters-miss-our-own-foot-fault"
+     "t": "Gulf News, APP 급등",
+     "u": "https://gulfnews.com/business/markets/applovin-shares-jump-30-after-record-quarterly-profits-1.500737986"
     },
     {
-     "t": "Finviz TTWO 실적과 GTA VI 출시 확정",
-     "u": "https://finviz.com/news/419805/take-two-shares-rise-over-3-after-quarterly-results-as-gta-vi-november-19-release-confirmed"
+     "t": "Motley Fool, TTWO 11/10",
+     "u": "https://www.fool.com/investing/2026/11/10/why-take-two-stock-s-got-game-today/"
     }
    ],
-   "kick": "APP 실적·TTWO GTA VI"
+   "kick": "APP 실적·GTA VI 기대"
   },
   "XLY": {
    "text": [
-    "TSLA는 11/9 로보택시 서비스를 샌안토니오로 넓혔고 Austin 서비스 지역도 확대했으며, 같은 주 XLY는 4주 연속 상승했습니다.",
-    "Cybertruck 주문 속도가 생산량을 크게 웃돈다는 회사 발언도 함께 전해졌습니다."
+    "TSLA는 11/9 로보택시 서비스가 샌안토니오에서 시작되고 머스크가 사이버트럭 주문이 생산량을 크게 웃돈다고 밝히면서 하루 5% 안팎 올랐습니다.",
+    "11/17에는 텍사스 자동차국 보고서에서 테슬라의 무인 운행 차량 규모가 웨이모에 근접한 것으로 나타났습니다."
    ],
    "src": [
     {
-     "t": "TIKR 테슬라 샌안토니오 로보택시",
+     "t": "Trefis, TSLA 11/9",
+     "u": "https://www.trefis.com/stock/tsla/articles/624104/what-triggered-the-move-in-tesla-stock/2026-11-10"
+    },
+    {
+     "t": "TIKR, 로보택시 샌안토니오",
      "u": "https://www.tikr.com/blog/tesla-soars-5-as-robotaxi-reaches-san-antonio-and-cybertruck-order-rate-far-exceeds-production"
-    },
-    {
-     "t": "Trefis 테슬라 11/10",
-     "u": "https://www.trefis.com/stock/tsla/articles2/624104/what-triggered-the-move-in-tesla-stock/2026-11-10"
-    },
-    {
-     "t": "Stocktwits 경기소비재 주간",
-     "u": "https://stocktwits.com/news-articles/markets/equity/consumer-defensive-stocks-extend-winning-streak-to-6-weeks-as-spy-qqq-rebound-ttd-chtr-tsla-lead-gains/cNb7EqoR9QC"
     }
    ],
    "kick": "테슬라 로보택시 확대"
   },
-  "ARKG": {
+  "XHB": {
    "text": [
-    "NTRA는 11/5 3분기 매출이 시장 예상을 웃돌고 연간 가이던스도 올렸지만, 주당 손실이 예상보다 컸고 비용 계획이 늘었으며 CEO Steve Chapman의 사임이 함께 발표돼 11/6에 크게 하락했습니다.",
-    "11/2에는 TXG가 약 12%, TWST가 약 15% 내리는 등 유전체 도구주가 함께 급락했으며, 두 종목은 ARKG의 최대 보유 종목입니다."
+    "NAHB 주택시장지수가 11월에 4포인트 떨어진 25로 2012년 4월 이후 가장 낮았고, 7%를 넘는 모기지 금리와 약한 소비자 신뢰가 매수자를 막고 있다고 NAHB가 설명했습니다.",
+    "건설업체의 46%가 가격을 내렸고 매수자 방문 지수도 16으로 떨어져, 주택 수요 위축이 건설 관련주에 부담이 되었습니다."
    ],
    "src": [
     {
-     "t": "TIKR Natera CEO 사임",
-     "u": "https://www.tikr.com/blog/natera-sinks-14-as-ceo-steve-chapman-steps-down-despite-q3-beat-an-excellent-time-to-transition"
+     "t": "NAHB 11월 보도자료",
+     "u": "https://www.nahb.org/news-and-economics/press-releases/2026/11/builder-sentiment-continues-to-fall-on-affordability-concerns"
     },
     {
-     "t": "Trefis Natera",
-     "u": "https://www.trefis.com/stock/ntra/articles2/623713/what-sent-natera-stock-lower/2026-11-07"
-    },
-    {
-     "t": "TIKR 유전체주 급락",
-     "u": "https://www.tikr.com/blog/10x-genomics-sinks-12-twist-down-15-pacbio-down-10-as-genomics-stocks-give-back-rebound"
+     "t": "Mortgage News Daily, 건설업체 신뢰",
+     "u": "https://mortgagenewsdaily.com/news/11202026-builder-confidence-nahb-hmi"
     }
    ],
-   "kick": "NTRA 경영진 교체·도구주 급락"
+   "kick": "건설업체 심리 14년 최저"
   },
-  "XLE": {
+  "SMH": {
    "text": [
-    "11/4에 S&P 500 에너지 섹터가 약 3% 내렸고, 보도는 민주당의 선거 승리로 이란 전쟁 위험 프리미엄이 줄어든 점을 이유로 들었습니다.",
-    "XOM과 CVX는 실적 발표 뒤 52주 신고가를 찍은 직후 하락했고, 11/9에는 시장이 전반적으로 오르는 날에도 에너지가 가장 부진했습니다."
+    "11/5 QCOM이 회계 4분기 스마트폰 칩 매출이 예상에 못 미치고 다음 분기 이익 전망 중간값이 시장 예상보다 낮다고 밝히면서 주가가 크게 떨어졌고, 같은 시기 반도체 업종 전반에서 AI 투자 부담을 둘러싼 매도가 이어졌습니다.",
+    "11/20로 끝난 한 주에는 반도체 종목 시가총액이 2조 달러 넘게 줄었다고 MarketWatch가 전했습니다."
    ],
    "src": [
     {
-     "t": "BOE Report 에너지 섹터 하락",
-     "u": "https://boereport.com/2026/11/04/energy-sector-falls-as-democratic-sweep-dents-iran-war-risk-premium/"
+     "t": "Reuters, QCOM 실적(The Star)",
+     "u": "https://www.thestar.com.my/tech/tech-news/2026/11/05/qualcomm039s-smartphone-chip-sales-miss-estimates-shares-fall"
     },
     {
-     "t": "Finviz 엑슨·셰브론 신고가 후 후퇴",
-     "u": "https://finviz.com/news/413860/chevron-exxon-mobil-stocks-retreat-from-52-week-highs-buy-the-dip"
+     "t": "MarketWatch, 반도체 주간 매도",
+     "u": "https://morningstar.com/news/marketwatch/20261120526/chip-stocks-see-23-trillion-weekly-wipeout-as-panic-grips-the-ai-trade"
     },
     {
-     "t": "Kalkine 에너지 부진",
-     "u": "https://kalkine.com/news/general-news/why-energy-was-the-sp-500s-laggard-sector"
+     "t": "IBTimes, NVDA와 QCOM 하락",
+     "u": "https://www.ibtimes.co.uk/nvidia-qualcomm-shares-nasdaq-ai-selloff-1830635"
     }
    ],
-   "kick": "이란 위험 프리미엄 축소"
-  },
-  "GNOM": {
-   "text": [
-    "11/2에 TXG와 TWST 등 유전체 도구주가 하루에 10% 안팎 내리는 등 업종 전반이 약세를 보였습니다.",
-    "반면 PRAX는 11/9 3분기 실적과 함께 relutrigine의 FDA 심사 기한이 12/27로 잡혀 있고 현금으로 2028년까지 운영이 가능하다고 밝혔으며, 11/12에는 투자자 행사에서 출시 준비 상황을 설명했습니다."
-   ],
-   "src": [
-    {
-     "t": "TIKR 유전체주 급락",
-     "u": "https://www.tikr.com/blog/10x-genomics-sinks-12-twist-down-15-pacbio-down-10-as-genomics-stocks-give-back-rebound"
-    },
-    {
-     "t": "Finviz PRAX 3분기 실적",
-     "u": "https://finviz.com/news/418883/praxis-precision-medicines-provides-corporate-update-and-reports-third-quarter-2026-financial-results"
-    },
-    {
-     "t": "Finviz PRAX 투자자 행사",
-     "u": "https://finviz.com/news/422265/praxis-precision-medicines-details-launch-readiness-for-relutrigine-and-ulixacaltamide-and-outlines-expanded-pipeline-in-preparation-to-be-the-preeminent-cns-biotech-at-investor-day"
-    }
-   ],
-   "kick": "유전체 도구주 급락"
+   "kick": "AI 투자 불안 매도"
   }
  },
  "stocks": {
@@ -788,22 +759,93 @@
    ],
    "asof": "2026-12-01",
    "at": "12/02 10:18 KST"
+  },
+  "WMT": {
+   "text": [
+    "WMT는 11/19 회계 3분기 실적에서 매출이 5.2% 늘어난 1,888억 달러였고 전자상거래가 글로벌 17%, 미국 23% 성장했습니다.",
+    "회사는 연간 조정 EPS 가이던스를 2.84~2.89달러로 올렸고, 인도 Flipkart 할인 행사가 분기 밖으로 옮겨져 국제 부문 성장률이 약 5%p 낮아졌다고 설명했습니다.",
+    "실적 발표일 주가는 1.0% 내렸고, 11/30 주의 하락(−4.9%)에 대해서는 근거가 될 만한 기사를 찾지 못했습니다."
+   ],
+   "src": [
+    {
+     "t": "StockAnalysis, WMT 3분기",
+     "u": "https://stockanalysis.com/news/wmt-q3-fy2027-earnings-raises-outlook/"
+    },
+    {
+     "t": "Supermarket News, 연간 전망 상향",
+     "u": "https://www.supermarketnews.com/finance/walmart-raises-full-year-outlook-after-strong-third-quarter-sales-ecommerce-growth"
+    }
+   ],
+   "asof": "2026-12-02",
+   "at": "12/03 07:54 KST"
+  },
+  "CEG": {
+   "text": [
+    "CEG는 11/9 3분기 조정 EPS 5.06달러와 매출 95.5억 달러를 발표했고 연간 조정 EPS 가이던스를 12.50~12.80달러로 올렸으며, 발표 당일 주가는 10.5% 올랐습니다.",
+    "같은 발표에서 Rhode Island State Energy Center를 7.15억 달러에 인수하기로 했고, 원전 출력 증강을 위한 최대 50억 달러 규모 미 에너지부 조건부 대출 약정을 맺었다고 밝혔습니다.",
+    "11/16 주의 큰 하락(−15.1%)에 대해서는 근거가 될 만한 기사를 찾지 못했습니다."
+   ],
+   "src": [
+    {
+     "t": "Constellation 3분기 보도자료",
+     "u": "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html"
+    },
+    {
+     "t": "Stocktwits, 가이던스 상향",
+     "u": "https://stocktwits.com/news-articles/markets/equity/constellation-energy-raises-2026-earnings-outlook-after-q3-beat-ceo-highlights-growing-demand-for-reliable-power/cNGrQIqR9ew"
+    },
+    {
+     "t": "Pulse 2.0, 3분기 정리",
+     "u": "https://pulse2.com/constellation-energy-1-8-billion-q3-net-income-raised-2026-guidance-and-5-billion-nuclear-financing-commitment/"
+    }
+   ],
+   "asof": "2026-12-02",
+   "at": "12/03 07:54 KST"
+  },
+  "TXG": {
+   "text": [
+    "TXG는 11/5 3분기 매출 1.507억 달러, 총이익률 75%를 발표하고 연간 매출 가이던스를 6.25억~6.35억 달러로 올렸으며, 신제품 Atera의 글로벌 출하를 시작했습니다.",
+    "고객이 신제품을 기다리며 장비 구매를 미뤄 단일세포와 공간 장비 매출은 줄었고, 연말 Atera 출하 목표는 약 40대에서 약 50대로 높아졌습니다.",
+    "11/9에는 Barclays가 투자의견 Overweight를 유지하면서 목표가를 70달러로 낮췄습니다."
+   ],
+   "src": [
+    {
+     "t": "10x Genomics 3분기 보도자료",
+     "u": "https://finviz.com/news/417663/10x-genomics-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "t": "SEC 8-K 실적 첨부",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001770787/000162828026071025/txg-20261105xexx991.htm"
+    },
+    {
+     "t": "24/7 Wall St, TXG 3분기",
+     "u": "https://247wallst.com/cards/10x-genomics-q3-2026-earnings-txg-01m6prsx5595sz9xayy8k3c2y1"
+    }
+   ],
+   "asof": "2026-12-02",
+   "at": "12/03 07:54 KST"
+  },
+  "CRH": {
+   "text": [
+    "CRH는 10/23에 Arcosa 인수를 85억 달러에 마쳤고, 이로써 미국 채석장과 야적장 109곳을 더했습니다.",
+    "10/29 3분기 실적에서는 연간 조정 EBITDA 가이던스를 78억~80억 달러로 제시하고 2030년 말까지 최대 60억 달러 규모 자사주 매입 프로그램을 발표했으며, 이 소식들이 이어지는 주간 등락의 배경입니다.",
+    "11/23 주 상승(+11.4%)과 11/30 주 하락(−4.3%)에 직접 연결되는 기사는 찾지 못했습니다."
+   ],
+   "src": [
+    {
+     "t": "Finviz, Arcosa 인수 완료",
+     "u": "https://finviz.com/news/407254/crh-completes-85b-acquisition-of-arcosa"
+    },
+    {
+     "t": "CRH 3분기 보도자료",
+     "u": "https://www.morningstar.com/news/business-wire/20261029001310/crh-reports-third-quarter-2026-results"
+    }
+   ],
+   "asof": "2026-12-02",
+   "at": "12/03 07:54 KST"
   }
  },
  "runs": [
-  [
-   "11/05 11:04 KST",
-   0,
-   0,
-   2,
-   2,
-   "ok",
-   6,
-   2,
-   10,
-   "claude-sonnet-5-5",
-   0.167
-  ],
   [
    "11/06 10:19 KST",
    6,
@@ -1050,6 +1092,19 @@
    34,
    "claude-sonnet-5-5",
    0.787
+  ],
+  [
+   "12/03 07:54 KST",
+   6,
+   4,
+   6,
+   4,
+   "ok",
+   42,
+   1,
+   45,
+   "claude-sonnet-5-5",
+   1.005
   ]
  ]
 }

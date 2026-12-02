@@ -1,229 +1,233 @@
 {
- "asof": "2026-12-01",
- "prev_asof": "2026-11-30",
+ "asof": "2026-12-02",
+ "prev_asof": "2026-12-01",
  "alerts": [
   {
    "type": "up",
-   "H": "52w",
-   "key": "PRAX",
-   "name": "Praxis Precision Medicines, Inc.",
+   "H": "ath",
+   "key": "AMGN",
+   "name": "Amgen Inc.",
    "etfs": [
-    "GNOM"
+    "XLV",
+    "XBI"
    ],
-   "over": 0.00784,
+   "over": 0.01402,
+   "spy": "lit",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "ath",
+   "key": "PG",
+   "name": "The Procter & Gamble Company",
+   "etfs": [
+    "XLP"
+   ],
+   "over": 0.00751,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "52w",
+   "key": "SBUX",
+   "name": "Starbucks Corporation",
+   "etfs": [
+    "XLY"
+   ],
+   "over": 0.00646,
+   "spy": "lit",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "52w",
+   "key": "APD",
+   "name": "Air Products and Chemicals, Inc.",
+   "etfs": [
+    "XLB"
+   ],
+   "over": 0.00665,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "SO",
+   "name": "The Southern Company",
+   "etfs": [
+    "XLU"
+   ],
+   "over": 0.01321,
+   "spy": "quiet",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "XEL",
+   "name": "Xcel Energy Inc.",
+   "etfs": [
+    "XLU"
+   ],
+   "over": 0.00502,
+   "spy": "quiet",
+   "qqq": "failed"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "CSX",
+   "name": "CSX Corporation",
+   "etfs": [
+    "PAVE"
+   ],
+   "over": 0.00618,
+   "spy": "quiet",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "ENLT",
+   "name": "Enlight Renewable Energy Ltd",
+   "etfs": [
+    "TAN"
+   ],
+   "over": 0.05764,
    "spy": "lit",
    "qqq": "lit"
   },
   {
    "type": "up",
    "H": "55",
-   "key": "APP",
-   "name": "AppLovin Corporation",
+   "key": "DORL",
+   "name": "Doral Group Renewable Energy Resources Ltd",
    "etfs": [
-    "XLC",
-    "IGV"
+    "TAN"
    ],
-   "over": 0.03035,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "PLTR",
-   "name": "Palantir Technologies Inc.",
-   "etfs": [
-    "XLK",
-    "IGV"
-   ],
-   "over": 0.01239,
+   "over": 0.02513,
    "spy": "lit",
    "qqq": "none"
   },
   {
    "type": "up",
    "H": "20",
-   "key": "META",
-   "name": "Meta Platforms, Inc.",
+   "key": "TMUS",
+   "name": "T-Mobile US, Inc.",
    "etfs": [
     "XLC"
    ],
-   "over": 0.00979,
+   "over": 0.01558,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "KMI",
+   "name": "Kinder Morgan, Inc.",
+   "etfs": [
+    "XLE"
+   ],
+   "over": 0.01917,
    "spy": "lit",
    "qqq": "lit"
   },
   {
    "type": "up",
    "H": "20",
-   "key": "MP",
-   "name": "MP Materials Corp.",
+   "key": "AEP",
+   "name": "American Electric Power Company, Inc.",
    "etfs": [
-    "XME"
+    "XLU"
    ],
-   "over": 0.01213,
-   "spy": "lit",
-   "qqq": "lit"
+   "over": 0.00734,
+   "spy": "quiet",
+   "qqq": "none"
   },
   {
    "type": "up",
    "H": "20",
-   "key": "HWM",
-   "name": "Howmet Aerospace Inc.",
+   "key": "PWR",
+   "name": "Quanta Services, Inc.",
    "etfs": [
-    "ITA"
+    "GRID"
    ],
-   "over": 0.00527,
+   "over": 0.03463,
    "spy": "lit",
    "qqq": "lit"
   },
   {
-   "type": "up",
+   "type": "down",
+   "H": "20",
+   "key": "UCB",
+   "name": "United Community Banks, Inc.",
+   "etfs": [
+    "KRE"
+   ],
+   "over": -0.00681
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "GBCI",
+   "name": "Glacier Bancorp, Inc.",
+   "etfs": [
+    "KRE"
+   ],
+   "over": -0.00879
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "UBSI",
+   "name": "United Bankshares, Inc.",
+   "etfs": [
+    "KRE"
+   ],
+   "over": -0.00651
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "FIBK",
+   "name": "First Interstate BancSystem, Inc.",
+   "etfs": [
+    "KRE"
+   ],
+   "over": -0.0162
+  },
+  {
+   "type": "failed",
+   "H": "55",
+   "key": "CMCSA",
+   "name": "Comcast Corporation",
+   "etfs": [
+    "XLC"
+   ],
+   "over": -0.01211
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "CMCSA",
+   "name": "Comcast Corporation",
+   "etfs": [
+    "XLC"
+   ],
+   "over": -0.01211
+  },
+  {
+   "type": "failed",
    "H": "20",
    "key": "HONA",
    "name": "Honeywell Aerospace Inc.",
    "etfs": [
     "ITA"
    ],
-   "over": 0.00903,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "MSFT",
-   "name": "Microsoft Corporation",
-   "etfs": [
-    "XLK",
-    "IGV"
-   ],
-   "over": -0.0187
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "SNDK",
-   "name": "Sandisk Corp",
-   "etfs": [
-    "DRAM"
-   ],
-   "over": -0.00556
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "KO",
-   "name": "The Coca-Cola Company",
-   "etfs": [
-    "XLP"
-   ],
-   "over": -0.00865
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "QGEN",
-   "name": "Qiagen N.V.",
-   "etfs": [
-    "GNOM"
-   ],
-   "over": -0.00751
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "OZK",
-   "name": "Bank OZK",
-   "etfs": [
-    "KRE"
-   ],
-   "over": -0.0146
-  },
-  {
-   "type": "failed",
-   "H": "ath",
-   "key": "AAPL",
-   "name": "Apple Inc.",
-   "etfs": [
-    "XLK"
-   ],
-   "over": -0.01426
-  },
-  {
-   "type": "failed",
-   "H": "52w",
-   "key": "AAPL",
-   "name": "Apple Inc.",
-   "etfs": [
-    "XLK"
-   ],
-   "over": -0.01426
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "AAPL",
-   "name": "Apple Inc.",
-   "etfs": [
-    "XLK"
-   ],
-   "over": -0.01426
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "WMT",
-   "name": "Walmart Inc.",
-   "etfs": [
-    "XLP"
-   ],
-   "over": -0.01409
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "WELL",
-   "name": "Welltower Inc.",
-   "etfs": [
-    "XLRE"
-   ],
-   "over": -0.02289
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "AAPL",
-   "name": "Apple Inc.",
-   "etfs": [
-    "XLK"
-   ],
-   "over": -0.01426
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "WMT",
-   "name": "Walmart Inc.",
-   "etfs": [
-    "XLP"
-   ],
-   "over": -0.01409
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "WELL",
-   "name": "Welltower Inc.",
-   "etfs": [
-    "XLRE"
-   ],
-   "over": -0.02289
-  },
-  {
-   "type": "block_on",
-   "etf": "XLC",
-   "lit": 6,
-   "n": 10
+   "over": -0.01373
   }
  ]
 }

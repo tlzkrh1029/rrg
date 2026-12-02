@@ -1,76 +1,76 @@
 {
- "asof": "2026-12-01",
- "prev_asof": "2026-11-30",
+ "asof": "2026-12-02",
+ "prev_asof": "2026-12-01",
  "alerts": [
   {
-   "etf": "XLC",
-   "type": "signal",
-   "text": "XLC 커뮤니케이션: ↑ 백분위 59점 상승 (6개월 → 1개월)",
-   "detail": "↑ 백분위 59점 상승 (6개월 → 1개월)",
-   "pct": [
-    82,
-    100,
-    77,
-    41,
-    19
-   ],
-   "phase": "Improving",
-   "bench": "SPY"
-  },
-  {
-   "etf": "XME",
+   "etf": "DRAM",
    "type": "shift",
-   "text": "XME 금속·광업: 전환순 상위 3 진입 (점수 48)",
-   "detail": "전환순 상위 3 진입 (점수 48)",
+   "text": "DRAM 메모리반도체: 전환순 상위 3 진입 (점수 52)",
+   "detail": "전환순 상위 3 진입 (점수 52)",
    "pct": [
-    73,
-    32,
-    9,
-    9,
-    5
+    100,
+    5,
+    5,
+    0,
+    null
    ],
-   "phase": "Lagging",
-   "bench": "XLB"
+   "phase": null,
+   "bench": "XLK"
   },
   {
-   "etf": "XLE",
+   "etf": "ARKG",
    "type": "signal",
-   "text": "XLE 에너지: ↗ SPY 비율 50일선 상향 돌파",
+   "text": "ARKG 유전체학 (액티브): ↓ 백분위 68점 하락 (6개월 → 1개월)",
+   "detail": "↓ 백분위 68점 하락 (6개월 → 1개월)",
+   "pct": [
+    91,
+    32,
+    41,
+    100,
+    100
+   ],
+   "phase": "Weakening",
+   "bench": "XLV"
+  },
+  {
+   "etf": "GNOM",
+   "type": "signal",
+   "text": "GNOM 유전체학: ↗ SPY 비율 50일선 상향 돌파",
    "detail": "↗ SPY 비율 50일선 상향 돌파",
    "pct": [
-    68,
-    14,
-    41,
-    73,
-    100
+    82,
+    64,
+    77,
+    95,
+    95
    ],
-   "phase": "Leading",
-   "bench": "SPY"
+   "phase": "Weakening",
+   "bench": "XLV"
   },
   {
-   "etf": "XLE",
+   "etf": "GNOM",
    "type": "signal",
-   "text": "XLE 에너지: ↓ 백분위 59점 하락 (6개월 → 1개월)",
-   "detail": "↓ 백분위 59점 하락 (6개월 → 1개월)",
+   "text": "GNOM 유전체학: ↓ 백분위 31점 하락 (6개월 → 1개월)",
+   "detail": "↓ 백분위 31점 하락 (6개월 → 1개월)",
    "pct": [
-    68,
-    14,
-    41,
-    73,
-    100
+    82,
+    64,
+    77,
+    95,
+    95
    ],
-   "phase": "Leading",
-   "bench": "SPY"
+   "phase": "Weakening",
+   "bench": "XLV"
   },
   {
    "etf": "ITA",
    "type": "signal",
-   "text": "ITA 항공우주·방산: ↑ 백분위 64점 상승 (6개월 → 1개월)",
-   "detail": "↑ 백분위 64점 상승 (6개월 → 1개월)",
+   "text": "ITA 항공우주·방산: ↑ 백분위 55점 상승 (6개월 → 1개월)",
+   "detail": "↑ 백분위 55점 상승 (6개월 → 1개월)",
    "pct": [
-    64,
-    91,
-    36,
+    77,
+    82,
+    32,
     27,
     33
    ],
@@ -78,76 +78,91 @@
    "bench": "XLI"
   },
   {
-   "etf": "PAVE",
+   "etf": "SMH",
    "type": "signal",
-   "text": "PAVE 미국 인프라: ↑ 백분위 32점 상승 (6개월 → 1개월)",
-   "detail": "↑ 백분위 32점 상승 (6개월 → 1개월)",
+   "text": "SMH 반도체: ≈ 1주 반등, 1개월 이상에서는 미확인",
+   "detail": "≈ 1주 반등, 1개월 이상에서는 미확인",
    "pct": [
-    55,
-    55,
     73,
-    23,
-    48
+    0,
+    14,
+    14,
+    81
    ],
-   "phase": "Improving",
-   "bench": "XLI"
+   "phase": "Lagging",
+   "bench": "XLK"
   },
   {
    "etf": "XLI",
    "type": "signal",
-   "text": "XLI 산업재: ↑ 백분위 46점 상승 (6개월 → 1개월)",
-   "detail": "↑ 백분위 46점 상승 (6개월 → 1개월)",
+   "text": "XLI 산업재: ↑ 백분위 41점 상승 (6개월 → 1개월)",
+   "detail": "↑ 백분위 41점 상승 (6개월 → 1개월)",
    "pct": [
-    50,
-    82,
-    50,
-    36,
-    52
+    59,
+    73,
+    55,
+    32,
+    57
    ],
    "phase": "Improving",
    "bench": "SPY"
   },
   {
-   "etf": "XLRE",
+   "etf": "XLE",
    "type": "signal",
-   "text": "XLRE 부동산: ↘ SPY 비율 200일선 하향 이탈",
-   "detail": "↘ SPY 비율 200일선 하향 이탈",
+   "text": "XLE 에너지: ↓ 백분위 46점 하락 (6개월 → 1개월)",
+   "detail": "↓ 백분위 46점 하락 (6개월 → 1개월)",
    "pct": [
-    23,
-    64,
-    64,
-    64,
-    38
-   ],
-   "phase": "Improving",
-   "bench": "SPY"
-  },
-  {
-   "etf": "XLV",
-   "type": "signal",
-   "text": "XLV 헬스케어: ↓ 백분위 41점 하락 (6개월 → 1개월)",
-   "detail": "↓ 백분위 41점 하락 (6개월 → 1개월)",
-   "pct": [
-    9,
+    50,
+    27,
     45,
-    91,
-    86,
-    67
+    73,
+    90
    ],
    "phase": "Leading",
    "bench": "SPY"
   },
   {
+   "etf": "XBI",
+   "type": "signal",
+   "text": "XBI 바이오: ★ SPY 대비 비율 52주 신고가",
+   "detail": "★ SPY 대비 비율 52주 신고가",
+   "pct": [
+    45,
+    95,
+    64,
+    91,
+    86
+   ],
+   "phase": "Lagging",
+   "bench": "XLV"
+  },
+  {
+   "etf": "XLRE",
+   "type": "signal",
+   "text": "XLRE 부동산: ↗ SPY 비율 200일선 상향 돌파",
+   "detail": "↗ SPY 비율 200일선 상향 돌파",
+   "pct": [
+    14,
+    68,
+    73,
+    59,
+    48
+   ],
+   "phase": "Improving",
+   "bench": "SPY"
+  },
+  {
    "etf": "KRE",
    "type": "signal",
-   "text": "KRE 지역은행: ↘ SPY 비율 50일선 하향 이탈",
-   "detail": "↘ SPY 비율 50일선 하향 이탈",
+   "text": "KRE 지역은행: ↓ 백분위 41점 하락 (6개월 → 1개월)",
+   "detail": "↓ 백분위 41점 하락 (6개월 → 1개월)",
    "pct": [
     0,
-    36,
-    32,
-    50,
-    57
+    14,
+    23,
+    55,
+    43
    ],
    "phase": "Lagging",
    "bench": "XLF"

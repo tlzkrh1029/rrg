@@ -19,96 +19,96 @@ QQQ,7,AMD,"Advanced Micro Devices, Inc.",3.3
 QQQ,8,META,"Meta Platforms, Inc.",3.23
 QQQ,9,WMT,Walmart Inc.,3.08
 QQQ,10,GOOGL,Alphabet Inc.,2.78
-XLK,1,AAPL,Apple Inc.,17.83
-XLK,2,MSFT,Microsoft Corporation,12.47
-XLK,3,NVDA,NVIDIA Corporation,12.41
-XLK,4,AVGO,Broadcom Inc.,5.06
-XLK,5,AMD,"Advanced Micro Devices, Inc.",4.28
-XLK,6,MU,"Micron Technology, Inc.",3.3
-XLK,7,PLTR,Palantir Technologies Inc.,2.73
-XLK,8,CSCO,"Cisco Systems, Inc.",2.64
-XLK,9,PANW,"Palo Alto Networks, Inc.",2.06
-XLK,10,INTC,Intel Corporation,1.97
+XLK,1,AAPL,Apple Inc.,16.89
+XLK,2,NVDA,NVIDIA Corporation,12.47
+XLK,3,MSFT,Microsoft Corporation,11.63
+XLK,4,AVGO,Broadcom Inc.,5.36
+XLK,5,AMD,"Advanced Micro Devices, Inc.",4.51
+XLK,6,MU,"Micron Technology, Inc.",3.61
+XLK,7,PLTR,Palantir Technologies Inc.,2.77
+XLK,8,CSCO,"Cisco Systems, Inc.",2.67
+XLK,9,PANW,"Palo Alto Networks, Inc.",2.16
+XLK,10,INTC,Intel Corporation,2.07
 XLF,1,BRK.B,Berkshire Hathaway Inc.,13.36
-XLF,2,JPM,JPMorgan Chase & Co.,10.7
-XLF,3,V,Visa Inc.,9.13
-XLF,4,MA,Mastercard Incorporated,6.71
-XLF,5,BAC,Bank of America Corporation,3.95
+XLF,2,JPM,JPMorgan Chase & Co.,10.77
+XLF,3,V,Visa Inc.,9.06
+XLF,4,MA,Mastercard Incorporated,6.69
+XLF,5,BAC,Bank of America Corporation,3.96
 XLF,6,WFC,Wells Fargo & Company,3.08
-XLF,7,GS,"The Goldman Sachs Group, Inc.",3.02
-XLF,8,MS,Morgan Stanley,2.57
-XLF,9,C,Citigroup Inc.,2.45
-XLF,10,BLK,"BlackRock, Inc.",2.09
-XLV,1,LLY,Eli Lilly and Company,16.78
-XLV,2,JNJ,Johnson & Johnson,9.82
-XLV,3,ABBV,AbbVie Inc.,7.74
-XLV,4,MRK,"Merck & Co., Inc.",5.28
+XLF,7,GS,"The Goldman Sachs Group, Inc.",3.07
+XLF,8,MS,Morgan Stanley,2.61
+XLF,9,C,Citigroup Inc.,2.5
+XLF,10,BLK,"BlackRock, Inc.",2.1
+XLV,1,LLY,Eli Lilly and Company,16.82
+XLV,2,JNJ,Johnson & Johnson,9.78
+XLV,3,ABBV,AbbVie Inc.,7.68
+XLV,4,MRK,"Merck & Co., Inc.",5.31
 XLV,5,UNH,UnitedHealth Group Incorporated,4.8
-XLV,6,TMO,Thermo Fisher Scientific Inc.,3.83
-XLV,7,AMGN,Amgen Inc.,3.79
-XLV,8,GILD,"Gilead Sciences, Inc.",3.27
+XLV,6,AMGN,Amgen Inc.,3.85
+XLV,7,TMO,Thermo Fisher Scientific Inc.,3.82
+XLV,8,GILD,"Gilead Sciences, Inc.",3.3
 XLV,9,ABT,Abbott Laboratories,2.77
-XLV,10,PFE,Pfizer Inc.,2.45
-XLY,1,AMZN,"Amazon.com, Inc.",22.01
-XLY,2,TSLA,"Tesla, Inc.",18.66
-XLY,3,HD,"The Home Depot, Inc.",5.67
-XLY,4,MCD,McDonald's Corporation,4.58
-XLY,5,TJX,"The TJX Companies, Inc.",3.87
-XLY,6,LOW,"Lowe's Companies, Inc.",3.35
-XLY,7,SBUX,Starbucks Corporation,3.14
-XLY,8,BKNG,Booking Holdings Inc.,2.84
-XLY,9,MAR,"Marriott International, Inc.",2.27
+XLV,10,PFE,Pfizer Inc.,2.46
+XLY,1,AMZN,"Amazon.com, Inc.",22.08
+XLY,2,TSLA,"Tesla, Inc.",18.94
+XLY,3,HD,"The Home Depot, Inc.",5.61
+XLY,4,MCD,McDonald's Corporation,4.45
+XLY,5,TJX,"The TJX Companies, Inc.",3.76
+XLY,6,LOW,"Lowe's Companies, Inc.",3.31
+XLY,7,SBUX,Starbucks Corporation,3.11
+XLY,8,BKNG,Booking Holdings Inc.,2.83
+XLY,9,MAR,"Marriott International, Inc.",2.28
 XLY,10,HLT,Hilton Worldwide Holdings Inc.,2.09
-XLC,1,META,"Meta Platforms, Inc.",20.53
-XLC,2,GOOGL,Alphabet Inc.,10.58
-XLC,3,GOOG,Alphabet Inc.,8.48
-XLC,4,APP,AppLovin Corporation,6.33
-XLC,5,DIS,The Walt Disney Company,5.83
-XLC,6,TTWO,"Take-Two Interactive Software, Inc.",5.32
-XLC,7,CMCSA,Comcast Corporation,4.92
-XLC,8,TMUS,"T-Mobile US, Inc.",4.5
-XLC,9,VZ,Verizon Communications Inc.,4.49
-XLC,10,T,AT&T Inc.,4.34
-XLI,1,GE,GE Aerospace,6.49
-XLI,2,RTX,RTX Corporation,5.06
-XLI,3,CAT,Caterpillar Inc.,4.96
-XLI,4,GEV,GE Vernova Inc.,3.9
-XLI,5,UNP,Union Pacific Corporation,3.35
-XLI,6,DE,Deere & Company,3.12
-XLI,7,BA,The Boeing Company,2.55
-XLI,8,UBER,"Uber Technologies, Inc.",2.54
-XLI,9,ETN,Eaton Corporation plc,2.42
-XLI,10,ADP,"Automatic Data Processing, Inc.",2.36
-XLP,1,WMT,Walmart Inc.,11.56
-XLP,2,COST,Costco Wholesale Corporation,9.55
-XLP,3,PG,The Procter & Gamble Company,8.02
-XLP,4,KO,The Coca-Cola Company,7.37
-XLP,5,PM,Philip Morris International Inc.,5.69
-XLP,6,MO,"Altria Group, Inc.",4.53
-XLP,7,CL,Colgate-Palmolive Company,4.51
-XLP,8,TGT,Target Corporation,4.37
+XLC,1,META,"Meta Platforms, Inc.",20.71
+XLC,2,GOOGL,Alphabet Inc.,10.61
+XLC,3,GOOG,Alphabet Inc.,8.5
+XLC,4,APP,AppLovin Corporation,6.53
+XLC,5,DIS,The Walt Disney Company,5.86
+XLC,6,TTWO,"Take-Two Interactive Software, Inc.",5.31
+XLC,7,CMCSA,Comcast Corporation,4.8
+XLC,8,TMUS,"T-Mobile US, Inc.",4.47
+XLC,9,VZ,Verizon Communications Inc.,4.38
+XLC,10,T,AT&T Inc.,4.22
+XLI,1,GE,GE Aerospace,6.48
+XLI,2,CAT,Caterpillar Inc.,5.03
+XLI,3,RTX,RTX Corporation,5.0
+XLI,4,GEV,GE Vernova Inc.,3.96
+XLI,5,UNP,Union Pacific Corporation,3.33
+XLI,6,DE,Deere & Company,3.04
+XLI,7,BA,The Boeing Company,2.54
+XLI,8,ETN,Eaton Corporation plc,2.53
+XLI,9,UBER,"Uber Technologies, Inc.",2.5
+XLI,10,ADP,"Automatic Data Processing, Inc.",2.3
+XLP,1,WMT,Walmart Inc.,11.41
+XLP,2,COST,Costco Wholesale Corporation,9.6
+XLP,3,PG,The Procter & Gamble Company,8.04
+XLP,4,KO,The Coca-Cola Company,7.32
+XLP,5,PM,Philip Morris International Inc.,5.63
+XLP,6,MO,"Altria Group, Inc.",4.52
+XLP,7,CL,Colgate-Palmolive Company,4.48
+XLP,8,TGT,Target Corporation,4.41
 XLP,9,MDLZ,"Mondelez International, Inc.",4.32
 XLP,10,PEP,"PepsiCo, Inc.",4.19
-XLE,1,XOM,ExxonMobil Holdings Corporation,23.63
-XLE,2,CVX,Chevron Corporation,18.76
-XLE,3,COP,ConocoPhillips,7.34
-XLE,4,PSX,Phillips 66,4.4
-XLE,5,MPC,Marathon Petroleum Corporation,4.27
+XLE,1,XOM,ExxonMobil Holdings Corporation,23.64
+XLE,2,CVX,Chevron Corporation,18.58
+XLE,3,COP,ConocoPhillips,7.38
+XLE,4,PSX,Phillips 66,4.44
+XLE,5,MPC,Marathon Petroleum Corporation,4.38
 XLE,6,WMB,"The Williams Companies, Inc.",4.23
-XLE,7,EOG,"EOG Resources, Inc.",4.15
-XLE,8,VLO,Valero Energy Corporation,4.01
-XLE,9,SLB,SLB N.V.,3.92
-XLE,10,KMI,"Kinder Morgan, Inc.",3.35
-XLU,1,NEE,"NextEra Energy, Inc.",12.96
-XLU,2,SO,The Southern Company,7.94
-XLU,3,DUK,Duke Energy Corporation,7.46
-XLU,4,CEG,Constellation Energy Corporation,5.77
-XLU,5,AEP,"American Electric Power Company, Inc.",5.06
-XLU,6,D,"Dominion Energy, Inc.",4.38
-XLU,7,SRE,Sempra,3.77
-XLU,8,XEL,Xcel Energy Inc.,3.69
-XLU,9,ETR,Entergy Corporation,3.68
-XLU,10,EXC,Exelon Corporation,3.47
+XLE,7,EOG,"EOG Resources, Inc.",4.2
+XLE,8,VLO,Valero Energy Corporation,4.11
+XLE,9,SLB,SLB N.V.,3.88
+XLE,10,KMI,"Kinder Morgan, Inc.",3.31
+XLU,1,NEE,"NextEra Energy, Inc.",13.09
+XLU,2,SO,The Southern Company,7.92
+XLU,3,DUK,Duke Energy Corporation,7.44
+XLU,4,CEG,Constellation Energy Corporation,6.11
+XLU,5,AEP,"American Electric Power Company, Inc.",5.1
+XLU,6,D,"Dominion Energy, Inc.",4.42
+XLU,7,SRE,Sempra,3.81
+XLU,8,ETR,Entergy Corporation,3.72
+XLU,9,XEL,Xcel Energy Inc.,3.71
+XLU,10,EXC,Exelon Corporation,3.46
 XLB,1,LIN,Linde plc,13.52
 XLB,2,NEM,Newmont Corporation,6.15
 XLB,3,VMC,Vulcan Materials Company,5.42
@@ -149,26 +149,26 @@ IGV,7,CRM,"Salesforce, Inc.",3.79
 IGV,8,ADBE,Adobe Inc.,3.5
 IGV,9,NOW,"ServiceNow, Inc.",3.31
 IGV,10,FTNT,"Fortinet, Inc.",3.22
-XBI,1,MRNA,"Moderna, Inc.",2.54
+XBI,1,MRNA,"Moderna, Inc.",2.48
 XBI,2,INSM,Insmed Incorporated,1.87
-XBI,3,TGTX,"TG Therapeutics, Inc.",1.78
-XBI,4,KYMR,"Kymera Therapeutics, Inc.",1.77
-XBI,5,BIIB,Biogen Inc.,1.75
-XBI,6,SYRE,"Spyre Therapeutics, Inc.",1.73
-XBI,7,GILD,"Gilead Sciences, Inc.",1.7
-XBI,8,REGN,"Regeneron Pharmaceuticals, Inc.",1.7
+XBI,3,KYMR,"Kymera Therapeutics, Inc.",1.78
+XBI,4,TGTX,"TG Therapeutics, Inc.",1.77
+XBI,5,BIIB,Biogen Inc.,1.71
+XBI,6,REGN,"Regeneron Pharmaceuticals, Inc.",1.71
+XBI,7,SYRE,"Spyre Therapeutics, Inc.",1.69
+XBI,8,GILD,"Gilead Sciences, Inc.",1.69
 XBI,9,AMGN,Amgen Inc.,1.68
-XBI,10,BBIO,"BridgeBio Pharma, Inc.",1.65
-GNOM,1,BMRN,BioMarin Pharmaceutical Inc.,5.58
-GNOM,2,PRAX,"Praxis Precision Medicines, Inc.",5.51
-GNOM,3,VRTX,Vertex Pharmaceuticals Incorporated,4.83
-GNOM,4,MRNA,"Moderna, Inc.",4.68
-GNOM,5,BNTX,BioNTech SE,4.66
-GNOM,6,TECH,Bio-Techne Corporation,4.53
-GNOM,7,QGEN,Qiagen N.V.,4.46
-GNOM,8,GH,"Guardant Health, Inc.",3.81
+XBI,10,EXEL,"Exelixis, Inc.",1.63
+GNOM,1,PRAX,"Praxis Precision Medicines, Inc.",5.66
+GNOM,2,BMRN,BioMarin Pharmaceutical Inc.,5.45
+GNOM,3,MRNA,"Moderna, Inc.",4.79
+GNOM,4,VRTX,Vertex Pharmaceuticals Incorporated,4.53
+GNOM,5,BNTX,BioNTech SE,4.52
+GNOM,6,TECH,Bio-Techne Corporation,4.5
+GNOM,7,QGEN,Qiagen N.V.,4.4
+GNOM,8,GH,"Guardant Health, Inc.",3.84
 GNOM,9,ARWR,"Arrowhead Pharmaceuticals, Inc.",3.73
-GNOM,10,CRSP,CRISPR Therapeutics AG,3.33
+GNOM,10,CRSP,CRISPR Therapeutics AG,3.28
 ARKG,1,TWST,Twist Bioscience Corporation,8.33
 ARKG,2,TEM,"Tempus AI, Inc.",8.12
 ARKG,3,TXG,"10x Genomics, Inc.",7.48
@@ -179,15 +179,15 @@ ARKG,7,LLY,Eli Lilly and Company,4.65
 ARKG,8,ILMN,"Illumina, Inc.",4.6
 ARKG,9,NTRA,"Natera, Inc.",4.6
 ARKG,10,BEAM,Beam Therapeutics Inc.,3.84
-KRE,1,VLY,Valley National Bancorp,1.2
-KRE,2,UCB,"United Community Banks, Inc.",1.19
+KRE,1,UCB,"United Community Banks, Inc.",1.19
+KRE,2,VLY,Valley National Bancorp,1.18
 KRE,3,EBC,"Eastern Bankshares, Inc.",1.17
-KRE,4,GBCI,"Glacier Bancorp, Inc.",1.16
-KRE,5,OZK,Bank OZK,1.16
-KRE,6,UBSI,"United Bankshares, Inc.",1.16
-KRE,7,PB,"Prosperity Bancshares, Inc.",1.16
-KRE,8,WTFC,Wintrust Financial Corporation,1.15
-KRE,9,NIC,"Nicolet Bankshares, Inc.",1.15
+KRE,4,GBCI,"Glacier Bancorp, Inc.",1.17
+KRE,5,UBSI,"United Bankshares, Inc.",1.16
+KRE,6,PB,"Prosperity Bancshares, Inc.",1.16
+KRE,7,WTFC,Wintrust Financial Corporation,1.16
+KRE,8,NIC,"Nicolet Bankshares, Inc.",1.15
+KRE,9,EWBC,"East West Bancorp, Inc.",1.15
 KRE,10,FIBK,"First Interstate BancSystem, Inc.",1.15
 XHB,1,SN,"SharkNinja, Inc.",4.33
 XHB,2,CVCO,"Cavco Industries, Inc.",4.07
@@ -199,16 +199,16 @@ XHB,7,SKY,"Champion Homes, Inc.",3.67
 XHB,8,HD,"The Home Depot, Inc.",3.56
 XHB,9,IBP,"Installed Building Products, Inc.",3.48
 XHB,10,SSD,"Simpson Manufacturing Co., Inc.",3.47
-XME,1,RS,"Reliance, Inc.",6.78
-XME,2,NUE,Nucor Corporation,6.37
-XME,3,CLF,Cleveland-Cliffs Inc.,6.3
-XME,4,RGLD,"Royal Gold, Inc.",6.11
-XME,5,STLD,"Steel Dynamics, Inc.",5.79
-XME,6,CMC,Commercial Metals Company,5.46
-XME,7,NEM,Newmont Corporation,5.21
-XME,8,AA,Alcoa Corporation,4.57
-XME,9,MP,MP Materials Corp.,4.34
-XME,10,MTRN,Materion Corporation,4.33
+XME,1,RS,"Reliance, Inc.",6.73
+XME,2,NUE,Nucor Corporation,6.49
+XME,3,CLF,Cleveland-Cliffs Inc.,6.45
+XME,4,RGLD,"Royal Gold, Inc.",5.99
+XME,5,STLD,"Steel Dynamics, Inc.",5.89
+XME,6,CMC,Commercial Metals Company,5.43
+XME,7,NEM,Newmont Corporation,5.13
+XME,8,AA,Alcoa Corporation,4.61
+XME,9,MTRN,Materion Corporation,4.5
+XME,10,MP,MP Materials Corp.,4.5
 URA,1,CCJ,Cameco Corporation,22.32
 URA,2,,Sprott Physical Uranium Trust,9.09
 URA,3,TSX:NXE,NexGen Energy Ltd.,6.59
@@ -249,13 +249,13 @@ DRAM,7,SNDK,Sandisk Corp,2.97
 DRAM,8,TWSE: 2408,Nanya Technology Corp,2.46
 DRAM,9,TSE: 285A,Kioxia Holdings Corp,2.41
 DRAM,10,TWSE: 2344,Winbond Electronics Corp,1.09
-MAGS,1,TSLA,Tesla Inc,17.96
-MAGS,2,AMZN,Amazon.com Inc,15.67
-MAGS,3,AAPL,Apple Inc,15.63
-MAGS,4,MSFT,Microsoft Corp,13.72
-MAGS,5,META,Meta Platforms Inc,13.21
-MAGS,6,GOOGL,Alphabet Inc,12.84
-MAGS,7,NVDA,NVIDIA Corp,10.15
+MAGS,1,TSLA,Tesla Inc,18.13
+MAGS,2,AMZN,Amazon.com Inc,15.82
+MAGS,3,AAPL,Apple Inc,15.77
+MAGS,4,MSFT,Microsoft Corp,13.85
+MAGS,5,META,Meta Platforms Inc,13.33
+MAGS,6,GOOGL,Alphabet Inc,12.96
+MAGS,7,NVDA,NVIDIA Corp,10.24
 GDX,1,TSX:AEM,Agnico Eagle Mines Limited,11.59
 GDX,2,NEM,Newmont Corporation,11.44
 GDX,3,TSX:ABX,Barrick Mining Corporation,7.93
@@ -276,16 +276,16 @@ GRID,7,ETR:EOAN,E.ON SE,4.61
 GRID,8,BIT:PRY,Prysmian S.p.A.,3.66
 GRID,9,HUBB,Hubbell Incorporated,2.73
 GRID,10,TSLA,"Tesla, Inc.",2.51
-XOP,1,RRC,Range Resources Corporation,3.66
-XOP,2,APA,APA Corporation,3.13
-XOP,3,EOG,"EOG Resources, Inc.",3.09
-XOP,4,COP,ConocoPhillips,3.04
-XOP,5,CVX,Chevron Corporation,2.97
-XOP,6,XOM,ExxonMobil Holdings Corporation,2.95
-XOP,7,OVV,Ovintiv Inc.,2.91
-XOP,8,CNX,CNX Resources Corporation,2.91
-XOP,9,AR,Antero Resources Corporation,2.87
-XOP,10,EQT,EQT Corporation,2.85
+XOP,1,RRC,Range Resources Corporation,3.64
+XOP,2,APA,APA Corporation,3.12
+XOP,3,EOG,"EOG Resources, Inc.",3.06
+XOP,4,COP,ConocoPhillips,3.02
+XOP,5,CVX,Chevron Corporation,2.94
+XOP,6,AR,Antero Resources Corporation,2.91
+XOP,7,XOM,ExxonMobil Holdings Corporation,2.9
+XOP,8,CNX,CNX Resources Corporation,2.9
+XOP,9,OVV,Ovintiv Inc.,2.89
+XOP,10,PSX,Phillips 66,2.83
 TAN,1,NXT,Nextpower Inc.,11.35
 TAN,2,FSLR,"First Solar, Inc.",9.08
 TAN,3,TLV:ENLT,Enlight Renewable Energy Ltd,8.96
