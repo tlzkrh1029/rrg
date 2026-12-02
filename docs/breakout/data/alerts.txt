@@ -1,13 +1,15 @@
-돌파 지도 2026-11-30 (USD 기준, 직전 종가)
-켜진 칸 20일 38/278 (14%) · 55일 32 · 52주 14 · 사상 최고 10 · 이탈 50 · 실패 4
+돌파 지도 2026-12-01 (USD 기준, 직전 종가)
+켜진 칸 20일 42/279 (15%) · 55일 30 · 52주 14 · 사상 최고 9 · 이탈 35 · 실패 7
 
 새 돌파 (1일째)
-  55일: TSLA(XLY·GRID)*, TTWO(XLC)*
-  20일: PANW(XLK·IGV)*, BNTX(GNOM)*, ARE(URA)*
+  52주: PRAX(GNOM)*
+  55일: APP(XLC·IGV)*
+  20일: PLTR(XLK·IGV)*, META(XLC)*, MP(XME)*, HWM(ITA)*, HONA(ITA)*
   * SPY 대비로도 켜진 칸
 새 이탈 (1일째)
-  55일 바닥: SNDK(DRAM)
-오늘 실패한 돌파: BBIO(XBI, 사상 최고), BBIO(XBI, 52주), BMRN(GNOM, 55일), TJX(XLY, 20일)
-블록 알림 (20일): XME ▼5/10 이탈
+  55일 바닥: MSFT(XLK·IGV), SNDK(DRAM)
+  20일 바닥: KO(XLP), QGEN(GNOM), OZK(KRE)
+오늘 실패한 돌파: AAPL(XLK, 사상 최고), AAPL(XLK, 52주), AAPL(XLK, 55일), WMT(XLP, 55일), WELL(XLRE, 55일), AAPL(XLK, 20일), WMT(XLP, 20일), WELL(XLRE, 20일)
+블록 알림 (20일): XLC 6/10 켜짐
 
 https://tlzkrh1029.github.io/rrg/breakout/

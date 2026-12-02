@@ -1,19 +1,16 @@
 {
-  "generated_at": "2026-12-01T01:06:10Z",
+  "generated_at": "2026-12-02T01:06:33Z",
   "binance_equity_catalog_error": null,
   "binance_spot_bstocks": {
-    "count": 119,
+    "count": 122,
     "by_asset_class": {
       "etf": 28,
-      "stock": 91
+      "stock": 91,
+      "unknown": 3
     },
     "exchange_info_source": "https://data-api.binance.vision/api/v3/exchangeInfo",
     "bstocks_assets": 122,
-    "assets_without_spot_pair": [
-      "MINIMAXB",
-      "TENCENTB",
-      "ZHIPUB"
-    ],
+    "assets_without_spot_pair": [],
     "only_in_TRD_GRP_261": [],
     "missing_from_TRD_GRP_261": []
   },
@@ -25,7 +22,7 @@
       "unknown": 10
     },
     "exchange_info_source": "https://www.binance.com",
-    "exchange_info_server_time": "2026-12-01T01:01:01Z",
+    "exchange_info_server_time": "2026-12-02T01:01:01Z",
     "trading_but_not_in_exchange_info": [],
     "by_underlying_type": {
       "CN_EQUITY": 2,
@@ -64,13 +61,13 @@
   },
   "review": {
     "binance_spot_bstocks": {
-      "unknown": [],
-      "nasdaq_vs_binance_catalog": [],
-      "assets_without_spot_pair": [
-        "MINIMAXB",
-        "TENCENTB",
-        "ZHIPUB"
+      "unknown": [
+        "MINIMAXBUSDT",
+        "TENCENTBUSDT",
+        "ZHIPUBUSDT"
       ],
+      "nasdaq_vs_binance_catalog": [],
+      "assets_without_spot_pair": [],
       "only_in_TRD_GRP_261": [],
       "missing_from_TRD_GRP_261": []
     },
@@ -88,10 +85,7 @@
         "SKHYNIXUSDT"
       ],
       "nasdaq_vs_binance_catalog": [],
-      "us_ticker_not_confirmed": [
-        "FRHCUSDT",
-        "SNXXUSDT"
-      ],
+      "us_ticker_not_confirmed": [],
       "trading_but_not_in_exchange_info": []
     },
     "hyperliquid_hip3_stocks": {

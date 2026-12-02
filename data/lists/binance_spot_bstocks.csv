@@ -68,6 +68,7 @@ LLYBUSDT,LLYB,USDT,LLY,Eli Lilly,stock,LLY,Eli Lilly and Company Common Stock,st
 MDBBUSDT,MDBB,USDT,MDB,Mongodb,stock,MDB,"MongoDB, Inc. - Class A Common Stock",stock,TRADING,1
 MELIBUSDT,MELIB,USDT,MELI,MercadoLibre,stock,MELI,"MercadoLibre, Inc. - Common Stock",stock,TRADING,1
 METABUSDT,METAB,USDT,META,Meta,stock,META,"Meta Platforms, Inc. - Class A Common Stock",stock,TRADING,1.00054829041074495
+MINIMAXBUSDT,MINIMAXB,USDT,00100,Minimax (bStocks) - HK 00100,unknown,,,,TRADING,1
 MRNABUSDT,MRNAB,USDT,MRNA,Moderna,stock,MRNA,"Moderna, Inc. - Common Stock",stock,TRADING,1
 MRVLBUSDT,MRVLB,USDT,MRVL,Marvell Technology,stock,MRVL,"Marvell Technology, Inc. - Common Stock",stock,TRADING,1.000153284671603306
 MSFTBUSDT,MSFTB,USDT,MSFT,Microsoft,stock,MSFT,Microsoft Corporation - Common Stock,stock,TRADING,1.002667091814274126
@@ -106,6 +107,7 @@ SPCXBUSDT,SPCXB,USDT,SPCX,SpaceX,stock,SPCX,Space Exploration Technologies Corp.
 SPYBUSDT,SPYB,USDT,SPY,SPY,etf,SPY,State Street SPDR S&P 500 ETF Trust,etf,TRADING,1.001729792036835231
 SQQQBUSDT,SQQQB,USDT,SQQQ,ProShares UltraPro Short QQQ,etf,SQQQ,ProShares UltraPro Short QQQ,etf,TRADING,1.009841016242566331
 STXBUSDT,STXB,USDT,STX,Seagate,stock,STX,Seagate Technology Holdings PLC - Ordinary Shares (Ireland),stock,TRADING,1.00055924717844473
+TENCENTBUSDT,TENCENTB,USDT,00700,Tencent (bStocks) - HK 00700,unknown,,,,TRADING,1
 TMFBUSDT,TMFB,USDT,TMF,Direxion Daily 20 Year Treasury Bull 3X ETF,etf,TMF,Direxion Daily 20-Yr Treasury Bull 3x Shrs,etf,TRADING,1
 TQQQBUSDT,TQQQB,USDT,TQQQ,ProShares UltraPro QQQ,etf,TQQQ,ProShares UltraPro QQQ,etf,TRADING,1.001347622058686173
 TSLABUSDT,TSLAB,USDT,TSLA,Tesla,stock,TSLA,"Tesla, Inc.  - Common Stock",stock,TRADING,1
@@ -116,5 +118,6 @@ USDEBUSDT,USDEB,USDT,USDE,StablecoinX,stock,USDE,StablecoinX Inc. - Class A Comm
 UVXYBUSDT,UVXYB,USDT,UVXY,ProShares Ultra VIX Short-Term Futures ETF,etf,UVXY,ProShares Ultra VIX Short Term Futures ETF,etf,TRADING,1
 VSTBUSDT,VSTB,USDT,VST,Vistra Corp,stock,VST,Vistra Corp. Common Stock,stock,TRADING,1
 WDCBUSDT,WDCB,USDT,WDC,Western Digital,stock,WDC,Western Digital Corporation - Common Stock,stock,TRADING,1.000224983929808861
-WENBUSDT,WENB,USDT,WEN,Wendy's,stock,WEN,Wendy's Company (The) - Common Stock,stock,TRADING,1
+WENBUSDT,WENB,USDT,WEN,Wendy's,stock,WEN,Wendy's Company (The) - Common Stock,stock,TRADING,1.005326086956649215
+ZHIPUBUSDT,ZHIPUB,USDT,02513,Z.AI (bStocks) - HK 02513,unknown,,,,TRADING,1
 ZMBUSDT,ZMB,USDT,ZM,Zoom,stock,ZM,"Zoom Communications, Inc. - Class A Common Stock",stock,TRADING,1

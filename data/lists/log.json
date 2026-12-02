@@ -1,4 +1,4 @@
-{"version":1,"updated":"2026-12-01T01:06:10Z","prev":"2026-11-28T01:06:13Z","counts":{"b":119,"p":236,"h":148},
+{"version":1,"updated":"2026-12-02T01:06:33Z","prev":"2026-12-01T01:06:10Z","counts":{"b":122,"p":236,"h":148},
 "state":{
 "b":{
 "AAOIBUSDT":{"u":"AAOI","lk":"AAOI","n":"Applied Optoelectronics","c":"stock","m":"US"},
@@ -70,6 +70,7 @@
 "MDBBUSDT":{"u":"MDB","lk":"MDB","n":"Mongodb","c":"stock","m":"US"},
 "MELIBUSDT":{"u":"MELI","lk":"MELI","n":"MercadoLibre","c":"stock","m":"US"},
 "METABUSDT":{"u":"META","lk":"META","n":"Meta","c":"stock","m":"US"},
+"MINIMAXBUSDT":{"u":"00100","lk":"00100","n":"Minimax (bStocks) - HK 00100","c":"unknown","m":"US"},
 "MRNABUSDT":{"u":"MRNA","lk":"MRNA","n":"Moderna","c":"stock","m":"US"},
 "MRVLBUSDT":{"u":"MRVL","lk":"MRVL","n":"Marvell Technology","c":"stock","m":"US"},
 "MSFTBUSDT":{"u":"MSFT","lk":"MSFT","n":"Microsoft","c":"stock","m":"US"},
@@ -108,6 +109,7 @@
 "SPYBUSDT":{"u":"SPY","lk":"SPY","n":"SPY","c":"etf","m":"US"},
 "SQQQBUSDT":{"u":"SQQQ","lk":"SQQQ","n":"ProShares UltraPro Short QQQ","c":"etf","m":"US"},
 "STXBUSDT":{"u":"STX","lk":"STX","n":"Seagate","c":"stock","m":"US"},
+"TENCENTBUSDT":{"u":"00700","lk":"00700","n":"Tencent (bStocks) - HK 00700","c":"unknown","m":"US"},
 "TMFBUSDT":{"u":"TMF","lk":"TMF","n":"Direxion Daily 20 Year Treasury Bull 3X ETF","c":"etf","m":"US"},
 "TQQQBUSDT":{"u":"TQQQ","lk":"TQQQ","n":"ProShares UltraPro QQQ","c":"etf","m":"US"},
 "TSLABUSDT":{"u":"TSLA","lk":"TSLA","n":"Tesla","c":"stock","m":"US"},
@@ -119,6 +121,7 @@
 "VSTBUSDT":{"u":"VST","lk":"VST","n":"Vistra Corp","c":"stock","m":"US"},
 "WDCBUSDT":{"u":"WDC","lk":"WDC","n":"Western Digital","c":"stock","m":"US"},
 "WENBUSDT":{"u":"WEN","lk":"WEN","n":"Wendy's","c":"stock","m":"US"},
+"ZHIPUBUSDT":{"u":"02513","lk":"02513","n":"Z.AI (bStocks) - HK 02513","c":"unknown","m":"US"},
 "ZMBUSDT":{"u":"ZM","lk":"ZM","n":"Zoom","c":"stock","m":"US"}
 },
 "p":{
@@ -511,6 +514,9 @@
 }
 },
 "events":[
+{"v":"b","e":"add","s":"ZHIPUBUSDT","u":"02513","lk":"02513","n":"Z.AI (bStocks) - HK 02513","c":"unknown","m":"US","d":"2026-12-02","x":0,"t0":"2026-12-01T01:06:10Z","t1":"2026-12-02T01:06:33Z"},
+{"v":"b","e":"add","s":"TENCENTBUSDT","u":"00700","lk":"00700","n":"Tencent (bStocks) - HK 00700","c":"unknown","m":"US","d":"2026-12-02","x":0,"t0":"2026-12-01T01:06:10Z","t1":"2026-12-02T01:06:33Z"},
+{"v":"b","e":"add","s":"MINIMAXBUSDT","u":"00100","lk":"00100","n":"Minimax (bStocks) - HK 00100","c":"unknown","m":"US","d":"2026-12-02","x":0,"t0":"2026-12-01T01:06:10Z","t1":"2026-12-02T01:06:33Z"},
 {"v":"h","e":"add","s":"io:NVDL","u":"NVDL","lk":"NVDL","n":"","c":"unknown","m":"","d":"2026-12-01","x":0,"t0":"2026-11-28T01:06:13Z","t1":"2026-12-01T01:06:10Z","dex":"io"},
 {"v":"b","e":"add","s":"TTWOBUSDT","u":"TTWO","lk":"TTWO","n":"Take-Two Interactive Software, Inc","c":"stock","m":"US","d":"2026-12-01","x":0,"t0":"2026-11-28T01:06:13Z","t1":"2026-12-01T01:06:10Z"},
 {"v":"p","e":"add","s":"XIAOMIUSDT","u":"XIAOMI","lk":"XIAOMI","n":"","c":"unknown","m":"HK","d":"2026-11-27","x":1,"t0":"2026-11-26T01:06:12Z","t1":"2026-11-27T01:06:33Z"},
