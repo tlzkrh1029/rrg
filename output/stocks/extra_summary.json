@@ -454,6 +454,17 @@
    "source": "yahoo",
    "symbol": "IOVA"
   },
+  "KMI": {
+   "code": "KMI",
+   "etf": "XLE",
+   "exch": "",
+   "first": "2024-12-04",
+   "last": "2026-12-02",
+   "name": "Kinder Morgan, Inc.",
+   "seen": "2026-10-20",
+   "source": "yahoo",
+   "symbol": "KMI"
+  },
   "LEN": {
    "code": "LEN",
    "etf": "XHB",
@@ -674,17 +685,6 @@
    "source": "yahoo",
    "symbol": "TOL"
   },
-  "TRGP": {
-   "code": "TRGP",
-   "etf": "XLE",
-   "exch": "",
-   "first": "2024-12-04",
-   "last": "2026-12-02",
-   "name": "Targa Resources Corp.",
-   "seen": "2026-10-30",
-   "source": "yahoo",
-   "symbol": "TRGP"
-  },
   "TT": {
    "code": "TT",
    "etf": "XHB",
@@ -827,7 +827,7 @@
   "ZAR"
  ],
  "fx_failed": {},
- "generated_at": "2026-12-02T22:44:20Z",
+ "generated_at": "2026-12-03T01:10:44Z",
  "lookback_days": 45,
  "snapshots": [
   "2026-10-20",
@@ -861,6 +861,7 @@
   "2026-11-27",
   "2026-11-28",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ]
 }

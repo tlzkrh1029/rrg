@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:40:57Z",
+  "generated_at": "2026-12-03T01:06:42Z",
   "binance_equity_catalog_error": null,
   "binance_spot_bstocks": {
     "count": 122,
@@ -22,7 +22,7 @@
       "unknown": 13
     },
     "exchange_info_source": "https://www.binance.com",
-    "exchange_info_server_time": "2026-12-02T15:17:14Z",
+    "exchange_info_server_time": "2026-12-03T01:01:01Z",
     "trading_but_not_in_exchange_info": [],
     "by_underlying_type": {
       "CN_EQUITY": 2,

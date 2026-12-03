@@ -1,9 +1,9 @@
-돌파 지도 주간 브리핑 · 종가 2026-12-02 · 구성종목 2026-12-02
+돌파 지도 주간 브리핑 · 종가 2026-12-02 · 구성종목 2026-12-03
 
 켜진 칸 (지평별)
   USD: 20일 53/279 (19%) · 55일 38 · 52주 19 · 사상 최고 12 · 이탈 24 · 실패 8
-  QQQ 대비: 20일 33/279 (12%) · 55일 27 · 52주 10 · 사상 최고 7 · 이탈 26 · 실패 10
-  SPY 대비: 20일 59/279 (21%) · 55일 46 · 52주 12 · 사상 최고 10 · 이탈 18 · 실패 9
+  QQQ 대비: 20일 33/279 (12%) · 55일 27 · 52주 11 · 사상 최고 8 · 이탈 26 · 실패 10
+  SPY 대비: 20일 59/279 (21%) · 55일 45 · 52주 12 · 사상 최고 10 · 이탈 18 · 실패 9
 
 켜진 비율이 높은 블록 (USD 20일)
   XHB 주택건설 8/10 · SPY 대비 7/10
@@ -18,10 +18,10 @@
   사상 최고 10: AMGN(XLV·XBI) 1일*, PG(XLP) 1일, CVCO(XHB) 4일, SN(XHB) 5일*, ADP(XLI) 5일, DUK(XLU) 5일, MAS(XHB) 5일, COST(XLP) 6일, GILD(XLV·XBI) 6일, KYMR(XBI) 7일*
   52주 7: APD(XLB) 1일, SBUX(XLY) 1일*, PRAX(GNOM) 2일*, SKY(XHB) 4일, TGT(XLP) 6일*, REGN(XBI) 6일, BIIB(XBI) 7일
   55일 15: ENLT(TAN) 1일*, DORL(TAN) 1일*, SO(XLU) 1일, CSX(PAVE) 1일, XEL(XLU) 1일, APP(XLC·IGV) 2일*, TSLA(XLY·GRID) 3일*, TTWO(XLC) 3일*, LIN(XLB) 4일*, CSL(XHB) 5일*, IBP(XHB) 5일, LOW(XLY·XHB) 5일*, HD(XLY·XHB) 5일*, O(XLRE) 5일, INSM(XBI) 9일*
-  20일 14: PWR(GRID) 1일*, KMI(XLE) 1일*, TMUS(XLC) 1일, AEP(XLU) 1일, MP(XME) 2일*, PLTR(XLK·IGV) 2일*, HWM(ITA) 2일*, META(XLC) 2일*, PANW(XLK·IGV) 3일*, BNTX(GNOM) 3일*, ARE(URA) 3일*, T(XLC) 6일, VZ(XLC) 6일*, BMRN(GNOM) 10일
+  20일 14: PWR(GRID) 1일*, TMUS(XLC) 1일, AEP(XLU) 1일, MP(XME) 2일*, PLTR(XLK·IGV) 2일*, TRGP(XLE) 2일*, HWM(ITA) 2일*, META(XLC) 2일*, PANW(XLK·IGV) 3일*, BNTX(GNOM) 3일*, ARE(URA) 3일*, T(XLC) 6일, VZ(XLC) 6일*, BMRN(GNOM) 10일
 
 약세 신호 32: AAPL(XLK) 실패, MSFT(XLK·IGV) 55일 이탈 2일, JPM(XLF) 55일 이탈 10일, BAC(XLF) 55일 이탈 10일, WFC(XLF) 20일 이탈 10일, GS(XLF) 55일 이탈 9일, MS(XLF) 55일 이탈 9일, C(XLF) 55일 이탈 10일, ABBV(XLV) 실패, UNH(XLV) 55일 이탈 10일, TJX(XLY) 실패, CMCSA(XLC) 실패, WMT(XLP) 실패, PM(XLP) 20일 이탈 9일, XOM(XLE·XOP) 20일 이탈 10일, WELL(XLRE) 실패, ORCL(IGV) 55일 이탈 10일, ADBE(IGV) 20일 이탈 10일, BMRN(GNOM) 실패, VRTX(GNOM) 실패, QGEN(GNOM) 20일 이탈 2일, UCB(KRE) 20일 이탈 1일, EBC(KRE) 20일 이탈 9일, GBCI(KRE) 20일 이탈 1일, UBSI(KRE) 20일 이탈 1일, WTFC(KRE) 20일 이탈 9일, NIC(KRE) 20일 이탈 9일, FIBK(KRE) 20일 이탈 1일, KAP(URA) 55일 이탈 10일, HONA(ITA) 실패, ABX(GDX) 55일 이탈 10일, RUN(TAN) 20일 이탈 9일
 
-켜진 종목 46 중 크립토 거래소 상장 10 (목록 2026-12-02)
+켜진 종목 46 중 크립토 거래소 상장 10 (목록 2026-12-03)
 
 https://tlzkrh1029.github.io/rrg/breakout/

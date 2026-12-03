@@ -5636,72 +5636,204 @@
   },
   "E:KRE:2026-12-02": {
    "none": 1,
-   "tries": 1,
-   "at": "12/03 07:54 KST",
-   "why": "12/2 지역은행주 하락을 검색했으나 해당 날짜 기사가 없어 원인을 확인하지 못함"
+   "tries": 2,
+   "at": "12/03 10:20 KST",
+   "why": "지역은행 12/2 시황 기사를 두 번 검색했으나 날짜가 맞는 근거가 없었음. 금리 인상 우려만 단편적으로 보이고 XLF 가 오른 이유와 맞지 않아 확정하지 못함"
   },
   "S:CRH:2026-12-02": {
    "none": 1,
-   "tries": 1,
-   "at": "12/03 07:54 KST",
-   "why": "CRH 12/2 하락을 검색했으나 해당 날짜 기사가 없고 이전 실적 관련 기사만 나옴"
+   "tries": 2,
+   "at": "12/03 10:20 KST",
+   "why": "CRH 12/2 하락과 건축자재 업종 12/2 기사를 검색했으나 그날 원인을 찾지 못함"
   },
   "S:AAPL:2026-11-30": {
    "none": 1,
-   "tries": 1,
-   "at": "12/03 07:54 KST",
-   "why": "Burry 공매도 기사는 있으나 그날 하락의 원인이라고 확정할 근거가 없고 검색에서도 확인되지 않음"
+   "tries": 2,
+   "at": "12/03 10:20 KST",
+   "why": "Apple 11/30 하락과 11/30 시황을 검색했으나 해당 날짜 기사가 없었음"
   },
   "S:CEG:2026-12-01": {
    "none": 1,
-   "tries": 1,
-   "at": "12/03 07:54 KST",
-   "why": "CEG 12/1 급등을 검색했으나 해당 날짜 기사가 없고 제목에도 원인이 없음"
+   "tries": 2,
+   "at": "12/03 10:20 KST",
+   "why": "CEG 12/1 급등을 두 번 검색했으나 그날 원인을 다룬 기사를 찾지 못함"
   },
   "S:PRAX:2026-12-01": {
    "none": 1,
-   "tries": 1,
-   "at": "12/03 07:54 KST",
-   "why": "PRAX 12/1 검색에서 시세 페이지만 나오고 원인 기사를 찾지 못함. 제목은 학회 발표 예고뿐임"
+   "tries": 2,
+   "at": "12/03 10:20 KST",
+   "why": "Praxis 12/1 주가와 최근 소식을 두 번 검색했으나 그날 원인을 찾지 못함"
   },
   "S:000660:2026-12-02": {
    "none": 1,
-   "tries": 1,
-   "at": "12/03 07:54 KST",
-   "why": "SK hynix 12/2 검색에서 해당 날짜 기사가 없고 7월 폭락 기사만 나옴"
+   "tries": 2,
+   "at": "12/03 10:20 KST",
+   "why": "SK hynix 12/2 영문과 한글로 검색했으나 그날 기사가 없었음. 미국 반도체는 그날 하락이라 원인을 확정하지 못함"
   },
   "S:ORCL:2026-12-02": {
    "none": 1,
-   "tries": 1,
-   "at": "12/03 07:54 KST",
-   "why": "ORCL 12/2 하락을 두 번 검색했으나 원인 기사를 찾지 못함. 제목은 12월 약세 징크스 등 일반론뿐임"
+   "tries": 2,
+   "at": "12/03 10:20 KST",
+   "why": "Oracle 12/2 하락과 소프트웨어주 기사를 두 번 검색했으나 그날 원인을 확인하지 못함"
   },
   "S:GOOGL:2026-12-02": {
    "none": 1,
-   "tries": 1,
-   "at": "12/03 07:54 KST",
-   "why": "GOOGL 12/2 하락을 검색했으나 해당 날짜 기사가 없고 제목에도 하락 원인이 없음"
+   "tries": 2,
+   "at": "12/03 10:20 KST",
+   "why": "Alphabet 12/2 하락을 검색했고 그날 기술주가 약했다는 점만 확인됨. 개별 원인은 찾지 못함"
   },
   "S:AMZN:2026-11-30": {
    "none": 1,
+   "tries": 2,
+   "at": "12/03 10:20 KST",
+   "why": "Amazon 11/30 상승과 11/30 시황을 검색했으나 해당 날짜 기사가 없었음"
+  },
+  "E:SMH:2026-12-01": {
+   "k": "반도체 11월 급락 후 반등",
+   "ev": "SOX 가 약 5% 올라 62개 반도체주 시총이 5,500억 달러 넘게 늘어남",
+   "src": [
+    {
+     "t": "Nvidia, Broadcom lead $500B rally as chi",
+     "u": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/03 10:20 KST"
+  },
+  "E:XLK:2026-12-01": {
+   "k": "반도체 주도 반등",
+   "ev": "SOX 가 약 5% 오르는 동안 Apple 과 Microsoft 시총은 합계 1,250억 달러 넘게 줄어듦",
+   "src": [
+    {
+     "t": "Nvidia, Broadcom lead $500B rally as chi",
+     "u": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/03 10:20 KST"
+  },
+  "S:PLTR:2026-12-01": {
+   "k": "이탈리아 FIS 5년 AI 계약",
+   "ev": "Palantir 가 이탈리아 원료의약품 업체 FIS 와 5년 AI 파트너십을 12/1 발표함",
+   "src": [
+    {
+     "t": "Palantir Signs Five-Year AI Deal With It",
+     "u": "https://www.marketscreener.com/news/palantir-signs-five-year-ai-deal-with-italian-drug-ingredient-maker-fis-ce7851dfde8ff023"
+    },
+    {
+     "t": "Why Is Palantir Technologies Stock Surgi",
+     "u": "https://www.benzinga.com/trading-ideas/movers/26/12/63758786/why-is-palantir-technologies-stock-surging-tuesday"
+    }
+   ],
+   "by": "claude",
+   "at": "12/03 10:20 KST"
+  },
+  "S:MU:2026-12-01": {
+   "k": "반도체 반등과 메모리 호황",
+   "ev": "반도체 지수가 약 5% 반등한 날 Micron 이 6% 오르고, CEO 가 메모리 부족이 2028년까지 간다고 밝힌 점이 부각됨",
+   "src": [
+    {
+     "t": "Nvidia, Broadcom lead $500B rally as chi",
+     "u": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html"
+    },
+    {
+     "t": "Micron's CEO Says 2027 and 2028 Will Be ",
+     "u": "https://247wallst.com/investing/2026/11/19/microns-ceo-says-2027-and-2028-will-be-even-tighter-than-this-year/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/03 10:20 KST"
+  },
+  "S:AAPL:2026-12-01": {
+   "k": "반도체로 자금 이동",
+   "ev": "S&P 500 이 0.8% 오르는 동안 Apple 과 Microsoft 시총이 합계 1,250억 달러 넘게 줄어듦",
+   "src": [
+    {
+     "t": "Nvidia, Broadcom lead $500B rally as chi",
+     "u": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/03 10:20 KST"
+  },
+  "S:NVDA:2026-12-01": {
+   "k": "Huang 의회 조사 부담",
+   "ev": "Huang 가 하원 위원회 비공개 면담에 나선 날 Nvidia 는 2.7% 올라 반도체 평균에 못 미침",
+   "src": [
+    {
+     "t": "Nvidia Gains 2.7% Through Huang's Closed",
+     "u": "https://www.newsbreak.com/tradingkey-331884976/5042865311325-nvidia-gains-2-7-through-huang-s-closed-door-session-but-nvda-meets-its-channel-top-before-thursday-s-hearing"
+    },
+    {
+     "t": "Nvidia, Broadcom lead $500B rally as chi",
+     "u": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/03 10:20 KST"
+  },
+  "S:AVGO:2026-12-01": {
+   "k": "실적 앞둔 반도체 반등",
+   "ev": "Broadcom 이 4분기 실적 발표를 앞두고 반도체 반등에 시총 850억 달러 넘게 늘림",
+   "src": [
+    {
+     "t": "Nvidia, Broadcom lead $500B rally as chi",
+     "u": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/03 10:20 KST"
+  },
+  "S:CRSP:2026-12-01": {
+   "none": 1,
    "tries": 1,
-   "at": "12/03 07:54 KST",
-   "why": "제목에 AMZN 상승 원인이 분명하지 않고 해당 날짜 검색 결과도 없음"
+   "at": "12/03 10:20 KST",
+   "why": "CRISPR 12/1 주가와 CTX310 관련 소식을 두 번 검색했으나 그날 원인을 찾지 못함"
+  },
+  "S:MP:2026-12-02": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/03 10:20 KST",
+   "why": "MP Materials 12/2 상승을 두 번 검색했으나 Myanmar 공급 기사 등 날짜가 맞는 근거를 찾지 못함"
+  },
+  "S:SN:2026-12-02": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/03 10:20 KST",
+   "why": "SharkNinja 12/2 급등을 세 번 검색했으나 그날 원인을 찾지 못함"
+  },
+  "S:WMT:2026-12-02": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/03 10:20 KST",
+   "why": "Walmart 12/2 기사를 두 번 검색했으나 그날 원인을 확인하지 못함. 관세 발언 기사 제목만 있음"
+  },
+  "S:KAP:2026-11-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/03 10:20 KST",
+   "why": "Kazatomprom 11/30 하락을 검색했으나 해당 날짜 기사를 찾지 못함"
+  },
+  "S:QGEN:2026-12-02": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/03 10:20 KST",
+   "why": "Qiagen 12/2 과 같은 날 유전체 종목 급등을 두 번 검색했으나 원인을 찾지 못함"
+  },
+  "S:XOM:2026-12-01": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/03 10:20 KST",
+   "why": "Exxon 12/1 2027 전망 발표를 검색했으나 12월 발표 자체가 확인되지 않았고 XLE 대비 부진 원인도 찾지 못함"
+  },
+  "S:GEV:2026-11-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/03 10:20 KST",
+   "why": "GE Vernova 11/30 급등을 검색했으나 해당 날짜 기사를 찾지 못함"
   }
  },
  "runs": [
-  [
-   "11/06 10:19 KST",
-   24,
-   16,
-   8,
-   "ok",
-   18,
-   2,
-   22,
-   "claude-sonnet-5-5",
-   0.498
-  ],
   [
    "11/07 10:18 KST",
    40,
@@ -5929,6 +6061,18 @@
    26,
    "claude-sonnet-5-5",
    0.601
+  ],
+  [
+   "12/03 10:20 KST",
+   24,
+   7,
+   17,
+   "ok",
+   38,
+   4,
+   44,
+   "claude-sonnet-5-5",
+   0.979
   ]
  ]
 }
