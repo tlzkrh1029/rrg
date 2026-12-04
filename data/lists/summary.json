@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:06:42Z",
+  "generated_at": "2026-12-04T01:10:36Z",
   "binance_equity_catalog_error": null,
   "binance_spot_bstocks": {
     "count": 122,
@@ -22,7 +22,7 @@
       "unknown": 13
     },
     "exchange_info_source": "https://www.binance.com",
-    "exchange_info_server_time": "2026-12-03T01:01:01Z",
+    "exchange_info_server_time": "2026-12-04T01:01:01Z",
     "trading_but_not_in_exchange_info": [],
     "by_underlying_type": {
       "CN_EQUITY": 2,
@@ -33,22 +33,28 @@
     }
   },
   "hyperliquid_hip3_stocks": {
-    "count": 149,
+    "count": 153,
     "by_asset_class": {
-      "etf": 25,
+      "etf": 26,
       "stock": 119,
-      "unknown": 5
+      "unknown": 8
     },
     "uncategorized_coins": [
+      "xyz:SNOW",
+      "xyz:SMCI",
       "xyz:SOXS",
+      "xyz:RBLX",
+      "xyz:WULF",
       "mkts:BVIV",
       "io:EWY",
-      "io:NVDL",
       "io:SOXL"
     ],
     "uncategorized_kept": [
+      "xyz:SNOW",
+      "xyz:SMCI",
       "xyz:SOXS",
-      "io:NVDL",
+      "xyz:RBLX",
+      "xyz:WULF",
       "io:SOXL"
     ],
     "manual_references": [
@@ -59,7 +65,7 @@
     "by_dex": {
       "io": 18,
       "para": 24,
-      "xyz": 107
+      "xyz": 111
     }
   },
   "review": {
@@ -91,23 +97,27 @@
         "MEDIATEKUSDT"
       ],
       "nasdaq_vs_binance_catalog": [],
-      "us_ticker_not_confirmed": [
-        "FRHCUSDT"
-      ],
+      "us_ticker_not_confirmed": [],
       "trading_but_not_in_exchange_info": []
     },
     "hyperliquid_hip3_stocks": {
       "unknown": [
-        "io:NVDL",
         "io:SOXL",
         "io:TCNT",
         "io:XIAOMI",
-        "xyz:SOXS"
+        "xyz:RBLX",
+        "xyz:SMCI",
+        "xyz:SNOW",
+        "xyz:SOXS",
+        "xyz:WULF"
       ],
       "nasdaq_vs_binance_catalog": [],
       "uncategorized_kept": [
+        "xyz:SNOW",
+        "xyz:SMCI",
         "xyz:SOXS",
-        "io:NVDL",
+        "xyz:RBLX",
+        "xyz:WULF",
         "io:SOXL"
       ],
       "dex_errors": {},

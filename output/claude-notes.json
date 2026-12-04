@@ -1,82 +1,111 @@
 {
- "asof": "2026-12-02",
- "at": "12/03 07:54 KST",
+ "asof": "2026-12-03",
+ "at": "12/04 10:23 KST",
  "etfs": {
   "XLC": {
    "text": [
-    "APP는 11/4 3분기 실적에서 매출이 55% 늘어난 21.8억 달러로 예상치를 웃돌았고, 4분기 매출 가이던스도 시장 예상보다 높게 제시했으며, 이사회가 자사주 매입 한도를 32억 달러 늘렸습니다.",
-    "TTWO는 11/9 분기 실적이 밋밋했지만 연간 순예약 가이던스 80억~82억 달러를 유지했고, GTA VI가 11/19에 출시될 예정이라는 점이 부각되어 다음 날 장중 최대 10.6% 올랐습니다."
+    "APP는 11/4 3분기 실적에서 매출이 전년 대비 55% 늘어난 21.8억 달러를 기록했고, 4분기 매출 가이던스를 시장 예상보다 높게 제시했으며 32억 달러 규모의 자사주 매입을 추가로 승인했습니다.",
+    "TTWO는 11/9 실적 발표에서 GTA VI의 11/19 출시 일정을 재확인했고 사전 예약이 기대를 웃돌고 있다고 밝혔습니다."
    ],
    "src": [
     {
-     "t": "StockAnalysis, APP 3분기 실적",
+     "t": "AppLovin 3분기 실적 정리(StockAnalysis)",
      "u": "https://stockanalysis.com/news/applovin-q3-2026-earnings/"
     },
     {
-     "t": "Gulf News, APP 급등",
-     "u": "https://gulfnews.com/business/markets/applovin-shares-jump-30-after-record-quarterly-profits-1.500737986"
+     "t": "Take-Two 분기 실적과 GTA VI 출시 확인",
+     "u": "https://finviz.com/news/419805/take-two-shares-rise-over-3-after-quarterly-results-as-gta-vi-november-19-release-confirmed"
     },
     {
-     "t": "Motley Fool, TTWO 11/10",
+     "t": "Motley Fool, Take-Two 주가",
      "u": "https://www.fool.com/investing/2026/11/10/why-take-two-stock-s-got-game-today/"
     }
    ],
-   "kick": "APP 실적·GTA VI 기대"
+   "kick": "APP 실적·자사주 매입"
   },
-  "XLY": {
+  "XBI": {
    "text": [
-    "TSLA는 11/9 로보택시 서비스가 샌안토니오에서 시작되고 머스크가 사이버트럭 주문이 생산량을 크게 웃돈다고 밝히면서 하루 5% 안팎 올랐습니다.",
-    "11/17에는 텍사스 자동차국 보고서에서 테슬라의 무인 운행 차량 규모가 웨이모에 근접한 것으로 나타났습니다."
+    "사노피가 11/24 Insmed를 주당 175달러, 총 410억 달러 현금으로 인수하기로 발표했고, 이는 Insmed의 11/18 인수설 이전 종가에 약 46%의 프리미엄을 얹은 가격입니다.",
+    "Insmed 주가는 인수 협상 중이라는 Bloomberg 보도가 나온 뒤부터 이미 오르고 있었습니다."
    ],
    "src": [
     {
-     "t": "Trefis, TSLA 11/9",
-     "u": "https://www.trefis.com/stock/tsla/articles/624104/what-triggered-the-move-in-tesla-stock/2026-11-10"
+     "t": "Sanofi 인수 발표 보도자료",
+     "u": "https://finviz.com/news/426559/sanofi-to-acquire-insmed-in-strategic-step-that-strengthens-long-term-future"
     },
     {
-     "t": "TIKR, 로보택시 샌안토니오",
-     "u": "https://www.tikr.com/blog/tesla-soars-5-as-robotaxi-reaches-san-antonio-and-cybertruck-order-rate-far-exceeds-production"
+     "t": "BioWorld",
+     "u": "https://www.bioworld.com/articles/735644-sanofi-snapping-up-insmed-for-41b"
+    },
+    {
+     "t": "Bloomberg Tax",
+     "u": "https://news.bloombergtax.com/ip-law/sanofi-seals-41-billion-insmed-deal-to-expand-in-immunology"
     }
    ],
-   "kick": "테슬라 로보택시 확대"
+   "kick": "사노피 Insmed 인수"
   },
-  "XHB": {
+  "XLP": {
    "text": [
-    "NAHB 주택시장지수가 11월에 4포인트 떨어진 25로 2012년 4월 이후 가장 낮았고, 7%를 넘는 모기지 금리와 약한 소비자 신뢰가 매수자를 막고 있다고 NAHB가 설명했습니다.",
-    "건설업체의 46%가 가격을 내렸고 매수자 방문 지수도 16으로 떨어져, 주택 수요 위축이 건설 관련주에 부담이 되었습니다."
+    "AI 관련주에서 빠져나온 자금이 필수소비재 같은 방어주로 옮겨가는 순환매가 나타났고, XLP는 11/17에 사상 최고가로 마감했다는 분석이 나왔습니다.",
+    "TGT는 11/18 3분기 실적에서 시장 예상을 웃도는 이익을 내고 연간 매출 성장률 전망을 약 6%로 올렸습니다."
    ],
    "src": [
     {
-     "t": "NAHB 11월 보도자료",
-     "u": "https://www.nahb.org/news-and-economics/press-releases/2026/11/builder-sentiment-continues-to-fall-on-affordability-concerns"
+     "t": "Weiss Ratings, 방어주 순환매",
+     "u": "https://weissratings.com/en/weiss-stocks-funds-news/s-p-500-winners-staples-and-utilities-cash-in-on-the-defensive-rotation"
     },
     {
-     "t": "Mortgage News Daily, 건설업체 신뢰",
-     "u": "https://mortgagenewsdaily.com/news/11202026-builder-confidence-nahb-hmi"
+     "t": "European Business Magazine",
+     "u": "https://europeanbusinessmagazine.com/?p=146249"
+    },
+    {
+     "t": "Supermarket News, Target 전망 상향",
+     "u": "https://www.supermarketnews.com/finance/target-raises-2026-outlook-behind-strong-food-and-bev-sales"
     }
    ],
-   "kick": "건설업체 심리 14년 최저"
+   "kick": "AI주 이탈, 방어주 순환매"
   },
-  "SMH": {
+  "ARKG": {
    "text": [
-    "11/5 QCOM이 회계 4분기 스마트폰 칩 매출이 예상에 못 미치고 다음 분기 이익 전망 중간값이 시장 예상보다 낮다고 밝히면서 주가가 크게 떨어졌고, 같은 시기 반도체 업종 전반에서 AI 투자 부담을 둘러싼 매도가 이어졌습니다.",
-    "11/20로 끝난 한 주에는 반도체 종목 시가총액이 2조 달러 넘게 줄었다고 MarketWatch가 전했습니다."
+    "TEM은 11/2 3분기 실적과 매출 가이던스 상향 이후에도 6거래일 연속 하락해 11/18까지 약 25% 내렸고, 이 하락에 대해 뚜렷한 단일 촉발 사건은 확인되지 않았습니다.",
+    "TWST는 11/12 실적에서 2027 회계연도 매출 가이던스를 5.5억~5.6억 달러로 제시했으나 AI 신약 개발 부문 성장 둔화 우려가 나오며 하락했습니다."
    ],
    "src": [
     {
-     "t": "Reuters, QCOM 실적(The Star)",
-     "u": "https://www.thestar.com.my/tech/tech-news/2026/11/05/qualcomm039s-smartphone-chip-sales-miss-estimates-shares-fall"
+     "t": "Trefis, Tempus AI 6거래일 연속 하락",
+     "u": "https://www.trefis.com/articles/626094/tempus-ai-stock-extends-a-6-day-losing-streak-to-a-25-loss/2026-11-18"
     },
     {
-     "t": "MarketWatch, 반도체 주간 매도",
-     "u": "https://morningstar.com/news/marketwatch/20261120526/chip-stocks-see-23-trillion-weekly-wipeout-as-panic-grips-the-ai-trade"
+     "t": "TIKR, Twist Bioscience",
+     "u": "https://www.tikr.com/blog/twist-bioscience-sinks-9-illumina-down-5-as-ai-and-genomics-stocks-slide"
     },
     {
-     "t": "IBTimes, NVDA와 QCOM 하락",
-     "u": "https://www.ibtimes.co.uk/nvidia-qualcomm-shares-nasdaq-ai-selloff-1830635"
+     "t": "Finimize, Natera",
+     "u": "https://finimize.com/content/natera-lifted-its-2026-outlook-but-shares-still-slid"
     }
    ],
-   "kick": "AI 투자 불안 매도"
+   "kick": "TEM·TWST·NTRA 급락"
+  },
+  "XME": {
+   "text": [
+    "MTRN은 11/4 3분기에 조정 EPS 1.93달러와 연간 가이던스 상향을 내놨지만 매출이 예상에 못 미쳤고, 경영진이 인정한 AI·반도체 투자 심리 약화가 겹쳐 주가가 급락했습니다.",
+    "CLF는 11/2 고점에서 11/20까지 약 25% 내렸는데, Trefis는 회사 고유의 뉴스보다 시장 전반의 약세 영향으로 분석했습니다."
+   ],
+   "src": [
+    {
+     "t": "Materion 3분기 실적 분석",
+     "u": "https://finviz.com/news/415825/materion-beats-and-raises-again-but-a-pass-through-revenue-miss-and-thinner-q3-margins-meet-a-stock-already-down-30-from-its-peak"
+    },
+    {
+     "t": "Materion 3분기 보도자료",
+     "u": "https://finviz.com/news/415184/materion-corporation-reports-record-third-quarter-2026-financial-results-and-raises-full-year-outlook"
+    },
+    {
+     "t": "Trefis, Cleveland-Cliffs",
+     "u": "https://www.trefis.com/data/companies/CLF?from=RIO-2026-05-21"
+    }
+   ],
+   "kick": "MTRN 실적·시장 약세"
   }
  },
  "stocks": {
@@ -939,22 +968,71 @@
    ],
    "asof": "2026-12-02",
    "at": "12/03 10:20 KST"
+  },
+  "CRWD": {
+   "text": [
+    "CRWD는 11/23 회계 3분기 실적과 함께 Zscaler를 전액 주식으로 약 439억 달러에 인수하는 계약을 발표했습니다. Zscaler 주주는 주당 CRWD 1.135주를 받고, 합병 후 CRWD 주주 지분은 84% 이상이며, 마감은 회계연도 2028 하반기로 예정됐습니다.",
+    "11/30에는 새 클라우드 보안 기능을 발표하면서 클라우드 보안 사업의 연간 반복 매출이 10억 달러를 넘었다고 밝혔고, 이날 주가는 8.3% 올랐습니다."
+   ],
+   "src": [
+    {
+     "t": "ITPro, CrowdStrike의 Zscaler 인수",
+     "u": "https://itpro.com/business/acquisition/crowdstrike-confirms-zscaler-acquisition-with-usd43-9-billion-mega-deal"
+    },
+    {
+     "t": "CrowdStrike 8-K 실적 보도자료(SEC)",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm"
+    },
+    {
+     "t": "Motley Fool, 11/30 CRWD 상승",
+     "u": "https://fool.com/investing/2026/11/30/why-crowdstrike-stock-rocketed-higher-today"
+    }
+   ],
+   "asof": "2026-12-03",
+   "at": "12/04 10:23 KST"
+  },
+  "ADBE": {
+   "text": [
+    "ADBE는 11월에 9.51% 내려 2008년 이후 가장 부진한 11월을 기록했고, 마지막 거래일인 11/30에는 3.6% 하락했습니다.",
+    "독일 매체 aktiencheck는 이 하락을 Anthropic의 Dario Amodei가 쓴 글과 연결했습니다. 글은 가능한 경우 외부 소프트웨어 대신 자체 AI로 만든 도구를 쓰겠다는 내용이었고, Anthropic은 특정 업체를 지목하지 않았습니다. 4분기 실적은 12/9에 발표됩니다."
+   ],
+   "src": [
+    {
+     "t": "247WallSt, Adobe 11월 하락",
+     "u": "https://247wallst.com/investing/2026/12/01/adobe-adbe-stock-just-had-its-worst-november-since-2008-buy-the-dip-before-earnings/"
+    },
+    {
+     "t": "aktiencheck, 11/30 Nasdaq100 하락 종목",
+     "u": "https://aktiencheck.de/artikel/adobe-aktie-nasdaq100-verlierer-des-tages-2026-11-30"
+    }
+   ],
+   "asof": "2026-12-03",
+   "at": "12/04 10:23 KST"
+  },
+  "NTRA": {
+   "text": [
+    "NTRA는 11/5 3분기 매출이 7.94억 달러로 전년 대비 34.1% 늘었다고 발표했고 연간 매출 가이던스를 30.05억~30.35억 달러로 올렸습니다. 같은 날 Solomon Moshkevich가 즉시 CEO를 맡는다는 CEO 교체도 알렸습니다.",
+    "조정 손실이 시장 예상보다 컸고 투자자들이 향후 수익성에 주목하면서 주가는 약 16% 내렸습니다."
+   ],
+   "src": [
+    {
+     "t": "Natera 3분기 보도자료",
+     "u": "https://www.morningstar.com/news/business-wire/20261105041347/natera-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "t": "Finimize, Natera 가이던스 상향과 주가",
+     "u": "https://finimize.com/content/natera-lifted-its-2026-outlook-but-shares-still-slid"
+    },
+    {
+     "t": "Zacks, Natera 3분기",
+     "u": "https://zacks.com/stock/news/3026170/ntra-q3-loss-wider-than-expected-revenues-beat-26-sales-view-up"
+    }
+   ],
+   "asof": "2026-12-03",
+   "at": "12/04 10:23 KST"
   }
  },
  "runs": [
-  [
-   "11/07 10:18 KST",
-   6,
-   6,
-   2,
-   2,
-   "ok",
-   21,
-   0,
-   23,
-   "claude-sonnet-5-5",
-   0.523
-  ],
   [
    "11/10 10:23 KST",
    6,
@@ -1201,6 +1279,19 @@
    19,
    "claude-sonnet-5-5",
    0.424
+  ],
+  [
+   "12/04 10:23 KST",
+   6,
+   5,
+   6,
+   3,
+   "ok",
+   29,
+   2,
+   33,
+   "claude-sonnet-5-5",
+   0.763
   ]
  ]
 }

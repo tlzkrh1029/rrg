@@ -1,14 +1,16 @@
-돌파 지도 2026-12-02 (USD 기준, 직전 종가)
-켜진 칸 20일 53/279 (19%) · 55일 38 · 52주 19 · 사상 최고 12 · 이탈 24 · 실패 8
+돌파 지도 2026-12-03 (USD 기준, 직전 종가)
+켜진 칸 20일 58/278 (21%) · 55일 40 · 52주 21 · 사상 최고 13 · 이탈 18 · 실패 12
 
 새 돌파 (1일째)
-  사상 최고: AMGN(XLV·XBI)*, PG(XLP)
-  52주: SBUX(XLY)*, APD(XLB)
-  55일: SO(XLU), XEL(XLU), CSX(PAVE), ENLT(TAN)*, DORL(TAN)*
-  20일: TMUS(XLC), KMI(XLE)*, AEP(XLU), PWR(GRID)*
+  사상 최고: PANW(XLK·IGV)*, ARE(URA)*
+  52주: BIIB(XBI)*, CSL(XHB)
+  55일: RTX(XLI·ITA)*, MLM(XLB)*, NOC(ITA)*
+  20일: CSCO(XLK)*, INTC(XLK)*, GEV(XLI), CRWD(IGV)*, BEAM(ARKG)*, MTRN(XME), LMT(ITA), URI(PAVE), FNV(GDX)*, JCI(GRID), ABBN(GRID)*
   * SPY 대비로도 켜진 칸
 새 이탈 (1일째)
-  20일 바닥: UCB(KRE), GBCI(KRE), UBSI(KRE), FIBK(KRE)
-오늘 실패한 돌파: CMCSA(XLC, 55일), CMCSA(XLC, 20일), HONA(ITA, 20일)
+  55일 바닥: UBSI(KRE)
+  20일 바닥: JNJ(XLV), ABT(XLV), VLY(KRE), EBC(KRE), WTFC(KRE), PB(KRE), NIC(KRE)
+오늘 실패한 돌파: APP(XLC·IGV, 55일), META(XLC, 20일), APP(XLC·IGV, 20일), TMUS(XLC, 20일)
+블록 알림 (20일): XLC ×4/10 실패
 
 https://tlzkrh1029.github.io/rrg/breakout/

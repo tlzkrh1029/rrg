@@ -5792,27 +5792,27 @@
   },
   "S:MP:2026-12-02": {
    "none": 1,
-   "tries": 1,
-   "at": "12/03 10:20 KST",
-   "why": "MP Materials 12/2 상승을 두 번 검색했으나 Myanmar 공급 기사 등 날짜가 맞는 근거를 찾지 못함"
+   "tries": 2,
+   "at": "12/04 10:23 KST",
+   "why": "MP Materials 12/2 상승을 검색했으나 그날 원인 기사가 없고 제목은 미얀마 공급 우려 등 일반 기사뿐"
   },
   "S:SN:2026-12-02": {
    "none": 1,
-   "tries": 1,
-   "at": "12/03 10:20 KST",
-   "why": "SharkNinja 12/2 급등을 세 번 검색했으나 그날 원인을 찾지 못함"
+   "tries": 2,
+   "at": "12/04 10:23 KST",
+   "why": "SharkNinja 12/2 급등을 두 차례 검색했으나 그날 원인 기사가 없음"
   },
   "S:WMT:2026-12-02": {
    "none": 1,
-   "tries": 1,
-   "at": "12/03 10:20 KST",
-   "why": "Walmart 12/2 기사를 두 번 검색했으나 그날 원인을 확인하지 못함. 관세 발언 기사 제목만 있음"
+   "tries": 2,
+   "at": "12/04 10:23 KST",
+   "why": "Walmart 12/2 검색과 12/2 시황 검색에서 그날 원인을 찾지 못함"
   },
   "S:KAP:2026-11-30": {
    "none": 1,
-   "tries": 1,
-   "at": "12/03 10:20 KST",
-   "why": "Kazatomprom 11/30 하락을 검색했으나 해당 날짜 기사를 찾지 못함"
+   "tries": 2,
+   "at": "12/04 10:23 KST",
+   "why": "Kazatomprom 11/30 검색에서 그날 주가나 공시 자료가 없음"
   },
   "S:QGEN:2026-12-02": {
    "none": 1,
@@ -5827,25 +5827,191 @@
    "why": "Exxon 12/1 2027 전망 발표를 검색했으나 12월 발표 자체가 확인되지 않았고 XLE 대비 부진 원인도 찾지 못함"
   },
   "S:GEV:2026-11-30": {
+   "k": "AI 주식 반등",
+   "ev": "Alphabet 이 이끈 AI 주식 반등에 나스닥이 1.4% 올랐고 GEV 도 데이터센터 수요 기대로 오름",
+   "src": [
+    {
+     "t": "Trefis What Just Happened To GE Vernova ",
+     "u": "https://www.trefis.com/stock/gev/articles/630121/what-just-happened-to-ge-vernova-stock/2026-12-01"
+    },
+    {
+     "t": "Business Today Wall Street ends higher a",
+     "u": "https://www.businesstoday.com.my/2026/12/01/wall-street-ends-higher-as-alphabet-leads-ai-stock-rebound/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/04 10:23 KST"
+  },
+  "E:XLK:2026-12-03": {
+   "k": "보안주·반도체 급등",
+   "ev": "NSA 등이 AI 발견이 현행 암호를 위협할 수 있다고 경고해 보안주와 반도체가 오름",
+   "src": [
+    {
+     "t": "Swingfolio US Close Dec 3, 2026",
+     "u": "https://swingfolio.com/daily/us/2026-12-03/afternoon"
+    },
+    {
+     "t": "Motley Fool Stock Market Today Dec. 3",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/04 10:23 KST"
+  },
+  "S:CRWD:2026-12-03": {
+   "k": "AI 암호 위협 경고",
+   "ev": "NSA 등 3개 기관이 AI 발견의 암호 위협을 경고해 CRWD 등 보안주가 13~14% 오름",
+   "src": [
+    {
+     "t": "Swingfolio US Close Dec 3, 2026",
+     "u": "https://swingfolio.com/daily/us/2026-12-03/afternoon"
+    },
+    {
+     "t": "Motley Fool Stock Market Today Dec. 3",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/04 10:23 KST"
+  },
+  "S:AAPL:2026-12-03": {
+   "k": "보안·반도체로 자금 이동",
+   "ev": "보안주와 반도체가 급등하는 사이 Apple 등 대형 플랫폼주는 약세였음(개별 악재는 확인 못 함)",
+   "src": [
+    {
+     "t": "Swingfolio US Close Dec 3, 2026",
+     "u": "https://swingfolio.com/daily/us/2026-12-03/afternoon"
+    }
+   ],
+   "by": "claude",
+   "at": "12/04 10:23 KST"
+  },
+  "S:MSFT:2026-12-03": {
+   "k": "보안·반도체로 자금 이동",
+   "ev": "보안주와 반도체가 급등하는 사이 Microsoft 등 대형 플랫폼주는 약세였음(개별 악재는 확인 못 함)",
+   "src": [
+    {
+     "t": "Swingfolio US Close Dec 3, 2026",
+     "u": "https://swingfolio.com/daily/us/2026-12-03/afternoon"
+    }
+   ],
+   "by": "claude",
+   "at": "12/04 10:23 KST"
+  },
+  "S:NVDA:2026-12-03": {
+   "k": "Huang 상원 청문회",
+   "ev": "Jensen Huang 이 상원 청문회에서 중국 AI 칩 수출과 연루 의혹으로 질타를 받음",
+   "src": [
+    {
+     "t": "Motley Fool Stock Market Today Dec. 3",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
+    },
+    {
+     "t": "Swingfolio US Close Dec 3, 2026",
+     "u": "https://swingfolio.com/daily/us/2026-12-03/afternoon"
+    }
+   ],
+   "by": "claude",
+   "at": "12/04 10:23 KST"
+  },
+  "S:AMD:2026-12-01": {
+   "k": "Waymo 칩 공급 계약",
+   "ev": "Waymo 와 다년 칩 계약을 맺었다는 소식에 AMD 가 올랐고 반도체주 전반도 강세였음",
+   "src": [
+    {
+     "t": "JournalArta Nasdaq leads Wall Street hig",
+     "u": "https://journalarta.com/en/2026/12/02/nasdaq-leads-wall-street-higher-at-close-as-chip-shares-rally/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/04 10:23 KST"
+  },
+  "S:ADBE:2026-11-30": {
+   "k": "AI 우려 속 11월 약세",
+   "ev": "AI 논쟁 부담과 실적 발표(12/9) 앞두고 11월 하락폭이 2008년 이후 최대로 이어짐",
+   "src": [
+    {
+     "t": "24/7 Wall St Adobe worst November since ",
+     "u": "https://247wallst.com/investing/2026/12/01/adobe-adbe-stock-just-had-its-worst-november-since-2008-buy-the-dip-before-earnings/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/04 10:23 KST"
+  },
+  "S:PWR:2026-12-01": {
+   "k": "AI 인프라주 동반 급등",
+   "ev": "반도체 랠리 속에 Eaton +6.5%, Arista +7.9% 등 AI 전력·네트워크 인프라주가 함께 오름",
+   "src": [
+    {
+     "t": "JournalArta Nasdaq leads Wall Street hig",
+     "u": "https://journalarta.com/en/2026/12/02/nasdaq-leads-wall-street-higher-at-close-as-chip-shares-rally/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/04 10:23 KST"
+  },
+  "E:URA:2026-12-03": {
    "none": 1,
    "tries": 1,
-   "at": "12/03 10:20 KST",
-   "why": "GE Vernova 11/30 급등을 검색했으나 해당 날짜 기사를 찾지 못함"
+   "at": "12/04 10:23 KST",
+   "why": "URA 12/3 시세와 우라늄 뉴스, 12/3 시황 기사를 찾았으나 우라늄 상승 원인을 적은 기사가 없음"
+  },
+  "S:CMCSA:2026-11-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/04 10:23 KST",
+   "why": "Comcast 11/30 하락을 다룬 기사를 두 차례 검색했으나 그날 원인이 나오지 않음"
+  },
+  "S:META:2026-12-03": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/04 10:23 KST",
+   "why": "Meta 12/3 하락 검색과 시황 기사에서 개별 원인이 나오지 않음(통신 업종 최약세라는 언급만 있음)"
+  },
+  "S:NTRA:2026-12-03": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/04 10:23 KST",
+   "why": "Natera 12/3 하락을 두 차례 검색했으나 그날 기사나 공시가 없음"
+  },
+  "S:688825:2026-12-01": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/04 10:23 KST",
+   "why": "CXMT 12/1 시세와 뉴스를 검색했으나 해당일 자료가 없음"
+  },
+  "S:MTRN:2026-12-01": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/04 10:23 KST",
+   "why": "Materion 12/1 검색에서 그날 주가 원인 기사가 없음"
+  },
+  "S:CVX:2026-11-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/04 10:23 KST",
+   "why": "Chevron 11/30 원인을 제목과 시황 검색에서 찾지 못함(OPEC+ 2027 목표 미공개 기사만 있음)"
+  },
+  "S:WMB:2026-12-03": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/04 10:23 KST",
+   "why": "Williams 12/3 검색에서 2025년 기사만 나오고 그날 원인을 확정하지 못함"
+  },
+  "S:VLO:2026-11-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/04 10:23 KST",
+   "why": "Valero 11/30 원인을 제목과 시황 검색에서 찾지 못함"
+  },
+  "S:EQIX:2026-12-01": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/04 10:23 KST",
+   "why": "Equinix 12/1 검색에서 그날 원인 기사가 없고 제목도 일반 AI 인프라 기사뿐"
   }
  },
  "runs": [
-  [
-   "11/07 10:18 KST",
-   40,
-   0,
-   28,
-   "ok",
-   19,
-   1,
-   22,
-   "claude-sonnet-5-5",
-   0.543
-  ],
   [
    "11/10 10:23 KST",
    24,
@@ -6073,6 +6239,18 @@
    44,
    "claude-sonnet-5-5",
    0.979
+  ],
+  [
+   "12/04 10:23 KST",
+   24,
+   9,
+   14,
+   "ok",
+   34,
+   5,
+   41,
+   "claude-sonnet-5-5",
+   0.871
   ]
  ]
 }

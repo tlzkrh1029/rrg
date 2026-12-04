@@ -1,233 +1,352 @@
 {
- "asof": "2026-12-02",
- "prev_asof": "2026-12-01",
+ "asof": "2026-12-03",
+ "prev_asof": "2026-12-02",
  "alerts": [
   {
    "type": "up",
    "H": "ath",
-   "key": "AMGN",
-   "name": "Amgen Inc.",
+   "key": "PANW",
+   "name": "Palo Alto Networks, Inc.",
    "etfs": [
-    "XLV",
-    "XBI"
+    "XLK",
+    "IGV"
    ],
-   "over": 0.01402,
+   "over": 0.10002,
    "spy": "lit",
    "qqq": "none"
   },
   {
    "type": "up",
    "H": "ath",
-   "key": "PG",
-   "name": "The Procter & Gamble Company",
+   "key": "ARE",
+   "name": "Aecon Group Inc.",
    "etfs": [
-    "XLP"
+    "URA"
    ],
-   "over": 0.00751,
-   "spy": "none",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "52w",
-   "key": "SBUX",
-   "name": "Starbucks Corporation",
-   "etfs": [
-    "XLY"
-   ],
-   "over": 0.00646,
-   "spy": "lit",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "52w",
-   "key": "APD",
-   "name": "Air Products and Chemicals, Inc.",
-   "etfs": [
-    "XLB"
-   ],
-   "over": 0.00665,
-   "spy": "none",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "55",
-   "key": "SO",
-   "name": "The Southern Company",
-   "etfs": [
-    "XLU"
-   ],
-   "over": 0.01321,
-   "spy": "quiet",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "55",
-   "key": "XEL",
-   "name": "Xcel Energy Inc.",
-   "etfs": [
-    "XLU"
-   ],
-   "over": 0.00502,
-   "spy": "quiet",
-   "qqq": "failed"
-  },
-  {
-   "type": "up",
-   "H": "55",
-   "key": "CSX",
-   "name": "CSX Corporation",
-   "etfs": [
-    "PAVE"
-   ],
-   "over": 0.00618,
-   "spy": "quiet",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "55",
-   "key": "ENLT",
-   "name": "Enlight Renewable Energy Ltd",
-   "etfs": [
-    "TAN"
-   ],
-   "over": 0.05764,
+   "over": 0.01994,
    "spy": "lit",
    "qqq": "lit"
   },
   {
    "type": "up",
-   "H": "55",
-   "key": "DORL",
-   "name": "Doral Group Renewable Energy Resources Ltd",
+   "H": "52w",
+   "key": "BIIB",
+   "name": "Biogen Inc.",
    "etfs": [
-    "TAN"
+    "XBI"
    ],
-   "over": 0.02513,
+   "over": 0.14544,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "52w",
+   "key": "CSL",
+   "name": "Carlisle Companies Incorporated",
+   "etfs": [
+    "XHB"
+   ],
+   "over": 0.01704,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "RTX",
+   "name": "RTX Corporation",
+   "etfs": [
+    "XLI",
+    "ITA"
+   ],
+   "over": 0.01201,
+   "spy": "lit",
+   "qqq": "quiet"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "MLM",
+   "name": "Martin Marietta Materials, Inc.",
+   "etfs": [
+    "XLB"
+   ],
+   "over": 0.00979,
    "spy": "lit",
    "qqq": "none"
   },
   {
    "type": "up",
+   "H": "55",
+   "key": "NOC",
+   "name": "Northrop Grumman Corporation",
+   "etfs": [
+    "ITA"
+   ],
+   "over": 0.04034,
+   "spy": "lit",
+   "qqq": "quiet"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "CSCO",
+   "name": "Cisco Systems, Inc.",
+   "etfs": [
+    "XLK"
+   ],
+   "over": 0.0526,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "INTC",
+   "name": "Intel Corporation",
+   "etfs": [
+    "XLK"
+   ],
+   "over": 0.00896,
+   "spy": "lit",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "GEV",
+   "name": "GE Vernova Inc.",
+   "etfs": [
+    "XLI"
+   ],
+   "over": 0.01028,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "CRWD",
+   "name": "CrowdStrike Holdings, Inc.",
+   "etfs": [
+    "IGV"
+   ],
+   "over": 0.11567,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "BEAM",
+   "name": "Beam Therapeutics Inc.",
+   "etfs": [
+    "ARKG"
+   ],
+   "over": 0.02591,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "MTRN",
+   "name": "Materion Corporation",
+   "etfs": [
+    "XME"
+   ],
+   "over": 0.03419,
+   "spy": "none",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "LMT",
+   "name": "Lockheed Martin Corporation",
+   "etfs": [
+    "ITA"
+   ],
+   "over": 0.0195,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "URI",
+   "name": "United Rentals, Inc.",
+   "etfs": [
+    "PAVE"
+   ],
+   "over": 0.01582,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "FNV",
+   "name": "Franco-Nevada Corporation",
+   "etfs": [
+    "GDX"
+   ],
+   "over": 0.00618,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "JCI",
+   "name": "Johnson Controls International plc",
+   "etfs": [
+    "GRID"
+   ],
+   "over": 0.02095,
+   "spy": "none",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "ABBN",
+   "name": "ABB Ltd",
+   "etfs": [
+    "GRID"
+   ],
+   "over": 0.01245,
+   "spy": "lit",
+   "qqq": "near"
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "UBSI",
+   "name": "United Bankshares, Inc.",
+   "etfs": [
+    "KRE"
+   ],
+   "over": -0.01213
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "JNJ",
+   "name": "Johnson & Johnson",
+   "etfs": [
+    "XLV"
+   ],
+   "over": -0.0054
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "ABT",
+   "name": "Abbott Laboratories",
+   "etfs": [
+    "XLV"
+   ],
+   "over": -0.00864
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "VLY",
+   "name": "Valley National Bancorp",
+   "etfs": [
+    "KRE"
+   ],
+   "over": -0.02776
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "EBC",
+   "name": "Eastern Bankshares, Inc.",
+   "etfs": [
+    "KRE"
+   ],
+   "over": -0.02294
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "WTFC",
+   "name": "Wintrust Financial Corporation",
+   "etfs": [
+    "KRE"
+   ],
+   "over": -0.00526
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "PB",
+   "name": "Prosperity Bancshares, Inc.",
+   "etfs": [
+    "KRE"
+   ],
+   "over": -0.00733
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "NIC",
+   "name": "Nicolet Bankshares, Inc.",
+   "etfs": [
+    "KRE"
+   ],
+   "over": -0.01114
+  },
+  {
+   "type": "failed",
+   "H": "55",
+   "key": "APP",
+   "name": "AppLovin Corporation",
+   "etfs": [
+    "XLC",
+    "IGV"
+   ],
+   "over": -0.03466
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "META",
+   "name": "Meta Platforms, Inc.",
+   "etfs": [
+    "XLC"
+   ],
+   "over": -0.0221
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "APP",
+   "name": "AppLovin Corporation",
+   "etfs": [
+    "XLC",
+    "IGV"
+   ],
+   "over": -0.03466
+  },
+  {
+   "type": "failed",
    "H": "20",
    "key": "TMUS",
    "name": "T-Mobile US, Inc.",
    "etfs": [
     "XLC"
    ],
-   "over": 0.01558,
-   "spy": "none",
-   "qqq": "none"
+   "over": -0.01308
   },
   {
-   "type": "up",
-   "H": "20",
-   "key": "KMI",
-   "name": "Kinder Morgan, Inc.",
-   "etfs": [
-    "XLE"
-   ],
-   "over": 0.01917,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "AEP",
-   "name": "American Electric Power Company, Inc.",
-   "etfs": [
-    "XLU"
-   ],
-   "over": 0.00734,
-   "spy": "quiet",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "PWR",
-   "name": "Quanta Services, Inc.",
-   "etfs": [
-    "GRID"
-   ],
-   "over": 0.03463,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "UCB",
-   "name": "United Community Banks, Inc.",
-   "etfs": [
-    "KRE"
-   ],
-   "over": -0.00681
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "GBCI",
-   "name": "Glacier Bancorp, Inc.",
-   "etfs": [
-    "KRE"
-   ],
-   "over": -0.00879
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "UBSI",
-   "name": "United Bankshares, Inc.",
-   "etfs": [
-    "KRE"
-   ],
-   "over": -0.00651
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "FIBK",
-   "name": "First Interstate BancSystem, Inc.",
-   "etfs": [
-    "KRE"
-   ],
-   "over": -0.0162
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "CMCSA",
-   "name": "Comcast Corporation",
-   "etfs": [
-    "XLC"
-   ],
-   "over": -0.01211
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "CMCSA",
-   "name": "Comcast Corporation",
-   "etfs": [
-    "XLC"
-   ],
-   "over": -0.01211
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "HONA",
-   "name": "Honeywell Aerospace Inc.",
-   "etfs": [
-    "ITA"
-   ],
-   "over": -0.01373
+   "type": "block_fail",
+   "etf": "XLC",
+   "failed": 4,
+   "n": 10
   }
  ]
 }
