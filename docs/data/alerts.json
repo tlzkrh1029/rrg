@@ -1,76 +1,46 @@
 {
- "asof": "2026-12-03",
- "prev_asof": "2026-12-02",
+ "asof": "2026-12-04",
+ "prev_asof": "2026-12-03",
  "alerts": [
   {
-   "etf": "URA",
+   "etf": "GNOM",
    "type": "signal",
-   "text": "URA 우라늄: ↑ 백분위 32점 상승 (6개월 → 1개월)",
-   "detail": "↑ 백분위 32점 상승 (6개월 → 1개월)",
-   "pct": [
-    95,
-    32,
-    0,
-    0,
-    0
-   ],
-   "phase": "Lagging",
-   "bench": "XLE"
-  },
-  {
-   "etf": "ARKG",
-   "type": "signal",
-   "text": "ARKG 유전체학 (액티브): ↓ 백분위 86점 하락 (6개월 → 1개월)",
-   "detail": "↓ 백분위 86점 하락 (6개월 → 1개월)",
+   "text": "GNOM 유전체학: ↓ 백분위 72점 하락 (6개월 → 1개월)",
+   "detail": "↓ 백분위 72점 하락 (6개월 → 1개월)",
    "pct": [
     91,
-    9,
-    41,
+    23,
+    82,
     95,
-    100
+    95
    ],
    "phase": "Weakening",
    "bench": "XLV"
   },
   {
-   "etf": "IGV",
+   "etf": "GNOM",
    "type": "signal",
-   "text": "IGV 소프트웨어: ↗ SPY 비율 50일선 상향 돌파",
-   "detail": "↗ SPY 비율 50일선 상향 돌파",
-   "pct": [
-    82,
-    59,
-    27,
-    59,
-    19
-   ],
-   "phase": "Leading",
-   "bench": "XLK"
-  },
-  {
-   "etf": "XLK",
-   "type": "signal",
-   "text": "XLK 기술: ≈ 1주 반등, 1개월 이상에서는 미확인",
+   "text": "GNOM 유전체학: ≈ 1주 반등, 1개월 이상에서는 미확인",
    "detail": "≈ 1주 반등, 1개월 이상에서는 미확인",
    "pct": [
-    73,
-    27,
-    18,
-    18,
-    62
+    91,
+    23,
+    82,
+    95,
+    95
    ],
-   "phase": "Lagging",
-   "bench": "SPY"
+   "phase": "Weakening",
+   "bench": "XLV"
   },
   {
    "etf": "ITA",
    "type": "signal",
-   "text": "ITA 항공우주·방산: ↑ 백분위 50점 상승 (6개월 → 1개월)",
-   "detail": "↑ 백분위 50점 상승 (6개월 → 1개월)",
+   "text": "ITA 항공우주·방산: ↑ 백분위 68점 상승 (6개월 → 1개월)",
+   "detail": "↑ 백분위 68점 상승 (6개월 → 1개월)",
    "pct": [
-    68,
-    77,
-    50,
+    86,
+    95,
+    41,
     27,
     43
    ],
@@ -78,91 +48,61 @@
    "bench": "XLI"
   },
   {
-   "etf": "GNOM",
-   "type": "signal",
-   "text": "GNOM 유전체학: ↓ 백분위 64점 하락 (6개월 → 1개월)",
-   "detail": "↓ 백분위 64점 하락 (6개월 → 1개월)",
-   "pct": [
-    64,
-    36,
-    77,
-    100,
-    95
-   ],
-   "phase": "Weakening",
-   "bench": "XLV"
-  },
-  {
    "etf": "PAVE",
    "type": "signal",
-   "text": "PAVE 미국 인프라: ↑ 백분위 32점 상승 (6개월 → 1개월)",
-   "detail": "↑ 백분위 32점 상승 (6개월 → 1개월)",
+   "text": "PAVE 미국 인프라: ↑ 백분위 50점 상승 (6개월 → 1개월)",
+   "detail": "↑ 백분위 50점 상승 (6개월 → 1개월)",
    "pct": [
-    59,
+    77,
+    73,
     55,
-    64,
     23,
-    57
+    62
    ],
    "phase": "Improving",
    "bench": "XLI"
   },
   {
-   "etf": "XLE",
-   "type": "signal",
-   "text": "XLE 에너지: ↘ SPY 비율 50일선 하향 이탈",
-   "detail": "↘ SPY 비율 50일선 하향 이탈",
+   "etf": "IGV",
+   "type": "shift",
+   "text": "IGV 소프트웨어: 전환순 상위 3 진입 (점수 49)",
+   "detail": "전환순 상위 3 진입 (점수 49)",
    "pct": [
-    45,
-    18,
-    45,
     73,
-    90
-   ],
-   "phase": "Leading",
-   "bench": "SPY"
-  },
-  {
-   "etf": "XLE",
-   "type": "signal",
-   "text": "XLE 에너지: ↓ 백분위 55점 하락 (6개월 → 1개월)",
-   "detail": "↓ 백분위 55점 하락 (6개월 → 1개월)",
-   "pct": [
     45,
-    18,
-    45,
-    73,
-    90
-   ],
-   "phase": "Leading",
-   "bench": "SPY"
-  },
-  {
-   "etf": "XLC",
-   "type": "signal",
-   "text": "XLC 커뮤니케이션: ↑ 백분위 68점 상승 (6개월 → 1개월)",
-   "detail": "↑ 백분위 68점 상승 (6개월 → 1개월)",
-   "pct": [
-    41,
-    100,
     32,
-    32,
+    68,
     10
+   ],
+   "phase": "Leading",
+   "bench": "XLK"
+  },
+  {
+   "etf": "XLI",
+   "type": "signal",
+   "text": "XLI 산업재: ↑ 백분위 36점 상승 (6개월 → 1개월)",
+   "detail": "↑ 백분위 36점 상승 (6개월 → 1개월)",
+   "pct": [
+    64,
+    77,
+    50,
+    41,
+    57
    ],
    "phase": "Improving",
    "bench": "SPY"
   },
   {
-   "etf": "MAGS",
+   "etf": "XLE",
    "type": "signal",
-   "text": "MAGS 매그니피센트 7: ↘ SPY 비율 200일선 하향 이탈",
-   "detail": "↘ SPY 비율 200일선 하향 이탈",
+   "text": "XLE 에너지: ↗ SPY 비율 50일선 상향 돌파",
+   "detail": "↗ SPY 비율 50일선 상향 돌파",
    "pct": [
-    39,
-    39,
-    26,
-    39,
-    23
+    55,
+    68,
+    59,
+    77,
+    90
    ],
    "phase": "Leading",
    "bench": "SPY"
@@ -170,14 +110,44 @@
   {
    "etf": "XLU",
    "type": "signal",
-   "text": "XLU 유틸리티: ↗ SPY 비율 200일선 상향 돌파",
-   "detail": "↗ SPY 비율 200일선 상향 돌파",
+   "text": "XLU 유틸리티: ↑ 백분위 31점 상승 (6개월 → 1개월)",
+   "detail": "↑ 백분위 31점 상승 (6개월 → 1개월)",
    "pct": [
-    32,
-    82,
-    91,
-    64,
+    50,
+    86,
+    86,
+    55,
     29
+   ],
+   "phase": "Improving",
+   "bench": "SPY"
+  },
+  {
+   "etf": "XLV",
+   "type": "signal",
+   "text": "XLV 헬스케어: ↓ 백분위 31점 하락 (6개월 → 1개월)",
+   "detail": "↓ 백분위 31점 하락 (6개월 → 1개월)",
+   "pct": [
+    41,
+    55,
+    95,
+    86,
+    81
+   ],
+   "phase": "Leading",
+   "bench": "SPY"
+  },
+  {
+   "etf": "XLC",
+   "type": "signal",
+   "text": "XLC 커뮤니케이션: ↑ 백분위 55점 상승 (6개월 → 1개월)",
+   "detail": "↑ 백분위 55점 상승 (6개월 → 1개월)",
+   "pct": [
+    36,
+    91,
+    36,
+    36,
+    14
    ],
    "phase": "Improving",
    "bench": "SPY"
@@ -185,47 +155,47 @@
   {
    "etf": "XLF",
    "type": "signal",
-   "text": "XLF 금융: ↓ 백분위 36점 하락 (6개월 → 1개월)",
-   "detail": "↓ 백분위 36점 하락 (6개월 → 1개월)",
+   "text": "XLF 금융: ↓ 백분위 37점 하락 (6개월 → 1개월)",
+   "detail": "↓ 백분위 37점 하락 (6개월 → 1개월)",
    "pct": [
-    23,
-    41,
+    9,
     36,
-    77,
+    45,
+    73,
     38
    ],
    "phase": "Leading",
    "bench": "SPY"
   },
   {
-   "etf": "XLV",
+   "etf": "XHB",
    "type": "signal",
-   "text": "XLV 헬스케어: ↓ 백분위 41점 하락 (6개월 → 1개월)",
-   "detail": "↓ 백분위 41점 하락 (6개월 → 1개월)",
+   "text": "XHB 주택건설: ↗ SPY 비율 200일선 상향 돌파",
+   "detail": "↗ SPY 비율 200일선 상향 돌파",
    "pct": [
-    9,
-    45,
-    95,
-    86,
-    71
-   ],
-   "phase": "Leading",
-   "bench": "SPY"
-  },
-  {
-   "etf": "KRE",
-   "type": "signal",
-   "text": "KRE 지역은행: ↓ 백분위 31점 하락 (6개월 → 1개월)",
-   "detail": "↓ 백분위 31점 하락 (6개월 → 1개월)",
-   "pct": [
-    0,
     5,
-    23,
-    36,
-    33
+    41,
+    64,
+    45,
+    19
    ],
    "phase": "Lagging",
-   "bench": "XLF"
+   "bench": "XLY"
+  },
+  {
+   "etf": "MAGS",
+   "type": "rrg",
+   "text": "MAGS 매그니피센트 7: RRG Leading → Weakening (vs SPY)",
+   "detail": "RRG Leading → Weakening (vs SPY)",
+   "pct": [
+    4,
+    22,
+    26,
+    39,
+    23
+   ],
+   "phase": "Weakening",
+   "bench": "SPY"
   }
  ]
 }

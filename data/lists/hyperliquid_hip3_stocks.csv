@@ -15,6 +15,7 @@ io:NVDL,io,EntropyIO,NVDL,NVDL,stocks,US: NVDL,etf,nasdaq (displayName),False,Gr
 io:SKHX,io,EntropyIO,SKHX,SKHYNIX,stocks,US: SKHX,etf,nasdaq (coin name),False,Leverage Shares 2X Long SK Hynix Daily ETF,,15,0,False,
 io:SNDK,io,EntropyIO,SNDK,SNDK,stocks,US: SNDK,stock,nasdaq (displayName),False,Sandisk Corporation - Common Stock When-Issued,stock,15,0,False,
 io:SOXL,io,EntropyIO,SOXL,,(none),,unknown,uncategorized; coin name matches US etf SOXL (Direxion Daily Semiconductor Bull 3X ETF),False,,,15,0,False,
+io:SOXS,io,EntropyIO,SOXS,,(none),,unknown,uncategorized; coin name matches US etf SOXS (Direxion Daily Semiconductor Bear 3X ETF),False,,,15,0,False,
 io:TCNT,io,EntropyIO,TCNT,TENCENT,stocks,,unknown,,False,,,10,0,False,
 io:XIAOMI,io,EntropyIO,XIAOMI,XIAOMI,stocks,,unknown,,False,,,10,0,False,
 para:AAOI,para,Paragon,AAOI,,stocks,US: AAOI,stock,nasdaq (coin name),False,"Applied Optoelectronics, Inc. - Common Stock",stock,10,0,False,"AAOI tracks the value of one share of Applied Optoelectronics. Applied Optoelectronics designs and manufactures lasers, optical transceivers, and networking equipment used across AI data centers, cloud networks, cable broadband, telecom, and fiber access systems worldwide."

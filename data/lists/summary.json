@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:10:36Z",
+  "generated_at": "2026-12-05T08:59:10Z",
   "binance_equity_catalog_error": null,
   "binance_spot_bstocks": {
     "count": 122,
@@ -22,7 +22,7 @@
       "unknown": 13
     },
     "exchange_info_source": "https://www.binance.com",
-    "exchange_info_server_time": "2026-12-04T01:01:01Z",
+    "exchange_info_server_time": "2026-12-05T02:54:10Z",
     "trading_but_not_in_exchange_info": [],
     "by_underlying_type": {
       "CN_EQUITY": 2,
@@ -33,11 +33,11 @@
     }
   },
   "hyperliquid_hip3_stocks": {
-    "count": 153,
+    "count": 154,
     "by_asset_class": {
       "etf": 26,
       "stock": 119,
-      "unknown": 8
+      "unknown": 9
     },
     "uncategorized_coins": [
       "xyz:SNOW",
@@ -47,6 +47,7 @@
       "xyz:WULF",
       "mkts:BVIV",
       "io:EWY",
+      "io:SOXS",
       "io:SOXL"
     ],
     "uncategorized_kept": [
@@ -55,6 +56,7 @@
       "xyz:SOXS",
       "xyz:RBLX",
       "xyz:WULF",
+      "io:SOXS",
       "io:SOXL"
     ],
     "manual_references": [
@@ -63,7 +65,7 @@
     "dex_errors": {},
     "annotation_errors": [],
     "by_dex": {
-      "io": 18,
+      "io": 19,
       "para": 24,
       "xyz": 111
     }
@@ -103,6 +105,7 @@
     "hyperliquid_hip3_stocks": {
       "unknown": [
         "io:SOXL",
+        "io:SOXS",
         "io:TCNT",
         "io:XIAOMI",
         "xyz:RBLX",
@@ -118,6 +121,7 @@
         "xyz:SOXS",
         "xyz:RBLX",
         "xyz:WULF",
+        "io:SOXS",
         "io:SOXL"
       ],
       "dex_errors": {},

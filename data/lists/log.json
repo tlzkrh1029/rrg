@@ -1,4 +1,4 @@
-{"version":1,"updated":"2026-12-04T01:10:36Z","prev":"2026-12-03T01:06:42Z","counts":{"b":122,"p":239,"h":153},
+{"version":1,"updated":"2026-12-05T08:59:10Z","prev":"2026-12-04T01:10:36Z","counts":{"b":122,"p":239,"h":154},
 "state":{
 "b":{
 "AAOIBUSDT":{"u":"AAOI","lk":"AAOI","n":"Applied Optoelectronics","c":"stock","m":"US"},
@@ -382,6 +382,7 @@
 "io:SKHX":{"u":"SKHX","lk":"SKHX","n":"Leverage Shares 2X Long SK Hynix Daily ETF","c":"etf","m":"US","dex":"io"},
 "io:SNDK":{"u":"SNDK","lk":"SNDK","n":"Sandisk Corporation","c":"stock","m":"US","dex":"io"},
 "io:SOXL":{"u":"SOXL","lk":"SOXL","n":"","c":"unknown","m":"","dex":"io"},
+"io:SOXS":{"u":"SOXS","lk":"SOXS","n":"","c":"unknown","m":"","dex":"io"},
 "io:TCNT":{"u":"TCNT","lk":"TCNT","n":"TENCENT","c":"unknown","m":"","dex":"io"},
 "io:XIAOMI":{"u":"XIAOMI","lk":"XIAOMI","n":"XIAOMI","c":"unknown","m":"","dex":"io"},
 "para:AAOI":{"u":"AAOI","lk":"AAOI","n":"Applied Optoelectronics, Inc.","c":"stock","m":"US","dex":"para"},
@@ -522,6 +523,7 @@
 }
 },
 "events":[
+{"v":"h","e":"add","s":"io:SOXS","u":"SOXS","lk":"SOXS","n":"","c":"unknown","m":"","d":"2026-12-05","x":0,"t0":"2026-12-04T01:10:36Z","t1":"2026-12-05T08:59:10Z","dex":"io"},
 {"v":"h","e":"add","s":"xyz:WULF","u":"WULF","lk":"WULF","n":"","c":"unknown","m":"","d":"2026-12-04","x":0,"t0":"2026-12-03T01:06:42Z","t1":"2026-12-04T01:10:36Z","dex":"xyz"},
 {"v":"h","e":"add","s":"xyz:SNOW","u":"SNOW","lk":"SNOW","n":"","c":"unknown","m":"","d":"2026-12-04","x":0,"t0":"2026-12-03T01:06:42Z","t1":"2026-12-04T01:10:36Z","dex":"xyz"},
 {"v":"h","e":"add","s":"xyz:SMCI","u":"SMCI","lk":"SMCI","n":"","c":"unknown","m":"","d":"2026-12-04","x":0,"t0":"2026-12-03T01:06:42Z","t1":"2026-12-04T01:10:36Z","dex":"xyz"},
