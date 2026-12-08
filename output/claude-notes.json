@@ -1,200 +1,109 @@
 {
- "asof": "2026-12-03",
- "at": "12/04 10:23 KST",
+ "asof": "2026-12-07",
+ "at": "12/08 10:19 KST",
  "etfs": {
-  "XLC": {
+  "DRAM": {
    "text": [
-    "APP는 11/4 3분기 실적에서 매출이 전년 대비 55% 늘어난 21.8억 달러를 기록했고, 4분기 매출 가이던스를 시장 예상보다 높게 제시했으며 32억 달러 규모의 자사주 매입을 추가로 승인했습니다.",
-    "TTWO는 11/9 실적 발표에서 GTA VI의 11/19 출시 일정을 재확인했고 사전 예약이 기대를 웃돌고 있다고 밝혔습니다."
+    "11월 초 AI 인프라 자금조달 우려와 중국 CXMT의 상하이 상장으로 삼성전자와 SK하이닉스가 급락했습니다. 미국 메모리 종목은 11/5 저점 뒤 반등했고, 삼성전자는 2028년 공급과잉 우려로 11월 한 달 동안 25% 넘게 내렸다는 보도가 있었습니다.",
+    "같은 기간 TrendForce 집계 DRAM 현물가는 약세였지만, 업계 분석에서는 계약가 상승이 이어지고 있다는 점이 반등의 배경으로 거론되었습니다."
    ],
    "src": [
     {
-     "t": "AppLovin 3분기 실적 정리(StockAnalysis)",
-     "u": "https://stockanalysis.com/news/applovin-q3-2026-earnings/"
+     "t": "Reuters(HL 전재)",
+     "u": "https://www.hl.co.uk/news/samsung-sk-hynix-slide-amid-nvidia-financing-worries-china-competition"
     },
     {
-     "t": "Take-Two 분기 실적과 GTA VI 출시 확인",
-     "u": "https://finviz.com/news/419805/take-two-shares-rise-over-3-after-quarterly-results-as-gta-vi-november-19-release-confirmed"
+     "t": "Korea JoongAng Daily",
+     "u": "https://www.koreajoongangdaily.com/business/samsung-sk-hynix-ai-memory-record-earnings-supply-shortage/12984231"
     },
     {
-     "t": "Motley Fool, Take-Two 주가",
-     "u": "https://www.fool.com/investing/2026/11/10/why-take-two-stock-s-got-game-today/"
+     "t": "InvestingCube",
+     "u": "https://www.investingcube.com/shares/fundamental-reality-why-samsung-stocks-25-decline-in-november-is-exaggerated/"
     }
    ],
-   "kick": "APP 실적·자사주 매입"
+   "kick": "AI 자금 우려와 CXMT 상장"
   },
   "XBI": {
    "text": [
-    "사노피가 11/24 Insmed를 주당 175달러, 총 410억 달러 현금으로 인수하기로 발표했고, 이는 Insmed의 11/18 인수설 이전 종가에 약 46%의 프리미엄을 얹은 가격입니다.",
-    "Insmed 주가는 인수 협상 중이라는 Bloomberg 보도가 나온 뒤부터 이미 오르고 있었습니다."
+    "Sanofi가 11/24 Insmed를 주당 175달러 현금, 약 410억 달러에 인수하기로 발표했습니다. 인수가는 보도 직전 종가 대비 약 46% 프리미엄이었고, 같은 날 다른 바이오 종목도 중앙값 6.5% 올랐습니다.",
+    "BioSpace는 AI 반도체 주가가 흔들리는 가운데 제약·바이오로 자금이 이동했고 인수합병 기대가 커졌다고 전했습니다."
    ],
    "src": [
     {
-     "t": "Sanofi 인수 발표 보도자료",
-     "u": "https://finviz.com/news/426559/sanofi-to-acquire-insmed-in-strategic-step-that-strengthens-long-term-future"
+     "t": "Insmed 보도자료(SEC 8-K)",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126045364/ef20086426_ex99-1.htm"
     },
     {
-     "t": "BioWorld",
-     "u": "https://www.bioworld.com/articles/735644-sanofi-snapping-up-insmed-for-41b"
+     "t": "BioPharma Dive",
+     "u": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/"
     },
     {
-     "t": "Bloomberg Tax",
-     "u": "https://news.bloombergtax.com/ip-law/sanofi-seals-41-billion-insmed-deal-to-expand-in-immunology"
+     "t": "BioSpace",
+     "u": "https://biospace.com/business/sanofis-41b-megadeal-lands-as-pharma-enjoys-macro-boost-in-turbid-markets"
     }
    ],
-   "kick": "사노피 Insmed 인수"
+   "kick": "Sanofi의 Insmed 인수"
   },
-  "XLP": {
+  "XLC": {
    "text": [
-    "AI 관련주에서 빠져나온 자금이 필수소비재 같은 방어주로 옮겨가는 순환매가 나타났고, XLP는 11/17에 사상 최고가로 마감했다는 분석이 나왔습니다.",
-    "TGT는 11/18 3분기 실적에서 시장 예상을 웃도는 이익을 내고 연간 매출 성장률 전망을 약 6%로 올렸습니다."
+    "JPMorgan이 11/9 Meta를 Analyst Focus List에 올리며 Alphabet을 뺐고, Meta 주가는 그날 약 5% 올랐습니다. 애널리스트는 3분기 광고 매출이 26% 늘고 북미 성장률이 33%로 빨라진 점을 근거로 들었습니다."
    ],
    "src": [
     {
-     "t": "Weiss Ratings, 방어주 순환매",
-     "u": "https://weissratings.com/en/weiss-stocks-funds-news/s-p-500-winners-staples-and-utilities-cash-in-on-the-defensive-rotation"
+     "t": "24/7 Wall St.",
+     "u": "https://247wallst.com/investing/2026/11/09/jpmorgan-just-added-meta-platforms-to-its-analyst-focus-list/"
     },
     {
-     "t": "European Business Magazine",
-     "u": "https://europeanbusinessmagazine.com/?p=146249"
-    },
-    {
-     "t": "Supermarket News, Target 전망 상향",
-     "u": "https://www.supermarketnews.com/finance/target-raises-2026-outlook-behind-strong-food-and-bev-sales"
+     "t": "Motley Fool",
+     "u": "https://fool.com/investing/2026/11/09/why-meta-platforms-stock-rallied-on-monday"
     }
    ],
-   "kick": "AI주 이탈, 방어주 순환매"
+   "kick": "JPMorgan 메타 선호"
   },
-  "ARKG": {
+  "URA": {
    "text": [
-    "TEM은 11/2 3분기 실적과 매출 가이던스 상향 이후에도 6거래일 연속 하락해 11/18까지 약 25% 내렸고, 이 하락에 대해 뚜렷한 단일 촉발 사건은 확인되지 않았습니다.",
-    "TWST는 11/12 실적에서 2027 회계연도 매출 가이던스를 5.5억~5.6억 달러로 제시했으나 AI 신약 개발 부문 성장 둔화 우려가 나오며 하락했습니다."
+    "Cameco는 10/30 3분기 실적에서 Key Lake 정비 중단이 길어져 생산량이 줄고 단위 원가가 올랐다고 밝혔습니다. 연간 생산 가이던스 범위도 1,950만~2,150만 파운드에서 1,950만~2,050만 파운드로 좁혔고, 주가는 그날 약 10% 내렸습니다.",
+    "11/20에는 AI 관련주 매도 속에 NexGen, UEC, Energy Fuels 등 우라늄 종목이 함께 내렸고, 별다른 회사 발표는 없었습니다."
    ],
    "src": [
     {
-     "t": "Trefis, Tempus AI 6거래일 연속 하락",
-     "u": "https://www.trefis.com/articles/626094/tempus-ai-stock-extends-a-6-day-losing-streak-to-a-25-loss/2026-11-18"
+     "t": "RTTNews",
+     "u": "https://www.rttnews.com/3706590/cameco-9-month-profit-falls-narrows-fy26-guidance.aspx"
     },
     {
-     "t": "TIKR, Twist Bioscience",
-     "u": "https://www.tikr.com/blog/twist-bioscience-sinks-9-illumina-down-5-as-ai-and-genomics-stocks-slide"
+     "t": "Grafa",
+     "u": "https://grafa.com/en/news/united-states/cameco-q3-2026-adjusted-loss-uranium-production-falls"
     },
     {
-     "t": "Finimize, Natera",
-     "u": "https://finimize.com/content/natera-lifted-its-2026-outlook-but-shares-still-slid"
+     "t": "Trefis",
+     "u": "https://www.trefis.com/stock/ccj/articles/627836/what-sent-cameco-stock-lower-again/2026-11-23"
     }
    ],
-   "kick": "TEM·TWST·NTRA 급락"
+   "kick": "Cameco 생산 가이던스 축소"
   },
-  "XME": {
+  "SMH": {
    "text": [
-    "MTRN은 11/4 3분기에 조정 EPS 1.93달러와 연간 가이던스 상향을 내놨지만 매출이 예상에 못 미쳤고, 경영진이 인정한 AI·반도체 투자 심리 약화가 겹쳐 주가가 급락했습니다.",
-    "CLF는 11/2 고점에서 11/20까지 약 25% 내렸는데, Trefis는 회사 고유의 뉴스보다 시장 전반의 약세 영향으로 분석했습니다."
+    "11월 들어 AI 반도체 전반이 AI 투자 회수와 자금조달 부담 우려로 흔들렸고, NVDA는 11/5 하루에만 큰 폭으로 내렸습니다. 11/17 NVDA 실적은 매출이 예상을 웃돌고 4분기 가이던스도 강했지만 이후 사흘간 주가는 크게 밀렸습니다.",
+    "ADI는 11/24 1분기 주당순이익 가이던스가 시장 예상을 밑돌아 그날 15% 넘게 급락했고, 아날로그 반도체 경기 둔화 우려도 불거졌습니다."
    ],
    "src": [
     {
-     "t": "Materion 3분기 실적 분석",
-     "u": "https://finviz.com/news/415825/materion-beats-and-raises-again-but-a-pass-through-revenue-miss-and-thinner-q3-margins-meet-a-stock-already-down-30-from-its-peak"
+     "t": "IBTimes",
+     "u": "https://www.ibtimes.com.au/nvidia-shares-ai-semiconductor-stock-selloff-1877991"
     },
     {
-     "t": "Materion 3분기 보도자료",
-     "u": "https://finviz.com/news/415184/materion-corporation-reports-record-third-quarter-2026-financial-results-and-raises-full-year-outlook"
+     "t": "Motley Fool",
+     "u": "https://www.fool.com/investing/2026/11/24/why-analog-devices-stock-fell-nearly-20-today/"
     },
     {
-     "t": "Trefis, Cleveland-Cliffs",
-     "u": "https://www.trefis.com/data/companies/CLF?from=RIO-2026-05-21"
+     "t": "Trefis",
+     "u": "https://www.trefis.com/stock/nvda/articles/623357/what-sent-nvidia-stock-lower/2026-11-06"
     }
    ],
-   "kick": "MTRN 실적·시장 약세"
+   "kick": "NVDA 낙폭과 ADI 가이던스"
   }
  },
  "stocks": {
-  "000660": {
-   "text": [
-    "SK hynix 는 11/3 미국 중간선거에서 민주당이 예상보다 크게 선전하자 데이터센터 증설 규제 우려가 퍼지면서 11/5 미국 상장 주식이 13.4% 하락했습니다.",
-    "같은 날 Wedbush 애널리스트는 미국 상무부가 중국 내 SK hynix 낸드 공장으로 가는 반도체 장비의 수출 허가를 지연시키고 있다고 지적했습니다.",
-    "이 기사는 SK hynix 가 직전에 강한 실적을 발표했다고 전했으며, 11/2 주 −20.2%, 11/16 주 −8.5%, 11/23 주 −7.5% 로 이어진 약세는 AI 반도체주 전반의 하락과 함께 나타났습니다."
-   ],
-   "src": [
-    {
-     "t": "Motley Fool 11/5",
-     "u": "https://www.fool.com/investing/2026/11/05/why-sk-hynix-plunged-today/"
-    }
-   ],
-   "asof": "2026-11-25",
-   "at": "11/27 10:18 KST"
-  },
-  "NVDA": {
-   "text": [
-    "Nvidia 는 11/12 Jensen Huang 이 사장 겸 CEO 와 이사직에서 사임했다고 발표했고, CFO Colette Kress 가 후임을 찾을 때까지 임시 CEO 를 맡기로 했습니다.",
-    "11/17 장 마감 후 발표한 실적에서 매출은 1,158억 달러로 103% 늘었고 다음 분기 매출 전망은 약 1,300억 달러로 제시했으며, 다음 거래일 주가는 2.9% 내렸습니다.",
-    "같은 날 이사회 의장 Harvey Jones 는 이사회가 Huang 을 CEO 로 복귀시킬 계획이 없다고 밝혔습니다.",
-    "11/2 주 −8.8%, 11/9 주 −12.7%, 11/16 주 −22.9% 로 이어진 하락 뒤에 11/23 주에는 +18.9% 반등했습니다."
-   ],
-   "src": [
-    {
-     "t": "NVIDIA 보도자료",
-     "u": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
-    },
-    {
-     "t": "SiliconANGLE",
-     "u": "https://siliconangle.com/2026/11/17/business-as-usual-for-nvidia-as-it-beats-expectations-in-its-first-earnings-call-after-jensen-huangs-resignation/"
-    },
-    {
-     "t": "SCMP",
-     "u": "https://www.scmp.com/tech/article/3374812/nvidia-board-says-it-has-no-plans-reinstate-jensen-huang-ceo"
-    },
-    {
-     "t": "Fortune",
-     "u": "https://fortune.com/2026/11/12/jensen-huang-nvidia-ceo-resignation-ai-chip-founders-voting-power-board-control-mark-zuckerberg-meta-stock-market/"
-    }
-   ],
-   "asof": "2026-11-25",
-   "at": "11/27 10:18 KST"
-  },
-  "CCJ": {
-   "text": [
-    "Cameco 는 10/30 에 3분기 조정 순손실 200만 캐나다달러를 발표했고, Key Lake 공장의 계획된 장기 정비로 우라늄 생산량이 20% 줄었다고 설명했습니다.",
-    "11/5 에는 시장가 주식 매각 프로그램을 10억 달러로 두 배 늘려 신주를 팔 수 있게 되었습니다.",
-    "11/16 에는 회사 소식 없이 AI 전력 관련 원전주 매도에 휩쓸려 52주 신저가로 마감했고, 일주일 동안 약 12% 내렸습니다.",
-    "11/16 주 −18.0% 하락은 이 흐름과 이어지며, 11/23 주에는 +6.1% 반등했습니다."
-   ],
-   "src": [
-    {
-     "t": "TIKR 11/17",
-     "u": "https://www.tikr.com/blog/cameco-sinks-12-in-a-week-to-a-new-52-week-low-is-the-selling-overdone"
-    },
-    {
-     "t": "Cameco 3분기 실적 요약",
-     "u": "https://www.panabee.com/news/cameco-earnings-q3-2026"
-    }
-   ],
-   "asof": "2026-11-25",
-   "at": "11/27 10:18 KST"
-  },
-  "APP": {
-   "text": [
-    "AppLovin 은 11/4 장 마감 후 3분기 매출이 21.8억 달러로 55% 늘었다고 발표했고, 4분기 매출 가이던스는 23.65억~23.95억 달러로 제시했습니다.",
-    "이사회는 자사주 매입 한도에 32억 달러를 추가했고, 다음 거래일 주가는 31.0% 올랐습니다. 그 영향으로 11/2 주 수익률은 +71.2% 였습니다.",
-    "11/17 에는 Reuters 가 AppLovin 이 광고 기술 업체 Criteo 인수를 논의하는 회사 중 하나라고 보도했고, 이날 주가는 약 4% 내렸습니다. 11/16 주 수익률은 −14.9% 였습니다."
-   ],
-   "src": [
-    {
-     "t": "StockAnalysis 3분기 실적",
-     "u": "https://stockanalysis.com/news/applovin-q3-2026-earnings/"
-    },
-    {
-     "t": "AppLovin 3분기 보도자료",
-     "u": "https://finviz.com/news/415920/applovin-announces-third-quarter-2026-financial-results"
-    },
-    {
-     "t": "Reuters(The Star 재게재) 11/17",
-     "u": "https://www.thestar.com.my/tech/tech-news/2026/11/18/exclusive-applovin-among-firms-in-talks-to-acquire-criteo-sources-say"
-    }
-   ],
-   "asof": "2026-11-25",
-   "at": "11/27 10:18 KST"
-  },
   "TWST": {
    "text": [
     "TWST는 11/5 Bear Cave 뉴스레터가 'Problems at Twist Bioscience'라는 제목의 보고서를 냈고, 이 보고서는 TWST가 동종 업체 가운데 가장 높은 배수로 거래되며 8월 이후 상승에 과열과 숏스퀴즈가 섞였다고 지적했습니다.",
@@ -299,203 +208,6 @@
    ],
    "asof": "2026-12-02",
    "at": "12/03 10:20 KST"
-  },
-  "PRAX": {
-   "text": [
-    "Praxis는 11/9 3분기 실적과 함께 순손실 9,420만 달러, 현금 13억 달러로 2028년까지 운영 자금을 확보했다고 밝혔고, 그날 주가는 19.9% 올랐습니다. relutrigine의 FDA 심사 목표일은 12/27, ulixacaltamide는 1/29로 제시됐습니다.",
-    "11/12 투자자의 날에는 약 300명 규모 영업조직을 포함한 출시 준비 상황을 설명했습니다. 이후 Baird가 목표가를 올리고 B. Riley가 11/20에 매수 의견으로 분석을 시작했다는 보도가 이어졌습니다."
-   ],
-   "src": [
-    {
-     "t": "Praxis 3분기 보도자료(Finviz)",
-     "u": "https://finviz.com/news/418883/praxis-precision-medicines-provides-corporate-update-and-reports-third-quarter-2026-financial-results"
-    },
-    {
-     "t": "Praxis 투자자의 날(Finviz)",
-     "u": "https://finviz.com/news/422265/praxis-precision-medicines-details-launch-readiness-for-relutrigine-and-ulixacaltamide-and-outlines-expanded-pipeline-in-preparation-to-be-the-preeminent-cns-biotech-at-investor-day"
-    },
-    {
-     "t": "Quartr, 투자자의 날 요약",
-     "u": "https://quartr.com/events/praxis-precision-medicines-inc-prax-investor-day-2026_oS61Qehr"
-    }
-   ],
-   "asof": "2026-11-24",
-   "at": "11/25 10:19 KST"
-  },
-  "BRK.B": {
-   "text": [
-    "Berkshire는 11/7에 3분기 영업이익이 약 6% 줄어든 127억 달러이고 자사주 매입이 96억 달러로 직전 분기의 두 배 넘게 늘었다고 발표했습니다. 보험 인수이익과 Geico 이익은 줄었지만 주가는 같은 주에 사상 최고가를 기록했습니다.",
-    "11/16에 공개된 13F에서는 Capital One과 Bank of America 지분을 줄이고 Delta Air Lines 지분을 늘린 것으로 나타났습니다."
-   ],
-   "src": [
-    {
-     "t": "AP, Berkshire 3분기",
-     "u": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/07/berkshire-hathaway-buys-back-96-billion-of-its-own-stock-but-its-profits-declined"
-    },
-    {
-     "t": "StockAnalysis, 3분기 영업이익",
-     "u": "https://stockanalysis.com/news/berkshire-q3-operating-earnings-fall-buybacks/"
-    }
-   ],
-   "asof": "2026-11-24",
-   "at": "11/25 10:19 KST"
-  },
-  "COST": {
-   "text": [
-    "Costco는 11/10 장 마감 후 주당 30달러, 총 133억 달러 규모의 특별배당과 40억 달러 자사주 매입 재승인을 발표했고, 배당 기준일은 11/24입니다. 발표 후 주가는 사상 최고가 부근까지 올랐습니다.",
-    "이사 Helena Foulkes는 로드아일랜드 주지사에 당선되어 11/7자로 이사회에서 물러났다고 11/10 8-K에 공시됐습니다."
-   ],
-   "src": [
-    {
-     "t": "Costco 특별배당 보도자료(Finviz)",
-     "u": "https://finviz.com/news/420592/costco-wholesale-corporation-declares-30-special-cash-dividend-and-reauthorizes-stock-repurchase-program"
-    },
-    {
-     "t": "Costco 8-K",
-     "u": "https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000134/cost-20261107.htm"
-    },
-    {
-     "t": "InvestingLive",
-     "u": "https://investinglive.com/stocks/costco-declares-30-special-dividend-worth-13-3-billion-renews-4-billion-buyback/"
-    }
-   ],
-   "asof": "2026-11-24",
-   "at": "11/25 10:19 KST"
-  },
-  "ADI": {
-   "text": [
-    "ADI는 11/24 4분기에 매출 43.7억 달러, 조정 EPS 4.06달러로 시장 예상을 웃돌았지만, 1분기 조정 EPS 가이던스 중간값이 예상보다 낮게 제시되면서 그날 주가가 큰 폭으로 떨어졌습니다.",
-    "회사는 휴일 팹 가동 중단으로 1분기 총마진이 약 74%로 낮아지고 내년 설비투자는 16억~19억 달러로 늘어난다고 밝혔습니다. 직전 거래일인 11/23에는 Nvidia 젠슨 황 CEO 복귀 소식에 반도체주가 오르며 9% 상승했습니다."
-   ],
-   "src": [
-    {
-     "t": "Investing.com, 실적 콜",
-     "u": "https://ph.investing.com/news/stock-market-news/earnings-call-transcript-analog-devices-beats-q4-2026-estimates-shares-slide-93CH-2719587"
-    },
-    {
-     "t": "GuruFocus, 4분기 실적",
-     "u": "https://www.gurufocus.com/news/9217073/analog-devices-inc-reports-q4-earnings-eps-of-340-and-revenue-of-437-billion-beat-estimates"
-    }
-   ],
-   "asof": "2026-11-24",
-   "at": "11/25 10:19 KST"
-  },
-  "AMD": {
-   "text": [
-    "11/19에 공매도 펀드 계열 매체 Hunterbrook이 AMD 펌웨어가 미국 제재 대상인 중국 서버업체 IEIT 장비에서 발견됐다는 보고서를 내고 자신들이 AMD 공매도 포지션을 보유했다고 밝히자 AMD 주가는 한때 11%까지 내렸습니다.",
-    "보고서는 OpenAI와 Meta 워런트에 따른 최대 3억 2천만 주 규모 의무도 함께 지적했고, 11/23에는 AMD가 이 워런트와 관련된 최대 3억 3,700만 주의 재매각 등록을 신청했습니다. 11/3 3분기 실적 발표 뒤 주가 반응은 +1.0%로 크지 않았습니다."
-   ],
-   "src": [
-    {
-     "t": "Motley Fool, 11/19 AMD 급락",
-     "u": "https://fool.com/investing/2026/11/19/why-amd-stock-was-plunging-on-thursday"
-    },
-    {
-     "t": "IBTimes, Hunterbrook 보고서",
-     "u": "https://www.ibtimes.com/amd-shares-fall-hunterbrook-china-export-risks-3809979"
-    },
-    {
-     "t": "Wccftech, 보고서 내용",
-     "u": "https://wccftech.com/hunterbrook-says-its-not-just-nvidia-amd-has-a-china-problem-of-its-own-with-amd-firmware-now-traced-to-blacklisted-ieit-servers/"
-    }
-   ],
-   "asof": "2026-11-24",
-   "at": "11/25 10:19 KST"
-  },
-  "MU": {
-   "text": [
-    "MU는 11/3 메모리주 매도를 이끌었고, 11/5에는 Bloomberg가 대만의 45억 달러 규모 공장 계획 중단을 보도하면서 AI 투자 둔화 우려와 함께 17.5% 급락했습니다. 같은 날 이사 퇴임을 알리는 8-K도 제출했으며, 이 공시와 하락의 연관은 기사에 적혀 있지 않습니다.",
-    "11/14에는 DRAM 가격 담합 집단소송에서 기각 신청이 받아들여지지 않았고, 11/16에는 Nvidia 경영진 논란으로 3거래일 연속 내렸습니다. 11/24에는 BNP Paribas가 2028년 하이퍼스케일러 증설 계획의 위험을 이유로 투자의견을 낮췄습니다.",
-    "다음 실적 발표는 12/17로 예정돼 있습니다."
-   ],
-   "src": [
-    {
-     "t": "Trefis MU 11/5",
-     "u": "https://www.trefis.com/stock/mu/articles/623345/what-sent-micron-stock-lower/2026-11-06"
-    },
-    {
-     "t": "Motley Fool MU 11/16",
-     "u": "https://www.fool.com/investing/2026/11/16/why-micron-stock-keeps-going-down/"
-    }
-   ],
-   "asof": "2026-11-25",
-   "at": "11/26 10:19 KST"
-  },
-  "GE": {
-   "text": [
-    "GE Aerospace는 11/6에 중국 국제수입박람회에서 총 129억 달러 규모의 엔진 판매와 정비 계약을 맺었다고 밝혔고, 이는 이 박람회에서 역대 최대 규모의 서명액입니다. 가장 큰 건은 China Eastern이 A320neo 계열 101대에 쓸 LEAP-1A 엔진 202기를 사는 계약입니다.",
-    "이 소식은 11/2 주의 +7.1% 상승과 같은 시기에 나왔습니다. 다만 129억 달러에는 CFM 합작사 몫이 포함돼 있어 GE Aerospace 단독 매출로 볼 수는 없다는 지적이 있습니다."
-   ],
-   "src": [
-    {
-     "t": "AJOT",
-     "u": "https://www.ajot.com/news/ge-aerospace-says-it-signs-record-12.9-billion-deals-at-china-expo"
-    },
-    {
-     "t": "SCMP",
-     "u": "https://www.scmp.com/economy/article/3373805/amid-c919-delivery-challenges-ge-signs-us129b-jet-engine-deals-china"
-    }
-   ],
-   "asof": "2026-11-25",
-   "at": "11/26 10:19 KST"
-  },
-  "ABSI": {
-   "text": [
-    "ABSI는 11/2 주에 유전체·바이오 성장주가 함께 급락하면서 하루 약 12% 내렸고, 이 약세는 11/9 주와 11/16 주까지 이어졌습니다.",
-    "11/12에는 3분기 실적을 발표해 주당 손실이 0.19달러로 예상보다 작았으나 매출은 30만 4천 달러로 예상에 못 미쳤고, 그날 주가는 9.7% 내렸습니다. 같은 날 Galderma 출신 Gerry Muhle을 최고상업책임자로 선임했고, 탈모 후보물질 ABS-201의 중간 결과는 12월에 나올 것이라고 밝혔습니다."
-   ],
-   "src": [
-    {
-     "t": "Finviz Absci 3분기 실적",
-     "u": "https://finviz.com/news/421520/absci-reports-business-updates-and-third-quarter-2026-financial-and-operating-results"
-    },
-    {
-     "t": "Finviz 최고상업책임자 선임",
-     "u": "https://finviz.com/news/421482/absci-appoints-gerry-muhle-as-chief-commercial-officer-to-build-category-defining-brands-for-abs-201-and-its-broader-pipeline"
-    },
-    {
-     "t": "TIKR 유전체주 하락",
-     "u": "https://www.tikr.com/blog/10x-genomics-sinks-12-twist-down-15-pacbio-down-10-as-genomics-stocks-give-back-rebound"
-    }
-   ],
-   "asof": "2026-11-25",
-   "at": "11/26 10:19 KST"
-  },
-  "688825": {
-   "text": [
-    "CXMT는 11/3에 7.0% 내려 38.80위안으로 마감했고, 이는 7/27 상장 이후 종가 기준 최저치입니다. 당일 AI 하드웨어와 반도체 업종이 함께 약했습니다.",
-    "시장에서는 DRAM 가격 상승이 정점에 이르렀다는 우려와 중국 업체의 증설 속도가 너무 빠르다는 걱정이 커졌고, 투자 논점이 메모리 부족에서 공급 과잉으로 옮겨 갔다는 분석이 나왔습니다. 3분기 보고서에서는 매출 2690억 위안과 흑자 전환이 확인됐으나, 11/9 주 이후의 추가 하락 원인은 이번 검색에서 확인하지 못했습니다."
-   ],
-   "src": [
-    {
-     "t": "Eastmoney 11/3",
-     "u": "https://wap.eastmoney.com/a/202611033920619086.html"
-    },
-    {
-     "t": "CTEE",
-     "u": "https://www.ctee.com.tw/news/20261104701388-430704"
-    }
-   ],
-   "asof": "2026-11-25",
-   "at": "11/26 10:19 KST"
-  },
-  "MPC": {
-   "text": [
-    "MPC는 11/3에 3분기 실적을 발표했고, 정제 마진이 배럴당 45.70달러로 전년의 17.60달러보다 크게 올라 조정 순이익은 75억 달러였습니다. 경영진은 높은 정제 마진이 최소 2027년 중반까지 이어질 것으로 보았고, 배당을 10% 올렸습니다.",
-    "11/18에는 회사 발표 없이 정유주가 함께 내려 MPC가 5.2%, Valero가 5.5%, Phillips 66이 4.7% 하락했고, 이 시기에 크랙 스프레드도 낮아졌습니다. 11/13에는 Mizuho가, 11/23에는 Citigroup이 목표가를 각각 440달러와 415달러로 낮췄고 둘 다 중립 의견은 유지했습니다."
-   ],
-   "src": [
-    {
-     "t": "Finviz MPC 3분기 실적",
-     "u": "https://finviz.com/news/414014/marathon-petroleum-corp-reports-third-quarter-2026-results"
-    },
-    {
-     "t": "Trefis MPC 11/18",
-     "u": "https://www.trefis.com/stock/mpc/articles/626943/what-moved-marathon-petroleum-stock/2026-11-19"
-    }
-   ],
-   "asof": "2026-11-25",
-   "at": "11/26 10:19 KST"
   },
   "TSLA": {
    "text": [
@@ -928,22 +640,141 @@
    ],
    "asof": "2026-12-03",
    "at": "12/04 10:23 KST"
+  },
+  "TSM": {
+   "text": [
+    "11/25 미국 무역대표부의 새 관세 대상 목록에 대만이 오르면서 TSM ADR이 장중 약 7% 내렸다가 약 2% 하락으로 마감했고, 대만 증시에서도 TSMC가 장중 큰 폭으로 밀렸습니다. 다만 관세안은 반도체와 PC·서버 등을 제외한 것으로 전해졌고 공청회를 거쳐야 하는 제안 단계입니다.",
+    "12/4에는 TSMC가 룽탄 부지 승인 이후 대만 내 증설 부지를 다시 검토한다는 시장 소문이 보도되었습니다. 이번 주 하락은 이 소식과 반도체 업종 약세가 겹친 것으로 읽을 수 있습니다."
+   ],
+   "src": [
+    {
+     "t": "TIKR",
+     "u": "https://www.tikr.com/blog/trumps-new-tariffs-hit-taiwan-but-spare-its-chips-thats-good-news-for-tsmc-and-apple"
+    },
+    {
+     "t": "Tom's Hardware",
+     "u": "https://www.tomshardware.com/tech-industry/tsmc-and-foxconn-hit-hard-in-taiwan-following-trumps-tariffs-announcement"
+    },
+    {
+     "t": "CNA",
+     "u": "https://cna.com.tw/news/afe/202611250053.aspx"
+    }
+   ],
+   "asof": "2026-12-07",
+   "at": "12/08 10:19 KST"
+  },
+  "OKLO": {
+   "text": [
+    "Oklo는 11/11 자회사를 통해 HALEU 연료 공급계약을 맺었고 11/17 8-K로 공시했습니다.",
+    "12/1 BofA가 Aurora 아이다호 첫 가동 시점을 2028년에서 2029년으로 미루며 목표가를 80달러에서 40달러로 낮췄고(투자의견 Buy 유지), UBS도 Aurora 일정이 2029년으로 늦어진다며 목표가를 내렸습니다. 이 일정 지연이 11/30 주와 12/7 주 약세의 배경입니다."
+   ],
+   "src": [
+    {
+     "t": "TIKR(BofA)",
+     "u": "https://www.tikr.com/blog/could-oklo-actually-climb-85-after-bank-of-america-halved-its-target-or-is-bofa-totally-wrong"
+    },
+    {
+     "t": "TIKR(UBS)",
+     "u": "https://www.tikr.com/blog/ubs-just-cut-its-oklo-target-from-41-to-26"
+    },
+    {
+     "t": "Stocktwits",
+     "u": "https://stocktwits.com/news-articles/markets/equity/oklo-stock-ubs-cuts-price-target-but-this-government-backed-nuclear-project-could-be-key-catalyst/cZMO4h2RBar"
+    }
+   ],
+   "asof": "2026-12-07",
+   "at": "12/08 10:19 KST"
+  },
+  "FTNT": {
+   "text": [
+    "FTNT는 10/29 실적 직후 하루에 22%가량 급락했다가, 11/18 Palo Alto Networks 실적 이후 보안주가 함께 오르며 그날 약 6% 반등했습니다.",
+    "11/30 주의 27.8% 상승 구간인 12/4에는 Scotiabank가 투자의견을 Sector Outperform으로 올리고 목표가를 240달러로 제시했으며, BTIG도 목표가를 199달러로 올렸습니다. 그날 주가는 장중 8% 안팎 올랐고, 12/7 주의 하락은 이 급등 뒤에 나타났습니다."
+   ],
+   "src": [
+    {
+     "t": "Unusual Whales",
+     "u": "https://unusualwhales.com/news/fortinet-stock-extends-gain-scotiabank-upgrade-2026-12-04"
+    },
+    {
+     "t": "Trefis",
+     "u": "https://www.trefis.com/stock/ftnt/articles/626921/what-is-driving-fortinet-stock/2026-11-19"
+    },
+    {
+     "t": "Motley Fool",
+     "u": "https://www.fool.com/investing/2026/10/29/why-fortinet-stock-plunged-more-than-20-today/"
+    }
+   ],
+   "asof": "2026-12-07",
+   "at": "12/08 10:19 KST"
+  },
+  "SN": {
+   "text": [
+    "SharkNinja는 11/4 3분기 매출이 21.2% 늘었다고 발표하며 연간 매출 성장률 가이던스를 16~17%에서 18~19%로 올렸습니다. 마진 개선에는 IEEPA 관세 환급이 크게 반영되었습니다.",
+    "11/23 S&P 500 편입이 발표되었고(12/2 AES 대신 편입), 주가는 그날 6% 올랐습니다. 이 소식이 11/23 주와 11/30 주 상승의 배경입니다."
+   ],
+   "src": [
+    {
+     "t": "SharkNinja 3분기 보도자료(SEC)",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm"
+    },
+    {
+     "t": "Boston Globe",
+     "u": "https://www.bostonglobe.com/2026/11/27/business/needham-based-sharkninja-joins-ranks-sp-500/"
+    },
+    {
+     "t": "Trefis",
+     "u": "https://www.trefis.com/stock/sn/articles/628642/why-is-sharkninja-stock-going-up/2026-11-25"
+    }
+   ],
+   "asof": "2026-12-07",
+   "at": "12/08 10:19 KST"
+  },
+  "LLY": {
+   "text": [
+    "Moody's가 11/24 Lilly의 신용등급을 Aa3에서 Aa2로 올리고 전망을 안정적으로 제시했습니다. 마운자로·젭바운드와 새로 출시된 경구제 Foundayo의 이익 성장, 후보물질 retatrutide와 eloralintide를 근거로 들었습니다.",
+    "Lilly는 12/7 2027년 1분기 분기배당으로 주당 1.99달러를 선언했습니다."
+   ],
+   "src": [
+    {
+     "t": "Longbridge",
+     "u": "https://longbridge.com/news/306783828"
+    },
+    {
+     "t": "Goldesel",
+     "u": "https://goldesel.de/aktien/news/eli-lilly-aktie-moodys-hebt-bonitatsrating-auf-aa2-an"
+    },
+    {
+     "t": "Placera",
+     "u": "https://www.placera.se/telegram/eli-lilly-moody-s-hojer-eli-lillys-kreditbetyg-till-aa2-20261125"
+    }
+   ],
+   "asof": "2026-12-07",
+   "at": "12/08 10:19 KST"
+  },
+  "SNDK": {
+   "text": [
+    "Sandisk는 11/20 NAND 가격 전망이 약해졌다는 TrendForce 분석과 AI 인프라주 약세 속에 내렸고, 11/16 주 28.4% 하락으로 이어졌습니다. 12/2 CEO는 데이터센터 고객이 장기계약 중심이라며 현물가 우려를 일축했습니다.",
+    "12/7에는 Goldman이 목표가를 250달러에서 180달러로 낮추고(Buy 유지) 중국 YMTC의 NAND 출하 증가와 가격 우려가 겹치며 주가가 약 12% 내렸습니다."
+   ],
+   "src": [
+    {
+     "t": "TradingView(GuruFocus)",
+     "u": "https://www.tradingview.com/news/gurufocus:2bd84840c094b:0-sandisk-stocks-fall-11-87-as-goldman-cuts-target-on-nand-pricing-worries/"
+    },
+    {
+     "t": "IBTimes",
+     "u": "https://www.ibtimes.com.au/sandisk-shares-fall-memory-price-chinese-competition-1879984"
+    },
+    {
+     "t": "Motley Fool",
+     "u": "https://fool.com/investing/2026/11/20/why-sandisk-stock-dropped-again-today"
+    }
+   ],
+   "asof": "2026-12-07",
+   "at": "12/08 10:19 KST"
   }
  },
  "runs": [
-  [
-   "11/11 10:20 KST",
-   6,
-   6,
-   6,
-   5,
-   "ok",
-   34,
-   0,
-   36,
-   "claude-sonnet-5-5",
-   0.879
-  ],
   [
    "11/12 10:25 KST",
    6,
@@ -1190,6 +1021,19 @@
    1,
    "claude-sonnet-5-5",
    0
+  ],
+  [
+   "12/08 10:19 KST",
+   6,
+   5,
+   6,
+   6,
+   "ok",
+   33,
+   0,
+   35,
+   "claude-sonnet-5-5",
+   0.814
   ]
  ]
 }

@@ -1,171 +1,302 @@
 {
- "asof": "2026-12-04",
- "prev_asof": "2026-12-03",
+ "asof": "2026-12-07",
+ "prev_asof": "2026-12-04",
  "alerts": [
   {
    "type": "up",
-   "H": "ath",
-   "key": "WELL",
-   "name": "Welltower Inc.",
+   "H": "52w",
+   "key": "TGT",
+   "name": "Target Corporation",
    "etfs": [
-    "XLRE"
+    "XLP"
    ],
-   "over": 0.01539,
-   "spy": "none",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "ath",
-   "key": "MAS",
-   "name": "Masco Corporation",
-   "etfs": [
-    "XHB"
-   ],
-   "over": 0.0115,
-   "spy": "none",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "55",
-   "key": "MCD",
-   "name": "McDonald's Corporation",
-   "etfs": [
-    "XLY"
-   ],
-   "over": 0.01103,
-   "spy": "near",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "55",
-   "key": "VZ",
-   "name": "Verizon Communications Inc.",
-   "etfs": [
-    "XLC"
-   ],
-   "over": 0.01803,
-   "spy": "none",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "55",
-   "key": "GD",
-   "name": "General Dynamics Corporation",
-   "etfs": [
-    "ITA"
-   ],
-   "over": 0.00697,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "55",
-   "key": "FNV",
-   "name": "Franco-Nevada Corporation",
-   "etfs": [
-    "GDX"
-   ],
-   "over": 0.01877,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "ABSI",
-   "name": "Absci Corporation",
-   "etfs": [
-    "ARKG"
-   ],
-   "over": 0.03333,
+   "over": 0.01499,
    "spy": "lit",
    "qqq": "lit"
   },
   {
    "type": "down",
    "H": "55",
-   "key": "ORCL",
-   "name": "Oracle Corporation",
+   "key": "ADBE",
+   "name": "Adobe Inc.",
    "etfs": [
     "IGV"
    ],
-   "over": -0.03627
+   "over": -0.01286
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "EBC",
+   "name": "Eastern Bankshares, Inc.",
+   "etfs": [
+    "KRE"
+   ],
+   "over": -0.0192
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "NIC",
+   "name": "Nicolet Bankshares, Inc.",
+   "etfs": [
+    "KRE"
+   ],
+   "over": -0.01877
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "PNFP",
+   "name": "Pinnacle Financial Partners, Inc.",
+   "etfs": [
+    "KRE"
+   ],
+   "over": -0.00847
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "OKLO",
+   "name": "Oklo Inc.",
+   "etfs": [
+    "URA"
+   ],
+   "over": -0.03542
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "SKYW",
+   "name": "SkyWest, Inc.",
+   "etfs": [
+    "JETS"
+   ],
+   "over": -0.00656
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "AAL",
+   "name": "American Airlines Group Inc.",
+   "etfs": [
+    "JETS"
+   ],
+   "over": -0.01513
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "ALGT",
+   "name": "Allegiant Travel Company",
+   "etfs": [
+    "JETS"
+   ],
+   "over": -0.03466
   },
   {
    "type": "failed",
    "H": "ath",
-   "key": "ARE",
-   "name": "Aecon Group Inc.",
+   "key": "MAS",
+   "name": "Masco Corporation",
    "etfs": [
-    "URA"
+    "XHB"
    ],
-   "over": -0.01115
+   "over": -0.01415
   },
   {
    "type": "failed",
    "H": "52w",
-   "key": "ARE",
-   "name": "Aecon Group Inc.",
+   "key": "APD",
+   "name": "Air Products and Chemicals, Inc.",
    "etfs": [
-    "URA"
+    "XLB"
    ],
-   "over": -0.01115
+   "over": -0.01518
+  },
+  {
+   "type": "failed",
+   "H": "52w",
+   "key": "MAS",
+   "name": "Masco Corporation",
+   "etfs": [
+    "XHB"
+   ],
+   "over": -0.01415
   },
   {
    "type": "failed",
    "H": "55",
-   "key": "ARE",
-   "name": "Aecon Group Inc.",
+   "key": "TSLA",
+   "name": "Tesla, Inc.",
    "etfs": [
-    "URA"
+    "XLY",
+    "GRID"
    ],
-   "over": -0.01115
+   "over": -0.09655
   },
   {
    "type": "failed",
-   "H": "20",
-   "key": "INTC",
-   "name": "Intel Corporation",
+   "H": "55",
+   "key": "MLM",
+   "name": "Martin Marietta Materials, Inc.",
    "etfs": [
-    "XLK"
+    "XLB"
    ],
-   "over": -0.06384
+   "over": -0.03063
   },
   {
    "type": "failed",
-   "H": "20",
-   "key": "GEV",
-   "name": "GE Vernova Inc.",
+   "H": "55",
+   "key": "APD",
+   "name": "Air Products and Chemicals, Inc.",
    "etfs": [
-    "XLI"
+    "XLB"
    ],
-   "over": -0.05723
+   "over": -0.01518
   },
   {
    "type": "failed",
-   "H": "20",
-   "key": "URI",
-   "name": "United Rentals, Inc.",
+   "H": "55",
+   "key": "MAS",
+   "name": "Masco Corporation",
+   "etfs": [
+    "XHB"
+   ],
+   "over": -0.01415
+  },
+  {
+   "type": "failed",
+   "H": "55",
+   "key": "CSX",
+   "name": "CSX Corporation",
    "etfs": [
     "PAVE"
    ],
-   "over": -0.01136
+   "over": -0.01105
   },
   {
-   "type": "block_on",
-   "etf": "XLY",
-   "lit": 5,
+   "type": "failed",
+   "H": "20",
+   "key": "TSLA",
+   "name": "Tesla, Inc.",
+   "etfs": [
+    "XLY",
+    "GRID"
+   ],
+   "over": -0.08841
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "MLM",
+   "name": "Martin Marietta Materials, Inc.",
+   "etfs": [
+    "XLB"
+   ],
+   "over": -0.03063
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "APD",
+   "name": "Air Products and Chemicals, Inc.",
+   "etfs": [
+    "XLB"
+   ],
+   "over": -0.01518
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "BEAM",
+   "name": "Beam Therapeutics Inc.",
+   "etfs": [
+    "ARKG"
+   ],
+   "over": -0.01044
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "MAS",
+   "name": "Masco Corporation",
+   "etfs": [
+    "XHB"
+   ],
+   "over": -0.01415
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "MP",
+   "name": "MP Materials Corp.",
+   "etfs": [
+    "XME"
+   ],
+   "over": -0.03199
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "MTRN",
+   "name": "Materion Corporation",
+   "etfs": [
+    "XME"
+   ],
+   "over": -0.05799
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "PWR",
+   "name": "Quanta Services, Inc.",
+   "etfs": [
+    "PAVE",
+    "GRID"
+   ],
+   "over": -0.05222
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "CSX",
+   "name": "CSX Corporation",
+   "etfs": [
+    "PAVE"
+   ],
+   "over": -0.01105
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "JCI",
+   "name": "Johnson Controls International plc",
+   "etfs": [
+    "GRID"
+   ],
+   "over": -0.05235
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "ABBN",
+   "name": "ABB Ltd",
+   "etfs": [
+    "GRID"
+   ],
+   "over": -0.01839
+  },
+  {
+   "type": "block_fail",
+   "etf": "PAVE",
+   "failed": 3,
    "n": 10
   },
   {
-   "type": "block_on",
-   "etf": "XBI",
-   "lit": 5,
+   "type": "block_fail",
+   "etf": "GRID",
+   "failed": 4,
    "n": 10
   }
  ]

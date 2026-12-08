@@ -47,7 +47,7 @@ FWDIBUSDT,FWDIB,USDT,FWDI,Forward Industries,stock,FWDI,"Forward Industries, Inc
 GEVBUSDT,GEVB,USDT,GEV,GE Vernova Inc (bStocks）,stock,GEV,GE Vernova Inc. Common Stock,stock,TRADING,1
 GLWBUSDT,GLWB,USDT,GLW,Corning,stock,GLW,Corning Incorporated Common Stock,stock,TRADING,1.002885821286458685
 GMEBUSDT,GMEB,USDT,GME,GameStop,stock,GME,GameStop Corporation Common Stock,stock,TRADING,1
-GOOGLBUSDT,GOOGLB,USDT,GOOGL,Alphabet,stock,GOOGL,Alphabet Inc. - Class A Common Stock,stock,TRADING,1.000478058978107511
+GOOGLBUSDT,GOOGLB,USDT,GOOGL,Alphabet,stock,GOOGL,Alphabet Inc. - Class A Common Stock,stock,TRADING,1.00102091579266331
 GPROBUSDT,GPROB,USDT,GPRO,GoPro,stock,GPRO,"GoPro, Inc. - Class A Common Stock",stock,TRADING,1
 GSBUSDT,GSB,USDT,GS,Goldman Sachs,stock,GS,"Goldman Sachs Group, Inc. (The) Common Stock",stock,TRADING,1.007513789924000953
 HIMSBUSDT,HIMSB,USDT,HIMS,Hims & Hers,stock,HIMS,"Hims & Hers Health, Inc. Class A Common Stock",stock,TRADING,1
@@ -99,7 +99,7 @@ SKUUBUSDT,SKUUB,USDT,SKUU,GraniteShares 2x Long SK Hynix Daily ETF,etf,SKUU,Gran
 SMCIBUSDT,SMCIB,USDT,SMCI,Super Micro Computer,stock,SMCI,"Super Micro Computer, Inc. - Common Stock",stock,TRADING,1
 SMHBUSDT,SMHB,USDT,SMH,VanEck Semiconductor ETF,etf,SMH,VanEck Semiconductor ETF,etf,TRADING,1
 SNDKBUSDT,SNDKB,USDT,SNDK,SanDisk,stock,SNDK,Sandisk Corporation - Common Stock When-Issued,stock,TRADING,8
-SNXXBUSDT,SNXXB,USDT,SNXX,Tradr 2X Long SNDK ETF,etf,SNXX,Tradr 2X Long SNDK Daily ETF,etf,TRADING,1
+SNXXBUSDT,SNXXB,USDT,SNXX,Tradr 2X Long SNDK ETF,etf,SNXX,Tradr 2X Long SNDK Daily ETF,etf,BREAK,1
 SOXLBUSDT,SOXLB,USDT,SOXL,Semicon Bull 3X ETF,etf,SOXL,Direxion Daily Semiconductor Bull 3X ETF,etf,TRADING,1.000441939278863313
 SOXSBUSDT,SOXSB,USDT,SOXS,Direxion Semiconductor Bear 3X ETF,etf,SOXS,Direxion Daily Semiconductor Bear 3X ETF,etf,TRADING,1.009026219854107205
 SOXXBUSDT,SOXXB,USDT,SOXX,iShares Semiconductor ETF（bStocks）,etf,SOXX,iShares PHLX SOX Semiconductor Sector Index Fund,etf,TRADING,1

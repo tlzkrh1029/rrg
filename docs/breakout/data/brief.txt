@@ -1,27 +1,27 @@
-돌파 지도 주간 브리핑 · 종가 2026-12-04 · 구성종목 2026-12-05
+돌파 지도 주간 브리핑 · 종가 2026-12-07 · 구성종목 2026-12-08
 
 켜진 칸 (지평별)
-  USD: 20일 58/278 (21%) · 55일 42 · 52주 20 · 사상 최고 12 · 이탈 15 · 실패 13
-  QQQ 대비: 20일 44/278 (16%) · 55일 41 · 52주 15 · 사상 최고 12 · 이탈 21 · 실패 12
-  SPY 대비: 20일 63/278 (23%) · 55일 51 · 52주 16 · 사상 최고 15 · 이탈 20 · 실패 12
+  USD: 20일 46/278 (17%) · 55일 37 · 52주 17 · 사상 최고 10 · 이탈 20 · 실패 25
+  QQQ 대비: 20일 51/278 (18%) · 55일 47 · 52주 22 · 사상 최고 19 · 이탈 24 · 실패 12
+  SPY 대비: 20일 60/278 (22%) · 55일 51 · 52주 24 · 사상 최고 20 · 이탈 23 · 실패 13
 
 켜진 비율이 높은 블록 (USD 20일)
-  XHB 주택건설 8/10 · SPY 대비 4/10
-  XLY 경기소비재 5/10 ×1 · SPY 대비 3/10
-  XBI 바이오 5/10 · SPY 대비 4/10
+  XHB 주택건설 7/10 ×1 · SPY 대비 2/10
+  XBI 바이오 5/10 · SPY 대비 5/10
+  XLY 경기소비재 4/10 ×1 · SPY 대비 1/10
   XLU 유틸리티 4/10 · SPY 대비 1/10
-  GRID 전력망·전기설비 4/10 · SPY 대비 3/10
   XLK 기술 3/10 ▼1 ×2 · SPY 대비 3/10
-이탈이 몰린 블록 (USD 20일): KRE ▼9/10 · XLV ▼2/10 · IGV ▼2/10 · GNOM ▼1/9
+  XLC 커뮤니케이션 3/10 ×4 · SPY 대비 4/10
+이탈이 몰린 블록 (USD 20일): KRE ▼10/10 · IGV ▼3/10 · JETS ▼3/10 · GNOM ▼1/9
 
 켜진 칸 (USD, 가장 높은 지평; * 는 SPY 대비로도 켜짐)
-  사상 최고 10: WELL(XLRE) 1일, MAS(XHB) 1일, PANW(XLK·IGV) 2일*, AMGN(XLV·XBI) 3일*, PG(XLP) 3일, CVCO(XHB) 6일, SN(XHB) 7일, DUK(XLU) 7일, COST(XLP) 8일, KYMR(XBI) 9일*
-  52주 8: BIIB(XBI) 2일*, CSL(XHB) 2일, SBUX(XLY) 3일*, APD(XLB) 3일, PRAX(GNOM) 4일*, SKY(XHB) 6일, TGT(XLP) 8일, REGN(XBI) 8일*
-  55일 20: FNV(GDX) 1일*, VZ(XLC) 1일, MCD(XLY) 1일, GD(ITA) 1일*, NOC(ITA) 2일*, RTX(XLI·ITA) 2일*, MLM(XLB) 2일*, DORL(TAN) 3일*, ENLT(TAN) 3일*, SO(XLU) 3일, CSX(PAVE) 3일*, XEL(XLU) 3일, TSLA(XLY·GRID) 5일*, TTWO(XLC) 5일*, LIN(XLB) 6일*, LOW(XLY·XHB) 7일*, IBP(XHB) 7일, O(XLRE) 7일, HD(XLY·XHB) 7일*, BBIO(XBI) 8일
-  20일 17: ABSI(ARKG) 1일*, CRWD(IGV) 2일*, CSCO(XLK) 2일*, LMT(XLI·ITA) 2일, BEAM(ARKG) 2일*, JCI(GRID) 2일, ABBN(GRID) 2일*, MTRN(XME) 2일, AEP(XLU) 3일, PWR(PAVE·GRID) 3일*, TRGP(XLE) 4일*, MP(XME) 4일*, HWM(ITA) 4일*, PLTR(XLK·IGV) 4일*, BNTX(GNOM) 5일*, ARE(URA) 5일*, T(XLC) 8일
+  사상 최고 8: WELL(XLRE) 2일*, PANW(XLK·IGV) 3일*, PG(XLP) 4일, AMGN(XLV·XBI) 4일*, SN(XHB) 8일, DUK(XLU) 8일, COST(XLP) 9일, KYMR(XBI) 10일*
+  52주 7: TGT(XLP) 1일*, BIIB(XBI) 3일*, CSL(XHB) 3일, SBUX(XLY) 4일*, PRAX(GNOM) 5일*, SKY(XHB) 7일, REGN(XBI) 9일*
+  55일 18: VZ(XLC) 2일, FNV(GDX) 2일*, MCD(XLY) 2일, GD(ITA) 2일*, NOC(ITA) 3일*, RTX(XLI·ITA) 3일*, DORL(TAN) 4일*, ENLT(TAN) 4일*, SO(XLU) 4일, XEL(XLU) 4일, TTWO(XLC) 6일*, LIN(XLB) 7일, IBP(XHB) 8일*, O(XLRE) 8일, LOW(XLY·XHB) 8일, HD(XLY·XHB) 8일, BBIO(XBI) 9일, CVCO(XHB) 9일
+  20일 11: ABSI(ARKG) 2일*, CSCO(XLK) 3일*, LMT(XLI·ITA) 3일, CRWD(IGV) 3일*, AEP(XLU) 4일, TRGP(XLE) 5일*, HWM(ITA) 5일*, PLTR(XLK·IGV) 5일*, BNTX(GNOM) 6일*, ARE(URA) 6일*, T(XLC) 9일
 
-약세 신호 28: AAPL(XLK) 실패, MSFT(XLK·IGV) 55일 이탈 4일, INTC(XLK) 실패, JNJ(XLV) 20일 이탈 2일, ABT(XLV) 20일 이탈 2일, TJX(XLY) 실패, META(XLC) 실패, APP(XLC·IGV) 실패, CMCSA(XLC) 실패, TMUS(XLC) 실패, GEV(XLI) 실패, WMT(XLP) 실패, WELL(XLRE) 실패, ORCL(IGV) 55일 이탈 1일, BMRN(GNOM) 실패, QGEN(GNOM) 20일 이탈 4일, UCB(KRE) 20일 이탈 3일, PB(KRE) 20일 이탈 2일, VLY(KRE) 20일 이탈 2일, EBC(KRE) 20일 이탈 2일, OZK(KRE) 20일 이탈 4일, GBCI(KRE) 20일 이탈 3일, UBSI(KRE) 55일 이탈 2일, WTFC(KRE) 20일 이탈 2일, NIC(KRE) 20일 이탈 2일, ARE(URA) 실패, HONA(ITA) 실패, URI(PAVE) 실패
+약세 신호 42: AAPL(XLK) 실패, MSFT(XLK·IGV) 55일 이탈 5일, INTC(XLK) 실패, JNJ(XLV) 20일 이탈 3일, TSLA(XLY·GRID) 실패, META(XLC) 실패, APP(XLC·IGV) 실패, CMCSA(XLC) 실패, TMUS(XLC) 실패, GEV(XLI) 실패, WMT(XLP) 실패, MLM(XLB) 실패, APD(XLB) 실패, WELL(XLRE) 실패, ORCL(IGV) 55일 이탈 2일, ADBE(IGV) 55일 이탈 1일, QGEN(GNOM) 20일 이탈 5일, BEAM(ARKG) 실패, UCB(KRE) 20일 이탈 4일, PB(KRE) 20일 이탈 3일, VLY(KRE) 20일 이탈 3일, EBC(KRE) 55일 이탈 1일, GBCI(KRE) 20일 이탈 4일, UBSI(KRE) 55일 이탈 3일, NIC(KRE) 55일 이탈 1일, OZK(KRE) 20일 이탈 5일, WTFC(KRE) 20일 이탈 3일, PNFP(KRE) 55일 이탈 1일, MAS(XHB) 실패, MP(XME) 실패, MTRN(XME) 실패, OKLO(URA) 55일 이탈 1일, ARE(URA) 실패, HONA(ITA) 실패, PWR(PAVE·GRID) 실패, URI(PAVE) 실패, CSX(PAVE) 실패, JCI(GRID) 실패, ABBN(GRID) 실패, AAL(JETS) 20일 이탈 1일, ALGT(JETS) 20일 이탈 1일, SKYW(JETS) 55일 이탈 1일
 
-켜진 종목 55 중 크립토 거래소 상장 11 (목록 2026-12-05)
+켜진 종목 44 중 크립토 거래소 상장 9 (목록 2026-12-08)
 
 https://tlzkrh1029.github.io/rrg/breakout/

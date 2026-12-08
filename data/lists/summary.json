@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:59:10Z",
+  "generated_at": "2026-12-08T01:05:56Z",
   "binance_equity_catalog_error": null,
   "binance_spot_bstocks": {
     "count": 122,
@@ -15,18 +15,18 @@
     "missing_from_TRD_GRP_261": []
   },
   "binance_futures_tradfi": {
-    "count": 239,
+    "count": 242,
     "by_asset_class": {
-      "etf": 46,
+      "etf": 49,
       "stock": 180,
       "unknown": 13
     },
     "exchange_info_source": "https://www.binance.com",
-    "exchange_info_server_time": "2026-12-05T02:54:10Z",
+    "exchange_info_server_time": "2026-12-08T01:01:01Z",
     "trading_but_not_in_exchange_info": [],
     "by_underlying_type": {
       "CN_EQUITY": 2,
-      "EQUITY": 209,
+      "EQUITY": 212,
       "HK_EQUITY": 17,
       "KR_EQUITY": 8,
       "TW_EQUITY": 3
@@ -35,8 +35,8 @@
   "hyperliquid_hip3_stocks": {
     "count": 154,
     "by_asset_class": {
-      "etf": 26,
-      "stock": 119,
+      "etf": 25,
+      "stock": 120,
       "unknown": 9
     },
     "uncategorized_coins": [
@@ -65,9 +65,9 @@
     "dex_errors": {},
     "annotation_errors": [],
     "by_dex": {
-      "io": 19,
+      "io": 20,
       "para": 24,
-      "xyz": 111
+      "xyz": 110
     }
   },
   "review": {

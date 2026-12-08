@@ -1,84 +1,89 @@
-📊 섹터 전환 터미널 · 2026-12-04 종가 기준
+📊 섹터 전환 터미널 · 2026-12-07 종가 기준
 
 전환순 상위 3 (1W·1M 평균 − 12M 백분위)
-  DRAM 메모리반도체: +58  [100/27/5/5/n/a]
-  XLC 커뮤니케이션: +50  [36/91/36/36/14]
-  IGV 소프트웨어: +49  [73/45/32/68/10]
+  XLC 커뮤니케이션: +56  [64/86/59/41/19]
+  XLU 유틸리티: +51  [95/73/86/59/33]
+  DRAM 메모리반도체: +47  [9/95/5/5/n/a]
 
 주도 종목 (1W · 가장 크게 움직인 ETF 기여 %p · 킥)
-  ▲ 000660 DRAM +3.42 · DRAM 과 같이
-  ▲ MU DRAM +3.27 · DRAM 과 같이
-  ▲ PANW IGV +2.63 · TD Cowen 투자의견 상향 (12/3 +14.2%)
-  ▼ NVDA SMH −1.34 · 이유 미확인 (12/4 −7.8%)
-  ▼ MSFT MAGS −1.28 · Citi 목표가 하향 (12/1 −2.4%)
-  ▼ AAPL XLK −0.63 · 보안·반도체로 자금 이동 (12/3 −1.2%)
+  ▲ META XLC +0.82 · 플랫폼주 순환매 (12/7 +4.0%)
+  ▲ MSFT MAGS +0.26 · BofA 목표가 상향 (12/7 +1.9%)
+  ▲ AAPL XLK +0.18 · Evercore 안전자산 평가 (12/7 +1.0%)
+  ▼ TSLA XLY −1.92 · SpaceX 합병 협상 결렬 (12/7 −10.4%)
+  ▼ MU DRAM −1.73 · DRAM 과 같이
+  ▼ NVDA SMH −0.91 · UBS 목표가 하향 (12/7 −5.7%)
 
 1단 RRG (섹터 ÷ SPY)
-  Leading: XLF XLV XLY XLP XLE XLB
-  Improving: XLC XLI XLU XLRE
+  Leading: XLF XLV XLY XLP XLE XLU XLB XLRE
+  Improving: XLC XLI
   Lagging: XLK
 스타일·집중도 (÷ SPY · 섹터 집계 제외)
-  MAGS 매그니피센트 7: Weakening (RS-Ratio 101.4, RS-Mom 100.0)  [4/22/26/39/23]
+  MAGS 매그니피센트 7: Weakening (RS-Ratio 101.0, RS-Mom 99.6)  [9/13/26/39/23]
 
 2단 RRG (하위 ETF ÷ 상위 섹터)
   XLK: SMH Lagging · IGV Leading · DRAM N/A
   XLF: KRE Lagging
-  XLV: XBI Lagging · GNOM Weakening · ARKG Weakening
+  XLV: XBI Lagging · GNOM Lagging · ARKG Lagging
   XLY: XHB Lagging
-  XLI: ITA Lagging · PAVE Improving
+  XLI: ITA Improving · PAVE Improving
   XLE: URA Lagging
   XLB: XME Lagging
 
 신호
-  ↓ XLF: 백분위 37점 하락 (6개월 → 1개월)
+  ↓ XLF: 백분위 59점 하락 (6개월 → 1개월)
+  ★ XLV: SPY 대비 비율 52주 신고가
   ↓ XLV: 백분위 31점 하락 (6개월 → 1개월)
-  ↑ XLC: 백분위 55점 상승 (6개월 → 1개월)
-  ↑ XLI: 백분위 36점 상승 (6개월 → 1개월)
+  ↗ XLC: SPY 비율 200일선 상향 돌파
+  ↑ XLC: 백분위 45점 상승 (6개월 → 1개월)
+  ↑ XLI: 백분위 41점 상승 (6개월 → 1개월)
   ↗ XLE: SPY 비율 50일선 상향 돌파
   ↗ XLU: SPY 비율 200일선 상향 돌파
-  ↑ XLU: 백분위 31점 상승 (6개월 → 1개월)
+  ↓ XLB: 백분위 36점 하락 (6개월 → 1개월)
   ↗ XLRE: SPY 비율 200일선 상향 돌파
-  ↗ IGV: SPY 비율 50일선 상향 돌파
-  ★ XBI: SPY 대비 비율 52주 신고가
+  ↘ IGV: SPY 비율 50일선 하향 이탈
   ↗ GNOM: SPY 비율 50일선 상향 돌파
-  ↓ GNOM: 백분위 72점 하락 (6개월 → 1개월)
-  ≈ GNOM: 1주 반등, 1개월 이상에서는 미확인
-  ↓ ARKG: 백분위 86점 하락 (6개월 → 1개월)
-  ≈ ARKG: 1주 반등, 1개월 이상에서는 미확인
+  ↓ GNOM: 백분위 41점 하락 (6개월 → 1개월)
+  ↓ ARKG: 백분위 45점 하락 (6개월 → 1개월)
   ↘ KRE: SPY 비율 50일선 하향 이탈
   ↗ XHB: SPY 비율 200일선 상향 돌파
-  ↑ ITA: 백분위 68점 상승 (6개월 → 1개월)
-  ↑ PAVE: 백분위 50점 상승 (6개월 → 1개월)
-  ≈ DRAM: 1주 반등, 1개월 이상에서는 미확인
+  ↑ ITA: 백분위 59점 상승 (6개월 → 1개월)
+  ↑ PAVE: 백분위 59점 상승 (6개월 → 1개월)
+  ↑ DRAM: 백분위 90점 상승 (6개월 → 1개월)
   ↘ MAGS: SPY 비율 200일선 하향 이탈
 
-직전 빌드(2026-12-03) 대비 변화 (1W 백분위 높은 순, [1W/1M/3M/6M/12M])
-  GNOM 유전체학  [91/23/82/95/95]  Weakening vs XLV
-    · ↓ 백분위 72점 하락 (6개월 → 1개월)
-    · ≈ 1주 반등, 1개월 이상에서는 미확인
-  ITA 항공우주·방산  [86/95/41/27/43]  Lagging vs XLI
-    · ↑ 백분위 68점 상승 (6개월 → 1개월)
-  PAVE 미국 인프라  [77/73/55/23/62]  Improving vs XLI
-    · ↑ 백분위 50점 상승 (6개월 → 1개월)
-  IGV 소프트웨어  [73/45/32/68/10]  Leading vs XLK
-    · 전환순 상위 3 진입 (점수 49)
-  XLI 산업재  [64/77/50/41/57]  Improving vs SPY
-    · ↑ 백분위 36점 상승 (6개월 → 1개월)
-  XLE 에너지  [55/68/59/77/90]  Leading vs SPY
-    · ↗ SPY 비율 50일선 상향 돌파
-  XLU 유틸리티  [50/86/86/55/29]  Improving vs SPY
-    · ↑ 백분위 31점 상승 (6개월 → 1개월)
-  XLV 헬스케어  [41/55/95/86/81]  Leading vs SPY
-    · ↓ 백분위 31점 하락 (6개월 → 1개월)
-  XLC 커뮤니케이션  [36/91/36/36/14]  Improving vs SPY
-    · ↑ 백분위 55점 상승 (6개월 → 1개월)
-  XLF 금융  [9/36/45/73/38]  Leading vs SPY
-    · ↓ 백분위 37점 하락 (6개월 → 1개월)
-  XHB 주택건설  [5/41/64/45/19]  Lagging vs XLY
+직전 빌드(2026-12-04) 대비 변화 (1W 백분위 높은 순, [1W/1M/3M/6M/12M])
+  ARKG 유전체학 (액티브)  [100/50/27/95/100]  Lagging vs XLV
+    · RRG Weakening → Lagging (vs XLV)
+    · ↓ 백분위 45점 하락 (6개월 → 1개월)
+  XLU 유틸리티  [95/73/86/59/33]  Leading vs SPY
+    · RRG Improving → Leading (vs SPY)
+    · 전환순 상위 3 진입 (점수 51)
+  GNOM 유전체학  [86/59/82/100/95]  Lagging vs XLV
+    · RRG Weakening → Lagging (vs XLV)
+    · ↓ 백분위 41점 하락 (6개월 → 1개월)
+  XLRE 부동산  [82/45/73/50/62]  Leading vs SPY
+    · RRG Improving → Leading (vs SPY)
+  XLV 헬스케어  [77/55/100/86/81]  Leading vs SPY
+    · ★ SPY 대비 비율 52주 신고가
+  ITA 항공우주·방산  [73/91/45/32/38]  Improving vs XLI
+    · RRG Lagging → Improving (vs XLI)
+    · ↑ 백분위 59점 상승 (6개월 → 1개월)
+  XLC 커뮤니케이션  [64/86/59/41/19]  Improving vs SPY
     · ↗ SPY 비율 200일선 상향 돌파
-  MAGS 매그니피센트 7  [4/22/26/39/23]  Weakening vs SPY
-    · RRG Leading → Weakening (vs SPY)
+    · ↑ 백분위 45점 상승 (6개월 → 1개월)
+  PAVE 미국 인프라  [59/82/41/23/57]  Improving vs XLI
+    · ↑ 백분위 59점 상승 (6개월 → 1개월)
+  IGV 소프트웨어  [50/41/36/64/10]  Leading vs XLK
+    · ↘ SPY 비율 50일선 하향 이탈
+  XLI 산업재  [45/77/32/36/52]  Improving vs SPY
+    · ↑ 백분위 41점 상승 (6개월 → 1개월)
+  XLB 소재  [41/32/68/68/71]  Leading vs SPY
+    · ↓ 백분위 36점 하락 (6개월 → 1개월)
+  XLF 금융  [23/18/55/77/43]  Leading vs SPY
+    · ↓ 백분위 59점 하락 (6개월 → 1개월)
+  DRAM 메모리반도체  [9/95/5/5/n/a]  N/A vs XLK
+    · ↑ 백분위 90점 상승 (6개월 → 1개월)
 
-구성종목 상위 10 변화: XLI(+1/−1), IGV(+1/−1), XBI(+1/−1), PAVE(+1/−1)
+구성종목 상위 10 변화: XBI(+1/−1), GNOM(+1/−1), PAVE(+1/−1)
 
 https://tlzkrh1029.github.io/rrg/#board

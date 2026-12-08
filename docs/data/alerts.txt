@@ -1,30 +1,36 @@
-🔔 섹터 전환 터미널 · 2026-12-04 종가 · 변화 13건
+🔔 섹터 전환 터미널 · 2026-12-07 종가 · 변화 18건
 1W 백분위 높은 순 · [1W/1M/3M/6M/12M 백분위] · RRG 는 벤치마크 대비 국면
 
-GNOM 유전체학  [91/23/82/95/95]  Weakening vs XLV
-  · ↓ 백분위 72점 하락 (6개월 → 1개월)
-  · ≈ 1주 반등, 1개월 이상에서는 미확인
-ITA 항공우주·방산  [86/95/41/27/43]  Lagging vs XLI
-  · ↑ 백분위 68점 상승 (6개월 → 1개월)
-PAVE 미국 인프라  [77/73/55/23/62]  Improving vs XLI
-  · ↑ 백분위 50점 상승 (6개월 → 1개월)
-IGV 소프트웨어  [73/45/32/68/10]  Leading vs XLK
-  · 전환순 상위 3 진입 (점수 49)
-XLI 산업재  [64/77/50/41/57]  Improving vs SPY
-  · ↑ 백분위 36점 상승 (6개월 → 1개월)
-XLE 에너지  [55/68/59/77/90]  Leading vs SPY
-  · ↗ SPY 비율 50일선 상향 돌파
-XLU 유틸리티  [50/86/86/55/29]  Improving vs SPY
-  · ↑ 백분위 31점 상승 (6개월 → 1개월)
-XLV 헬스케어  [41/55/95/86/81]  Leading vs SPY
-  · ↓ 백분위 31점 하락 (6개월 → 1개월)
-XLC 커뮤니케이션  [36/91/36/36/14]  Improving vs SPY
-  · ↑ 백분위 55점 상승 (6개월 → 1개월)
-XLF 금융  [9/36/45/73/38]  Leading vs SPY
-  · ↓ 백분위 37점 하락 (6개월 → 1개월)
-XHB 주택건설  [5/41/64/45/19]  Lagging vs XLY
+ARKG 유전체학 (액티브)  [100/50/27/95/100]  Lagging vs XLV
+  · RRG Weakening → Lagging (vs XLV)
+  · ↓ 백분위 45점 하락 (6개월 → 1개월)
+XLU 유틸리티  [95/73/86/59/33]  Leading vs SPY
+  · RRG Improving → Leading (vs SPY)
+  · 전환순 상위 3 진입 (점수 51)
+GNOM 유전체학  [86/59/82/100/95]  Lagging vs XLV
+  · RRG Weakening → Lagging (vs XLV)
+  · ↓ 백분위 41점 하락 (6개월 → 1개월)
+XLRE 부동산  [82/45/73/50/62]  Leading vs SPY
+  · RRG Improving → Leading (vs SPY)
+XLV 헬스케어  [77/55/100/86/81]  Leading vs SPY
+  · ★ SPY 대비 비율 52주 신고가
+ITA 항공우주·방산  [73/91/45/32/38]  Improving vs XLI
+  · RRG Lagging → Improving (vs XLI)
+  · ↑ 백분위 59점 상승 (6개월 → 1개월)
+XLC 커뮤니케이션  [64/86/59/41/19]  Improving vs SPY
   · ↗ SPY 비율 200일선 상향 돌파
-MAGS 매그니피센트 7  [4/22/26/39/23]  Weakening vs SPY
-  · RRG Leading → Weakening (vs SPY)
+  · ↑ 백분위 45점 상승 (6개월 → 1개월)
+PAVE 미국 인프라  [59/82/41/23/57]  Improving vs XLI
+  · ↑ 백분위 59점 상승 (6개월 → 1개월)
+IGV 소프트웨어  [50/41/36/64/10]  Leading vs XLK
+  · ↘ SPY 비율 50일선 하향 이탈
+XLI 산업재  [45/77/32/36/52]  Improving vs SPY
+  · ↑ 백분위 41점 상승 (6개월 → 1개월)
+XLB 소재  [41/32/68/68/71]  Leading vs SPY
+  · ↓ 백분위 36점 하락 (6개월 → 1개월)
+XLF 금융  [23/18/55/77/43]  Leading vs SPY
+  · ↓ 백분위 59점 하락 (6개월 → 1개월)
+DRAM 메모리반도체  [9/95/5/5/n/a]  N/A vs XLK
+  · ↑ 백분위 90점 상승 (6개월 → 1개월)
 
 https://tlzkrh1029.github.io/rrg/#board
