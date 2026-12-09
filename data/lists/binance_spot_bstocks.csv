@@ -19,7 +19,7 @@ AXTIBUSDT,AXTIB,USDT,AXTI,AXT,stock,AXTI,AXT Inc - Common Stock,stock,TRADING,1
 BABABUSDT,BABAB,USDT,BABA,Alibaba,stock,BABA,Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share,stock,TRADING,1
 BBBUSDT,BBB,USDT,BB,Blackberry（bStocks）,stock,BB,BlackBerry Limited Common Stock,stock,TRADING,1
 BEBUSDT,BEB,USDT,BE,Bloom Energy,stock,BE,Bloom Energy Corporation Class A Common Stock,stock,TRADING,1
-BMNRBUSDT,BMNRB,USDT,BMNR,BitMine Immersion Technologies,stock,BMNR,"BitMine Immersion Technologies, Inc. Common Stock",stock,TRADING,1
+BMNRBUSDT,BMNRB,USDT,BMNR,BitMine Immersion Technologies,stock,BMNR,"BitMine Immersion Technologies, Inc. Common Stock",stock,TRADING,1.000585774060731336
 BNCBUSDT,BNCB,USDT,BNC,BNB Standard Corporation,stock,BNC,BNB Standard Corporation - Common Stock,stock,TRADING,1
 BOTBUSDT,BOTB,USDT,BOT,RoboStrategy Inc,stock,BOT,"RoboStrategy, Inc. - Common Stock",stock,TRADING,1
 BRKBBUSDT,BRKBB,USDT,BRK.B,Berkshire Hathaway,stock,BRK.B,Berkshire Hathaway Inc. New Common Stock,stock,TRADING,1
@@ -99,7 +99,7 @@ SKUUBUSDT,SKUUB,USDT,SKUU,GraniteShares 2x Long SK Hynix Daily ETF,etf,SKUU,Gran
 SMCIBUSDT,SMCIB,USDT,SMCI,Super Micro Computer,stock,SMCI,"Super Micro Computer, Inc. - Common Stock",stock,TRADING,1
 SMHBUSDT,SMHB,USDT,SMH,VanEck Semiconductor ETF,etf,SMH,VanEck Semiconductor ETF,etf,TRADING,1
 SNDKBUSDT,SNDKB,USDT,SNDK,SanDisk,stock,SNDK,Sandisk Corporation - Common Stock When-Issued,stock,TRADING,8
-SNXXBUSDT,SNXXB,USDT,SNXX,Tradr 2X Long SNDK ETF,etf,SNXX,Tradr 2X Long SNDK Daily ETF,etf,BREAK,1
+SNXXBUSDT,SNXXB,USDT,SNXX,Tradr 2X Long SNDK ETF,etf,SNXX,Tradr 2X Long SNDK Daily ETF,etf,TRADING,0.125
 SOXLBUSDT,SOXLB,USDT,SOXL,Semicon Bull 3X ETF,etf,SOXL,Direxion Daily Semiconductor Bull 3X ETF,etf,TRADING,1.000441939278863313
 SOXSBUSDT,SOXSB,USDT,SOXS,Direxion Semiconductor Bear 3X ETF,etf,SOXS,Direxion Daily Semiconductor Bear 3X ETF,etf,TRADING,1.009026219854107205
 SOXXBUSDT,SOXXB,USDT,SOXX,iShares Semiconductor ETF（bStocks）,etf,SOXX,iShares PHLX SOX Semiconductor Sector Index Fund,etf,TRADING,1

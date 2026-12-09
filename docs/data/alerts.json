@@ -1,272 +1,197 @@
 {
- "asof": "2026-12-07",
- "prev_asof": "2026-12-04",
+ "asof": "2026-12-08",
+ "prev_asof": "2026-12-07",
  "alerts": [
-  {
-   "etf": "ARKG",
-   "type": "rrg",
-   "text": "ARKG 유전체학 (액티브): RRG Weakening → Lagging (vs XLV)",
-   "detail": "RRG Weakening → Lagging (vs XLV)",
-   "pct": [
-    100,
-    50,
-    27,
-    95,
-    100
-   ],
-   "phase": "Lagging",
-   "bench": "XLV"
-  },
-  {
-   "etf": "ARKG",
-   "type": "signal",
-   "text": "ARKG 유전체학 (액티브): ↓ 백분위 45점 하락 (6개월 → 1개월)",
-   "detail": "↓ 백분위 45점 하락 (6개월 → 1개월)",
-   "pct": [
-    100,
-    50,
-    27,
-    95,
-    100
-   ],
-   "phase": "Lagging",
-   "bench": "XLV"
-  },
-  {
-   "etf": "XLU",
-   "type": "rrg",
-   "text": "XLU 유틸리티: RRG Improving → Leading (vs SPY)",
-   "detail": "RRG Improving → Leading (vs SPY)",
-   "pct": [
-    95,
-    73,
-    86,
-    59,
-    33
-   ],
-   "phase": "Leading",
-   "bench": "SPY"
-  },
-  {
-   "etf": "XLU",
-   "type": "shift",
-   "text": "XLU 유틸리티: 전환순 상위 3 진입 (점수 51)",
-   "detail": "전환순 상위 3 진입 (점수 51)",
-   "pct": [
-    95,
-    73,
-    86,
-    59,
-    33
-   ],
-   "phase": "Leading",
-   "bench": "SPY"
-  },
-  {
-   "etf": "GNOM",
-   "type": "rrg",
-   "text": "GNOM 유전체학: RRG Weakening → Lagging (vs XLV)",
-   "detail": "RRG Weakening → Lagging (vs XLV)",
-   "pct": [
-    86,
-    59,
-    82,
-    100,
-    95
-   ],
-   "phase": "Lagging",
-   "bench": "XLV"
-  },
-  {
-   "etf": "GNOM",
-   "type": "signal",
-   "text": "GNOM 유전체학: ↓ 백분위 41점 하락 (6개월 → 1개월)",
-   "detail": "↓ 백분위 41점 하락 (6개월 → 1개월)",
-   "pct": [
-    86,
-    59,
-    82,
-    100,
-    95
-   ],
-   "phase": "Lagging",
-   "bench": "XLV"
-  },
-  {
-   "etf": "XLRE",
-   "type": "rrg",
-   "text": "XLRE 부동산: RRG Improving → Leading (vs SPY)",
-   "detail": "RRG Improving → Leading (vs SPY)",
-   "pct": [
-    82,
-    45,
-    73,
-    50,
-    62
-   ],
-   "phase": "Leading",
-   "bench": "SPY"
-  },
-  {
-   "etf": "XLV",
-   "type": "signal",
-   "text": "XLV 헬스케어: ★ SPY 대비 비율 52주 신고가",
-   "detail": "★ SPY 대비 비율 52주 신고가",
-   "pct": [
-    77,
-    55,
-    100,
-    86,
-    81
-   ],
-   "phase": "Leading",
-   "bench": "SPY"
-  },
-  {
-   "etf": "ITA",
-   "type": "rrg",
-   "text": "ITA 항공우주·방산: RRG Lagging → Improving (vs XLI)",
-   "detail": "RRG Lagging → Improving (vs XLI)",
-   "pct": [
-    73,
-    91,
-    45,
-    32,
-    38
-   ],
-   "phase": "Improving",
-   "bench": "XLI"
-  },
-  {
-   "etf": "ITA",
-   "type": "signal",
-   "text": "ITA 항공우주·방산: ↑ 백분위 59점 상승 (6개월 → 1개월)",
-   "detail": "↑ 백분위 59점 상승 (6개월 → 1개월)",
-   "pct": [
-    73,
-    91,
-    45,
-    32,
-    38
-   ],
-   "phase": "Improving",
-   "bench": "XLI"
-  },
-  {
-   "etf": "XLC",
-   "type": "signal",
-   "text": "XLC 커뮤니케이션: ↗ SPY 비율 200일선 상향 돌파",
-   "detail": "↗ SPY 비율 200일선 상향 돌파",
-   "pct": [
-    64,
-    86,
-    59,
-    41,
-    19
-   ],
-   "phase": "Improving",
-   "bench": "SPY"
-  },
-  {
-   "etf": "XLC",
-   "type": "signal",
-   "text": "XLC 커뮤니케이션: ↑ 백분위 45점 상승 (6개월 → 1개월)",
-   "detail": "↑ 백분위 45점 상승 (6개월 → 1개월)",
-   "pct": [
-    64,
-    86,
-    59,
-    41,
-    19
-   ],
-   "phase": "Improving",
-   "bench": "SPY"
-  },
-  {
-   "etf": "PAVE",
-   "type": "signal",
-   "text": "PAVE 미국 인프라: ↑ 백분위 59점 상승 (6개월 → 1개월)",
-   "detail": "↑ 백분위 59점 상승 (6개월 → 1개월)",
-   "pct": [
-    59,
-    82,
-    41,
-    23,
-    57
-   ],
-   "phase": "Improving",
-   "bench": "XLI"
-  },
   {
    "etf": "IGV",
    "type": "signal",
-   "text": "IGV 소프트웨어: ↘ SPY 비율 50일선 하향 이탈",
-   "detail": "↘ SPY 비율 50일선 하향 이탈",
+   "text": "IGV 소프트웨어: ↗ SPY 비율 50일선 상향 돌파",
+   "detail": "↗ SPY 비율 50일선 상향 돌파",
    "pct": [
-    50,
-    41,
-    36,
+    100,
+    91,
     64,
+    73,
     10
    ],
    "phase": "Leading",
    "bench": "XLK"
   },
   {
-   "etf": "XLI",
-   "type": "signal",
-   "text": "XLI 산업재: ↑ 백분위 41점 상승 (6개월 → 1개월)",
-   "detail": "↑ 백분위 41점 상승 (6개월 → 1개월)",
+   "etf": "IGV",
+   "type": "shift",
+   "text": "IGV 소프트웨어: 전환순 상위 3 진입 (점수 86)",
+   "detail": "전환순 상위 3 진입 (점수 86)",
    "pct": [
-    45,
+    100,
+    91,
+    64,
+    73,
+    10
+   ],
+   "phase": "Leading",
+   "bench": "XLK"
+  },
+  {
+   "etf": "XLV",
+   "type": "signal",
+   "text": "XLV 헬스케어: ↓ 백분위 36점 하락 (6개월 → 1개월)",
+   "detail": "↓ 백분위 36점 하락 (6개월 → 1개월)",
+   "pct": [
+    95,
+    55,
+    100,
+    91,
+    81
+   ],
+   "phase": "Leading",
+   "bench": "SPY"
+  },
+  {
+   "etf": "ARKG",
+   "type": "signal",
+   "text": "ARKG 유전체학 (액티브): ↓ 백분위 77점 하락 (6개월 → 1개월)",
+   "detail": "↓ 백분위 77점 하락 (6개월 → 1개월)",
+   "pct": [
     77,
+    23,
+    27,
+    100,
+    100
+   ],
+   "phase": "Lagging",
+   "bench": "XLV"
+  },
+  {
+   "etf": "ARKG",
+   "type": "signal",
+   "text": "ARKG 유전체학 (액티브): ≈ 1주 반등, 1개월 이상에서는 미확인",
+   "detail": "≈ 1주 반등, 1개월 이상에서는 미확인",
+   "pct": [
+    77,
+    23,
+    27,
+    100,
+    100
+   ],
+   "phase": "Lagging",
+   "bench": "XLV"
+  },
+  {
+   "etf": "GNOM",
+   "type": "signal",
+   "text": "GNOM 유전체학: ↓ 백분위 54점 하락 (6개월 → 1개월)",
+   "detail": "↓ 백분위 54점 하락 (6개월 → 1개월)",
+   "pct": [
+    73,
+    41,
+    86,
+    95,
+    90
+   ],
+   "phase": "Lagging",
+   "bench": "XLV"
+  },
+  {
+   "etf": "ITA",
+   "type": "signal",
+   "text": "ITA 항공우주·방산: ↑ 백분위 63점 상승 (6개월 → 1개월)",
+   "detail": "↑ 백분위 63점 상승 (6개월 → 1개월)",
+   "pct": [
+    68,
+    95,
+    55,
     32,
-    36,
-    52
+    43
    ],
    "phase": "Improving",
+   "bench": "XLI"
+  },
+  {
+   "etf": "ITA",
+   "type": "shift",
+   "text": "ITA 항공우주·방산: 전환순 상위 3 진입 (점수 38)",
+   "detail": "전환순 상위 3 진입 (점수 38)",
+   "pct": [
+    68,
+    95,
+    55,
+    32,
+    43
+   ],
+   "phase": "Improving",
+   "bench": "XLI"
+  },
+  {
+   "etf": "XLF",
+   "type": "signal",
+   "text": "XLF 금융: ↓ 백분위 36점 하락 (6개월 → 1개월)",
+   "detail": "↓ 백분위 36점 하락 (6개월 → 1개월)",
+   "pct": [
+    55,
+    32,
+    50,
+    68,
+    38
+   ],
+   "phase": "Leading",
    "bench": "SPY"
+  },
+  {
+   "etf": "XHB",
+   "type": "signal",
+   "text": "XHB 주택건설: ↘ SPY 비율 200일선 하향 이탈",
+   "detail": "↘ SPY 비율 200일선 하향 이탈",
+   "pct": [
+    50,
+    36,
+    77,
+    36,
+    14
+   ],
+   "phase": "Lagging",
+   "bench": "XLY"
   },
   {
    "etf": "XLB",
    "type": "signal",
-   "text": "XLB 소재: ↓ 백분위 36점 하락 (6개월 → 1개월)",
-   "detail": "↓ 백분위 36점 하락 (6개월 → 1개월)",
+   "text": "XLB 소재: ↓ 백분위 32점 하락 (6개월 → 1개월)",
+   "detail": "↓ 백분위 32점 하락 (6개월 → 1개월)",
    "pct": [
-    41,
-    32,
-    68,
-    68,
+    45,
+    27,
+    59,
+    59,
     71
    ],
    "phase": "Leading",
    "bench": "SPY"
   },
   {
-   "etf": "XLF",
+   "etf": "XLI",
    "type": "signal",
-   "text": "XLF 금융: ↓ 백분위 59점 하락 (6개월 → 1개월)",
-   "detail": "↓ 백분위 59점 하락 (6개월 → 1개월)",
+   "text": "XLI 산업재: ↑ 백분위 36점 상승 (6개월 → 1개월)",
+   "detail": "↑ 백분위 36점 상승 (6개월 → 1개월)",
    "pct": [
-    23,
-    18,
-    55,
+    36,
     77,
-    43
+    41,
+    41,
+    48
    ],
-   "phase": "Leading",
+   "phase": "Improving",
    "bench": "SPY"
   },
   {
    "etf": "DRAM",
    "type": "signal",
-   "text": "DRAM 메모리반도체: ↑ 백분위 90점 상승 (6개월 → 1개월)",
-   "detail": "↑ 백분위 90점 상승 (6개월 → 1개월)",
+   "text": "DRAM 메모리반도체: ↑ 백분위 59점 상승 (6개월 → 1개월)",
+   "detail": "↑ 백분위 59점 상승 (6개월 → 1개월)",
    "pct": [
-    9,
-    95,
     5,
+    59,
     5,
+    0,
     null
    ],
    "phase": null,

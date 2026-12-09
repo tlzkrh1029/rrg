@@ -1,131 +1,106 @@
 {
- "asof": "2026-12-07",
- "at": "12/08 10:19 KST",
+ "asof": "2026-12-08",
+ "at": "12/09 10:18 KST",
  "etfs": {
-  "DRAM": {
-   "text": [
-    "11월 초 AI 인프라 자금조달 우려와 중국 CXMT의 상하이 상장으로 삼성전자와 SK하이닉스가 급락했습니다. 미국 메모리 종목은 11/5 저점 뒤 반등했고, 삼성전자는 2028년 공급과잉 우려로 11월 한 달 동안 25% 넘게 내렸다는 보도가 있었습니다.",
-    "같은 기간 TrendForce 집계 DRAM 현물가는 약세였지만, 업계 분석에서는 계약가 상승이 이어지고 있다는 점이 반등의 배경으로 거론되었습니다."
-   ],
-   "src": [
-    {
-     "t": "Reuters(HL 전재)",
-     "u": "https://www.hl.co.uk/news/samsung-sk-hynix-slide-amid-nvidia-financing-worries-china-competition"
-    },
-    {
-     "t": "Korea JoongAng Daily",
-     "u": "https://www.koreajoongangdaily.com/business/samsung-sk-hynix-ai-memory-record-earnings-supply-shortage/12984231"
-    },
-    {
-     "t": "InvestingCube",
-     "u": "https://www.investingcube.com/shares/fundamental-reality-why-samsung-stocks-25-decline-in-november-is-exaggerated/"
-    }
-   ],
-   "kick": "AI 자금 우려와 CXMT 상장"
-  },
-  "XBI": {
-   "text": [
-    "Sanofi가 11/24 Insmed를 주당 175달러 현금, 약 410억 달러에 인수하기로 발표했습니다. 인수가는 보도 직전 종가 대비 약 46% 프리미엄이었고, 같은 날 다른 바이오 종목도 중앙값 6.5% 올랐습니다.",
-    "BioSpace는 AI 반도체 주가가 흔들리는 가운데 제약·바이오로 자금이 이동했고 인수합병 기대가 커졌다고 전했습니다."
-   ],
-   "src": [
-    {
-     "t": "Insmed 보도자료(SEC 8-K)",
-     "u": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126045364/ef20086426_ex99-1.htm"
-    },
-    {
-     "t": "BioPharma Dive",
-     "u": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/"
-    },
-    {
-     "t": "BioSpace",
-     "u": "https://biospace.com/business/sanofis-41b-megadeal-lands-as-pharma-enjoys-macro-boost-in-turbid-markets"
-    }
-   ],
-   "kick": "Sanofi의 Insmed 인수"
-  },
   "XLC": {
    "text": [
-    "JPMorgan이 11/9 Meta를 Analyst Focus List에 올리며 Alphabet을 뺐고, Meta 주가는 그날 약 5% 올랐습니다. 애널리스트는 3분기 광고 매출이 26% 늘고 북미 성장률이 33%로 빨라진 점을 근거로 들었습니다."
+    "11/19과 11/20 AI 관련 투매로 META가 연속 하락했지만 XLC 낙폭은 META의 절반 이하였습니다. 11/23에는 엔비디아 이사회가 젠슨 황의 CEO 복귀를 발표하며 기술주가 반등했고 META가 6.6% 올라 XLC도 3.6% 올랐습니다.",
+    "엔비디아 비중이 큰 SPY는 이 AI 반도체 약세를 더 크게 받았습니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St.",
-     "u": "https://247wallst.com/investing/2026/11/09/jpmorgan-just-added-meta-platforms-to-its-analyst-focus-list/"
+     "t": "Trefis, META 11/20 하락 설명",
+     "u": "https://www.trefis.com/stock/meta/articles/627808/what-explains-the-fall-in-meta-stock/2026-11-23"
     },
     {
-     "t": "Motley Fool",
-     "u": "https://fool.com/investing/2026/11/09/why-meta-platforms-stock-rallied-on-monday"
+     "t": "Trefis, 11/23 META 반등",
+     "u": "https://www.trefis.com/stock/meta/articles/628634/what-moved-meta-stock/2026-11-24"
+    },
+    {
+     "t": "NVIDIA 보도자료, 황 CEO 복귀",
+     "u": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
     }
    ],
-   "kick": "JPMorgan 메타 선호"
+   "kick": "AI 투매 후 반등"
+  },
+  "IGV": {
+   "text": [
+    "PANW가 11/18 회계연도 1분기 실적에서 매출과 이익이 예상을 웃돌았고 연간 가이던스를 크게 올렸으며, 다음 거래일 주가가 6.4% 올랐습니다.",
+    "같은 날 약 45억 달러 규모의 Applied Compute 인수도 발표해 마진 희석 우려가 나왔지만, 보안 수요가 강하다는 평가가 소프트웨어 업종의 상대 강세를 이끌었습니다. 반면 반도체 쪽은 AI 투자 회의론으로 크게 흔들렸습니다."
+   ],
+   "src": [
+    {
+     "t": "Finviz, PANW 실적과 Applied Compute 인수",
+     "u": "https://finviz.com/news/424992/palo-alto-networks-beats-and-raises-on-accelerating-growth-but-the-applied-compute-deal-complicates-the-margin-story"
+    },
+    {
+     "t": "Finviz, PANW 회계연도 1분기 2027 실적",
+     "u": "https://finviz.com/news/424847/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-results"
+    }
+   ],
+   "kick": "PANW 실적·가이던스 상향"
+  },
+  "DRAM": {
+   "text": [
+    "11/24 필라델피아 반도체지수가 7.9% 급락하는 등 미국 반도체 투매가 있었고, 12/2에는 지수가 하루 4.71% 반등했습니다. 엔비디아 CFO가 다음 회계연도 매출 성장 전망을 올린 것이 AI 수요에 대한 신뢰를 되살렸습니다.",
+    "한국 메모리 대형주는 같은 날 외국인 순매수가 이어지며 SK hynix와 삼성전자가 함께 올랐습니다."
+   ],
+   "src": [
+    {
+     "t": "경향신문, 12/2 삼성전자·SK hynix",
+     "u": "https://www.khan.co.kr/en/article/202612021719017"
+    },
+    {
+     "t": "Finviz, 11/24 반도체 투매",
+     "u": "https://finviz.com/news/427219/us-semiconductor-stocks-extend-losses-as-ai-investment-concerns-tariff-risks-and-rate-expectations-weigh-on-markets"
+    }
+   ],
+   "kick": "미국 반도체 급락 후 반등"
   },
   "URA": {
    "text": [
-    "Cameco는 10/30 3분기 실적에서 Key Lake 정비 중단이 길어져 생산량이 줄고 단위 원가가 올랐다고 밝혔습니다. 연간 생산 가이던스 범위도 1,950만~2,150만 파운드에서 1,950만~2,050만 파운드로 좁혔고, 주가는 그날 약 10% 내렸습니다.",
-    "11/20에는 AI 관련주 매도 속에 NexGen, UEC, Energy Fuels 등 우라늄 종목이 함께 내렸고, 별다른 회사 발표는 없었습니다."
+    "CCJ는 11/20 회사 발표가 없는 날 AI 투매 속에서 5.6% 내렸고 이후 52주 신저가를 기록했습니다. 시장에서는 CCJ의 시장가 주식 매각 프로그램이 반등의 걸림돌로 꼽혔습니다.",
+    "OKLO 등 원전 관련주는 AI 전력 수요 기대가 식으면서 함께 급락했습니다. 이 종목들은 회사 고유 재료보다 AI 심리와 금리에 따라 움직인다는 평가가 나왔습니다."
    ],
    "src": [
     {
-     "t": "RTTNews",
-     "u": "https://www.rttnews.com/3706590/cameco-9-month-profit-falls-narrows-fy26-guidance.aspx"
-    },
-    {
-     "t": "Grafa",
-     "u": "https://grafa.com/en/news/united-states/cameco-q3-2026-adjusted-loss-uranium-production-falls"
-    },
-    {
-     "t": "Trefis",
+     "t": "Trefis, Cameco 하락",
      "u": "https://www.trefis.com/stock/ccj/articles/627836/what-sent-cameco-stock-lower-again/2026-11-23"
+    },
+    {
+     "t": "Yahoo Finance, 원전주 동반 하락",
+     "u": "https://finance.yahoo.com/sectors/energy/articles/oklo-sinks-5-uranium-energy-172745243.html"
+    },
+    {
+     "t": "TIKR, Cameco 52주 저점",
+     "u": "https://www.tikr.com/blog/cameco-sinks-12-in-a-week-to-a-new-52-week-low-is-the-selling-overdone"
     }
    ],
-   "kick": "Cameco 생산 가이던스 축소"
+   "kick": "AI 전력 테마 냉각"
   },
   "SMH": {
    "text": [
-    "11월 들어 AI 반도체 전반이 AI 투자 회수와 자금조달 부담 우려로 흔들렸고, NVDA는 11/5 하루에만 큰 폭으로 내렸습니다. 11/17 NVDA 실적은 매출이 예상을 웃돌고 4분기 가이던스도 강했지만 이후 사흘간 주가는 크게 밀렸습니다.",
-    "ADI는 11/24 1분기 주당순이익 가이던스가 시장 예상을 밑돌아 그날 15% 넘게 급락했고, 아날로그 반도체 경기 둔화 우려도 불거졌습니다."
+    "11/24 필라델피아 반도체지수가 하루 7.9% 급락했습니다. 데이터센터 투자의 부채 의존과 수익성에 대한 의문, 신용 스프레드 확대, 12월 연준 금리 인상 가능성 96% 반영, 미국의 관세 조사 보도가 겹쳤습니다.",
+    "같은 날 ADI는 실적은 예상을 웃돌았지만 1분기 가이던스 중간값이 시장 예상에 못 미쳐 17.4% 하락했습니다. NVDA는 11/19 젠슨 황의 CEO 사임 보도와 11/23 복귀 발표로 큰 변동을 겪었습니다."
    ],
    "src": [
     {
-     "t": "IBTimes",
-     "u": "https://www.ibtimes.com.au/nvidia-shares-ai-semiconductor-stock-selloff-1877991"
+     "t": "Finviz, 11/24 반도체 급락 원인",
+     "u": "https://finviz.com/news/427219/us-semiconductor-stocks-extend-losses-as-ai-investment-concerns-tariff-risks-and-rate-expectations-weigh-on-markets"
     },
     {
-     "t": "Motley Fool",
-     "u": "https://www.fool.com/investing/2026/11/24/why-analog-devices-stock-fell-nearly-20-today/"
+     "t": "Finviz, ADI 가이던스 실망",
+     "u": "https://finviz.com/news/426889/analog-devices-shares-fall-as-first-quarter-earnings-guidance-misses-expectations"
     },
     {
-     "t": "Trefis",
-     "u": "https://www.trefis.com/stock/nvda/articles/623357/what-sent-nvidia-stock-lower/2026-11-06"
+     "t": "NVIDIA 보도자료, 황 CEO 복귀",
+     "u": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
     }
    ],
-   "kick": "NVDA 낙폭과 ADI 가이던스"
+   "kick": "AI 투자 회의론"
   }
  },
  "stocks": {
-  "TWST": {
-   "text": [
-    "TWST는 11/5 Bear Cave 뉴스레터가 'Problems at Twist Bioscience'라는 제목의 보고서를 냈고, 이 보고서는 TWST가 동종 업체 가운데 가장 높은 배수로 거래되며 8월 이후 상승에 과열과 숏스퀴즈가 섞였다고 지적했습니다.",
-    "11/12에 발표한 회계 4분기 매출은 1.266억 달러로 28% 늘었고 예상을 웃돌았지만, 2027 회계연도 매출 가이던스 5.5억~5.6억 달러는 약 21% 성장에 해당해 4분기 성장률보다 낮았습니다. 회사는 지분 발행과 ATM으로 약 4.25억 달러를 조달했고, 11/13에는 Baird가 목표가를 135달러로 낮췄습니다."
-   ],
-   "src": [
-    {
-     "t": "Benzinga, Bear Cave 보고서",
-     "u": "https://www.benzinga.com/node/62935399"
-    },
-    {
-     "t": "Finviz, Twist 4분기 실적 분석",
-     "u": "https://finviz.com/news/421897/twist-bioscience-beats-and-exits-fy26-at-28-growth-but-an-in-line-fy27-guide-implies-slower-growth-ahead"
-    },
-    {
-     "t": "Twist 실적 보도자료(SEC 8-K)",
-     "u": "https://www.sec.gov/Archives/edgar/data/0001581280/000158128026000053/twst-2026930xex991.htm"
-    }
-   ],
-   "asof": "2026-11-27",
-   "at": "11/28 10:19 KST"
-  },
   "PANW": {
    "text": [
     "PANW는 11/18 장 마감 후 1분기 실적에서 시장 예상을 웃돌았고 연간 전망을 올렸으며, 45억 달러 규모의 AI 스타트업 Applied Compute 인수도 함께 발표했습니다. 다음 거래일인 11/19에 주가가 오르자 CrowdStrike 등 보안주도 같이 올랐습니다. 11/30에는 회사 소식 없이 AI가 암호를 깰 수 있다는 소문이 퍼지며 보안주가 급등했고, PANW는 10.1%, CrowdStrike는 8.3% 올랐습니다. 로이터는 Anthropic의 발표가 RSA 해독이 아니라 양자내성 암호의 안전성에 관한 것이라고 전했고, 규제 당국이나 연구소가 암호 해독을 공식 확인한 바는 없습니다."
@@ -208,78 +183,6 @@
    ],
    "asof": "2026-12-02",
    "at": "12/03 10:20 KST"
-  },
-  "TSLA": {
-   "text": [
-    "11/10에 핀란드가 테슬라의 FSD(감독형 주행보조)를 승인했고, 11/12에는 Bloomberg가 SpaceX와의 합병 발표가 이르면 12월에 나올 수 있다고 보도했습니다.",
-    "같은 기사는 중간선거 이후 민주당 우세로 합병 기대가 약해지며 주가가 빠졌다가 자율주행 소식으로 낙폭을 대부분 되찾았다고 전했습니다. 합병에는 발행주식 과반의 찬성이 필요합니다."
-   ],
-   "src": [
-    {
-     "t": "TIKR",
-     "u": "https://www.tikr.com/blog/tesla-soars-16-in-a-week-as-musk-clears-room-for-increased-cybercab-production"
-    }
-   ],
-   "asof": "2026-11-27",
-   "at": "11/28 10:19 KST"
-  },
-  "KAP": {
-   "text": [
-    "KAP는 11/3 3분기 운영 업데이트에서 2026년 생산 가이던스를 유지했고, 1~9월 카자흐스탄 우라늄 생산량은 약 10% 늘었습니다.",
-    "10/28에는 주주들이 러시아 Uranium One 관련 우라늄 공급 계약을 처음 부결하자 회사가 계약을 다시 검토하기로 했다는 보도가 있었고, 11월 중 이 계약을 두고 주주 표결이 예정되어 있었습니다. 이 기간 주가 하락과 직접 이어지는 사건은 확인하지 못했습니다."
-   ],
-   "src": [
-    {
-     "t": "Moscow Times (Reuters 인용)",
-     "u": "https://ru.themoscowtimes.com/2026/11/03/kazakhstan-za-9-mes-uvelichil-dobychu-urana-na-10-a210373"
-    },
-    {
-     "t": "Kursiv Media",
-     "u": "https://kz.kursiv.media/en/2026-10-28/engk-yeri-kazatomprom-to-rethink-russian-uranium-deal-after-initial-shareholder-rejection/"
-    }
-   ],
-   "asof": "2026-11-27",
-   "at": "11/28 10:19 KST"
-  },
-  "VLO": {
-   "text": [
-    "VLO는 10/22 3분기 실적에서 정제마진이 배럴당 39.24달러로 1년 전 13.14달러보다 크게 올랐다고 밝혔고, 10/30에는 LyondellBasell의 휴업 중인 휴스턴 정유소를 약 3.2억 달러에 인수하기로 했습니다. 2027년 말까지 일산 16.5만 배럴 가동 재개가 목표입니다.",
-    "11/18에는 회사 발표 없이 정유주 전반이 하락하면서 VLO가 5.5% 내렸습니다. 이 시기 하락은 호르무즈 해협 재개방 합의로 유가가 떨어지며 정제마진 기대가 식은 영향이라는 보도가 있었으나 날짜는 확인하지 못했습니다."
-   ],
-   "src": [
-    {
-     "t": "Valero 3분기 실적 보도자료",
-     "u": "https://www.financialcontent.com/article/bizwire-2026-10-22-valero-energy-reports-third-quarter-2026-results"
-    },
-    {
-     "t": "Oil & Gas Journal",
-     "u": "https://www.ogj.com/general-interest/companies/news/55415528/valero-to-acquire-former-lyondellbasell-houston-oil-refinery-restart-165000-b-d-by-end-2027"
-    },
-    {
-     "t": "Trefis, 11/18 정유주 하락",
-     "u": "https://www.trefis.com/stock/vlo/articles/626950/what-sent-valero-energy-stock-lower/2026-11-19"
-    }
-   ],
-   "asof": "2026-11-27",
-   "at": "11/28 10:19 KST"
-  },
-  "QGEN": {
-   "text": [
-    "EQT가 10/22 QGEN을 주당 46.50유로, 약 108억 유로에 현금 인수하기로 합의했고 이사회가 수락을 권고했습니다. 거래 종결은 2027년 중반으로 예상됩니다.",
-    "QGEN은 11/4 3분기 매출이 3% 늘어난 5.48억 달러였다고 발표했으며, 인수 절차가 진행되는 동안 연간 가이던스를 제공하지 않기로 했습니다. 인수가가 주가를 받치는 구조여서 주간 수익률이 거의 움직이지 않았습니다."
-   ],
-   "src": [
-    {
-     "t": "MDDI, EQT 인수",
-     "u": "https://www.mddionline.com/ma/eqt-to-take-qiagen-private-in-10-8-billion-takeover"
-    },
-    {
-     "t": "QIAGEN 3분기 보도자료",
-     "u": "https://www.morningstar.com/news/business-wire/20261104576136/qiagen-reports-full-q3-2026-results"
-    }
-   ],
-   "asof": "2026-11-27",
-   "at": "11/28 10:19 KST"
   },
   "QCOM": {
    "text": [
@@ -772,22 +675,75 @@
    ],
    "asof": "2026-12-07",
    "at": "12/08 10:19 KST"
+  },
+  "NVDA": {
+   "text": [
+    "NVDA는 11/17 실적 발표 뒤 11/19경 젠슨 황 CEO가 사임하고 CFO 콜레트 크레스가 임시 CEO를 맡으면서 첫 주에 22.9% 떨어졌습니다. 11/23에는 이사회가 만장일치로 황을 CEO와 이사로 복귀시켰다고 발표해 다음 주 +19.9%로 이어졌습니다.",
+    "11/24에는 AI 투자 회의론으로 반도체지수가 7.9% 급락했고 12/2에는 NVDA CFO가 다음 회계연도 매출 성장 전망을 올려 지수가 4.71% 반등했습니다. 같은 시기 황이 중국으로의 AI 칩 유통을 인정했다는 보도로 수출 규제 우려가 다시 나왔고 12/3 상원 청문회가 예정돼 있었습니다."
+   ],
+   "src": [
+    {
+     "t": "NVIDIA 보도자료, CEO 교체",
+     "u": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+    },
+    {
+     "t": "NVIDIA 보도자료, 황 CEO 복귀",
+     "u": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+    },
+    {
+     "t": "Finviz, 11/24 반도체 급락",
+     "u": "https://finviz.com/news/427219/us-semiconductor-stocks-extend-losses-as-ai-investment-concerns-tariff-risks-and-rate-expectations-weigh-on-markets"
+    },
+    {
+     "t": "경향신문, 12/2 시장 상황",
+     "u": "https://www.khan.co.kr/en/article/202612021719017"
+    }
+   ],
+   "asof": "2026-12-08",
+   "at": "12/09 10:18 KST"
+  },
+  "MU": {
+   "text": [
+    "MU는 11/24 BNP Paribas Exane의 칼 애커먼이 투자의견을 중립으로 내리고 목표가를 1,700달러에서 775달러로 낮추면서 장중 최대 12% 떨어졌습니다. 그는 하이퍼스케일러 주문이 실수요를 앞서고 있어 2027년 중반에 메모리 가격이 내려갈 수 있다고 보았습니다.",
+    "12/3에는 Goldman Sachs가 투자의견을 매수로 올리고 목표가를 1,100달러로 낮췄으며, 주가는 이날 올랐습니다. CEO 산자이 메흐로트라는 12/1 콘퍼런스에서 2027년과 2028년 메모리 수급이 2026년보다 빡빡할 것이라고 말했습니다."
+   ],
+   "src": [
+    {
+     "t": "Motley Fool, 11/24 BNP 하향",
+     "u": "https://fool.com/investing/2026/11/24/why-micron-stock-dove-today"
+    },
+    {
+     "t": "Motley Fool, 12/3 상승",
+     "u": "https://fool.com/investing/2026/12/03/why-micron-stock-is-up-today"
+    },
+    {
+     "t": "TIKR, Goldman 상향",
+     "u": "https://www.tikr.com/blog/micron-soars-5-on-goldman-upgrade-analyst-sees-demand-holding-despite-a-reversal-in-investor-sentiment"
+    }
+   ],
+   "asof": "2026-12-08",
+   "at": "12/09 10:18 KST"
+  },
+  "000660": {
+   "text": [
+    "000660은 11/24 미국 반도체 급락의 영향을 받은 뒤, 11/30 주에 12.9% 올랐습니다. 12/2에는 필라델피아 반도체지수가 하루 4.71% 오르고 외국인이 000660을 3,613억 원 순매수하면서 종가 129만 1천 원(+2.46%)을 기록했습니다.",
+    "장중에는 12거래일 만에 130만 원을 회복했지만 차익 실현으로 일부 반납했습니다."
+   ],
+   "src": [
+    {
+     "t": "경향신문, 12/2 SK hynix",
+     "u": "https://www.khan.co.kr/en/article/202612021719017"
+    },
+    {
+     "t": "Finviz, 11/24 반도체 급락",
+     "u": "https://finviz.com/news/427219/us-semiconductor-stocks-extend-losses-as-ai-investment-concerns-tariff-risks-and-rate-expectations-weigh-on-markets"
+    }
+   ],
+   "asof": "2026-12-08",
+   "at": "12/09 10:18 KST"
   }
  },
  "runs": [
-  [
-   "11/12 10:25 KST",
-   6,
-   5,
-   6,
-   6,
-   "ok",
-   28,
-   4,
-   34,
-   "claude-sonnet-5-5",
-   0.744
-  ],
   [
    "11/13 10:19 KST",
    6,
@@ -1034,6 +990,19 @@
    35,
    "claude-sonnet-5-5",
    0.814
+  ],
+  [
+   "12/09 10:18 KST",
+   6,
+   5,
+   6,
+   3,
+   "ok",
+   24,
+   7,
+   33,
+   "claude-sonnet-5-5",
+   0.666
   ]
  ]
 }

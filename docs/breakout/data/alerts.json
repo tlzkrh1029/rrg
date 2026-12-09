@@ -1,303 +1,184 @@
 {
- "asof": "2026-12-07",
- "prev_asof": "2026-12-04",
+ "asof": "2026-12-08",
+ "prev_asof": "2026-12-07",
  "alerts": [
   {
    "type": "up",
-   "H": "52w",
-   "key": "TGT",
-   "name": "Target Corporation",
+   "H": "ath",
+   "key": "MA",
+   "name": "Mastercard Incorporated",
    "etfs": [
-    "XLP"
+    "XLF"
    ],
-   "over": 0.01499,
+   "over": 0.00706,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "ath",
+   "key": "MAR",
+   "name": "Marriott International, Inc.",
+   "etfs": [
+    "XLY"
+   ],
+   "over": 0.00851,
+   "spy": "lit",
+   "qqq": "near"
+  },
+  {
+   "type": "up",
+   "H": "ath",
+   "key": "ADP",
+   "name": "Automatic Data Processing, Inc.",
+   "etfs": [
+    "XLI"
+   ],
+   "over": 0.00714,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "CMCSA",
+   "name": "Comcast Corporation",
+   "etfs": [
+    "XLC"
+   ],
+   "over": 0.04716,
    "spy": "lit",
    "qqq": "lit"
   },
   {
    "type": "down",
    "H": "55",
-   "key": "ADBE",
-   "name": "Adobe Inc.",
+   "key": "UBER",
+   "name": "Uber Technologies, Inc.",
    "etfs": [
-    "IGV"
+    "XLI"
    ],
-   "over": -0.01286
+   "over": -0.01717
   },
   {
    "type": "down",
    "H": "55",
-   "key": "EBC",
-   "name": "Eastern Bankshares, Inc.",
+   "key": "GBCI",
+   "name": "Glacier Bancorp, Inc.",
    "etfs": [
     "KRE"
    ],
-   "over": -0.0192
+   "over": -0.01007
   },
   {
    "type": "down",
    "H": "55",
-   "key": "NIC",
-   "name": "Nicolet Bankshares, Inc.",
-   "etfs": [
-    "KRE"
-   ],
-   "over": -0.01877
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "PNFP",
-   "name": "Pinnacle Financial Partners, Inc.",
-   "etfs": [
-    "KRE"
-   ],
-   "over": -0.00847
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "OKLO",
-   "name": "Oklo Inc.",
-   "etfs": [
-    "URA"
-   ],
-   "over": -0.03542
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "SKYW",
-   "name": "SkyWest, Inc.",
-   "etfs": [
-    "JETS"
-   ],
-   "over": -0.00656
-  },
-  {
-   "type": "down",
-   "H": "20",
    "key": "AAL",
    "name": "American Airlines Group Inc.",
    "etfs": [
     "JETS"
    ],
-   "over": -0.01513
+   "over": -0.01199
   },
   {
    "type": "down",
    "H": "20",
-   "key": "ALGT",
-   "name": "Allegiant Travel Company",
+   "key": "DAL",
+   "name": "Delta Air Lines, Inc.",
    "etfs": [
     "JETS"
    ],
-   "over": -0.03466
-  },
-  {
-   "type": "failed",
-   "H": "ath",
-   "key": "MAS",
-   "name": "Masco Corporation",
-   "etfs": [
-    "XHB"
-   ],
-   "over": -0.01415
+   "over": -0.00712
   },
   {
    "type": "failed",
    "H": "52w",
-   "key": "APD",
-   "name": "Air Products and Chemicals, Inc.",
+   "key": "TGT",
+   "name": "Target Corporation",
    "etfs": [
-    "XLB"
+    "XLP"
    ],
-   "over": -0.01518
+   "over": -0.01352
   },
   {
    "type": "failed",
    "H": "52w",
-   "key": "MAS",
-   "name": "Masco Corporation",
+   "key": "PRAX",
+   "name": "Praxis Precision Medicines, Inc.",
+   "etfs": [
+    "GNOM"
+   ],
+   "over": -0.03968
+  },
+  {
+   "type": "failed",
+   "H": "52w",
+   "key": "CSL",
+   "name": "Carlisle Companies Incorporated",
    "etfs": [
     "XHB"
    ],
-   "over": -0.01415
+   "over": -0.01597
   },
   {
    "type": "failed",
    "H": "55",
-   "key": "TSLA",
-   "name": "Tesla, Inc.",
+   "key": "TGT",
+   "name": "Target Corporation",
    "etfs": [
-    "XLY",
-    "GRID"
+    "XLP"
    ],
-   "over": -0.09655
+   "over": -0.01352
   },
   {
    "type": "failed",
    "H": "55",
-   "key": "MLM",
-   "name": "Martin Marietta Materials, Inc.",
+   "key": "XEL",
+   "name": "Xcel Energy Inc.",
    "etfs": [
-    "XLB"
+    "XLU"
    ],
-   "over": -0.03063
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "APD",
-   "name": "Air Products and Chemicals, Inc.",
-   "etfs": [
-    "XLB"
-   ],
-   "over": -0.01518
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "MAS",
-   "name": "Masco Corporation",
-   "etfs": [
-    "XHB"
-   ],
-   "over": -0.01415
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "CSX",
-   "name": "CSX Corporation",
-   "etfs": [
-    "PAVE"
-   ],
-   "over": -0.01105
+   "over": -0.02242
   },
   {
    "type": "failed",
    "H": "20",
-   "key": "TSLA",
-   "name": "Tesla, Inc.",
+   "key": "TGT",
+   "name": "Target Corporation",
    "etfs": [
-    "XLY",
-    "GRID"
+    "XLP"
    ],
-   "over": -0.08841
+   "over": -0.01352
   },
   {
    "type": "failed",
    "H": "20",
-   "key": "MLM",
-   "name": "Martin Marietta Materials, Inc.",
+   "key": "AEP",
+   "name": "American Electric Power Company, Inc.",
    "etfs": [
-    "XLB"
+    "XLU"
    ],
-   "over": -0.03063
+   "over": -0.02435
   },
   {
    "type": "failed",
    "H": "20",
-   "key": "APD",
-   "name": "Air Products and Chemicals, Inc.",
+   "key": "XEL",
+   "name": "Xcel Energy Inc.",
    "etfs": [
-    "XLB"
+    "XLU"
    ],
-   "over": -0.01518
+   "over": -0.02242
   },
   {
    "type": "failed",
    "H": "20",
-   "key": "BEAM",
-   "name": "Beam Therapeutics Inc.",
+   "key": "ABSI",
+   "name": "Absci Corporation",
    "etfs": [
     "ARKG"
    ],
-   "over": -0.01044
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "MAS",
-   "name": "Masco Corporation",
-   "etfs": [
-    "XHB"
-   ],
-   "over": -0.01415
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "MP",
-   "name": "MP Materials Corp.",
-   "etfs": [
-    "XME"
-   ],
-   "over": -0.03199
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "MTRN",
-   "name": "Materion Corporation",
-   "etfs": [
-    "XME"
-   ],
-   "over": -0.05799
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "PWR",
-   "name": "Quanta Services, Inc.",
-   "etfs": [
-    "PAVE",
-    "GRID"
-   ],
-   "over": -0.05222
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "CSX",
-   "name": "CSX Corporation",
-   "etfs": [
-    "PAVE"
-   ],
-   "over": -0.01105
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "JCI",
-   "name": "Johnson Controls International plc",
-   "etfs": [
-    "GRID"
-   ],
-   "over": -0.05235
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "ABBN",
-   "name": "ABB Ltd",
-   "etfs": [
-    "GRID"
-   ],
-   "over": -0.01839
-  },
-  {
-   "type": "block_fail",
-   "etf": "PAVE",
-   "failed": 3,
-   "n": 10
-  },
-  {
-   "type": "block_fail",
-   "etf": "GRID",
-   "failed": 4,
-   "n": 10
+   "over": -0.05926
   }
  ]
 }
