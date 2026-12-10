@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-09T01:06:16Z",
+  "generated_at": "2026-12-10T01:05:59Z",
   "binance_equity_catalog_error": null,
   "binance_spot_bstocks": {
-    "count": 122,
+    "count": 125,
     "by_asset_class": {
       "etf": 28,
-      "stock": 91,
-      "unknown": 3
+      "stock": 92,
+      "unknown": 5
     },
     "exchange_info_source": "https://data-api.binance.vision/api/v3/exchangeInfo",
-    "bstocks_assets": 122,
+    "bstocks_assets": 125,
     "assets_without_spot_pair": [],
     "only_in_TRD_GRP_261": [],
     "missing_from_TRD_GRP_261": []
@@ -22,7 +22,7 @@
       "unknown": 13
     },
     "exchange_info_source": "https://www.binance.com",
-    "exchange_info_server_time": "2026-12-09T01:01:01Z",
+    "exchange_info_server_time": "2026-12-10T01:01:01Z",
     "trading_but_not_in_exchange_info": [],
     "by_underlying_type": {
       "CN_EQUITY": 2,
@@ -33,29 +33,37 @@
     }
   },
   "hyperliquid_hip3_stocks": {
-    "count": 155,
+    "count": 159,
     "by_asset_class": {
       "etf": 26,
       "stock": 120,
-      "unknown": 9
+      "unknown": 13
     },
     "uncategorized_coins": [
+      "xyz:ACN",
+      "xyz:STX",
       "xyz:SNOW",
       "xyz:SMCI",
       "xyz:SOXS",
       "xyz:RBLX",
       "xyz:WULF",
+      "xyz:COHR",
+      "xyz:APP",
       "mkts:BVIV",
       "io:EWY",
       "io:SOXS",
       "io:SOXL"
     ],
     "uncategorized_kept": [
+      "xyz:ACN",
+      "xyz:STX",
       "xyz:SNOW",
       "xyz:SMCI",
       "xyz:SOXS",
       "xyz:RBLX",
       "xyz:WULF",
+      "xyz:COHR",
+      "xyz:APP",
       "io:SOXS",
       "io:SOXL"
     ],
@@ -67,7 +75,7 @@
     "by_dex": {
       "io": 20,
       "para": 24,
-      "xyz": 111
+      "xyz": 115
     }
   },
   "review": {
@@ -75,7 +83,9 @@
       "unknown": [
         "MINIMAXBUSDT",
         "TENCENTBUSDT",
-        "ZHIPUBUSDT"
+        "XIAOMIBUSDT",
+        "ZHIPUBUSDT",
+        "ZHONGJIBUSDT"
       ],
       "nasdaq_vs_binance_catalog": [],
       "assets_without_spot_pair": [],
@@ -108,19 +118,27 @@
         "io:SOXS",
         "io:TCNT",
         "io:XIAOMI",
+        "xyz:ACN",
+        "xyz:APP",
+        "xyz:COHR",
         "xyz:RBLX",
         "xyz:SMCI",
         "xyz:SNOW",
         "xyz:SOXS",
+        "xyz:STX",
         "xyz:WULF"
       ],
       "nasdaq_vs_binance_catalog": [],
       "uncategorized_kept": [
+        "xyz:ACN",
+        "xyz:STX",
         "xyz:SNOW",
         "xyz:SMCI",
         "xyz:SOXS",
         "xyz:RBLX",
         "xyz:WULF",
+        "xyz:COHR",
+        "xyz:APP",
         "io:SOXS",
         "io:SOXL"
       ],

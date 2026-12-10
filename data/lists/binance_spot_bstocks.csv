@@ -27,6 +27,7 @@ BSPBUSDT,BSPB,USDT,BSP,Bending Spoons (bStocks）,stock,BSP,Bending Spoons S.p.A
 CBRSBUSDT,CBRSB,USDT,CBRS,Cerebras,stock,CBRS,Cerebras Systems Inc. - Class A Common Stock,stock,TRADING,1
 COHRBUSDT,COHRB,USDT,COHR,Coherent,stock,COHR,Coherent Corp. Common Stock,stock,TRADING,1
 COINBUSDT,COINB,USDT,COIN,Coinbase,stock,COIN,"Coinbase Global, Inc. - Class A Common Stock",stock,TRADING,1
+COSTBUSDT,COSTB,USDT,COST,Costco,stock,COST,Costco Wholesale Corporation - Common Stock,stock,TRADING,1
 CRCLBUSDT,CRCLB,USDT,CRCL,Circle Internet Group,stock,CRCL,"Circle Internet Group, Inc. Class A Common Stock",stock,TRADING,1
 CRDOBUSDT,CRDOB,USDT,CRDO,Credo Technology,stock,CRDO,Credo Technology Group Holding Ltd - Ordinary Shares,stock,TRADING,1
 CRMBUSDT,CRMB,USDT,CRM,Salesforce,stock,CRM,"Salesforce, Inc. Common Stock",stock,TRADING,1.001229509379034956
@@ -52,7 +53,7 @@ GPROBUSDT,GPROB,USDT,GPRO,GoPro,stock,GPRO,"GoPro, Inc. - Class A Common Stock",
 GSBUSDT,GSB,USDT,GS,Goldman Sachs,stock,GS,"Goldman Sachs Group, Inc. (The) Common Stock",stock,TRADING,1.007513789924000953
 HIMSBUSDT,HIMSB,USDT,HIMS,Hims & Hers,stock,HIMS,"Hims & Hers Health, Inc. Class A Common Stock",stock,TRADING,1
 HOODBUSDT,HOODB,USDT,HOOD,Robinhood,stock,HOOD,"Robinhood Markets, Inc. - Class A Common Stock",stock,TRADING,1
-HPEBUSDT,HPEB,USDT,HPE,Hewlett Packard,stock,HPE,Hewlett Packard Enterprise Company Common Stock,stock,TRADING,1
+HPEBUSDT,HPEB,USDT,HPE,Hewlett Packard,stock,HPE,Hewlett Packard Enterprise Company Common Stock,stock,TRADING,1.002504208761907183
 IBITBUSDT,IBITB,USDT,IBIT,iShares Bitcoin Trust （bStocks）,etf,IBIT,iShares Bitcoin Trust ETF,etf,TRADING,1
 IBMBUSDT,IBMB,USDT,IBM,IBM,stock,IBM,International Business Machines Corporation Common Stock,stock,TRADING,1.009761489077096437
 IGVBUSDT,IGVB,USDT,IGV,iShares Expanded Tech-Software Sector ETF（bStocks）,etf,IGV,iShares Expanded Tech-Software Sector ETF,etf,TRADING,1
@@ -119,5 +120,7 @@ UVXYBUSDT,UVXYB,USDT,UVXY,ProShares Ultra VIX Short-Term Futures ETF,etf,UVXY,Pr
 VSTBUSDT,VSTB,USDT,VST,Vistra Corp,stock,VST,Vistra Corp. Common Stock,stock,TRADING,1
 WDCBUSDT,WDCB,USDT,WDC,Western Digital,stock,WDC,Western Digital Corporation - Common Stock,stock,TRADING,1.000592151725948482
 WENBUSDT,WENB,USDT,WEN,Wendy's,stock,WEN,Wendy's Company (The) - Common Stock,stock,TRADING,1.005326086956649215
+XIAOMIBUSDT,XIAOMIB,USDT,01810,Xiaomi Corp (bStocks) - HK 01810,unknown,,,,TRADING,1
 ZHIPUBUSDT,ZHIPUB,USDT,02513,Z.AI (bStocks) - HK 02513,unknown,,,,TRADING,1
+ZHONGJIBUSDT,ZHONGJIB,USDT,03308,Zhongji Innolight Co Ltd (bStocks) - HK 03308,unknown,,,,TRADING,1
 ZMBUSDT,ZMB,USDT,ZM,Zoom,stock,ZM,"Zoom Communications, Inc. - Class A Common Stock",stock,TRADING,1.001953343008441917

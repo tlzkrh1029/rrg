@@ -1,13 +1,14 @@
-돌파 지도 2026-12-08 (USD 기준, 직전 종가)
-켜진 칸 20일 39/279 (14%) · 55일 34 · 52주 15 · 사상 최고 12 · 이탈 21 · 실패 24
+돌파 지도 2026-12-09 (USD 기준, 직전 종가)
+켜진 칸 20일 38/279 (14%) · 55일 36 · 52주 14 · 사상 최고 13 · 이탈 22 · 실패 23
 
 새 돌파 (1일째)
-  사상 최고: MA(XLF), MAR(XLY)*, ADP(XLI)
-  55일: CMCSA(XLC)*
+  사상 최고: V(XLF), FNV(GDX)
+  55일: CSCO(XLK)*, GE(XLI·ITA)*, BEAM(ARKG)*, TDG(ITA)*
+  20일: TXG(ARKG), AC(JETS)*
   * SPY 대비로도 켜진 칸
 새 이탈 (1일째)
-  55일 바닥: UBER(XLI), GBCI(KRE), AAL(JETS)
-  20일 바닥: DAL(JETS)
-오늘 실패한 돌파: TGT(XLP, 52주), PRAX(GNOM, 52주), CSL(XHB, 52주), TGT(XLP, 55일), XEL(XLU, 55일), TGT(XLP, 20일), AEP(XLU, 20일), XEL(XLU, 20일), ABSI(ARKG, 20일)
+  55일 바닥: BAC(XLF), CRM(IGV), UCB(KRE), WTFC(KRE)
+  20일 바닥: PEP(XLP), LUV(JETS), JBLU(JETS)
+오늘 실패한 돌파: SBUX(XLY, 52주), SBUX(XLY, 55일), SBUX(XLY, 20일)
 
 https://tlzkrh1029.github.io/rrg/breakout/

@@ -1,103 +1,111 @@
 {
- "asof": "2026-12-08",
- "at": "12/09 10:18 KST",
+ "asof": "2026-12-09",
+ "at": "12/10 10:20 KST",
  "etfs": {
   "XLC": {
    "text": [
-    "11/19과 11/20 AI 관련 투매로 META가 연속 하락했지만 XLC 낙폭은 META의 절반 이하였습니다. 11/23에는 엔비디아 이사회가 젠슨 황의 CEO 복귀를 발표하며 기술주가 반등했고 META가 6.6% 올라 XLC도 3.6% 올랐습니다.",
-    "엔비디아 비중이 큰 SPY는 이 AI 반도체 약세를 더 크게 받았습니다."
+    "TTWO는 11/9 실적 발표에서 GTA VI의 11/19 출시 일정을 재확인하고 연간 순예약 가이던스를 유지했으며, 다음 거래일에 주가가 크게 올랐습니다. DIS는 11/17 회계 4분기 실적에서 조정 주당순이익 1.77달러로 시장 예상을 웃돌았고 스트리밍 영업이익이 8억 2,400만 달러로 늘었으며 2027 회계연도 전망을 유지했습니다.",
+    "반면 알파벳은 AI 투자 부담 우려 속에 11/25 장중 4% 넘게 내려 GOOG와 GOOGL이 지수 상대 수익률을 깎았습니다."
    ],
    "src": [
     {
-     "t": "Trefis, META 11/20 하락 설명",
-     "u": "https://www.trefis.com/stock/meta/articles/627808/what-explains-the-fall-in-meta-stock/2026-11-23"
+     "t": "Motley Fool, TTWO 실적 후 주가",
+     "u": "https://www.fool.com/investing/2026/11/10/why-take-two-stock-s-got-game-today/"
     },
     {
-     "t": "Trefis, 11/23 META 반등",
-     "u": "https://www.trefis.com/stock/meta/articles/628634/what-moved-meta-stock/2026-11-24"
+     "t": "Finviz, Disney 4분기 실적",
+     "u": "https://finviz.com/news/424018/disney-beats-fourth-quarter-earnings-estimates-as-streaming-revenue-rises-19"
     },
     {
-     "t": "NVIDIA 보도자료, 황 CEO 복귀",
-     "u": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+     "t": "Motley Fool, Alphabet 11/25 하락",
+     "u": "https://fool.com/investing/2026/11/25/why-alphabet-stock-fell-today"
     }
    ],
-   "kick": "AI 투매 후 반등"
-  },
-  "IGV": {
-   "text": [
-    "PANW가 11/18 회계연도 1분기 실적에서 매출과 이익이 예상을 웃돌았고 연간 가이던스를 크게 올렸으며, 다음 거래일 주가가 6.4% 올랐습니다.",
-    "같은 날 약 45억 달러 규모의 Applied Compute 인수도 발표해 마진 희석 우려가 나왔지만, 보안 수요가 강하다는 평가가 소프트웨어 업종의 상대 강세를 이끌었습니다. 반면 반도체 쪽은 AI 투자 회의론으로 크게 흔들렸습니다."
-   ],
-   "src": [
-    {
-     "t": "Finviz, PANW 실적과 Applied Compute 인수",
-     "u": "https://finviz.com/news/424992/palo-alto-networks-beats-and-raises-on-accelerating-growth-but-the-applied-compute-deal-complicates-the-margin-story"
-    },
-    {
-     "t": "Finviz, PANW 회계연도 1분기 2027 실적",
-     "u": "https://finviz.com/news/424847/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-results"
-    }
-   ],
-   "kick": "PANW 실적·가이던스 상향"
+   "kick": "TTWO·DIS 실적"
   },
   "DRAM": {
    "text": [
-    "11/24 필라델피아 반도체지수가 7.9% 급락하는 등 미국 반도체 투매가 있었고, 12/2에는 지수가 하루 4.71% 반등했습니다. 엔비디아 CFO가 다음 회계연도 매출 성장 전망을 올린 것이 AI 수요에 대한 신뢰를 되살렸습니다.",
-    "한국 메모리 대형주는 같은 날 외국인 순매수가 이어지며 SK hynix와 삼성전자가 함께 올랐습니다."
+    "SK hynix 강세 쪽에서는 11월 한국 반도체 수출이 전년 대비 264.9% 늘어난 630억 달러로 사상 최대를 기록했다는 12/1 보도가 있었고, 삼성전자가 4분기 DRAM 가격을 3분기보다 20% 더 올렸다는 보도도 나왔습니다.",
+    "SNDK는 NAND 가격이 2027년에 내릴 것이라는 전망과 AI 투자 우려로 11월에 크게 밀렸고, 12/7에는 Bernstein이 Micron 투자의견을 낮췄다는 소식에 다시 내렸습니다. 이 영향으로 SNDK가 ETF 수익률을 깎았습니다."
    ],
    "src": [
     {
-     "t": "경향신문, 12/2 삼성전자·SK hynix",
-     "u": "https://www.khan.co.kr/en/article/202612021719017"
+     "t": "TIKR, SK hynix와 한국 반도체 수출",
+     "u": "https://www.tikr.com/blog/sk-hynix-soars-5-micron-up-6-on-record-korean-chip-exports-and-hbm-pricing"
     },
     {
-     "t": "Finviz, 11/24 반도체 투매",
-     "u": "https://finviz.com/news/427219/us-semiconductor-stocks-extend-losses-as-ai-investment-concerns-tariff-risks-and-rate-expectations-weigh-on-markets"
+     "t": "TechPowerUp, 삼성 DRAM 가격 인상",
+     "u": "https://www.techpowerup.com/355550/samsung-pushes-for-another-20-dram-price-hike-in-q4"
+    },
+    {
+     "t": "Motley Fool, Sandisk 12/7 하락",
+     "u": "https://fool.com/investing/2026/12/07/why-sandisk-stock-just-dropped"
     }
    ],
-   "kick": "미국 반도체 급락 후 반등"
+   "kick": "메모리 가격 인상"
+  },
+  "IGV": {
+   "text": [
+    "PANW는 11/18 회계 1분기 매출이 34억 4,000만 달러로 39% 늘었고 연간 가이던스를 크게 올려, 다음 거래일에 주가가 올랐습니다. FTNT도 같은 날 사이버보안 경고와 엔비디아 실적 호조 분위기 속에 함께 올랐습니다.",
+    "MSFT는 12/4 주에 임원이 11월 Outlook 장애가 클라우드 성장 지표에 영향을 줄 것이라고 밝히고 OpenAI 매출이 정체됐다는 보도가 나오면서 한 주에 8.7% 내렸습니다. ORCL은 12/4에 9.4% 내렸는데 이날 별도 실적이나 공시는 없었습니다."
+   ],
+   "src": [
+    {
+     "t": "XTB, Palo Alto 실적",
+     "u": "https://www.xtb.com/ae-en/market-analysis/news-and-research/palo-alto-earnings-another-record-riding-the-cybersecurity-crisis-wave"
+    },
+    {
+     "t": "Mitrade, Microsoft 주간 하락",
+     "u": "https://www.mitrade.com/insights/news/live-news/article-8-2297895-20261206"
+    },
+    {
+     "t": "Trefis, Oracle 12/4 하락",
+     "u": "https://www.trefis.com/stock/orcl/articles/631844/why-is-oracle-stock-falling/2026-12-07"
+    }
+   ],
+   "kick": "PANW 가이던스 상향"
   },
   "URA": {
    "text": [
-    "CCJ는 11/20 회사 발표가 없는 날 AI 투매 속에서 5.6% 내렸고 이후 52주 신저가를 기록했습니다. 시장에서는 CCJ의 시장가 주식 매각 프로그램이 반등의 걸림돌로 꼽혔습니다.",
-    "OKLO 등 원전 관련주는 AI 전력 수요 기대가 식으면서 함께 급락했습니다. 이 종목들은 회사 고유 재료보다 AI 심리와 금리에 따라 움직인다는 평가가 나왔습니다."
+    "CCJ는 10/30 3분기 실적에서 9개월 순이익이 줄고 연간 우라늄 생산 전망 범위의 상단을 2,150만 파운드에서 2,050만 파운드로 낮춰 그날 10% 가까이 내렸습니다. 이후 11/20에도 별도 발표 없이 5.6% 내려 52주 저점을 새로 썼습니다.",
+    "OKLO와 UEC 같은 원전·우라늄 종목도 AI 관련주 매도가 이어지던 11월에 함께 약했고, Sprott 우라늄 신탁 가격도 11/20에 연중 저점을 기록했습니다."
    ],
    "src": [
     {
-     "t": "Trefis, Cameco 하락",
+     "t": "RTTNews, Cameco 3분기 실적",
+     "u": "https://www.rttnews.com/3706729/cameco-stock-falls-10-after-lower-9-month-profit.aspx?type=alleco"
+    },
+    {
+     "t": "Trefis, Cameco 11/20 하락",
      "u": "https://www.trefis.com/stock/ccj/articles/627836/what-sent-cameco-stock-lower-again/2026-11-23"
     },
     {
-     "t": "Yahoo Finance, 원전주 동반 하락",
+     "t": "Yahoo Finance, 원전·우라늄 종목 약세",
      "u": "https://finance.yahoo.com/sectors/energy/articles/oklo-sinks-5-uranium-energy-172745243.html"
-    },
-    {
-     "t": "TIKR, Cameco 52주 저점",
-     "u": "https://www.tikr.com/blog/cameco-sinks-12-in-a-week-to-a-new-52-week-low-is-the-selling-overdone"
     }
    ],
-   "kick": "AI 전력 테마 냉각"
+   "kick": "카메코 가이던스 하향"
   },
-  "SMH": {
+  "XME": {
    "text": [
-    "11/24 필라델피아 반도체지수가 하루 7.9% 급락했습니다. 데이터센터 투자의 부채 의존과 수익성에 대한 의문, 신용 스프레드 확대, 12월 연준 금리 인상 가능성 96% 반영, 미국의 관세 조사 보도가 겹쳤습니다.",
-    "같은 날 ADI는 실적은 예상을 웃돌았지만 1분기 가이던스 중간값이 시장 예상에 못 미쳐 17.4% 하락했습니다. NVDA는 11/19 젠슨 황의 CEO 사임 보도와 11/23 복귀 발표로 큰 변동을 겪었습니다."
+    "LME 구리 가격이 11월에 약 15% 내려 2011년 9월 이후 가장 큰 월간 하락폭을 기록했고, AI 관련주 약세와 데이터센터 전력 수요 둔화 우려가 원인으로 꼽혔습니다.",
+    "구리 관련 대형 생산업체 11곳의 시가총액이 11/18까지 한 달 동안 약 1,860억 달러 줄어 FCX 같은 구리 비중이 큰 종목이 ETF 수익률을 끌어내렸습니다."
    ],
    "src": [
     {
-     "t": "Finviz, 11/24 반도체 급락 원인",
-     "u": "https://finviz.com/news/427219/us-semiconductor-stocks-extend-losses-as-ai-investment-concerns-tariff-risks-and-rate-expectations-weigh-on-markets"
+     "t": "Crux Investor, 구리 월간 하락",
+     "u": "https://www.cruxinvestor.com/posts/coppers-15-fall-leaves-self-funded-miners-better-placed-to-keep-building"
     },
     {
-     "t": "Finviz, ADI 가이던스 실망",
-     "u": "https://finviz.com/news/426889/analog-devices-shares-fall-as-first-quarter-earnings-guidance-misses-expectations"
+     "t": "IMA, 구리 가격 급락과 생산업체 시총",
+     "u": "https://ima-api.org/copper-price-craters-as-ai-tariff-trades-unwind-wiping-186-billion-off-top-producers-in-a-month/"
     },
     {
-     "t": "NVIDIA 보도자료, 황 CEO 복귀",
-     "u": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+     "t": "Morningstar/Dow Jones, 구리 하락",
+     "u": "https://www.morningstar.com/news/dow-jones/202611255406/copper-slumps-amid-ai-roller-coaster-but-physical-supply-remains-tight-update"
     }
    ],
-   "kick": "AI 투자 회의론"
+   "kick": "구리 15% 급락"
   }
  },
  "stocks": {
@@ -745,19 +753,6 @@
  },
  "runs": [
   [
-   "11/13 10:19 KST",
-   6,
-   6,
-   6,
-   5,
-   "ok",
-   38,
-   1,
-   41,
-   "claude-sonnet-5-5",
-   0.937
-  ],
-  [
    "11/14 10:19 KST",
    6,
    6,
@@ -1003,6 +998,19 @@
    33,
    "claude-sonnet-5-5",
    0.666
+  ],
+  [
+   "12/10 10:20 KST",
+   6,
+   5,
+   6,
+   0,
+   "ok",
+   42,
+   2,
+   46,
+   "claude-sonnet-5-5",
+   1.041
   ]
  ]
 }

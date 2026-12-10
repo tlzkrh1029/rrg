@@ -1,184 +1,203 @@
 {
- "asof": "2026-12-08",
- "prev_asof": "2026-12-07",
+ "asof": "2026-12-09",
+ "prev_asof": "2026-12-08",
  "alerts": [
   {
    "type": "up",
    "H": "ath",
-   "key": "MA",
-   "name": "Mastercard Incorporated",
+   "key": "V",
+   "name": "Visa Inc.",
    "etfs": [
     "XLF"
    ],
-   "over": 0.00706,
+   "over": 0.00908,
    "spy": "none",
    "qqq": "none"
   },
   {
    "type": "up",
    "H": "ath",
-   "key": "MAR",
-   "name": "Marriott International, Inc.",
+   "key": "FNV",
+   "name": "Franco-Nevada Corporation",
    "etfs": [
-    "XLY"
+    "GDX"
    ],
-   "over": 0.00851,
-   "spy": "lit",
-   "qqq": "near"
-  },
-  {
-   "type": "up",
-   "H": "ath",
-   "key": "ADP",
-   "name": "Automatic Data Processing, Inc.",
-   "etfs": [
-    "XLI"
-   ],
-   "over": 0.00714,
+   "over": 0.01977,
    "spy": "none",
    "qqq": "none"
   },
   {
    "type": "up",
    "H": "55",
-   "key": "CMCSA",
-   "name": "Comcast Corporation",
+   "key": "CSCO",
+   "name": "Cisco Systems, Inc.",
    "etfs": [
-    "XLC"
+    "XLK"
    ],
-   "over": 0.04716,
+   "over": 0.01841,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "GE",
+   "name": "GE Aerospace",
+   "etfs": [
+    "XLI",
+    "ITA"
+   ],
+   "over": 0.00983,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "BEAM",
+   "name": "Beam Therapeutics Inc.",
+   "etfs": [
+    "ARKG"
+   ],
+   "over": 0.02254,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "TDG",
+   "name": "TransDigm Group Incorporated",
+   "etfs": [
+    "ITA"
+   ],
+   "over": 0.0265,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "TXG",
+   "name": "10x Genomics, Inc.",
+   "etfs": [
+    "ARKG"
+   ],
+   "over": 0.00843,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "AC",
+   "name": "Air Canada",
+   "etfs": [
+    "JETS"
+   ],
+   "over": 0.05553,
    "spy": "lit",
    "qqq": "lit"
   },
   {
    "type": "down",
    "H": "55",
-   "key": "UBER",
-   "name": "Uber Technologies, Inc.",
+   "key": "BAC",
+   "name": "Bank of America Corporation",
    "etfs": [
-    "XLI"
+    "XLF"
    ],
-   "over": -0.01717
+   "over": -0.00606
   },
   {
    "type": "down",
    "H": "55",
-   "key": "GBCI",
-   "name": "Glacier Bancorp, Inc.",
+   "key": "CRM",
+   "name": "Salesforce, Inc.",
+   "etfs": [
+    "IGV"
+   ],
+   "over": -0.03239
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "UCB",
+   "name": "United Community Banks, Inc.",
    "etfs": [
     "KRE"
    ],
-   "over": -0.01007
+   "over": -0.02292
   },
   {
    "type": "down",
    "H": "55",
-   "key": "AAL",
-   "name": "American Airlines Group Inc.",
+   "key": "WTFC",
+   "name": "Wintrust Financial Corporation",
    "etfs": [
-    "JETS"
+    "KRE"
    ],
-   "over": -0.01199
+   "over": -0.00728
   },
   {
    "type": "down",
    "H": "20",
-   "key": "DAL",
-   "name": "Delta Air Lines, Inc.",
+   "key": "PEP",
+   "name": "PepsiCo, Inc.",
+   "etfs": [
+    "XLP"
+   ],
+   "over": -0.00775
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "LUV",
+   "name": "Southwest Airlines Co.",
    "etfs": [
     "JETS"
    ],
-   "over": -0.00712
+   "over": -0.02813
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "JBLU",
+   "name": "JetBlue Airways Corporation",
+   "etfs": [
+    "JETS"
+   ],
+   "over": -0.00602
   },
   {
    "type": "failed",
    "H": "52w",
-   "key": "TGT",
-   "name": "Target Corporation",
+   "key": "SBUX",
+   "name": "Starbucks Corporation",
    "etfs": [
-    "XLP"
+    "XLY"
    ],
-   "over": -0.01352
-  },
-  {
-   "type": "failed",
-   "H": "52w",
-   "key": "PRAX",
-   "name": "Praxis Precision Medicines, Inc.",
-   "etfs": [
-    "GNOM"
-   ],
-   "over": -0.03968
-  },
-  {
-   "type": "failed",
-   "H": "52w",
-   "key": "CSL",
-   "name": "Carlisle Companies Incorporated",
-   "etfs": [
-    "XHB"
-   ],
-   "over": -0.01597
+   "over": -0.0112
   },
   {
    "type": "failed",
    "H": "55",
-   "key": "TGT",
-   "name": "Target Corporation",
+   "key": "SBUX",
+   "name": "Starbucks Corporation",
    "etfs": [
-    "XLP"
+    "XLY"
    ],
-   "over": -0.01352
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "XEL",
-   "name": "Xcel Energy Inc.",
-   "etfs": [
-    "XLU"
-   ],
-   "over": -0.02242
+   "over": -0.0112
   },
   {
    "type": "failed",
    "H": "20",
-   "key": "TGT",
-   "name": "Target Corporation",
+   "key": "SBUX",
+   "name": "Starbucks Corporation",
    "etfs": [
-    "XLP"
+    "XLY"
    ],
-   "over": -0.01352
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "AEP",
-   "name": "American Electric Power Company, Inc.",
-   "etfs": [
-    "XLU"
-   ],
-   "over": -0.02435
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "XEL",
-   "name": "Xcel Energy Inc.",
-   "etfs": [
-    "XLU"
-   ],
-   "over": -0.02242
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "ABSI",
-   "name": "Absci Corporation",
-   "etfs": [
-    "ARKG"
-   ],
-   "over": -0.05926
+   "over": -0.0112
   }
  ]
 }
