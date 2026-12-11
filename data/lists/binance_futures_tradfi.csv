@@ -55,7 +55,6 @@ CRWDUSDT,CRWD,USDT,EQUITY,TradFi,US,CRWD,constituents,stock,CRWD,"CrowdStrike Ho
 CRWVUSDT,CRWV,USDT,EQUITY,TradFi,US,CRWV,constituents,stock,CRWV,"CoreWeave, Inc. - Class A Common Stock",stock,TRADING,2026-05-18
 CSCOUSDT,CSCO,USDT,EQUITY,TradFi,US,CSCO,constituents,stock,CSCO,"Cisco Systems, Inc. - Common Stock",stock,TRADING,2026-05-15
 CVNAUSDT,CVNA,USDT,EQUITY,TradFi,US,CVNA,constituents,stock,CVNA,Carvana Co. Class A Common Stock,stock,TRADING,2026-09-28
-CYPHUSDT,CYPH,USDT,EQUITY,TradFi,US,CYPH,constituents,stock,CYPH,Cypherpunk Technologies Inc. - Common Stock,stock,TRADING,2026-09-18
 DAMDUSDT,DAMD,USDT,EQUITY,TradFi,US,DAMD,constituents,etf,DAMD,Defiance Daily Target 2X Short AMD ETF,,TRADING,2026-12-08
 DDOGUSDT,DDOG,USDT,EQUITY,TradFi,US,DDOG,constituents,stock,DDOG,"Datadog, Inc. - Class A Common Stock",stock,TRADING,2026-09-02
 DELLUSDT,DELL,USDT,EQUITY,TradFi,US,DELL,constituents,stock,DELL,Dell Technologies Inc. Class C Common Stock,stock,TRADING,2026-06-03
@@ -70,7 +69,7 @@ ETNUSDT,ETN,USDT,EQUITY,TradFi,US,ETN,constituents,stock,ETN,"Eaton Corporation,
 EWJUSDT,EWJ,USDT,EQUITY,TradFi,US,EWJ,constituents,etf,EWJ,iShares MSCI Japan Index Fund,etf,TRADING,2026-03-19
 EWTUSDT,EWT,USDT,EQUITY,TradFi,US,EWT,constituents,etf,EWT,iShares MSCI Taiwan ETF,etf,TRADING,2026-06-01
 EWYUSDT,EWY,USDT,EQUITY,TradFi,US,EWY,constituents,etf,EWY,iShares MSCI South Korea ETF,etf,TRADING,2026-03-16
-EWZSUSDT,EWZS,USDT,EQUITY,TradFi,US,EWZS,constituents,etf,EWZS,iShares MSCI Brazil Small-Cap ETF,etf,TRADING,2026-10-29
+EWZSUSDT,EWZS,USDT,EQUITY,TradFi,US,EWZS,baseAsset,etf,EWZS,iShares MSCI Brazil Small-Cap ETF,etf,TRADING,2026-10-29
 EWZUSDT,EWZ,USDT,EQUITY,TradFi,US,EWZ,constituents,etf,EWZ,iShares MSCI Brazil ETF,etf,TRADING,2026-06-10
 FLEXUSDT,FLEX,USDT,EQUITY,TradFi,US,FLEX,constituents,stock,FLEX,Flex Ltd. - Ordinary Shares,stock,TRADING,2026-07-02
 FLNCUSDT,FLNC,USDT,EQUITY,TradFi,US,FLNC,constituents,stock,FLNC,"Fluence Energy, Inc. - Class A Common Stock",stock,TRADING,2026-05-18

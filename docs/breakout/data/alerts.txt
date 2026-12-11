@@ -1,14 +1,13 @@
-돌파 지도 2026-12-09 (USD 기준, 직전 종가)
-켜진 칸 20일 38/279 (14%) · 55일 36 · 52주 14 · 사상 최고 13 · 이탈 22 · 실패 23
+돌파 지도 2026-12-10 (USD 기준, 직전 종가)
+켜진 칸 20일 25/278 (9%) · 55일 21 · 52주 8 · 사상 최고 7 · 이탈 39 · 실패 21
 
 새 돌파 (1일째)
-  사상 최고: V(XLF), FNV(GDX)
-  55일: CSCO(XLK)*, GE(XLI·ITA)*, BEAM(ARKG)*, TDG(ITA)*
-  20일: TXG(ARKG), AC(JETS)*
+  55일: EOAN(GRID)*
   * SPY 대비로도 켜진 칸
 새 이탈 (1일째)
-  55일 바닥: BAC(XLF), CRM(IGV), UCB(KRE), WTFC(KRE)
-  20일 바닥: PEP(XLP), LUV(JETS), JBLU(JETS)
-오늘 실패한 돌파: SBUX(XLY, 52주), SBUX(XLY, 55일), SBUX(XLY, 20일)
+  55일 바닥: JPM(XLF), WFC(XLF), MS(XLF), C(XLF), GEV(XLI), CEG(XLU), ASML(SMH), TWST(ARKG), PB(KRE), GBCI(KRE), UEC(URA)
+  20일 바닥: BRK.B(XLF), WMT(XLP), MDLZ(XLP), AEP(XLU), XEL(XLU), EXC(XLU), QGEN(GNOM), RS(XME), CSX(PAVE), APA(XOP), HASI(TAN)
+오늘 실패한 돌파: V(XLF, 사상 최고), MA(XLF, 사상 최고), MAR(XLY, 사상 최고), FNV(GDX, 사상 최고), V(XLF, 52주), MA(XLF, 52주), MAR(XLY, 52주), FNV(GDX, 52주), CSCO(XLK, 55일), V(XLF, 55일), MA(XLF, 55일), MAR(XLY, 55일), GE(XLI·ITA, 55일), BEAM(ARKG, 55일), FNV(GDX, 55일), MAR(XLY, 20일), GE(XLI·ITA, 20일), CRWD(IGV, 20일), TXG(ARKG, 20일)
+블록 알림 (20일): XLF ▼6/10 이탈 · XLY ×3/10 실패 · ARKG ×3/10 실패
 
 https://tlzkrh1029.github.io/rrg/breakout/

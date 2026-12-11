@@ -6355,10 +6355,16 @@
    "why": "SK hynix 검색에서 12/8 기사를 찾지 못함"
   },
   "S:000660:2026-12-03": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/09 10:18 KST",
-   "why": "SK hynix 검색에서 12/3 기사를 찾지 못함"
+   "k": "메모리주 연속 반등",
+   "ev": "삼성전자와 SK hynix가 6거래일 연속 반등하며 SK hynix가 3.56% 오름",
+   "src": [
+    {
+     "t": "Bloomingbit 한국 증시 보도",
+     "u": "https://en.bloomingbit.io/feed/news/125814"
+    }
+   ],
+   "by": "claude",
+   "at": "12/11 10:18 KST"
   },
   "S:TXG:2026-12-02": {
    "none": 1,
@@ -6486,9 +6492,9 @@
   },
   "S:PLTR:2026-12-09": {
    "none": 1,
-   "tries": 1,
-   "at": "12/10 10:20 KST",
-   "why": "12/9 Palantir 상승 원인을 두 번 검색했으나 그날 기사를 찾지 못함"
+   "tries": 2,
+   "at": "12/11 10:18 KST",
+   "why": "PLTR 12/9 검색에서 12/1~2, 12/8 자료만 나오고 그날 원인은 확인 못함"
   },
   "S:005930:2026-12-09": {
    "none": 1,
@@ -6504,9 +6510,9 @@
   },
   "S:TSM:2026-12-09": {
    "none": 1,
-   "tries": 1,
-   "at": "12/10 10:20 KST",
-   "why": "TSM 12/9 반도체 시황을 검색했으나 SMH 보다 덜 오른 원인을 적은 기사를 찾지 못함"
+   "tries": 2,
+   "at": "12/11 10:18 KST",
+   "why": "TSM과 반도체 12/9 검색에서 해당일 자료를 찾지 못함"
   },
   "S:BEAM:2026-12-09": {
    "none": 1,
@@ -6519,21 +6525,225 @@
    "tries": 1,
    "at": "12/10 10:20 KST",
    "why": "SharkNinja 12/9 하락을 검색했으나 그날 원인 기사를 찾지 못함"
+  },
+  "E:ARKG:2026-12-10": {
+   "k": "CPI 쇼크와 증시 급락",
+   "ev": "11월 CPI가 전년비 3.7%로 나오고 S&P 500이 2.9% 내려 고위험 성장주가 더 크게 밀림",
+   "src": [
+    {
+     "t": "Dow drops nearly 1,000 points as inflati",
+     "u": "https://www.koreatimes.co.kr/world/20261211/dow-drops-nearly-1000-points-as-inflation-worries-persist"
+    },
+    {
+     "t": "Stock market today: Dow falls 1,500 poin",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/11 10:18 KST"
+  },
+  "E:ITA:2026-12-10": {
+   "k": "CPI 쇼크 속 방어 우위",
+   "ev": "11월 CPI 3.7% 발표로 S&P 500이 2.9% 내리는 가운데 방산주는 상대적으로 덜 밀림",
+   "src": [
+    {
+     "t": "Dow drops nearly 1,000 points as inflati",
+     "u": "https://www.koreatimes.co.kr/world/20261211/dow-drops-nearly-1000-points-as-inflation-worries-persist"
+    }
+   ],
+   "by": "claude",
+   "at": "12/11 10:18 KST"
+  },
+  "E:URA:2026-12-10": {
+   "k": "CPI 쇼크와 증시 급락",
+   "ev": "Fed 금리 인상 다음 날 11월 CPI가 3.7%로 나와 S&P 500이 2.9% 내림",
+   "src": [
+    {
+     "t": "Stock market today: Dow falls 1,500 poin",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+    },
+    {
+     "t": "Dow drops nearly 1,000 points as inflati",
+     "u": "https://www.koreatimes.co.kr/world/20261211/dow-drops-nearly-1000-points-as-inflation-worries-persist"
+    }
+   ],
+   "by": "claude",
+   "at": "12/11 10:18 KST"
+  },
+  "E:GNOM:2026-12-10": {
+   "k": "CPI 쇼크와 증시 급락",
+   "ev": "Fed 금리 인상 다음 날 11월 CPI가 3.7%로 나와 S&P 500이 2.9% 내림",
+   "src": [
+    {
+     "t": "Stock market today: Dow falls 1,500 poin",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+    },
+    {
+     "t": "Dow drops nearly 1,000 points as inflati",
+     "u": "https://www.koreatimes.co.kr/world/20261211/dow-drops-nearly-1000-points-as-inflation-worries-persist"
+    }
+   ],
+   "by": "claude",
+   "at": "12/11 10:18 KST"
+  },
+  "E:XME:2026-12-10": {
+   "k": "CPI 쇼크와 증시 급락",
+   "ev": "11월 CPI 3.7% 발표와 금리 인상 부담으로 S&P 500이 2.9% 내림",
+   "src": [
+    {
+     "t": "Dow drops nearly 1,000 points as inflati",
+     "u": "https://www.koreatimes.co.kr/world/20261211/dow-drops-nearly-1000-points-as-inflation-worries-persist"
+    },
+    {
+     "t": "Stock market today: Dow falls 1,500 poin",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/11 10:18 KST"
+  },
+  "E:XLE:2026-12-10": {
+   "k": "CPI 쇼크 속 방어 우위",
+   "ev": "11월 CPI 3.7% 발표로 S&P 500이 2.9% 내리는 가운데 에너지주는 덜 밀림",
+   "src": [
+    {
+     "t": "Dow drops nearly 1,000 points as inflati",
+     "u": "https://www.koreatimes.co.kr/world/20261211/dow-drops-nearly-1000-points-as-inflation-worries-persist"
+    }
+   ],
+   "by": "claude",
+   "at": "12/11 10:18 KST"
+  },
+  "E:XLRE:2026-12-10": {
+   "k": "CPI 쇼크 속 방어 우위",
+   "ev": "11월 CPI 3.7% 발표로 S&P 500이 2.9% 내리는 가운데 부동산주는 덜 밀림",
+   "src": [
+    {
+     "t": "Dow drops nearly 1,000 points as inflati",
+     "u": "https://www.koreatimes.co.kr/world/20261211/dow-drops-nearly-1000-points-as-inflation-worries-persist"
+    }
+   ],
+   "by": "claude",
+   "at": "12/11 10:18 KST"
+  },
+  "E:PAVE:2026-12-10": {
+   "k": "CPI 쇼크와 증시 급락",
+   "ev": "Fed 금리 인상 다음 날 11월 CPI가 3.7%로 나와 Dow가 3.1% 내림",
+   "src": [
+    {
+     "t": "Stock market today: Dow falls 1,500 poin",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+    },
+    {
+     "t": "Dow drops nearly 1,000 points as inflati",
+     "u": "https://www.koreatimes.co.kr/world/20261211/dow-drops-nearly-1000-points-as-inflation-worries-persist"
+    }
+   ],
+   "by": "claude",
+   "at": "12/11 10:18 KST"
+  },
+  "S:APP:2026-12-08": {
+   "k": "Stifel Buy 개시",
+   "ev": "Stifel이 목표가 $550으로 Buy 개시하고 인터넷 최선호주로 꼽아 10% 오름",
+   "src": [
+    {
+     "t": "AppLovin Soars 10% on Stifel Top-Pick Ca",
+     "u": "https://www.tikr.com/blog/applovin-soars-10-on-stifel-top-pick-call-as-ceo-touts-model-update-a-new-period-of-prosperity"
+    },
+    {
+     "t": "Stifel's $550 Target Says AppLovin's Sel",
+     "u": "https://www.tikr.com/blog/stifels-550-target-says-applovins-selloff-went-too-far-a-short-seller-disagrees"
+    }
+   ],
+   "by": "claude",
+   "at": "12/11 10:18 KST"
+  },
+  "S:CMCSA:2026-12-08": {
+   "k": "AT&T CEO 발언에 케이블 반등",
+   "ev": "AT&T CEO가 4분기 브로드밴드 부진을 계절적이라 말해 Charter 13%, Comcast 7% 오름",
+   "src": [
+    {
+     "t": "Charter Soars 13%, Comcast Up 7% as AT&T",
+     "u": "https://www.tikr.com/blog/charter-soars-13-comcast-up-7-as-att-ceo-calls-q4-typically-just-not-a-great-broadband-quarter"
+    }
+   ],
+   "by": "claude",
+   "at": "12/11 10:18 KST"
+  },
+  "S:MSFT:2026-12-01": {
+   "k": "AI 지출 우려",
+   "ev": "AI 투자 부담과 AI주 매도로 20일 저점까지 밀리며 조정이 깊어짐",
+   "src": [
+    {
+     "t": "Microsoft stock tests 20-day low as corr",
+     "u": "https://journalarta.com/en/2026/12/01/microsoft-stock-tests-20-day-low-at-478-29-as-correction-deepens/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/11 10:18 KST"
+  },
+  "S:TEM:2026-12-10": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/11 10:18 KST",
+   "why": "TEM 12/10 하락 검색을 3회 했으나 종목 고유 뉴스가 없고 시장 급락 외 원인을 확인하지 못함"
+  },
+  "S:688825:2026-12-09": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/11 10:18 KST",
+   "why": "CXMT 12/9 상승 원인을 담은 기사를 검색에서 찾지 못함"
+  },
+  "S:000660:2026-12-10": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/11 10:18 KST",
+   "why": "SK hynix, Samsung 12/10 종가 보도를 검색했으나 해당일 기사가 없음"
+  },
+  "S:005930:2026-12-10": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/11 10:18 KST",
+   "why": "Samsung 12/10 상승 원인 기사를 검색에서 찾지 못함"
+  },
+  "S:BA:2026-12-09": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/11 10:18 KST",
+   "why": "Boeing 12/9 검색에서 11월 감원 보도만 나오고 그날 하락 원인은 확인 못함"
+  },
+  "S:RGLD:2026-12-10": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/11 10:18 KST",
+   "why": "금속 시세와 RGLD 12/10 검색에 해당일 자료가 없음"
+  },
+  "S:ABBV:2026-12-10": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/11 10:18 KST",
+   "why": "ABBV 12/10 검색에서 해당일 원인 기사를 찾지 못함"
+  },
+  "S:BMRN:2026-12-09": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/11 10:18 KST",
+   "why": "BMRN 12/9 검색 2회에도 해당일 뉴스가 없음"
+  },
+  "S:KAP:2026-12-07": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/11 10:18 KST",
+   "why": "우라늄 업종 12월 검색에서 12/7 Kazatomprom 원인 기사를 찾지 못함"
+  },
+  "S:NXE:2026-12-08": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/11 10:18 KST",
+   "why": "우라늄 업종 12월 검색에서 12/8 NexGen 원인 기사를 찾지 못함"
   }
  },
  "runs": [
-  [
-   "11/14 10:19 KST",
-   40,
-   8,
-   32,
-   "ok",
-   37,
-   0,
-   39,
-   "claude-sonnet-5-5",
-   0.949
-  ],
   [
    "11/17 10:17 KST",
    24,
@@ -6761,6 +6971,18 @@
    45,
    "claude-sonnet-5-5",
    0.96
+  ],
+  [
+   "12/11 10:18 KST",
+   24,
+   12,
+   12,
+   "ok",
+   25,
+   0,
+   27,
+   "claude-sonnet-5-5",
+   0.628
   ]
  ]
 }

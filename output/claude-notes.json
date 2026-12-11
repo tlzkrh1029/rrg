@@ -1,111 +1,82 @@
 {
- "asof": "2026-12-09",
- "at": "12/10 10:20 KST",
+ "asof": "2026-12-10",
+ "at": "12/11 10:18 KST",
  "etfs": {
   "XLC": {
    "text": [
-    "TTWO는 11/9 실적 발표에서 GTA VI의 11/19 출시 일정을 재확인하고 연간 순예약 가이던스를 유지했으며, 다음 거래일에 주가가 크게 올랐습니다. DIS는 11/17 회계 4분기 실적에서 조정 주당순이익 1.77달러로 시장 예상을 웃돌았고 스트리밍 영업이익이 8억 2,400만 달러로 늘었으며 2027 회계연도 전망을 유지했습니다.",
-    "반면 알파벳은 AI 투자 부담 우려 속에 11/25 장중 4% 넘게 내려 GOOG와 GOOGL이 지수 상대 수익률을 깎았습니다."
+    "11월 중순 미국 증시는 AI 투자 회수에 대한 의문과 12월 금리 인상 전망 때문에 기술·소프트웨어 중심으로 크게 밀렸습니다.",
+    "XLC에서는 APP가 12/1 Susquehanna와 12/8 Stifel의 매수 의견 개시로 반등했고, DIS는 11/17 분기 실적에서 조정 EPS가 시장 예상치를 웃돌았으며 2027 회계연도 EPS 두 자릿수 성장 목표를 유지했습니다."
    ],
    "src": [
     {
-     "t": "Motley Fool, TTWO 실적 후 주가",
-     "u": "https://www.fool.com/investing/2026/11/10/why-take-two-stock-s-got-game-today/"
+     "t": "Business Today (11/17 증시 마감)",
+     "u": "https://www.businesstoday.com.my/2026/11/18/us-stocks-extend-losses-as-nvidia-earnings-fail-to-ease-ai-concerns/"
     },
     {
-     "t": "Finviz, Disney 4분기 실적",
+     "t": "TIKR (APP, Stifel 개시)",
+     "u": "https://www.tikr.com/blog/applovin-soars-10-on-stifel-top-pick-call-as-ceo-touts-model-update-a-new-period-of-prosperity"
+    },
+    {
+     "t": "Finviz (Disney 분기 실적)",
      "u": "https://finviz.com/news/424018/disney-beats-fourth-quarter-earnings-estimates-as-streaming-revenue-rises-19"
-    },
-    {
-     "t": "Motley Fool, Alphabet 11/25 하락",
-     "u": "https://fool.com/investing/2026/11/25/why-alphabet-stock-fell-today"
     }
    ],
-   "kick": "TTWO·DIS 실적"
+   "kick": "AI주 급락 속 APP·DIS 선방"
   },
   "DRAM": {
    "text": [
-    "SK hynix 강세 쪽에서는 11월 한국 반도체 수출이 전년 대비 264.9% 늘어난 630억 달러로 사상 최대를 기록했다는 12/1 보도가 있었고, 삼성전자가 4분기 DRAM 가격을 3분기보다 20% 더 올렸다는 보도도 나왔습니다.",
-    "SNDK는 NAND 가격이 2027년에 내릴 것이라는 전망과 AI 투자 우려로 11월에 크게 밀렸고, 12/7에는 Bernstein이 Micron 투자의견을 낮췄다는 소식에 다시 내렸습니다. 이 영향으로 SNDK가 ETF 수익률을 깎았습니다."
+    "11월 메모리 주식은 AI 인프라 투자 비용을 누가 부담하느냐는 의문과 공급 과잉 우려로 크게 내렸습니다.",
+    "12/1 한국의 11월 반도체 수출이 전년 대비 264.9% 늘었다는 발표가 나왔고, 같은 날 Micron CEO가 UBS 콘퍼런스에서 2027년과 2028년 공급이 2026년보다 빠듯할 것이라고 말하면서 SK hynix가 18% 오르는 등 메모리 주식이 반등했습니다."
    ],
    "src": [
     {
-     "t": "TIKR, SK hynix와 한국 반도체 수출",
-     "u": "https://www.tikr.com/blog/sk-hynix-soars-5-micron-up-6-on-record-korean-chip-exports-and-hbm-pricing"
+     "t": "TIKR (메모리주 주간 반등)",
+     "u": "https://www.tikr.com/blog/micron-soars-20-in-a-week-sk-hynix-up-18-as-its-ceo-calls-memory-a-strategic-asset"
     },
     {
-     "t": "TechPowerUp, 삼성 DRAM 가격 인상",
-     "u": "https://www.techpowerup.com/355550/samsung-pushes-for-another-20-dram-price-hike-in-q4"
-    },
-    {
-     "t": "Motley Fool, Sandisk 12/7 하락",
-     "u": "https://fool.com/investing/2026/12/07/why-sandisk-stock-just-dropped"
+     "t": "Korea JoongAng Daily (삼성·SK hynix 하락)",
+     "u": "https://www.koreajoongangdaily.com/business/samsung-sk-hynix-ai-memory-record-earnings-supply-shortage/12984231"
     }
    ],
-   "kick": "메모리 가격 인상"
+   "kick": "메모리 반등·11월 수출 급증"
   },
   "IGV": {
    "text": [
-    "PANW는 11/18 회계 1분기 매출이 34억 4,000만 달러로 39% 늘었고 연간 가이던스를 크게 올려, 다음 거래일에 주가가 올랐습니다. FTNT도 같은 날 사이버보안 경고와 엔비디아 실적 호조 분위기 속에 함께 올랐습니다.",
-    "MSFT는 12/4 주에 임원이 11월 Outlook 장애가 클라우드 성장 지표에 영향을 줄 것이라고 밝히고 OpenAI 매출이 정체됐다는 보도가 나오면서 한 주에 8.7% 내렸습니다. ORCL은 12/4에 9.4% 내렸는데 이날 별도 실적이나 공시는 없었습니다."
+    "PANW는 11/18 회계 1분기 실적에서 EPS와 매출이 시장 예상치를 웃돌았고 연간 매출 가이던스를 14.55B달러(중간값)로 올렸으며, 450만 달러 규모가 아닌 45억 달러 규모의 Applied Compute 인수도 함께 발표했습니다.",
+    "SNPS는 12/8 분기 매출 2.612B달러와 약 14B달러의 수주잔고를 발표했고, 다음 분기 가이던스가 시장 예상치를 웃돌았습니다."
    ],
    "src": [
     {
-     "t": "XTB, Palo Alto 실적",
-     "u": "https://www.xtb.com/ae-en/market-analysis/news-and-research/palo-alto-earnings-another-record-riding-the-cybersecurity-crisis-wave"
+     "t": "StockStory (PANW 분기 실적)",
+     "u": "https://stockstory.org/us/stocks/nasdaq/panw/news/earnings/palo-alto-networks-beats-expectations-in-strong-q3-cy2026-stock-jumps-127percent"
     },
     {
-     "t": "Mitrade, Microsoft 주간 하락",
-     "u": "https://www.mitrade.com/insights/news/live-news/article-8-2297895-20261206"
+     "t": "SEC-API (PANW 실적 분석)",
+     "u": "https://sec-api.io/insights/palo-alto-networks-panw-q1-fy2027-earnings-revenue-39-ngs-arr-9-73bn-and-a-4-5bn-applied-compute-deal-sec-filing-analysis"
     },
     {
-     "t": "Trefis, Oracle 12/4 하락",
-     "u": "https://www.trefis.com/stock/orcl/articles/631844/why-is-oracle-stock-falling/2026-12-07"
+     "t": "Finviz (Synopsys 실적 보도자료)",
+     "u": "https://finviz.com/news/431407/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026"
     }
    ],
-   "kick": "PANW 가이던스 상향"
+   "kick": "PANW·SNPS 실적 호조"
   },
   "URA": {
    "text": [
-    "CCJ는 10/30 3분기 실적에서 9개월 순이익이 줄고 연간 우라늄 생산 전망 범위의 상단을 2,150만 파운드에서 2,050만 파운드로 낮춰 그날 10% 가까이 내렸습니다. 이후 11/20에도 별도 발표 없이 5.6% 내려 52주 저점을 새로 썼습니다.",
-    "OKLO와 UEC 같은 원전·우라늄 종목도 AI 관련주 매도가 이어지던 11월에 함께 약했고, Sprott 우라늄 신탁 가격도 11/20에 연중 저점을 기록했습니다."
+    "URA 최대 종목인 CCJ가 3분기 실적에서 Key Lake 공장의 정비 기간이 길어져 생산이 줄고 비용이 늘면서 조정 순손실 C$2백만을 냈고, US$10억 규모의 신규 주식 매각 프로그램도 알려져 희석 우려가 생겼습니다.",
+    "같은 기간 Sprott Physical Uranium Trust의 시장 가격은 11월 한 달 7.11% 내렸고, 우라늄 광산주는 현물·장기 가격 대비 할인 거래된다는 분석도 나왔습니다."
    ],
    "src": [
     {
-     "t": "RTTNews, Cameco 3분기 실적",
-     "u": "https://www.rttnews.com/3706729/cameco-stock-falls-10-after-lower-9-month-profit.aspx?type=alleco"
+     "t": "TIKR (Cameco 3분기)",
+     "u": "https://www.tikr.com/blog/cameco-slides-after-a-c2-million-q3-loss-as-westinghouse-holds-the-greatest-growth-potential"
     },
     {
-     "t": "Trefis, Cameco 11/20 하락",
-     "u": "https://www.trefis.com/stock/ccj/articles/627836/what-sent-cameco-stock-lower-again/2026-11-23"
-    },
-    {
-     "t": "Yahoo Finance, 원전·우라늄 종목 약세",
-     "u": "https://finance.yahoo.com/sectors/energy/articles/oklo-sinks-5-uranium-energy-172745243.html"
+     "t": "RTTNews (Cameco 가이던스 조정)",
+     "u": "https://www.rttnews.com/3706590/cameco-9-month-profit-falls-narrows-fy26-guidance.aspx"
     }
    ],
-   "kick": "카메코 가이던스 하향"
-  },
-  "XME": {
-   "text": [
-    "LME 구리 가격이 11월에 약 15% 내려 2011년 9월 이후 가장 큰 월간 하락폭을 기록했고, AI 관련주 약세와 데이터센터 전력 수요 둔화 우려가 원인으로 꼽혔습니다.",
-    "구리 관련 대형 생산업체 11곳의 시가총액이 11/18까지 한 달 동안 약 1,860억 달러 줄어 FCX 같은 구리 비중이 큰 종목이 ETF 수익률을 끌어내렸습니다."
-   ],
-   "src": [
-    {
-     "t": "Crux Investor, 구리 월간 하락",
-     "u": "https://www.cruxinvestor.com/posts/coppers-15-fall-leaves-self-funded-miners-better-placed-to-keep-building"
-    },
-    {
-     "t": "IMA, 구리 가격 급락과 생산업체 시총",
-     "u": "https://ima-api.org/copper-price-craters-as-ai-tariff-trades-unwind-wiping-186-billion-off-top-producers-in-a-month/"
-    },
-    {
-     "t": "Morningstar/Dow Jones, 구리 하락",
-     "u": "https://www.morningstar.com/news/dow-jones/202611255406/copper-slumps-amid-ai-roller-coaster-but-physical-supply-remains-tight-update"
-    }
-   ],
-   "kick": "구리 15% 급락"
+   "kick": "CCJ 적자·UEC 실적"
   }
  },
  "stocks": {
@@ -749,22 +720,121 @@
    ],
    "asof": "2026-12-08",
    "at": "12/09 10:18 KST"
+  },
+  "TSLA": {
+   "text": [
+    "12/3 주주총회가 열렸고, 12/7에 Tesla와 SpaceX는 합병 협상을 끝냈다고 밝혔습니다. 양측 특별위원회가 합병 후 가치 산정에 합의하지 못했고, CNBC 보도로는 Tesla 주가에 10~30% 프리미엄을 두는 방안이 논의됐지만 간극이 좁혀지지 않았습니다.",
+    "이 소식이 12/7 주의 −15.3% 하락과 이어지며, 앞선 11/23 주의 +15.7% 반등은 합병 기대가 커졌던 시기와 겹칩니다."
+   ],
+   "src": [
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+    },
+    {
+     "t": "NBC News",
+     "u": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248"
+    },
+    {
+     "t": "InvestmentNews (Reuters 인용)",
+     "u": "https://www.investmentnews.com/equities/spacex-tesla-merger-talks-collapse-as-valuation-gap-sinks-megadeal/269343"
+    }
+   ],
+   "asof": "2026-12-10",
+   "at": "12/11 10:18 KST"
+  },
+  "MOD": {
+   "text": [
+    "11/18 시카고에서 Investor Day를 열었고, 11/19와 11/23에 Cantor Fitzgerald와 DA Davidson이 목표가를 각각 200달러와 250달러로 올렸습니다.",
+    "12/4에 Bloomberg가 Samsung이 약 150억 달러에 인수를 추진한다고 보도했고, 12/8에 Samsung Electronics가 주당 267.35달러 현금, 약 145억 달러에 인수하는 합병 계약을 체결했다고 발표했습니다. 이 소식이 12/7 주의 +77.4% 급등과 이어지고, 완료는 2027년 중반으로 예상됩니다."
+   ],
+   "src": [
+    {
+     "t": "SEC 8-K 보도자료",
+     "u": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm"
+    },
+    {
+     "t": "Bloomberg Government",
+     "u": "https://news.bgov.com/esg/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions"
+    }
+   ],
+   "asof": "2026-12-10",
+   "at": "12/11 10:18 KST"
+  },
+  "CCJ": {
+   "text": [
+    "Cameco는 3분기에 Key Lake 공장의 정비 기간이 길어져 생산이 줄고 비용이 늘면서 조정 순손실 C$2백만을 기록했고, 연간 생산 가이던스를 19.5~20.5백만 파운드로 좁혔습니다. 이 소식과 US$10억 규모의 신규 주식 매각 프로그램이 알려지며 11/16 주의 −18.0% 하락과 이어집니다.",
+    "Westinghouse 지분 몫의 조정 EBITDA는 15% 늘어 C$143백만이었고, 12월에는 Westinghouse IPO 가치를 따지는 기사가 이어졌습니다."
+   ],
+   "src": [
+    {
+     "t": "TIKR (Cameco 3분기)",
+     "u": "https://www.tikr.com/blog/cameco-slides-after-a-c2-million-q3-loss-as-westinghouse-holds-the-greatest-growth-potential"
+    },
+    {
+     "t": "RTTNews",
+     "u": "https://www.rttnews.com/3706590/cameco-9-month-profit-falls-narrows-fy26-guidance.aspx"
+    }
+   ],
+   "asof": "2026-12-10",
+   "at": "12/11 10:18 KST"
+  },
+  "TWST": {
+   "text": [
+    "Twist는 11/12 회계 4분기 실적에서 매출 126.6M달러로 시장 예상치를 웃돌았고, 2027 회계연도 매출을 550~560M달러로 제시했으며 지분 매각과 ATM 프로그램으로 약 4억 2,500만 달러를 조달했다고 밝혔습니다. 그날 주가는 내렸습니다.",
+    "11/16에는 연간 보고서(10-K)를 제출했습니다. 이후 12/7 주의 −8.6% 하락에 대한 개별 사건은 확인하지 못했습니다."
+   ],
+   "src": [
+    {
+     "t": "SEC 8-K 보도자료",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001581280/000158128026000053/twst-2026930xex991.htm"
+    },
+    {
+     "t": "Finviz (FY27 가이던스 분석)",
+     "u": "https://finviz.com/news/421897/twist-bioscience-beats-and-exits-fy26-at-28-growth-but-an-in-line-fy27-guide-implies-slower-growth-ahead"
+    }
+   ],
+   "asof": "2026-12-10",
+   "at": "12/11 10:18 KST"
+  },
+  "APP": {
+   "text": [
+    "AppLovin은 12/1에 Susquehanna가 Positive 의견과 목표가 550달러로 분석을 시작하면서 오른 데 이어, 12/8에는 Stifel이 Buy 의견과 550달러 목표가로 분석을 시작하며 Meta와 함께 최선호주로 꼽았습니다.",
+    "같은 12/8에 Culper Research가 AppLovin 공매도 포지션을 공개하며 전자상거래 광고 성장이 사기성 온라인 상점에서 나온다고 주장했습니다. CEO는 같은 날 콘퍼런스에서 다음 모델 전면 적용을 2027년 우선과제로 말했습니다."
+   ],
+   "src": [
+    {
+     "t": "TIKR (Stifel 개시, Culper)",
+     "u": "https://www.tikr.com/blog/applovin-soars-10-on-stifel-top-pick-call-as-ceo-touts-model-update-a-new-period-of-prosperity"
+    },
+    {
+     "t": "TIKR (Susquehanna 개시)",
+     "u": "https://www.tikr.com/blog/applovin-soars-6-on-bullish-susquehanna-initiation-with-550-price-target"
+    }
+   ],
+   "asof": "2026-12-10",
+   "at": "12/11 10:18 KST"
+  },
+  "NEE": {
+   "text": [
+    "NextEra는 12/8 Dominion Energy와 함께 사우스캐롤라이나 합병 심사에서 감독 당국 사무국 등과 합의서를 체결했습니다. 주주 부담 고객 혜택 4억 9,900만 달러를 제공하고, 이 중 4억 9,400만 달러로 V.C. Summer 부과금을 앞당겨 끝내는 내용입니다.",
+    "합병은 668억 달러 규모이며 사우스캐롤라이나 공공서비스위원회의 승인 등 절차가 남아 있습니다. 12/4와 12/2에는 자회사 FPL이 채권을 발행했다는 공시가 있었습니다. 12/7 주의 −5.7% 하락에 대한 개별 원인은 확인하지 못했습니다."
+   ],
+   "src": [
+    {
+     "t": "Finviz (NextEra·Dominion 보도자료)",
+     "u": "https://finviz.com/news/431278/nextera-energy-and-dominion-energy-reach-south-carolina-agreement-and-stipulation-of-settlement-to-end-vc-summer-surcharge-early-and-restore-sceg"
+    },
+    {
+     "t": "Placera (보도자료 전문)",
+     "u": "https://www.placera.se/pressmeddelanden/dominion-energy-nextera-energy-and-dominion-energy-reach-south-carolina-agreement-and-stipulation-of-settlement-to-end-v-c-summer-surcharge-early-and-restore-sceg-20261208"
+    }
+   ],
+   "asof": "2026-12-10",
+   "at": "12/11 10:18 KST"
   }
  },
  "runs": [
-  [
-   "11/14 10:19 KST",
-   6,
-   6,
-   6,
-   6,
-   "ok",
-   32,
-   0,
-   34,
-   "claude-sonnet-5-5",
-   0.78
-  ],
   [
    "11/17 10:17 KST",
    6,
@@ -1011,6 +1081,19 @@
    46,
    "claude-sonnet-5-5",
    1.041
+  ],
+  [
+   "12/11 10:18 KST",
+   6,
+   4,
+   6,
+   6,
+   "ok",
+   28,
+   4,
+   34,
+   "claude-sonnet-5-5",
+   0.741
   ]
  ]
 }

@@ -1,27 +1,27 @@
-돌파 지도 주간 브리핑 · 종가 2026-12-09 · 구성종목 2026-12-10
+돌파 지도 주간 브리핑 · 종가 2026-12-10 · 구성종목 2026-12-11
 
 켜진 칸 (지평별)
-  USD: 20일 38/279 (14%) · 55일 36 · 52주 14 · 사상 최고 13 · 이탈 22 · 실패 23
-  QQQ 대비: 20일 37/279 (13%) · 55일 38 · 52주 16 · 사상 최고 13 · 이탈 27 · 실패 20
-  SPY 대비: 20일 55/279 (20%) · 55일 44 · 52주 20 · 사상 최고 16 · 이탈 28 · 실패 18
+  USD: 20일 25/278 (9%) · 55일 21 · 52주 8 · 사상 최고 7 · 이탈 39 · 실패 21
+  QQQ 대비: 20일 38/278 (14%) · 55일 36 · 52주 11 · 사상 최고 8 · 이탈 25 · 실패 19
+  SPY 대비: 20일 60/278 (22%) · 55일 47 · 52주 21 · 사상 최고 17 · 이탈 25 · 실패 23
 
 켜진 비율이 높은 블록 (USD 20일)
-  XHB 주택건설 5/10 ×1 · SPY 대비 1/10
-  ITA 항공우주·방산 4/10 · SPY 대비 7/10
   XLK 기술 3/10 ▼1 ×1 · SPY 대비 3/10
-  XLY 경기소비재 3/10 ×2 · SPY 대비 3/10
-  IGV 소프트웨어 3/10 ▼3 ×1 · SPY 대비 3/10
-  XLC 커뮤니케이션 2/10 ×3 · SPY 대비 3/10
-이탈이 몰린 블록 (USD 20일): KRE ▼10/10 · IGV ▼3/10 · JETS ▼3/10 · XLK ▼1/10
+  ITA 항공우주·방산 3/10 ×1 · SPY 대비 6/10
+  XLI 산업재 2/10 ▼1 ×1 · SPY 대비 3/10
+  IGV 소프트웨어 2/10 ▼3 ×1 · SPY 대비 3/10
+  XBI 바이오 2/10 · SPY 대비 6/10
+  TAN 태양광 2/10 ▼1 · SPY 대비 2/10
+이탈이 몰린 블록 (USD 20일): KRE ▼10/10 · XLF ▼6/10 · XLU ▼4/10 · XLP ▼3/10
 
 켜진 칸 (USD, 가장 높은 지평; * 는 SPY 대비로도 켜짐)
-  사상 최고 11: FNV(GDX) 1일, V(XLF) 1일, ADP(XLI) 2일, MA(XLF) 2일, MAR(XLY) 2일*, WELL(XLRE) 4일*, PANW(XLK·IGV) 5일*, PG(XLP) 6일, AMGN(XLV·XBI) 6일*, SN(XHB) 10일, DUK(XLU) 10일
-  52주 1: BIIB(XBI) 5일*
-  55일 20: TDG(ITA) 1일*, BEAM(ARKG) 1일*, CSCO(XLK) 1일*, GE(XLI·ITA) 1일*, MOD(XHB) 2일*, CMCSA(XLC) 2일*, VZ(XLC) 4일, GD(ITA) 4일*, MCD(XLY) 4일, NOC(ITA) 5일*, RTX(XLI·ITA) 5일*, DORL(TAN) 6일*, ENLT(TAN) 6일*, SO(XLU) 6일, TTWO(XLC) 8일*, PRAX(GNOM) 9일, IBP(XHB) 10일*, CSL(XHB) 10일, LOW(XLY·XHB) 10일, O(XLRE) 10일
-  20일 9: AC(JETS) 1일*, TXG(ARKG) 1일, LMT(ITA) 5일, CRWD(IGV) 5일*, PLTR(XLK·IGV) 7일*, TRGP(XLE) 7일*, HWM(ITA) 7일*, ARE(URA) 8일*, BNTX(GNOM) 8일
+  사상 최고 5: ADP(XLI) 3일, WELL(XLRE) 5일*, PANW(XLK·IGV) 6일*, PG(XLP) 7일, AMGN(XLV·XBI) 7일*
+  52주 1: BIIB(XBI) 6일*
+  55일 13: EOAN(GRID) 1일*, TDG(ITA) 2일*, MOD(XHB) 3일*, CMCSA(XLC) 3일*, VZ(XLC) 5일*, GD(ITA) 5일, MCD(XLY) 5일*, NOC(ITA) 6일*, RTX(XLI·ITA) 6일*, DORL(TAN) 7일*, ENLT(TAN) 7일*, SO(XLU) 7일, PRAX(GNOM) 10일
+  20일 7: AC(JETS) 2일*, CSCO(XLK) 6일*, LMT(XLI·ITA) 6일, FNV(GDX) 6일*, TRGP(XLE) 8일*, PLTR(XLK·IGV) 8일*, HWM(ITA) 8일*
 
-약세 신호 43: MSFT(XLK·IGV) 55일 이탈 7일, INTC(XLK) 실패, BAC(XLF) 55일 이탈 1일, JNJ(XLV) 20일 이탈 5일, TSLA(XLY·GRID) 실패, SBUX(XLY) 실패, META(XLC) 실패, APP(XLC·IGV) 실패, TMUS(XLC) 실패, GEV(XLI) 실패, UBER(XLI) 55일 이탈 2일, TGT(XLP) 실패, PEP(XLP) 20일 이탈 1일, AEP(XLU) 실패, XEL(XLU) 실패, MLM(XLB) 실패, APD(XLB) 실패, ORCL(IGV) 55일 이탈 4일, CRM(IGV) 55일 이탈 1일, QGEN(GNOM) 20일 이탈 7일, ABSI(ARKG) 실패, BEAM(ARKG) 실패, VLY(KRE) 20일 이탈 5일, PB(KRE) 20일 이탈 5일, UCB(KRE) 55일 이탈 1일, UBSI(KRE) 55일 이탈 5일, OZK(KRE) 20일 이탈 7일, EBC(KRE) 55일 이탈 3일, WTFC(KRE) 55일 이탈 1일, NIC(KRE) 55일 이탈 3일, GBCI(KRE) 20일 이탈 6일, HOMB(KRE) 55일 이탈 5일, MAS(XHB) 실패, MTRN(XME) 실패, ARE(URA) 실패, URI(PAVE) 실패, CSX(PAVE) 실패, PWR(GRID) 실패, JCI(GRID) 실패, ABBN(GRID) 실패, LUV(JETS) 20일 이탈 1일, ALGT(JETS) 20일 이탈 3일, JBLU(JETS) 20일 이탈 1일
+약세 신호 62: MSFT(XLK·IGV) 55일 이탈 8일, CSCO(XLK) 실패, INTC(XLK) 실패, BRK.B(XLF) 20일 이탈 1일, JPM(XLF) 55일 이탈 1일, V(XLF) 실패, MA(XLF) 실패, BAC(XLF) 55일 이탈 2일, WFC(XLF) 55일 이탈 1일, MS(XLF) 55일 이탈 1일, C(XLF) 55일 이탈 1일, JNJ(XLV) 20일 이탈 6일, TSLA(XLY) 실패, SBUX(XLY) 실패, MAR(XLY) 실패, GE(XLI·ITA) 실패, GEV(XLI) 55일 이탈 1일, WMT(XLP) 20일 이탈 1일, TGT(XLP) 실패, MDLZ(XLP) 20일 이탈 1일, PEP(XLP) 20일 이탈 2일, CEG(XLU) 55일 이탈 1일, AEP(XLU) 20일 이탈 1일, XEL(XLU) 20일 이탈 1일, EXC(XLU) 20일 이탈 1일, MLM(XLB) 실패, APD(XLB) 실패, ASML(SMH) 55일 이탈 1일, CRWD(IGV) 실패, ORCL(IGV) 55일 이탈 5일, CRM(IGV) 55일 이탈 2일, QGEN(GNOM) 20일 이탈 1일, TXG(ARKG) 실패, TWST(ARKG) 55일 이탈 1일, ABSI(ARKG) 실패, BEAM(ARKG) 실패, VLY(KRE) 20일 이탈 6일, PB(KRE) 55일 이탈 1일, OZK(KRE) 20일 이탈 8일, UBSI(KRE) 55일 이탈 6일, EBC(KRE) 55일 이탈 4일, WTFC(KRE) 55일 이탈 2일, UCB(KRE) 55일 이탈 2일, GBCI(KRE) 55일 이탈 1일, HOMB(KRE) 55일 이탈 6일, EWBC(KRE) 55일 이탈 6일, MAS(XHB) 실패, RS(XME) 20일 이탈 1일, MTRN(XME) 실패, MP(XME) 실패, UEC(URA) 55일 이탈 1일, ARE(URA) 실패, URI(PAVE) 실패, CSX(PAVE) 20일 이탈 1일, PWR(PAVE·GRID) 실패, FNV(GDX) 실패, JCI(GRID) 실패, ABBN(GRID) 실패, APA(XOP) 20일 이탈 1일, HASI(TAN) 20일 이탈 1일, LUV(JETS) 20일 이탈 2일, ALGT(JETS) 20일 이탈 4일
 
-켜진 종목 41 중 크립토 거래소 상장 8 (목록 2026-12-10)
+켜진 종목 26 중 크립토 거래소 상장 5 (목록 2026-12-11)
 
 https://tlzkrh1029.github.io/rrg/breakout/
