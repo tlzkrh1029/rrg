@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:05:54Z",
+  "generated_at": "2026-12-12T01:06:45Z",
   "binance_equity_catalog_error": null,
   "binance_spot_bstocks": {
     "count": 125,
@@ -15,29 +15,29 @@
     "missing_from_TRD_GRP_261": []
   },
   "binance_futures_tradfi": {
-    "count": 242,
+    "count": 243,
     "by_asset_class": {
       "etf": 50,
-      "stock": 179,
+      "stock": 180,
       "unknown": 13
     },
     "exchange_info_source": "https://www.binance.com",
-    "exchange_info_server_time": "2026-12-11T01:01:01Z",
+    "exchange_info_server_time": "2026-12-11T14:27:58Z",
     "trading_but_not_in_exchange_info": [],
     "by_underlying_type": {
       "CN_EQUITY": 2,
-      "EQUITY": 212,
+      "EQUITY": 213,
       "HK_EQUITY": 17,
       "KR_EQUITY": 8,
       "TW_EQUITY": 3
     }
   },
   "hyperliquid_hip3_stocks": {
-    "count": 159,
+    "count": 160,
     "by_asset_class": {
       "etf": 26,
       "stock": 120,
-      "unknown": 13
+      "unknown": 14
     },
     "uncategorized_coins": [
       "xyz:ACN",
@@ -51,6 +51,7 @@
       "xyz:APP",
       "mkts:BVIV",
       "io:EWY",
+      "io:AMD",
       "io:SOXS",
       "io:SOXL"
     ],
@@ -64,6 +65,7 @@
       "xyz:WULF",
       "xyz:COHR",
       "xyz:APP",
+      "io:AMD",
       "io:SOXS",
       "io:SOXL"
     ],
@@ -73,7 +75,7 @@
     "dex_errors": {},
     "annotation_errors": [],
     "by_dex": {
-      "io": 20,
+      "io": 21,
       "para": 24,
       "xyz": 115
     }
@@ -109,13 +111,12 @@
         "MEDIATEKUSDT"
       ],
       "nasdaq_vs_binance_catalog": [],
-      "us_ticker_not_confirmed": [
-        "EWZSUSDT"
-      ],
+      "us_ticker_not_confirmed": [],
       "trading_but_not_in_exchange_info": []
     },
     "hyperliquid_hip3_stocks": {
       "unknown": [
+        "io:AMD",
         "io:SOXL",
         "io:SOXS",
         "io:TCNT",
@@ -141,6 +142,7 @@
         "xyz:WULF",
         "xyz:COHR",
         "xyz:APP",
+        "io:AMD",
         "io:SOXS",
         "io:SOXL"
       ],

@@ -1,13 +1,15 @@
-돌파 지도 2026-12-10 (USD 기준, 직전 종가)
-켜진 칸 20일 25/278 (9%) · 55일 21 · 52주 8 · 사상 최고 7 · 이탈 39 · 실패 21
+돌파 지도 2026-12-11 (USD 기준, 직전 종가)
+켜진 칸 20일 20/279 (7%) · 55일 19 · 52주 8 · 사상 최고 6 · 이탈 56 · 실패 19
 
 새 돌파 (1일째)
-  55일: EOAN(GRID)*
+  52주: ULCC(JETS)*
+  55일: HWM(ITA)*
+  20일: UAL(JETS)*
   * SPY 대비로도 켜진 칸
 새 이탈 (1일째)
-  55일 바닥: JPM(XLF), WFC(XLF), MS(XLF), C(XLF), GEV(XLI), CEG(XLU), ASML(SMH), TWST(ARKG), PB(KRE), GBCI(KRE), UEC(URA)
-  20일 바닥: BRK.B(XLF), WMT(XLP), MDLZ(XLP), AEP(XLU), XEL(XLU), EXC(XLU), QGEN(GNOM), RS(XME), CSX(PAVE), APA(XOP), HASI(TAN)
-오늘 실패한 돌파: V(XLF, 사상 최고), MA(XLF, 사상 최고), MAR(XLY, 사상 최고), FNV(GDX, 사상 최고), V(XLF, 52주), MA(XLF, 52주), MAR(XLY, 52주), FNV(GDX, 52주), CSCO(XLK, 55일), V(XLF, 55일), MA(XLF, 55일), MAR(XLY, 55일), GE(XLI·ITA, 55일), BEAM(ARKG, 55일), FNV(GDX, 55일), MAR(XLY, 20일), GE(XLI·ITA, 20일), CRWD(IGV, 20일), TXG(ARKG, 20일)
-블록 알림 (20일): XLF ▼6/10 이탈 · XLY ×3/10 실패 · ARKG ×3/10 실패
+  55일 바닥: XOM(XLE·XOP), CVX(XLE·XOP), SLB(XLE), VLY(KRE), CLF(XME), APA(XOP), OVV(XOP)
+  20일 바닥: AAPL(XLK), TMUS(XLC), COST(XLP), COP(XLE·XOP), EOG(XLE·XOP), NEE(XLU), DUK(XLU), D(XLU), ETR(XLU), APD(XLB), CNX(XOP)
+오늘 실패한 돌파: ADP(XLI, 사상 최고), ADP(XLI, 52주), ADP(XLI, 55일), EOAN(GRID, 55일), ADP(XLI, 20일), EOAN(GRID, 20일)
+블록 알림 (20일): XLE ▼5/10 이탈 · XLU ▼8/10 이탈 · XOP ▼7/10 이탈
 
 https://tlzkrh1029.github.io/rrg/breakout/

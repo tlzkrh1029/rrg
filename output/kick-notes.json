@@ -6516,15 +6516,15 @@
   },
   "S:BEAM:2026-12-09": {
    "none": 1,
-   "tries": 1,
-   "at": "12/10 10:20 KST",
-   "why": "Beam 12/9 주가 기사를 검색했으나 상승 원인을 찾지 못함"
+   "tries": 2,
+   "at": "12/12 10:19 KST",
+   "why": "Beam Therapeutics 12/9 급등 기사를 검색했으나 올해 다른 날짜 기사만 나옴"
   },
   "S:SN:2026-12-09": {
    "none": 1,
-   "tries": 1,
-   "at": "12/10 10:20 KST",
-   "why": "SharkNinja 12/9 하락을 검색했으나 그날 원인 기사를 찾지 못함"
+   "tries": 2,
+   "at": "12/12 10:19 KST",
+   "why": "SharkNinja 12/9 하락 기사를 검색했으나 해당일 기사가 없음"
   },
   "E:ARKG:2026-12-10": {
    "k": "CPI 쇼크와 증시 급락",
@@ -6683,10 +6683,16 @@
    "at": "12/11 10:18 KST"
   },
   "S:TEM:2026-12-10": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/11 10:18 KST",
-   "why": "TEM 12/10 하락 검색을 3회 했으나 종목 고유 뉴스가 없고 시장 급락 외 원인을 확인하지 못함"
+   "k": "AI주 동반 급락",
+   "ev": "Fed 금리 인상과 AI 설비 우려로 Nasdaq이 3% 안팎 급락한 날 AI 성장주가 함께 하락함",
+   "src": [
+    {
+     "t": "Stock Market Midday, Dec. 10: Markets Sl",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/12 10:19 KST"
   },
   "S:688825:2026-12-09": {
    "none": 1,
@@ -6707,16 +6713,22 @@
    "why": "Samsung 12/10 상승 원인 기사를 검색에서 찾지 못함"
   },
   "S:BA:2026-12-09": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/11 10:18 KST",
-   "why": "Boeing 12/9 검색에서 11월 감원 보도만 나오고 그날 하락 원인은 확인 못함"
+   "k": "감원 통보 시작",
+   "ev": "737 증산 차질 속 상용기 인력 약 5%(2,500명) 감원 통보를 12/9부터 시작해 부담이 됨",
+   "src": [
+    {
+     "t": "Boeing to issue layoff notices as part o",
+     "u": "https://stockanalysis.com/news/boeing-layoff-notices-737-ramp-up/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/12 10:19 KST"
   },
   "S:RGLD:2026-12-10": {
    "none": 1,
-   "tries": 1,
-   "at": "12/11 10:18 KST",
-   "why": "금속 시세와 RGLD 12/10 검색에 해당일 자료가 없음"
+   "tries": 2,
+   "at": "12/12 10:19 KST",
+   "why": "금 관련주 12/10 약세 기사를 검색했으나 그날 RGLD의 상대 강세 원인을 찾지 못함"
   },
   "S:ABBV:2026-12-10": {
    "none": 1,
@@ -6726,36 +6738,318 @@
   },
   "S:BMRN:2026-12-09": {
    "none": 1,
-   "tries": 1,
-   "at": "12/11 10:18 KST",
-   "why": "BMRN 12/9 검색 2회에도 해당일 뉴스가 없음"
+   "tries": 2,
+   "at": "12/12 10:19 KST",
+   "why": "BioMarin 12/9 종목 뉴스와 주가를 검색했으나 그날 원인을 다룬 기사를 찾지 못함"
   },
   "S:KAP:2026-12-07": {
    "none": 1,
-   "tries": 1,
-   "at": "12/11 10:18 KST",
-   "why": "우라늄 업종 12월 검색에서 12/7 Kazatomprom 원인 기사를 찾지 못함"
+   "tries": 2,
+   "at": "12/12 10:19 KST",
+   "why": "Kazatomprom 12/7 주가와 뉴스를 검색했으나 해당일 기사가 없음"
   },
   "S:NXE:2026-12-08": {
    "none": 1,
+   "tries": 2,
+   "at": "12/12 10:19 KST",
+   "why": "NexGen 12/8 기사를 Kazatomprom 검색과 함께 찾았으나 해당일 기사가 없음"
+  },
+  "E:XLE:2026-12-11": {
+   "k": "유가 급락",
+   "ev": "중동 긴장 완화로 WTI가 6~7% 급락해 에너지주가 일제히 내림",
+   "src": [
+    {
+     "t": "Markets today: Wall Street halts a globa",
+     "u": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/"
+    },
+    {
+     "t": "Stocks Are Mixed Despite Crude Oil's Col",
+     "u": "https://kiplinger.com/investing/stocks/stocks-are-mixed-despite-crude-oils-collapse-stock-market-today"
+    }
+   ],
+   "by": "claude",
+   "at": "12/12 10:19 KST"
+  },
+  "E:XLU:2026-12-11": {
+   "k": "방어주 매도",
+   "ev": "반도체 반등 속 S&P 500은 오르고 Dow는 내려, 금리 인상 우려가 남은 유틸리티가 약세",
+   "src": [
+    {
+     "t": "US stocks Dec 12: oil plunges 6%, chip s",
+     "u": "https://www.techflowpost.com/en-US/article/36142/us-stocks-dec-12-oil-plunges-6-chip-stocks-rebound-broadcom-up-8-72"
+    },
+    {
+     "t": "Dow tumbles almost 1,600 points as rate ",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-rate-hike-reality-174636432.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/12 10:19 KST"
+  },
+  "E:KRE:2026-12-11": {
+   "k": "금리 인상 우려",
+   "ev": "Fed가 금리를 올리고 내년 2차례 추가 인상을 시사해 지역은행이 약세를 이어감",
+   "src": [
+    {
+     "t": "Dow tumbles almost 1,600 points as rate ",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-rate-hike-reality-174636432.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/12 10:19 KST"
+  },
+  "E:URA:2026-12-11": {
+   "k": "유가 급락 속 상대 강세",
+   "ev": "WTI가 6% 넘게 급락해 XLE가 4.8% 내리는 동안 우라늄주는 소폭 올랐음",
+   "src": [
+    {
+     "t": "Markets today: Wall Street halts a globa",
+     "u": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/12 10:19 KST"
+  },
+  "S:META:2026-12-11": {
+   "k": "JPMorgan 2027 톱픽",
+   "ev": "JPMorgan이 Meta를 2027년 최선호주로 꼽고 2027년이 투자 부담의 정점이라고 봤다는 보도가 나옴",
+   "src": [
+    {
+     "t": "US stocks Dec 12: oil plunges 6%, chip s",
+     "u": "https://www.techflowpost.com/en-US/article/36142/us-stocks-dec-12-oil-plunges-6-chip-stocks-rebound-broadcom-up-8-72"
+    }
+   ],
+   "by": "claude",
+   "at": "12/12 10:19 KST"
+  },
+  "S:000660:2026-12-11": {
+   "k": "미국 AI주 급락 여파",
+   "ev": "전날 미국에서 Nvidia 등 AI주가 급락하고 Nasdaq이 3% 내린 영향이 한국 반도체주로 번짐",
+   "src": [
+    {
+     "t": "Dow falls 1,324 points as AI buildout fe",
+     "u": "https://qz.com/dow-drops-1324-points-ai-buildout-inflation-121026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/12 10:19 KST"
+  },
+  "S:005930:2026-12-11": {
+   "k": "미국 AI주 급락 여파",
+   "ev": "전날 미국에서 Nvidia 등 AI주가 급락하고 Nasdaq이 3% 내린 영향이 한국 반도체주로 번짐",
+   "src": [
+    {
+     "t": "Dow falls 1,324 points as AI buildout fe",
+     "u": "https://qz.com/dow-drops-1324-points-ai-buildout-inflation-121026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/12 10:19 KST"
+  },
+  "S:TDG:2026-12-09": {
+   "k": "2027 전망 설명회",
+   "ev": "12/8 투자자 설명회 자료로 2027 회계연도 전망을 제시했고 12/9 S&P 500 상승 상위에 듦",
+   "src": [
+    {
+     "t": "TransDigm Group Gains After Investor Mat",
+     "u": "https://www.quiverquant.com/news/TransDigm+Group+Gains+After+Investor+Materials+Highlight+2027+Growth+Outlook"
+    },
+    {
+     "t": "TransDigm-Aktie S&P 500 Gewinner des Tag",
+     "u": "https://aktiencheck.de/artikel/transdigm-aktie-sp-500-gewinner-des-tages-2026-12-09"
+    }
+   ],
+   "by": "claude",
+   "at": "12/12 10:19 KST"
+  },
+  "S:GE:2026-12-11": {
+   "k": "유가 급락 항공 수혜",
+   "ev": "유가가 6% 급락하자 항공주가 9% 넘게 올라 엔진 정비 수요가 큰 GE에 매수세가 붙음",
+   "src": [
+    {
+     "t": "Stocks Are Mixed Despite Crude Oil's Col",
+     "u": "https://kiplinger.com/investing/stocks/stocks-are-mixed-despite-crude-oils-collapse-stock-market-today"
+    },
+    {
+     "t": "US stocks Dec 12: oil plunges 6%, chip s",
+     "u": "https://www.techflowpost.com/en-US/article/36142/us-stocks-dec-12-oil-plunges-6-chip-stocks-rebound-broadcom-up-8-72"
+    }
+   ],
+   "by": "claude",
+   "at": "12/12 10:19 KST"
+  },
+  "S:AVGO:2026-12-11": {
+   "k": "AI 칩 실적 호조",
+   "ev": "실적에서 AI 칩 매출이 전년 대비 245% 늘었다고 밝혀 반도체 반등을 이끌며 8.7% 오름",
+   "src": [
+    {
+     "t": "US stocks Dec 12: oil plunges 6%, chip s",
+     "u": "https://www.techflowpost.com/en-US/article/36142/us-stocks-dec-12-oil-plunges-6-chip-stocks-rebound-broadcom-up-8-72"
+    },
+    {
+     "t": "Wall St bounces back as oil price slump ",
+     "u": "https://www.brecorder.com/news/40453268/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
+    }
+   ],
+   "by": "claude",
+   "at": "12/12 10:19 KST"
+  },
+  "S:AMZN:2026-12-07": {
+   "k": "테슬라 급락 반사",
+   "ev": "Tesla가 SpaceX 합병 협상 중단으로 10% 급락해 XLY가 크게 내린 날 AMZN은 보합 마감",
+   "src": [
+    {
+     "t": "Nvidia and other AI stocks drag Wall Str",
+     "u": "https://www.ajc.com/news/2026/12/nvidia-and-other-ai-stocks-drag-wall-street-lower-as-tesla-tumbles-10/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/12 10:19 KST"
+  },
+  "S:CAT:2026-12-10": {
+   "k": "Nscale 데이터센터 중단",
+   "ev": "Nscale이 웨스트버지니아 데이터센터 공사를 멈춰 CAT의 수주잔고 일부가 불안해졌다는 소식에 7.8% 하락",
+   "src": [
+    {
+     "t": "Caterpillar (CAT) Stock Falls 8% as Data",
+     "u": "https://blockonomi.com/caterpillar-cat-stock-falls-8-as-data-center-pause-puts-a-78-billion-backlog-in-focus/"
+    },
+    {
+     "t": "Stock Market Midday, Dec. 10",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/12 10:19 KST"
+  },
+  "S:PWR:2026-12-07": {
+   "k": "AI 성장 우려",
+   "ev": "Nvidia의 10-Q 제출 지연과 Tesla 급락으로 AI 성장 우려가 커져 AI 전력 인프라주가 하락함",
+   "src": [
+    {
+     "t": "Nvidia and other AI stocks drag Wall Str",
+     "u": "https://www.ajc.com/news/2026/12/nvidia-and-other-ai-stocks-drag-wall-street-lower-as-tesla-tumbles-10/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/12 10:19 KST"
+  },
+  "S:MLM:2026-12-11": {
+   "none": 1,
    "tries": 1,
-   "at": "12/11 10:18 KST",
-   "why": "우라늄 업종 12월 검색에서 12/8 NexGen 원인 기사를 찾지 못함"
+   "at": "12/12 10:19 KST",
+   "why": "Martin Marietta와 Vulcan의 12/2026 기사를 검색했으나 12/11 상승 원인을 찾지 못함"
+  },
+  "S:CLF:2026-12-11": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "Cleveland-Cliffs 12/11 기사를 검색했고 12/2 CEO 승계 발표만 확인됨. 그날 원인은 못 찾음"
+  },
+  "S:PRAX:2026-12-11": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "Praxis 12/11 주가와 뉴스를 검색했으나 해당일 기사가 없음"
+  },
+  "S:STLD:2026-12-11": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "철강주 12/11 기사를 Cleveland-Cliffs 검색과 함께 찾았으나 STLD 개별 원인을 찾지 못함"
+  },
+  "S:BKNG:2026-12-09": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "Booking 12/9 상승 기사를 검색했으나 해당일 원인 기사를 찾지 못함"
+  },
+  "S:QGEN:2026-12-10": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "Qiagen 12/10 주가를 검색했으나 해당일 기사가 없음. EQT 인수 합의(10/22)만 확인됨"
+  },
+  "S:VMC:2026-12-09": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "Vulcan과 Martin Marietta 12/2026 기사를 검색했으나 12/9 상승 원인을 찾지 못함"
+  },
+  "S:SO:2026-12-10": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "유틸리티주 12/10 기사를 검색했으나 SO가 덜 내린 원인을 찾지 못함"
+  },
+  "S:AA:2026-12-11": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "Alcoa 12/11 기사를 검색했으나 12/8 시세와 South32 자산 거래 소식만 나옴"
+  },
+  "S:KO:2026-12-08": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "제공된 기사 제목에 원인이 없고, 12/8 방어주 흐름을 따로 확인하지 못함"
+  },
+  "S:AMT:2026-12-09": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "American Tower 12/9 기사를 검색했고 제공된 제목 외에 해당일 원인 기사를 찾지 못함"
+  },
+  "S:DUK:2026-12-10": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "유틸리티주 12/10 기사를 검색했으나 DUK 개별 원인을 찾지 못함"
+  },
+  "S:REGN:2026-12-08": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "Regeneron과 Biogen 12/8 기사를 검색했으나 해당일 원인 기사가 없음"
+  },
+  "S:PM:2026-12-10": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "12/10 분기 배당 발표는 확인되나 하락 원인으로 볼 근거가 약함. 별도 기사를 찾지 못함"
+  },
+  "S:NUE:2026-12-11": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "철강주 12/11 기사를 검색했으나 NUE 개별 원인을 찾지 못함"
+  },
+  "S:PH:2026-12-07": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "제공된 제목에 원인이 없고, 12/7 Parker-Hannifin 개별 기사를 찾지 못함"
+  },
+  "S:BIIB:2026-12-08": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "Biogen 12/8 기사를 Regeneron 검색과 함께 찾았으나 해당일 원인 기사가 없음"
+  },
+  "S:ABT:2026-12-07": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "Abbott 12/7 주가를 검색했고 2.5% 상승만 확인됨. 원인 기사는 못 찾음"
+  },
+  "S:SLB:2026-12-10": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/12 10:19 KST",
+   "why": "12/10 시황 기사를 확인했으나 SLB가 XLE보다 더 내린 개별 원인을 찾지 못함"
   }
  },
  "runs": [
-  [
-   "11/17 10:17 KST",
-   24,
-   24,
-   0,
-   "ok",
-   8,
-   2,
-   12,
-   "claude-sonnet-5-5",
-   0.296
-  ],
   [
    "11/18 10:29 KST",
    24,
@@ -6983,6 +7277,18 @@
    27,
    "claude-sonnet-5-5",
    0.628
+  ],
+  [
+   "12/12 10:19 KST",
+   40,
+   15,
+   25,
+   "ok",
+   34,
+   0,
+   36,
+   "claude-sonnet-5-5",
+   0.859
   ]
  ]
 }

@@ -1,447 +1,303 @@
 {
- "asof": "2026-12-10",
- "prev_asof": "2026-12-09",
+ "asof": "2026-12-11",
+ "prev_asof": "2026-12-10",
  "alerts": [
   {
    "type": "up",
-   "H": "55",
-   "key": "EOAN",
-   "name": "E.ON SE",
+   "H": "52w",
+   "key": "ULCC",
+   "name": "Frontier Group Holdings, Inc.",
    "etfs": [
-    "GRID"
+    "JETS"
    ],
-   "over": 0.00719,
+   "over": 0.06876,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "HWM",
+   "name": "Howmet Aerospace Inc.",
+   "etfs": [
+    "ITA"
+   ],
+   "over": 0.0084,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "UAL",
+   "name": "United Airlines Holdings, Inc.",
+   "etfs": [
+    "JETS"
+   ],
+   "over": 0.01744,
    "spy": "lit",
    "qqq": "lit"
   },
   {
    "type": "down",
    "H": "55",
-   "key": "JPM",
-   "name": "JPMorgan Chase & Co.",
+   "key": "XOM",
+   "name": "ExxonMobil Holdings Corporation",
    "etfs": [
-    "XLF"
+    "XLE",
+    "XOP"
    ],
-   "over": -0.02367
+   "over": -0.02779
   },
   {
    "type": "down",
    "H": "55",
-   "key": "WFC",
-   "name": "Wells Fargo & Company",
+   "key": "CVX",
+   "name": "Chevron Corporation",
    "etfs": [
-    "XLF"
+    "XLE",
+    "XOP"
    ],
-   "over": -0.02302
+   "over": -0.02004
   },
   {
    "type": "down",
    "H": "55",
-   "key": "MS",
-   "name": "Morgan Stanley",
+   "key": "SLB",
+   "name": "SLB N.V.",
    "etfs": [
-    "XLF"
+    "XLE"
    ],
-   "over": -0.01992
+   "over": -0.03304
   },
   {
    "type": "down",
    "H": "55",
-   "key": "C",
-   "name": "Citigroup Inc.",
-   "etfs": [
-    "XLF"
-   ],
-   "over": -0.01474
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "GEV",
-   "name": "GE Vernova Inc.",
-   "etfs": [
-    "XLI"
-   ],
-   "over": -0.01082
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "CEG",
-   "name": "Constellation Energy Corporation",
-   "etfs": [
-    "XLU"
-   ],
-   "over": -0.00901
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "ASML",
-   "name": "ASML Holding N.V.",
-   "etfs": [
-    "SMH"
-   ],
-   "over": -0.01517
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "TWST",
-   "name": "Twist Bioscience Corporation",
-   "etfs": [
-    "ARKG"
-   ],
-   "over": -0.02584
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "PB",
-   "name": "Prosperity Bancshares, Inc.",
+   "key": "VLY",
+   "name": "Valley National Bancorp",
    "etfs": [
     "KRE"
    ],
-   "over": -0.00895
+   "over": -0.01934
   },
   {
    "type": "down",
    "H": "55",
-   "key": "GBCI",
-   "name": "Glacier Bancorp, Inc.",
-   "etfs": [
-    "KRE"
-   ],
-   "over": -0.02221
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "UEC",
-   "name": "Uranium Energy Corp.",
-   "etfs": [
-    "URA"
-   ],
-   "over": -0.04717
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "BRK.B",
-   "name": "Berkshire Hathaway Inc.",
-   "etfs": [
-    "XLF"
-   ],
-   "over": -0.01132
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "WMT",
-   "name": "Walmart Inc.",
-   "etfs": [
-    "XLP"
-   ],
-   "over": -0.00836
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "MDLZ",
-   "name": "Mondelez International, Inc.",
-   "etfs": [
-    "XLP"
-   ],
-   "over": -0.00533
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "AEP",
-   "name": "American Electric Power Company, Inc.",
-   "etfs": [
-    "XLU"
-   ],
-   "over": -0.0072
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "XEL",
-   "name": "Xcel Energy Inc.",
-   "etfs": [
-    "XLU"
-   ],
-   "over": -0.01765
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "EXC",
-   "name": "Exelon Corporation",
-   "etfs": [
-    "XLU"
-   ],
-   "over": -0.01261
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "QGEN",
-   "name": "Qiagen N.V.",
-   "etfs": [
-    "GNOM"
-   ],
-   "over": -0.00817
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "RS",
-   "name": "Reliance, Inc.",
+   "key": "CLF",
+   "name": "Cleveland-Cliffs Inc.",
    "etfs": [
     "XME"
    ],
-   "over": -0.01011
+   "over": -0.02343
   },
   {
    "type": "down",
-   "H": "20",
-   "key": "CSX",
-   "name": "CSX Corporation",
-   "etfs": [
-    "PAVE"
-   ],
-   "over": -0.01544
-  },
-  {
-   "type": "down",
-   "H": "20",
+   "H": "55",
    "key": "APA",
    "name": "APA Corporation",
    "etfs": [
     "XOP"
    ],
-   "over": -0.01089
+   "over": -0.03268
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "OVV",
+   "name": "Ovintiv Inc.",
+   "etfs": [
+    "XOP"
+   ],
+   "over": -0.03961
   },
   {
    "type": "down",
    "H": "20",
-   "key": "HASI",
-   "name": "HA Sustainable Infrastructure Capital, Inc.",
-   "etfs": [
-    "TAN"
-   ],
-   "over": -0.00926
-  },
-  {
-   "type": "failed",
-   "H": "ath",
-   "key": "V",
-   "name": "Visa Inc.",
-   "etfs": [
-    "XLF"
-   ],
-   "over": -0.01206
-  },
-  {
-   "type": "failed",
-   "H": "ath",
-   "key": "MA",
-   "name": "Mastercard Incorporated",
-   "etfs": [
-    "XLF"
-   ],
-   "over": -0.01388
-  },
-  {
-   "type": "failed",
-   "H": "ath",
-   "key": "MAR",
-   "name": "Marriott International, Inc.",
-   "etfs": [
-    "XLY"
-   ],
-   "over": -0.0167
-  },
-  {
-   "type": "failed",
-   "H": "ath",
-   "key": "FNV",
-   "name": "Franco-Nevada Corporation",
-   "etfs": [
-    "GDX"
-   ],
-   "over": -0.02695
-  },
-  {
-   "type": "failed",
-   "H": "52w",
-   "key": "V",
-   "name": "Visa Inc.",
-   "etfs": [
-    "XLF"
-   ],
-   "over": -0.01206
-  },
-  {
-   "type": "failed",
-   "H": "52w",
-   "key": "MA",
-   "name": "Mastercard Incorporated",
-   "etfs": [
-    "XLF"
-   ],
-   "over": -0.01388
-  },
-  {
-   "type": "failed",
-   "H": "52w",
-   "key": "MAR",
-   "name": "Marriott International, Inc.",
-   "etfs": [
-    "XLY"
-   ],
-   "over": -0.0167
-  },
-  {
-   "type": "failed",
-   "H": "52w",
-   "key": "FNV",
-   "name": "Franco-Nevada Corporation",
-   "etfs": [
-    "GDX"
-   ],
-   "over": -0.02695
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "CSCO",
-   "name": "Cisco Systems, Inc.",
+   "key": "AAPL",
+   "name": "Apple Inc.",
    "etfs": [
     "XLK"
    ],
-   "over": -0.01951
+   "over": -0.01141
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "TMUS",
+   "name": "T-Mobile US, Inc.",
+   "etfs": [
+    "XLC"
+   ],
+   "over": -0.01935
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "COST",
+   "name": "Costco Wholesale Corporation",
+   "etfs": [
+    "XLP"
+   ],
+   "over": -0.01269
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "COP",
+   "name": "ConocoPhillips",
+   "etfs": [
+    "XLE",
+    "XOP"
+   ],
+   "over": -0.0289
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "EOG",
+   "name": "EOG Resources, Inc.",
+   "etfs": [
+    "XLE",
+    "XOP"
+   ],
+   "over": -0.03674
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "NEE",
+   "name": "NextEra Energy, Inc.",
+   "etfs": [
+    "XLU"
+   ],
+   "over": -0.03382
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "DUK",
+   "name": "Duke Energy Corporation",
+   "etfs": [
+    "XLU"
+   ],
+   "over": -0.00514
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "D",
+   "name": "Dominion Energy, Inc.",
+   "etfs": [
+    "XLU"
+   ],
+   "over": -0.02934
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "ETR",
+   "name": "Entergy Corporation",
+   "etfs": [
+    "XLU"
+   ],
+   "over": -0.03775
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "APD",
+   "name": "Air Products and Chemicals, Inc.",
+   "etfs": [
+    "XLB"
+   ],
+   "over": -0.00932
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "CNX",
+   "name": "CNX Resources Corporation",
+   "etfs": [
+    "XOP"
+   ],
+   "over": -0.00712
+  },
+  {
+   "type": "failed",
+   "H": "ath",
+   "key": "ADP",
+   "name": "Automatic Data Processing, Inc.",
+   "etfs": [
+    "XLI"
+   ],
+   "over": -0.02545
+  },
+  {
+   "type": "failed",
+   "H": "52w",
+   "key": "ADP",
+   "name": "Automatic Data Processing, Inc.",
+   "etfs": [
+    "XLI"
+   ],
+   "over": -0.02545
   },
   {
    "type": "failed",
    "H": "55",
-   "key": "V",
-   "name": "Visa Inc.",
+   "key": "ADP",
+   "name": "Automatic Data Processing, Inc.",
    "etfs": [
-    "XLF"
+    "XLI"
    ],
-   "over": -0.01206
+   "over": -0.02545
   },
   {
    "type": "failed",
    "H": "55",
-   "key": "MA",
-   "name": "Mastercard Incorporated",
+   "key": "EOAN",
+   "name": "E.ON SE",
    "etfs": [
-    "XLF"
+    "GRID"
    ],
-   "over": -0.01388
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "MAR",
-   "name": "Marriott International, Inc.",
-   "etfs": [
-    "XLY"
-   ],
-   "over": -0.0167
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "GE",
-   "name": "GE Aerospace",
-   "etfs": [
-    "XLI",
-    "ITA"
-   ],
-   "over": -0.02261
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "BEAM",
-   "name": "Beam Therapeutics Inc.",
-   "etfs": [
-    "ARKG"
-   ],
-   "over": -0.0482
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "FNV",
-   "name": "Franco-Nevada Corporation",
-   "etfs": [
-    "GDX"
-   ],
-   "over": -0.0124
+   "over": -0.01156
   },
   {
    "type": "failed",
    "H": "20",
-   "key": "MAR",
-   "name": "Marriott International, Inc.",
+   "key": "ADP",
+   "name": "Automatic Data Processing, Inc.",
    "etfs": [
-    "XLY"
+    "XLI"
    ],
-   "over": -0.0167
+   "over": -0.02545
   },
   {
    "type": "failed",
    "H": "20",
-   "key": "GE",
-   "name": "GE Aerospace",
+   "key": "EOAN",
+   "name": "E.ON SE",
    "etfs": [
-    "XLI",
-    "ITA"
+    "GRID"
    ],
-   "over": -0.02261
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "CRWD",
-   "name": "CrowdStrike Holdings, Inc.",
-   "etfs": [
-    "IGV"
-   ],
-   "over": -0.03652
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "TXG",
-   "name": "10x Genomics, Inc.",
-   "etfs": [
-    "ARKG"
-   ],
-   "over": -0.07011
+   "over": -0.01156
   },
   {
    "type": "block_down",
-   "etf": "XLF",
-   "down": 6,
+   "etf": "XLE",
+   "down": 5,
    "n": 10
   },
   {
-   "type": "block_fail",
-   "etf": "XLY",
-   "failed": 3,
+   "type": "block_down",
+   "etf": "XLU",
+   "down": 8,
    "n": 10
   },
   {
-   "type": "block_fail",
-   "etf": "ARKG",
-   "failed": 3,
+   "type": "block_down",
+   "etf": "XOP",
+   "down": 7,
    "n": 10
   }
  ]

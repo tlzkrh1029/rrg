@@ -1,4 +1,4 @@
-{"version":1,"updated":"2026-12-11T01:05:54Z","prev":"2026-12-10T01:05:59Z","counts":{"b":124,"p":242,"h":159},
+{"version":1,"updated":"2026-12-12T01:06:45Z","prev":"2026-12-11T01:05:54Z","counts":{"b":125,"p":243,"h":160},
 "state":{
 "b":{
 "AAOIBUSDT":{"u":"AAOI","lk":"AAOI","n":"Applied Optoelectronics","c":"stock","m":"US"},
@@ -35,6 +35,7 @@
 "CRMBUSDT":{"u":"CRM","lk":"CRM","n":"Salesforce","c":"stock","m":"US"},
 "CRWDBUSDT":{"u":"CRWD","lk":"CRWD","n":"CrowdStrike","c":"stock","m":"US"},
 "CRWVBUSDT":{"u":"CRWV","lk":"CRWV","n":"CoreWeave","c":"stock","m":"US"},
+"CYPHBUSDT":{"u":"CYPH","lk":"CYPH","n":"Cypherpunk Technologies","c":"stock","m":"US"},
 "DELLBUSDT":{"u":"DELL","lk":"DELL","n":"Dell","c":"stock","m":"US"},
 "DJTBUSDT":{"u":"DJT","lk":"DJT","n":"Trump Media & Technology Group","c":"stock","m":"US"},
 "DRAMBUSDT":{"u":"DRAM","lk":"DRAM","n":"Roundhill Memory ETF","c":"etf","m":"US"},
@@ -186,6 +187,7 @@
 "CSOPSKHYNIX2LUSDT":{"u":"CSOPSKHYNIX2L","lk":"HKEX:7709","n":"CSOP SK Hynix Daily (2x) Leveraged Product","c":"etf","m":"HK","od":"2026-08-11"},
 "CVNAUSDT":{"u":"CVNA","lk":"CVNA","n":"Carvana Co.","c":"stock","m":"US","od":"2026-09-28"},
 "CXMTUSDT":{"u":"CXMT","lk":"SSE:688825","n":"CXMT Corporation (ChangXin Memory Technologies)","c":"stock","m":"CN","od":"2026-08-18"},
+"CYPHUSDT":{"u":"CYPH","lk":"CYPH","n":"Cypherpunk Technologies Inc.","c":"stock","m":"US","od":"2026-09-18"},
 "DAMDUSDT":{"u":"DAMD","lk":"DAMD","n":"Defiance Daily Target 2X Short AMD ETF","c":"etf","m":"US","od":"2026-12-08"},
 "DDOGUSDT":{"u":"DDOG","lk":"DDOG","n":"Datadog, Inc.","c":"stock","m":"US","od":"2026-09-02"},
 "DELLUSDT":{"u":"DELL","lk":"DELL","n":"Dell Technologies Inc.","c":"stock","m":"US","od":"2026-06-03"},
@@ -372,6 +374,7 @@
 },
 "h":{
 "io:AAPL":{"u":"AAPL","lk":"AAPL","n":"Apple Inc.","c":"stock","m":"US","dex":"io"},
+"io:AMD":{"u":"AMD","lk":"AMD","n":"","c":"unknown","m":"","dex":"io"},
 "io:ANTH":{"u":"ANTH","lk":"ANT","n":"Anthropic, PBC","c":"stock","m":"US","dex":"io"},
 "io:CRCL":{"u":"CRCL","lk":"CRCL","n":"Circle Internet Group, Inc.","c":"stock","m":"US","dex":"io"},
 "io:DRAM":{"u":"DRAM","lk":"DRAM","n":"Roundhill Memory ETF","c":"etf","m":"US","dex":"io"},
@@ -533,6 +536,8 @@
 }
 },
 "events":[
+{"v":"h","e":"add","s":"io:AMD","u":"AMD","lk":"AMD","n":"","c":"unknown","m":"","d":"2026-12-12","x":0,"t0":"2026-12-11T01:05:54Z","t1":"2026-12-12T01:06:45Z","dex":"io"},
+{"v":"b","e":"add","s":"CYPHBUSDT","u":"CYPH","lk":"CYPH","n":"Cypherpunk Technologies","c":"stock","m":"US","d":"2026-12-12","x":0,"t0":"2026-12-11T01:05:54Z","t1":"2026-12-12T01:06:45Z"},
 {"v":"p","e":"del","s":"CYPHUSDT","u":"CYPH","lk":"CYPH","n":"Cypherpunk Technologies Inc.","c":"stock","m":"US","d":"2026-12-11","x":0,"t0":"2026-12-10T01:05:59Z","t1":"2026-12-11T01:05:54Z"},
 {"v":"b","e":"del","s":"CYPHBUSDT","u":"CYPH","lk":"CYPH","n":"Cypherpunk Technologies","c":"stock","m":"US","d":"2026-12-11","x":0,"t0":"2026-12-10T01:05:59Z","t1":"2026-12-11T01:05:54Z"},
 {"v":"h","e":"add","s":"xyz:STX","u":"STX","lk":"STX","n":"","c":"unknown","m":"","d":"2026-12-10","x":0,"t0":"2026-12-09T01:06:16Z","t1":"2026-12-10T01:05:59Z","dex":"xyz"},
@@ -686,6 +691,7 @@
 {"v":"p","e":"add","s":"RUMUSDT","u":"RUM","lk":"RUM","n":"RUM Group Inc.","c":"stock","m":"US","d":"2026-09-28","x":1,"t0":"2026-09-27T12:34:14Z","t1":"2026-10-23T06:23:22Z"},
 {"v":"p","e":"add","s":"OKLOUSDT","u":"OKLO","lk":"OKLO","n":"Oklo Inc.","c":"stock","m":"US","d":"2026-09-28","x":1,"t0":"2026-09-27T12:34:14Z","t1":"2026-10-23T06:23:22Z"},
 {"v":"p","e":"add","s":"CVNAUSDT","u":"CVNA","lk":"CVNA","n":"Carvana Co.","c":"stock","m":"US","d":"2026-09-28","x":1,"t0":"2026-09-27T12:34:14Z","t1":"2026-10-23T06:23:22Z"},
+{"v":"p","e":"add","s":"CYPHUSDT","u":"CYPH","lk":"CYPH","n":"Cypherpunk Technologies Inc.","c":"stock","m":"US","d":"2026-09-18","x":1,"t0":"2026-12-11T01:05:54Z","t1":"2026-12-12T01:06:45Z"},
 {"v":"p","e":"add","s":"PATHUSDT","u":"PATH","lk":"PATH","n":"UiPath, Inc.","c":"stock","m":"US","d":"2026-09-18","x":1,"t0":null,"t1":"2026-09-27T12:34:14Z"},
 {"v":"p","e":"add","s":"HUTUSDT","u":"HUT","lk":"HUT","n":"Hut 8 Corp.","c":"stock","m":"US","d":"2026-09-18","x":1,"t0":null,"t1":"2026-09-27T12:34:14Z"},
 {"v":"p","e":"add","s":"CYPHUSDT","u":"CYPH","lk":"CYPH","n":"Cypherpunk Technologies Inc.","c":"stock","m":"US","d":"2026-09-18","x":1,"t0":null,"t1":"2026-09-27T12:34:14Z"},

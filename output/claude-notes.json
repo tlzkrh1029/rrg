@@ -1,106 +1,119 @@
 {
- "asof": "2026-12-10",
- "at": "12/11 10:18 KST",
+ "asof": "2026-12-11",
+ "at": "12/12 10:19 KST",
  "etfs": {
   "XLC": {
    "text": [
-    "11월 중순 미국 증시는 AI 투자 회수에 대한 의문과 12월 금리 인상 전망 때문에 기술·소프트웨어 중심으로 크게 밀렸습니다.",
-    "XLC에서는 APP가 12/1 Susquehanna와 12/8 Stifel의 매수 의견 개시로 반등했고, DIS는 11/17 분기 실적에서 조정 EPS가 시장 예상치를 웃돌았으며 2027 회계연도 EPS 두 자릿수 성장 목표를 유지했습니다."
+    "META는 11/20까지 5거래일 연속 하락한 뒤 11/23에 약 6% 반등했고, 12/7에는 AI 에이전트 Muse의 EU 출시와 모건스탠리의 비중확대 의견 재확인으로 약 4% 올랐습니다.",
+    "반면 GOOGL은 11/25에 프런티어 AI 모델 구축 비용 부담과 AI 설비투자로 인한 잉여현금흐름 적자 우려가 겹치면서 약세를 보였습니다."
    ],
    "src": [
     {
-     "t": "Business Today (11/17 증시 마감)",
-     "u": "https://www.businesstoday.com.my/2026/11/18/us-stocks-extend-losses-as-nvidia-earnings-fail-to-ease-ai-concerns/"
+     "t": "24/7 Wall St, Meta Muse EU 출시",
+     "u": "https://247wallst.com/investing/2026/12/08/meta-stock-jumped-4-on-a-day-the-nasdaq-sank-heres-why/"
     },
     {
-     "t": "TIKR (APP, Stifel 개시)",
-     "u": "https://www.tikr.com/blog/applovin-soars-10-on-stifel-top-pick-call-as-ceo-touts-model-update-a-new-period-of-prosperity"
+     "t": "Trefis, 11/23 Meta 반등",
+     "u": "https://www.trefis.com/stock/meta/articles/628634/what-moved-meta-stock/2026-11-24"
     },
     {
-     "t": "Finviz (Disney 분기 실적)",
-     "u": "https://finviz.com/news/424018/disney-beats-fourth-quarter-earnings-estimates-as-streaming-revenue-rises-19"
+     "t": "Motley Fool, 알파벳 11/25 하락",
+     "u": "https://www.fool.com/investing/2026/11/25/why-alphabet-stock-fell-today/"
     }
    ],
-   "kick": "AI주 급락 속 APP·DIS 선방"
-  },
-  "DRAM": {
-   "text": [
-    "11월 메모리 주식은 AI 인프라 투자 비용을 누가 부담하느냐는 의문과 공급 과잉 우려로 크게 내렸습니다.",
-    "12/1 한국의 11월 반도체 수출이 전년 대비 264.9% 늘었다는 발표가 나왔고, 같은 날 Micron CEO가 UBS 콘퍼런스에서 2027년과 2028년 공급이 2026년보다 빠듯할 것이라고 말하면서 SK hynix가 18% 오르는 등 메모리 주식이 반등했습니다."
-   ],
-   "src": [
-    {
-     "t": "TIKR (메모리주 주간 반등)",
-     "u": "https://www.tikr.com/blog/micron-soars-20-in-a-week-sk-hynix-up-18-as-its-ceo-calls-memory-a-strategic-asset"
-    },
-    {
-     "t": "Korea JoongAng Daily (삼성·SK hynix 하락)",
-     "u": "https://www.koreajoongangdaily.com/business/samsung-sk-hynix-ai-memory-record-earnings-supply-shortage/12984231"
-    }
-   ],
-   "kick": "메모리 반등·11월 수출 급증"
+   "kick": "META 반등·알파벳 AI 비용"
   },
   "IGV": {
    "text": [
-    "PANW는 11/18 회계 1분기 실적에서 EPS와 매출이 시장 예상치를 웃돌았고 연간 매출 가이던스를 14.55B달러(중간값)로 올렸으며, 450만 달러 규모가 아닌 45억 달러 규모의 Applied Compute 인수도 함께 발표했습니다.",
-    "SNPS는 12/8 분기 매출 2.612B달러와 약 14B달러의 수주잔고를 발표했고, 다음 분기 가이던스가 시장 예상치를 웃돌았습니다."
+    "PANW는 11/18에 분기 매출이 39% 늘고 연간 전망을 올렸으며 AI 스타트업 Applied Compute를 45억 달러에 인수하겠다고 밝혀 주가가 크게 올랐고, 보안주 전반이 함께 올랐습니다.",
+    "SNPS도 12/9에 분기 실적과 FY2027 가이던스가 예상을 웃돌아 급등했습니다. 12/4에는 AI 관련 주가 하락 속에서 ORCL이 약 9%, MSFT가 약 3.7% 내려 지수를 눌렀습니다."
    ],
    "src": [
     {
-     "t": "StockStory (PANW 분기 실적)",
-     "u": "https://stockstory.org/us/stocks/nasdaq/panw/news/earnings/palo-alto-networks-beats-expectations-in-strong-q3-cy2026-stock-jumps-127percent"
+     "t": "Morningstar/Dow Jones, PANW 전망 상향",
+     "u": "https://www.morningstar.com/news/dow-jones/202611188465/palo-alto-networks-raises-outlook-after-profit-sales-jump"
     },
     {
-     "t": "SEC-API (PANW 실적 분석)",
-     "u": "https://sec-api.io/insights/palo-alto-networks-panw-q1-fy2027-earnings-revenue-39-ngs-arr-9-73bn-and-a-4-5bn-applied-compute-deal-sec-filing-analysis"
+     "t": "XTB, 시높시스 실적",
+     "u": "https://www.xtb.com/en/market-analysis/synopsys-shares-surge-8-as-ai-demand-fuels-earnings-growth"
     },
     {
-     "t": "Finviz (Synopsys 실적 보도자료)",
-     "u": "https://finviz.com/news/431407/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026"
+     "t": "HeyGoTrade, 12/4 AI주 하락",
+     "u": "https://www.heygotrade.com/en/news/google-googl-stock-news-december-7-2026/"
     }
    ],
-   "kick": "PANW·SNPS 실적 호조"
+   "kick": "사이버보안 실적·EDA 호조"
+  },
+  "XBI": {
+   "text": [
+    "Sanofi가 11/24에 Insmed를 주당 175달러, 약 410억 달러 현금으로 인수하겠다고 발표했고, 이 소식이 INSM의 상승으로 이어졌습니다.",
+    "BIIB는 12/3에 피부 루푸스 치료제 litifilimab의 3상 임상 한 건에서 긍정적 결과를 내 주가가 크게 올랐습니다. 다만 두 번째 임상은 목표를 달성하지 못했습니다."
+   ],
+   "src": [
+    {
+     "t": "BioPharma Dive, Sanofi-Insmed 인수",
+     "u": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/"
+    },
+    {
+     "t": "Trefis, Biogen 12/3 급등",
+     "u": "https://www.trefis.com/stock/biib/articles/631456/what-just-happened-to-biogen-stock/2026-12-04"
+    }
+   ],
+   "kick": "Sanofi의 Insmed 인수"
   },
   "URA": {
    "text": [
-    "URA 최대 종목인 CCJ가 3분기 실적에서 Key Lake 공장의 정비 기간이 길어져 생산이 줄고 비용이 늘면서 조정 순손실 C$2백만을 냈고, US$10억 규모의 신규 주식 매각 프로그램도 알려져 희석 우려가 생겼습니다.",
-    "같은 기간 Sprott Physical Uranium Trust의 시장 가격은 11월 한 달 7.11% 내렸고, 우라늄 광산주는 현물·장기 가격 대비 할인 거래된다는 분석도 나왔습니다."
+    "11/20에 AI 관련주 매도가 심해지는 가운데 CCJ는 회사 발표 없이 5.6% 내렸고, Energy Fuels 등 다른 우라늄주는 더 크게 내렸습니다.",
+    "CCJ는 10/30 실적 발표에서 AI와 데이터센터 수요는 추가 상승 요인일 뿐 기본 시나리오의 전제는 아니라고 밝혔고, 일부 투자자는 AI·원전 기대가 실제 실행보다 앞섰는지 의문을 제기했습니다."
    ],
    "src": [
     {
-     "t": "TIKR (Cameco 3분기)",
-     "u": "https://www.tikr.com/blog/cameco-slides-after-a-c2-million-q3-loss-as-westinghouse-holds-the-greatest-growth-potential"
-    },
-    {
-     "t": "RTTNews (Cameco 가이던스 조정)",
-     "u": "https://www.rttnews.com/3706590/cameco-9-month-profit-falls-narrows-fy26-guidance.aspx"
+     "t": "Trefis, Cameco 11/20 하락",
+     "u": "https://www.trefis.com/articles/627836/what-sent-cameco-stock-lower-again/2026-11-23"
     }
    ],
-   "kick": "CCJ 적자·UEC 실적"
+   "kick": "AI 전력수요 의구심"
+  },
+  "XME": {
+   "text": [
+    "금속·광업 주식은 금과 구리 가격이 밀리고 AI 데이터센터용 금속 수요에 대한 기대가 낮아지면서 8월 고점 대비 약 25% 내렸고, 시가총액 약 5천억 달러가 사라졌다는 보도가 있습니다. FCX는 8월 기록 대비 약 40% 낮은 수준입니다.",
+    "철강 쪽에서는 11/5 시장 급락 때 CLF가 12.2%, NUE가 8.3% 내렸고, CLF는 캐나다 관세 정책과 스텔코 노출로 철강 업종보다 변동이 컸습니다."
+   ],
+   "src": [
+    {
+     "t": "AI Weekly, MSCI 금속·광업 지수",
+     "u": "https://aiweekly.co/alerts/msci-metals-and-mining-index-sheds-500b-as-investors-reprice-ai-data-center"
+    },
+    {
+     "t": "Trefis, Nucor 11/5 하락",
+     "u": "https://www.trefis.com/stock/nue/articles/623361/what-just-hit-nucor-stock/2026-11-06"
+    },
+    {
+     "t": "24/7 Wall St, CLF 관세 불확실성",
+     "u": "https://247wallst.com/investing/2026/10/15/cleveland-cliffs-drops-4-as-tariff-doubt-returns-nucor-and-steel-dynamics-slip/"
+    }
+   ],
+   "kick": "AI 금속수요 재평가"
+  },
+  "KRE": {
+   "text": [
+    "KRE는 11/27 종가부터 12/8까지 7거래일 연속 내려 3/31 이후 최저로 마감했습니다. 10년물과 2년물 금리 차가 0.18%p로 좁아져 순이자마진이 압박받았고, 금리 인상 기대도 부담이었습니다.",
+    "11/27에는 인디애나 소재 United Fidelity Bank가 폐쇄됐습니다. Flagstar는 뉴욕 임대료 규제 아파트 대출 17억 달러가 연체 상태라고 밝혔고, 다른 지역은행 6곳도 52주 저점을 기록했습니다."
+   ],
+   "src": [
+    {
+     "t": "24/7 Wall St, 지역은행 7일 연속 하락",
+     "u": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/"
+    },
+    {
+     "t": "S&P Global, 11월 은행주",
+     "u": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/12/us-bank-stocks-follow-the-broader-market-down-in-november-109326301"
+    }
+   ],
+   "kick": "평탄한 수익률곡선·Flagstar"
   }
  },
  "stocks": {
-  "PANW": {
-   "text": [
-    "PANW는 11/18 장 마감 후 1분기 실적에서 시장 예상을 웃돌았고 연간 전망을 올렸으며, 45억 달러 규모의 AI 스타트업 Applied Compute 인수도 함께 발표했습니다. 다음 거래일인 11/19에 주가가 오르자 CrowdStrike 등 보안주도 같이 올랐습니다. 11/30에는 회사 소식 없이 AI가 암호를 깰 수 있다는 소문이 퍼지며 보안주가 급등했고, PANW는 10.1%, CrowdStrike는 8.3% 올랐습니다. 로이터는 Anthropic의 발표가 RSA 해독이 아니라 양자내성 암호의 안전성에 관한 것이라고 전했고, 규제 당국이나 연구소가 암호 해독을 공식 확인한 바는 없습니다."
-   ],
-   "src": [
-    {
-     "t": "TIKR, 실적과 45억 달러 인수",
-     "u": "https://www.tikr.com/blog/palo-alto-soars-6-on-guidance-hike-and-4-5-billion-ai-deal-an-unprecedented-threat-environment"
-    },
-    {
-     "t": "StockAnalysis, 11/30 보안주 급등",
-     "u": "https://stockanalysis.com/news/cybersecurity-stocks-rally-anthropic-encryption-finding/"
-    },
-    {
-     "t": "Company Chronicle, 암호 소문 확인 여부",
-     "u": "https://thecompanychronicle.com/story/encryption-rsa-2048-rumor-anthropic-post-quantum-cybersecurity-stocks-cloudflare-palo-alto-november-30-2026"
-    }
-   ],
-   "asof": "2026-11-30",
-   "at": "12/01 10:20 KST"
-  },
   "PLTR": {
    "text": [
     "PLTR은 11/16 주에 −14.6%로 크게 내렸습니다. 11/12 엔비디아 CEO 관련 보도와 사임 소식으로 AI 관련주 전반이 매도되었고, 11/16에는 PLTR이 3.7% 하락하며 3거래일 연속 내렸다고 보도되었습니다.",
@@ -162,27 +175,6 @@
    ],
    "asof": "2026-12-02",
    "at": "12/03 10:20 KST"
-  },
-  "QCOM": {
-   "text": [
-    "QCOM은 11/5 실적 발표에서 스마트폰 칩 판매 부진이 데이터센터 호조를 가렸고, 이 때문에 증권사 여덟 곳 이상이 목표가를 낮췄습니다. 11/16 주의 하락은 엔비디아 CEO 퇴진 소식으로 AI 관련주가 크게 흔들린 장세와 겹쳤습니다. 11/23에는 회사 실적이나 공시 없이 엔비디아 젠슨 황의 복귀 소식으로 반도체 업종이 일제히 올랐고, Trefis에 따르면 시가총액 20억 달러 이상 반도체 34개 종목이 모두 상승했으며 QCOM은 10.3% 올랐습니다. 11/24에는 임원 성과 연동 주식 보상을 승인했다는 8-K를 냈습니다."
-   ],
-   "src": [
-    {
-     "t": "Trefis, 11/23 QCOM 상승",
-     "u": "https://www.trefis.com/stock/qcom/articles/628621/what-sent-qualcomm-stock-higher/2026-11-25"
-    },
-    {
-     "t": "The Star(로이터), QCOM 11/5 실적",
-     "u": "https://www.thestar.com.my/tech/tech-news/2026/11/05/qualcomm-slumps-as-weak-smartphone-chip-sales-overshadow-data-center-momentum"
-    },
-    {
-     "t": "Honolulu Star-Advertiser(AP), 11/16 AI 우",
-     "u": "https://www.staradvertiser.com/2026/11/16/breaking-news/wall-street-tumbles-as-ai-jitters-hit-tech-stocks/"
-    }
-   ],
-   "asof": "2026-11-30",
-   "at": "12/01 10:20 KST"
   },
   "TEM": {
    "text": [
@@ -832,22 +824,111 @@
    ],
    "asof": "2026-12-10",
    "at": "12/11 10:18 KST"
+  },
+  "XOM": {
+   "text": [
+    "XOM은 12/1에 2027년 가이던스를 내놓고 2030년 계획을 재확인했습니다. 상류 생산량은 2027년에 하루 약 500만 석유환산배럴로 늘리고 설비투자는 280억~300억 달러, 자사주 매입은 200억 달러로 제시했으며, 생산 목표는 호르무즈 해협이 연중 열려 있다는 가정을 전제로 합니다.",
+    "11월에는 이란 관련 긴장이 완화되고 OPEC+가 2027년 감산 쿼터 결정을 6월로 미루면서 유가의 전쟁 프리미엄이 빠졌고, 이것이 XOM 약세와 맞물려 있습니다. 12/10에는 가이아나 정부로부터 새 국경 인근 해상 광구 승인을 받았다는 보도가 있었습니다."
+   ],
+   "src": [
+    {
+     "t": "Reuters/StreetInsider, 2027 가이던스",
+     "u": "https://www.streetinsider.com/Reuters/ExxonMobil+forecasts+higher+output+in+2027/27423159.html"
+    },
+    {
+     "t": "ExxonMobil 보도자료",
+     "u": "https://corporate.exxonmobil.com/news/news-releases/2026/1201-exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans"
+    },
+    {
+     "t": "Oilprice, OPEC 2027 쿼터",
+     "u": "https://oilprice.com/Energy/Energy-General/5-Oil-Stocks-to-Watch-as-OPEC-Leaves-2027-Wide-Open.amp.html"
+    }
+   ],
+   "asof": "2026-12-11",
+   "at": "12/12 10:19 KST"
+  },
+  "GE": {
+   "text": [
+    "GE는 11/18에 BNP Paribas가 투자의견을 낮추고 11/24에는 기술주 약세 속에서 1% 내리는 등 11월 중순 한 주 동안 약세였습니다.",
+    "이후 12/9에 Evercore ISI가 아웃퍼폼 의견과 목표가 390달러로 분석을 시작했고, 그날 주가는 약 3% 올랐습니다. Evercore는 애프터마켓 매출, 운용 항공기 증가, 생산성 개선을 근거로 들었습니다. 3분기에는 상업엔진·서비스 매출이 21% 늘고 수주는 58% 늘었습니다."
+   ],
+   "src": [
+    {
+     "t": "Financial Modeling Prep, Evercore 분석 개시",
+     "u": "https://site.financialmodelingprep.com/market-news/evercore-isi-initiates-ge-aerospace-nyse-ge-with-outperform-rating"
+    },
+    {
+     "t": "Quiver Quant, GE 주가 상승",
+     "u": "https://www.quiverquant.com/news/GE+Aerospace+Gains+as+Fresh+Wall+Street+Coverage+Adds+to+Demand+Story"
+    },
+    {
+     "t": "Journal Arta, GE 11/24 하락",
+     "u": "https://journalarta.com/en/2026/11/25/ge-aerospace-stock-falls-1-to-318-03-as-tech-selloff-weighs-on-market/"
+    }
+   ],
+   "asof": "2026-12-11",
+   "at": "12/12 10:19 KST"
+  },
+  "AVGO": {
+   "text": [
+    "AVGO는 11월 한 달 동안 다른 AI 반도체주에 뒤처져 290달러 아래까지 내렸지만, 11/30에 애널리스트 두 곳이 최선호주로 꼽으면서 장중 약 5% 반등했습니다.",
+    "12/9 장 마감 후 발표한 4분기(FY2026) 실적에서 매출은 354억 달러로 97% 늘었고 AI 반도체 매출은 223억 달러로 자체 가이던스를 넘었습니다. 다음 분기 매출은 약 387억 달러, AI 반도체 매출은 260억 달러로 제시했고 분기 배당은 11% 올렸습니다."
+   ],
+   "src": [
+    {
+     "t": "StockAnalysis, Broadcom 4분기 실적",
+     "u": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+    },
+    {
+     "t": "Broadcom 실적 보도자료",
+     "u": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+    },
+    {
+     "t": "Crypto Briefing, 11/30 반등",
+     "u": "https://cryptobriefing.com/broadcom-stock-rebounds-ai-chip-growth/"
+    }
+   ],
+   "asof": "2026-12-11",
+   "at": "12/12 10:19 KST"
+  },
+  "ABSI": {
+   "text": [
+    "ABSI는 11/12에 3분기 실적을 발표하면서 탈모 치료제 ABS-201의 13주 중간 개념증명 데이터를 다음 달에 내놓겠다고 밝혔습니다. 자궁내막증 2상 시작은 2027년 중반으로 미뤘고, 현금은 1억 7370만 달러로 2028년 하반기까지 쓸 수 있다고 했습니다.",
+    "11/18과 12/2에는 주가가 각각 약 15%와 8% 올랐지만, 이 움직임을 설명하는 회사 발표는 찾지 못했습니다. 12월 중간 데이터는 12/11 기준으로 아직 공개되지 않았습니다."
+   ],
+   "src": [
+    {
+     "t": "Absci 3분기 실적 보도자료(SEC 8-K)",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001672688/000167268826000150/exhibit991-2026q310xqpr.htm"
+    },
+    {
+     "t": "24/7 Wall St, Absci 3분기",
+     "u": "https://247wallst.com/cards/absci-q3-2026-earnings-absi-01m77twz9q5kwab17n8sn5ped8"
+    }
+   ],
+   "asof": "2026-12-11",
+   "at": "12/12 10:19 KST"
+  },
+  "CMCSA": {
+   "text": [
+    "CMCSA는 12/8에 AT&T CEO가 UBS 콘퍼런스에서 4분기 브로드밴드 순증이 약할 것이라고 말한 뒤 약 7% 올랐고, Charter는 13% 올랐습니다. 투자자들은 이를 광섬유 가입자 증가세 둔화로 읽어 케이블 이탈이 줄 것으로 해석했습니다.",
+    "같은 날 Wolfe Research가 투자의견을 아웃퍼폼으로 올렸다는 보도도 있었습니다. 직전인 12/7에는 Charter가 20억 달러 비용 절감 계획을 밝혔습니다."
+   ],
+   "src": [
+    {
+     "t": "TIKR, Charter·Comcast 급등",
+     "u": "https://www.tikr.com/blog/charter-soars-13-comcast-up-7-as-att-ceo-calls-q4-typically-just-not-a-great-broadband-quarter"
+    },
+    {
+     "t": "24/7 Wall St, AT&T CEO 발언",
+     "u": "https://247wallst.com/investing/2026/12/09/atts-ceo-just-sparked-a-rally-in-comcast-and-charter-stock/"
+    }
+   ],
+   "asof": "2026-12-11",
+   "at": "12/12 10:19 KST"
   }
  },
  "runs": [
-  [
-   "11/17 10:17 KST",
-   6,
-   6,
-   6,
-   6,
-   "ok",
-   28,
-   4,
-   34,
-   "claude-sonnet-5-5",
-   0.736
-  ],
   [
    "11/18 10:29 KST",
    6,
@@ -1094,6 +1175,19 @@
    34,
    "claude-sonnet-5-5",
    0.741
+  ],
+  [
+   "12/12 10:19 KST",
+   6,
+   6,
+   6,
+   5,
+   "ok",
+   34,
+   6,
+   42,
+   "claude-sonnet-5-5",
+   0.841
   ]
  ]
 }
