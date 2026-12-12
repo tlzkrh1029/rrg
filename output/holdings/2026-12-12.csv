@@ -9,16 +9,16 @@ SPY,7,META,"Meta Platforms, Inc.",2.35
 SPY,8,GOOG,Alphabet Inc.,2.09
 SPY,9,LLY,Eli Lilly and Company,1.8
 SPY,10,BRK.B,Berkshire Hathaway Inc.,1.72
-QQQ,1,AAPL,Apple Inc.,8.82
-QQQ,2,MSFT,Microsoft Corporation,5.83
-QQQ,3,NVDA,NVIDIA Corporation,5.49
-QQQ,4,AMZN,"Amazon.com, Inc.",4.77
-QQQ,5,MU,"Micron Technology, Inc.",3.95
-QQQ,6,AMD,"Advanced Micro Devices, Inc.",3.39
-QQQ,7,META,"Meta Platforms, Inc.",3.32
-QQQ,8,TSLA,"Tesla, Inc.",3.15
-QQQ,9,WMT,Walmart Inc.,2.91
-QQQ,10,GOOGL,Alphabet Inc.,2.84
+QQQ,1,AAPL,Apple Inc.,8.83
+QQQ,2,MSFT,Microsoft Corporation,5.81
+QQQ,3,NVDA,NVIDIA Corporation,5.36
+QQQ,4,AMZN,"Amazon.com, Inc.",4.78
+QQQ,5,MU,"Micron Technology, Inc.",3.92
+QQQ,6,META,"Meta Platforms, Inc.",3.42
+QQQ,7,AMD,"Advanced Micro Devices, Inc.",3.26
+QQQ,8,TSLA,"Tesla, Inc.",3.24
+QQQ,9,WMT,Walmart Inc.,2.97
+QQQ,10,SPCX,Space Exploration Technologies Corp.,2.92
 XLK,1,AAPL,Apple Inc.,17.62
 XLK,2,MSFT,Microsoft Corporation,11.6
 XLK,3,NVDA,NVIDIA Corporation,10.75
@@ -29,16 +29,16 @@ XLK,7,CSCO,"Cisco Systems, Inc.",3.28
 XLK,8,PLTR,Palantir Technologies Inc.,2.98
 XLK,9,PANW,"Palo Alto Networks, Inc.",2.56
 XLK,10,INTC,Intel Corporation,1.9
-XLF,1,BRK.B,Berkshire Hathaway Inc.,13.61
-XLF,2,JPM,JPMorgan Chase & Co.,10.45
-XLF,3,V,Visa Inc.,9.52
-XLF,4,MA,Mastercard Incorporated,6.96
+XLF,1,BRK.B,Berkshire Hathaway Inc.,13.6
+XLF,2,JPM,JPMorgan Chase & Co.,10.44
+XLF,3,V,Visa Inc.,9.51
+XLF,4,MA,Mastercard Incorporated,6.95
 XLF,5,BAC,Bank of America Corporation,3.82
 XLF,6,WFC,Wells Fargo & Company,3.01
-XLF,7,GS,"The Goldman Sachs Group, Inc.",2.99
+XLF,7,GS,"The Goldman Sachs Group, Inc.",2.98
 XLF,8,MS,Morgan Stanley,2.51
 XLF,9,C,Citigroup Inc.,2.37
-XLF,10,AXP,American Express Company,2.07
+XLF,10,AXP,American Express Company,2.06
 XLV,1,LLY,Eli Lilly and Company,16.87
 XLV,2,JNJ,Johnson & Johnson,9.54
 XLV,3,ABBV,AbbVie Inc.,7.97
@@ -80,15 +80,15 @@ XLI,8,ADP,"Automatic Data Processing, Inc.",2.42
 XLI,9,BA,The Boeing Company,2.42
 XLI,10,ETN,Eaton Corporation plc,2.41
 XLP,1,WMT,Walmart Inc.,11.24
-XLP,2,COST,Costco Wholesale Corporation,9.59
-XLP,3,PG,The Procter & Gamble Company,8.19
-XLP,4,KO,The Coca-Cola Company,7.47
-XLP,5,PM,Philip Morris International Inc.,5.75
-XLP,6,MO,"Altria Group, Inc.",4.66
-XLP,7,CL,Colgate-Palmolive Company,4.57
-XLP,8,TGT,Target Corporation,4.29
-XLP,9,MDLZ,"Mondelez International, Inc.",4.29
-XLP,10,PEP,"PepsiCo, Inc.",4.02
+XLP,2,COST,Costco Wholesale Corporation,9.57
+XLP,3,PG,The Procter & Gamble Company,8.18
+XLP,4,KO,The Coca-Cola Company,7.46
+XLP,5,PM,Philip Morris International Inc.,5.74
+XLP,6,MO,"Altria Group, Inc.",4.65
+XLP,7,CL,Colgate-Palmolive Company,4.56
+XLP,8,TGT,Target Corporation,4.28
+XLP,9,MDLZ,"Mondelez International, Inc.",4.28
+XLP,10,PEP,"PepsiCo, Inc.",4.01
 XLE,1,XOM,ExxonMobil Holdings Corporation,23.74
 XLE,2,CVX,Chevron Corporation,18.55
 XLE,3,COP,ConocoPhillips,7.26
@@ -256,16 +256,16 @@ MAGS,4,META,Meta Platforms Inc,15.36
 MAGS,5,MSFT,Microsoft Corp,13.91
 MAGS,6,GOOGL,Alphabet Inc,12.62
 MAGS,7,NVDA,NVIDIA Corp,9.07
-GDX,1,TSX:AEM,Agnico Eagle Mines Limited,11.67
-GDX,2,NEM,Newmont Corporation,11.55
-GDX,3,TSX:ABX,Barrick Mining Corporation,7.53
-GDX,4,TSX:WPM,Wheaton Precious Metals Corp.,6.24
-GDX,5,TSX:FNV,Franco-Nevada Corporation,6.09
-GDX,6,AU,AngloGold Ashanti plc,4.6
-GDX,7,FRA:EDG,Gold Fields Limited,4.43
+GDX,1,TSX:AEM,Agnico Eagle Mines Limited,11.57
+GDX,2,NEM,Newmont Corporation,11.54
+GDX,3,TSX:ABX,Barrick Mining Corporation,7.59
+GDX,4,TSX:WPM,Wheaton Precious Metals Corp.,6.15
+GDX,5,TSX:FNV,Franco-Nevada Corporation,6.14
+GDX,6,AU,AngloGold Ashanti plc,4.51
+GDX,7,FRA:EDG,Gold Fields Limited,4.38
 GDX,8,TSX:K,Kinross Gold Corporation,3.39
-GDX,9,ASX:NST,Northern Star Resources Limited,2.88
-GDX,10,RGLD,"Royal Gold, Inc.",2.41
+GDX,9,ASX:NST,Northern Star Resources Limited,2.92
+GDX,10,RGLD,"Royal Gold, Inc.",2.48
 GRID,1,PWR,"Quanta Services, Inc.",9.48
 GRID,2,JCI,Johnson Controls International plc,8.77
 GRID,3,ETN,Eaton Corporation plc,7.53
@@ -296,13 +296,13 @@ TAN,7,CWEN,"Clearway Energy, Inc.",4.85
 TAN,8,RUN,Sunrun Inc.,4.18
 TAN,9,HKG:3800,GCL Technology Holdings Limited,3.45
 TAN,10,BME:SLR,"Solaria Energía y Medio Ambiente, S.A.",3.35
-JETS,1,LUV,Southwest Airlines Co.,11.73
-JETS,2,DAL,"Delta Air Lines, Inc.",11.11
-JETS,3,UAL,"United Airlines Holdings, Inc.",10.58
-JETS,4,AAL,American Airlines Group Inc.,9.95
-JETS,5,ULCC,"Frontier Group Holdings, Inc.",5.23
-JETS,6,ALGT,Allegiant Travel Company,4.16
-JETS,7,ALK,"Alaska Air Group, Inc.",3.17
-JETS,8,SKYW,"SkyWest, Inc.",3.0
-JETS,9,TSX:AC,Air Canada,2.99
-JETS,10,JBLU,JetBlue Airways Corporation,2.61
+JETS,1,LUV,Southwest Airlines Co.,11.51
+JETS,2,DAL,"Delta Air Lines, Inc.",11.13
+JETS,3,UAL,"United Airlines Holdings, Inc.",10.43
+JETS,4,AAL,American Airlines Group Inc.,9.99
+JETS,5,ULCC,"Frontier Group Holdings, Inc.",5.15
+JETS,6,ALGT,Allegiant Travel Company,4.12
+JETS,7,ALK,"Alaska Air Group, Inc.",3.19
+JETS,8,SKYW,"SkyWest, Inc.",2.99
+JETS,9,TSX:AC,Air Canada,2.98
+JETS,10,JBLU,JetBlue Airways Corporation,2.6

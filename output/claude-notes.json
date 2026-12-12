@@ -201,35 +201,39 @@
   },
   "MSFT": {
    "text": [
-    "11/12부터 11/14 사이 Outlook, Teams, Copilot이 하루 이상 장애를 겪었고, Nadella가 11/18에 사과했습니다.",
-    "11/17 종가 496.51달러는 7주 만의 최저 수준이었고, 11/4 기록적 종가 555.80달러보다 8.5% 가량 낮았습니다. 11/16 주 하락은 장애와 AI 경쟁, 인프라 투자 부담에 대한 우려가 겹친 결과로 해석됐습니다."
+    "MSFT는 12/4로 끝난 주에 8.7% 내려 2020년 3월 이후 가장 큰 주간 낙폭을 기록했고, 종가는 450달러였습니다. OpenAI가 11월 말 연환산 매출 약 500억 달러로 내부 목표보다 약 20% 낮았다는 보도가 나온 12/4에 3.66% 내렸고, MSFT는 OpenAI 지분 약 27%를 보유하고 있습니다.",
+    "회계연도 1분기 설비투자는 394억 달러로 전년 동기 194억 달러의 두 배를 넘었고, 경영진은 2분기 설비투자가 500억 달러를 넘을 것으로 내다봤습니다. 같은 분기 Azure 매출은 48% 늘었습니다."
    ],
    "src": [
     {
-     "t": "247WallSt Nadella 사과",
-     "u": "https://247wallst.com/investing/2026/11/19/microsofts-ceo-says-hes-extremely-sorry-for-the-outlook-outage/"
-    },
-    {
-     "t": "FMP 마이크로소프트 장애와 주가",
-     "u": "https://site.financialmodelingprep.com/market-news/microsoft-stock-falls-amid-outages-oppenheimer-reiterates-outperform"
+     "t": "24/7 Wall St. 12/5, MSFT 주간 낙폭",
+     "u": "https://247wallst.com/investing/2026/12/05/microsoft-stock-just-had-its-worst-week-since-march-2020/"
     }
    ],
-   "asof": "2026-12-01",
-   "at": "12/02 10:18 KST"
+   "asof": "2026-12-11",
+   "at": "12/13 00:46 KST"
   },
   "META": {
    "text": [
-    "META는 11/9에 JPMorgan이 Analyst Focus List에 올렸고, 같은 날 Meta Superintelligence Labs가 저비용 AI 모델 Muse Ember를 내놓아 약 5% 올랐습니다.",
-    "11/23에는 델라웨어 형평법원에서 주주 소송이 하나로 병합됐다는 8-K를 제출했습니다."
+    "META는 11/20에 AI 관련주 급락 속에 5.9% 내렸고 이는 5거래일 연속 하락의 일부였습니다. 11/23에는 Nvidia가 Jensen Huang을 CEO로 복귀시킨다는 소식에 AI 관련주가 반등하면서 약 6% 올랐습니다. 두 날 모두 META 개별 발표는 없었습니다.",
+    "12/7에는 META가 Muse(개인 AI 에이전트)를 EU에서 출시했다고 밝힌 날 3.98% 올라 650.60달러로 마감했고, 같은 날 Nasdaq은 1.49% 내렸습니다. Morgan Stanley는 같은 날 비중확대 의견과 목표가 720달러를 유지했습니다."
    ],
    "src": [
     {
-     "t": "Admiral Markets Muse Ember",
-     "u": "https://admiralmarkets.com/analytics/traders-blog/meta-stock-winning-streak-muse-ember"
+     "t": "Trefis 11/23, META 하락",
+     "u": "https://www.trefis.com/articles/627808/what-explains-the-fall-in-meta-stock/2026-11-23"
+    },
+    {
+     "t": "StockStory·TIKR 11/23 AI주 반등",
+     "u": "https://www.tikr.com/blog/meta-soars-6-cipher-up-17-as-ai-stocks-rebound-with-jensen-huang-back-at-nvidia"
+    },
+    {
+     "t": "24/7 Wall St. 12/8, META 12/7 상승",
+     "u": "https://247wallst.com/investing/2026/12/08/meta-stock-jumped-4-on-a-day-the-nasdaq-sank-heres-why/"
     }
    ],
-   "asof": "2026-12-01",
-   "at": "12/02 10:18 KST"
+   "asof": "2026-12-11",
+   "at": "12/13 00:46 KST"
   },
   "AAPL": {
    "text": [
@@ -926,22 +930,80 @@
    ],
    "asof": "2026-12-11",
    "at": "12/12 10:19 KST"
+  },
+  "CVX": {
+   "text": [
+    "CVX는 12/2에 2027년 설비투자 예산을 185억~195억 달러로 발표했고, 상류 부문 투자의 대부분을 미국 밖에 쓰겠다고 밝혔습니다. 해외 상류 투자는 최대 105억 달러로 2026년 예산 81억 달러보다 늘고, 미국 투자는 약 70억 달러로 2026년보다 약 20억 달러 줄어듭니다.",
+    "12/7 주의 −6.5% 하락에 대해서는 CVX 개별 사건을 확인하지 못했습니다. 다만 같은 시기 분석 기사는 유가가 고점 대비 크게 내리면서 대형 정유·에너지주도 함께 약해졌다고 설명했습니다."
+   ],
+   "src": [
+    {
+     "t": "Reuters(BOE Report 전재) 12/2 설비투자 계획",
+     "u": "https://boereport.com/2026/12/02/chevron-to-shift-2027-upstream-spending-outside-us-to-pursue-international-growth/amp/"
+    },
+    {
+     "t": "Chevron 2027 설비투자 예산 발표",
+     "u": "https://boereport.com/2026/12/02/chevron-announces-2027-capex-budget-of-18-5-to-19-5-billion/"
+    },
+    {
+     "t": "Trefis 12/7 유가와 대형 정유주",
+     "u": "https://www.trefis.com/stock/xom/articles/631573/oil-fell-21-exxon-stock-9-what-s-priced-in/2026-12-07"
+    }
+   ],
+   "asof": "2026-12-11",
+   "at": "12/13 00:46 KST"
+  },
+  "PANW": {
+   "text": [
+    "PANW는 11/18 장 마감 후 2027 회계연도 1분기 실적을 발표했고, 매출이 39% 늘어난 34억 4천만 달러로 시장 예상(약 33억 1천만 달러)을 웃돌았습니다. 연간 조정 주당순이익 가이던스도 4.16~4.19달러에서 4.26~4.30달러로 올렸고, 같은 날 AI 스타트업 Applied Compute를 45억 달러 규모의 주식 거래로 인수한다고 발표했습니다.",
+    "Bloomberg에 따르면 시간외에서 약 9% 올랐고 다음 거래일 장 초반에도 8% 넘게 올랐습니다.",
+    "11/23에는 CrowdStrike가 Zscaler를 약 439억 달러에 인수한다고 발표했고, 경쟁사인 PANW는 이날 약 2.8% 올랐습니다."
+   ],
+   "src": [
+    {
+     "t": "Dow Jones(Morningstar) 실적과 가이던스",
+     "u": "https://www.morningstar.com/news/dow-jones/202611188465/palo-alto-networks-raises-outlook-after-profit-sales-jump"
+    },
+    {
+     "t": "Bloomberg Government, Applied Compute 인수",
+     "u": "https://news.bgov.com/mergers-and-acquisitions/palo-alto-networks-buys-applied-compute-in-4-5-billion-deal-1"
+    },
+    {
+     "t": "SecurityWeek, Applied Compute 인수",
+     "u": "https://securityweek.com/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion"
+    },
+    {
+     "t": "Benzinga, CrowdStrike·Zscaler 거래 당일 PANW",
+     "u": "https://www.benzinga.com/node/63553801"
+    }
+   ],
+   "asof": "2026-12-11",
+   "at": "12/13 00:46 KST"
+  },
+  "TDG": {
+   "text": [
+    "TDG는 11/10에 2026 회계연도 4분기 실적을 발표했습니다. 조정 주당순이익 12.44달러, 매출 29.9억 달러로 예상을 웃돌았지만 2027 회계연도 조정 주당순이익 가이던스(47.09~47.94달러)가 시장 예상보다 낮아 발표 당일 장 초반에는 약세를 보였습니다.",
+    "12/9에는 TDG가 5.8% 올랐습니다. 이날 실적 발표나 지수 편입 변경은 없었고, 항공우주·방산 업종 대부분이 오른 가운데 TDG의 상승 폭이 동종 기업의 약 네 배였다고 Trefis는 전했습니다."
+   ],
+   "src": [
+    {
+     "t": "Finviz, TDG FY2027 가이던스와 주가 반응",
+     "u": "https://finviz.com/news/420228/transdigm-shares-fall-4-as-fy2027-earnings-outlook-misses-estimates-despite-q4-revenue-growth"
+    },
+    {
+     "t": "Zacks, TDG 4분기 실적",
+     "u": "https://www.zacks.com/stock/news/3027384/transdigms-q4-earnings-surpass-estimates-sales-increase-yy"
+    },
+    {
+     "t": "Trefis 12/10, TDG 12/9 상승",
+     "u": "https://www.trefis.com/stock/tdg/articles/633698/what-explains-the-move-in-transdigm-stock/2026-12-10"
+    }
+   ],
+   "asof": "2026-12-11",
+   "at": "12/13 00:46 KST"
   }
  },
  "runs": [
-  [
-   "11/18 10:29 KST",
-   6,
-   6,
-   6,
-   6,
-   "ok",
-   31,
-   3,
-   36,
-   "claude-sonnet-5-5",
-   0.798
-  ],
   [
    "11/19 10:18 KST",
    6,
@@ -1188,6 +1250,19 @@
    42,
    "claude-sonnet-5-5",
    0.841
+  ],
+  [
+   "12/13 00:46 KST",
+   0,
+   0,
+   6,
+   5,
+   "ok",
+   19,
+   6,
+   27,
+   "claude-sonnet-5-5",
+   0.512
   ]
  ]
 }

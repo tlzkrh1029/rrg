@@ -6935,133 +6935,205 @@
    "at": "12/12 10:19 KST"
   },
   "S:MLM:2026-12-11": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "Martin Marietta와 Vulcan의 12/2026 기사를 검색했으나 12/11 상승 원인을 찾지 못함"
+   "k": "유가 급락·금리 하락",
+   "ev": "Brent가 6% 급락하며 10년물 금리가 4.89%로 내렸고 지수는 낙폭을 되돌림",
+   "src": [
+    {
+     "t": "Wall Street halts a global sell-off afte",
+     "u": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/13 00:46 KST"
   },
   "S:CLF:2026-12-11": {
    "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "Cleveland-Cliffs 12/11 기사를 검색했고 12/2 CEO 승계 발표만 확인됨. 그날 원인은 못 찾음"
+   "tries": 2,
+   "at": "12/13 00:46 KST",
+   "why": "내부자 매수(12/10)는 찾았으나 12/11 하락 원인은 못 찾음. 시장 종합 기사와 철강 기사 검색에서 12/11 철강주 약세 계기가 나오지 않음"
   },
   "S:PRAX:2026-12-11": {
    "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "Praxis 12/11 주가와 뉴스를 검색했으나 해당일 기사가 없음"
+   "tries": 2,
+   "at": "12/13 00:46 KST",
+   "why": "PRAX 12/11 검색에서 해당일 뉴스가 없고 PDUFA 일정 등 배경 자료만 나옴"
   },
   "S:STLD:2026-12-11": {
    "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "철강주 12/11 기사를 Cleveland-Cliffs 검색과 함께 찾았으나 STLD 개별 원인을 찾지 못함"
+   "tries": 2,
+   "at": "12/13 00:46 KST",
+   "why": "철강주 12/11 약세 검색에서 STLD 관련 당일 원인을 찾지 못함"
   },
   "S:BKNG:2026-12-09": {
    "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "Booking 12/9 상승 기사를 검색했으나 해당일 원인 기사를 찾지 못함"
+   "tries": 2,
+   "at": "12/13 00:46 KST",
+   "why": "BKNG 12/9 검색에서 당일 기사를 찾지 못했고 AI 우려 관련 이전 기사만 나옴"
   },
   "S:QGEN:2026-12-10": {
    "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "Qiagen 12/10 주가를 검색했으나 해당일 기사가 없음. EQT 인수 합의(10/22)만 확인됨"
+   "tries": 2,
+   "at": "12/13 00:46 KST",
+   "why": "QGEN 12/10 검색에서 당일 뉴스가 없었고 EQT 인수 건 배경만 확인됨"
   },
   "S:VMC:2026-12-09": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "Vulcan과 Martin Marietta 12/2026 기사를 검색했으나 12/9 상승 원인을 찾지 못함"
+   "k": "Berenberg 투자의견 상향",
+   "ev": "Berenberg가 Vulcan을 Hold에서 Buy로 올리고 목표가를 283달러에서 340달러로 올림",
+   "src": [
+    {
+     "t": "Vulcan Materials gains as analyst upgrad",
+     "u": "https://www.quiverquant.com/news/Vulcan+Materials+gains+as+analyst+upgrade+spotlights+margin+resilience"
+    }
+   ],
+   "by": "claude",
+   "at": "12/13 00:46 KST"
   },
   "S:SO:2026-12-10": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "유틸리티주 12/10 기사를 검색했으나 SO가 덜 내린 원인을 찾지 못함"
+   "k": "급락장 속 방어 수요",
+   "ev": "인플레와 AI 자금 우려로 S&P 500이 약 3% 급락한 날 유틸리티는 상대적으로 버팀",
+   "src": [
+    {
+     "t": "Wall Street tumbles almost 3% as AI fear",
+     "u": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/13 00:46 KST"
   },
   "S:AA:2026-12-11": {
    "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "Alcoa 12/11 기사를 검색했으나 12/8 시세와 South32 자산 거래 소식만 나옴"
+   "tries": 2,
+   "at": "12/13 00:46 KST",
+   "why": "Jefferies 목표가 하향 기사는 확인 못 했고 알루미늄 12/11 움직임 원인도 찾지 못함"
   },
   "S:KO:2026-12-08": {
    "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "제공된 기사 제목에 원인이 없고, 12/8 방어주 흐름을 따로 확인하지 못함"
+   "tries": 2,
+   "at": "12/13 00:46 KST",
+   "why": "12/8 시장 기사와 KO 제목에서 당일 원인이 확인되지 않음"
   },
   "S:AMT:2026-12-09": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "American Tower 12/9 기사를 검색했고 제공된 제목 외에 해당일 원인 기사를 찾지 못함"
+   "k": "2027 성장 반등 전망",
+   "ev": "CEO가 UBS 행사에서 2026년이 바닥이고 DISH 이탈 영향은 반복되지 않는다고 밝힘",
+   "src": [
+    {
+     "t": "American Tower CEO: 2026 trough year, 20",
+     "u": "https://journalarta.com/en/2026/12/09/american-tower-ceo-2026-trough-year-2027-growth-ubs/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/13 00:46 KST"
   },
   "S:DUK:2026-12-10": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "유틸리티주 12/10 기사를 검색했으나 DUK 개별 원인을 찾지 못함"
+   "k": "급락장 속 방어 수요",
+   "ev": "인플레와 AI 자금 우려로 S&P 500이 약 3% 급락한 날 유틸리티는 상대적으로 버팀",
+   "src": [
+    {
+     "t": "Wall Street tumbles almost 3% as AI fear",
+     "u": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/13 00:46 KST"
   },
   "S:REGN:2026-12-08": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "Regeneron과 Biogen 12/8 기사를 검색했으나 해당일 원인 기사가 없음"
+   "k": "소형 바이오 약세 속 대형주 방어",
+   "ev": "S&P 500은 올랐지만 소형 바이오 다수가 이유 없이 밀리며 러셀 2000이 하락함",
+   "src": [
+    {
+     "t": "Why small biotech stocks had a rough Tue",
+     "u": "https://kalkine.com/news/healthcare/why-small-biotech-stocks-had-a-rough-tuesday"
+    }
+   ],
+   "by": "claude",
+   "at": "12/13 00:46 KST"
   },
   "S:PM:2026-12-10": {
    "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "12/10 분기 배당 발표는 확인되나 하락 원인으로 볼 근거가 약함. 별도 기사를 찾지 못함"
+   "tries": 2,
+   "at": "12/13 00:46 KST",
+   "why": "배당 선언 외에 PM 12/10 하락 원인을 찾지 못함"
   },
   "S:NUE:2026-12-11": {
    "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "철강주 12/11 기사를 검색했으나 NUE 개별 원인을 찾지 못함"
+   "tries": 2,
+   "at": "12/13 00:46 KST",
+   "why": "철강주 12/11 검색에서 NUE 관련 당일 원인을 찾지 못함"
   },
   "S:PH:2026-12-07": {
    "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "제공된 제목에 원인이 없고, 12/7 Parker-Hannifin 개별 기사를 찾지 못함"
+   "tries": 2,
+   "at": "12/13 00:46 KST",
+   "why": "12/7 AI주 약세 기사만 있고 PH와 PAVE 차이의 원인은 확인하지 못함"
   },
   "S:BIIB:2026-12-08": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "Biogen 12/8 기사를 Regeneron 검색과 함께 찾았으나 해당일 원인 기사가 없음"
+   "k": "소형 바이오 약세 속 대형주 방어",
+   "ev": "S&P 500은 올랐지만 소형 바이오 다수가 이유 없이 밀리며 러셀 2000이 하락함",
+   "src": [
+    {
+     "t": "Why small biotech stocks had a rough Tue",
+     "u": "https://kalkine.com/news/healthcare/why-small-biotech-stocks-had-a-rough-tuesday"
+    }
+   ],
+   "by": "claude",
+   "at": "12/13 00:46 KST"
   },
   "S:ABT:2026-12-07": {
    "none": 1,
-   "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "Abbott 12/7 주가를 검색했고 2.5% 상승만 확인됨. 원인 기사는 못 찾음"
+   "tries": 2,
+   "at": "12/13 00:46 KST",
+   "why": "ABT 12/7 검색에서 상승 원인을 확인하지 못함"
   },
   "S:SLB:2026-12-10": {
    "none": 1,
+   "tries": 2,
+   "at": "12/13 00:46 KST",
+   "why": "12/10 유가 기사에 서비스주 언급이 없고 SLB 하락 원인을 찾지 못함"
+  },
+  "S:EQIX:2026-12-10": {
+   "k": "AI 데이터센터 자금 우려",
+   "ev": "Nvidia가 데이터센터 파트너의 자금·부지·전력 확보 난항을 밝히고 Nscale이 공사를 멈춤",
+   "src": [
+    {
+     "t": "Wall Street tumbles almost 3% as AI fear",
+     "u": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/13 00:46 KST"
+  },
+  "S:WMB:2026-12-11": {
+   "k": "유가 급락 속 가스 방어",
+   "ev": "Brent가 6% 급락해 에너지 업종이 크게 밀렸고 Williams는 75억 달러 Argo 전력 사업 일정을 밝힘",
+   "src": [
+    {
+     "t": "Wall Street halts a global sell-off afte",
+     "u": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/13 00:46 KST"
+  },
+  "S:UNH:2026-12-10": {
+   "none": 1,
    "tries": 1,
-   "at": "12/12 10:19 KST",
-   "why": "12/10 시황 기사를 확인했으나 SLB가 XLE보다 더 내린 개별 원인을 찾지 못함"
+   "at": "12/13 00:46 KST",
+   "why": "UNH 12/10 검색에서 2026년 12월 기사를 찾지 못함"
+  },
+  "S:VMRK:2026-12-10": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/13 00:46 KST",
+   "why": "종목 정보와 기사 모두 확인되지 않음"
+  },
+  "S:MPC:2026-12-08": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/13 00:46 KST",
+   "why": "MPC 12/8 하락 원인을 시장 기사와 유가 기사에서 찾지 못함"
   }
  },
  "runs": [
-  [
-   "11/18 10:29 KST",
-   24,
-   8,
-   16,
-   "ok",
-   33,
-   2,
-   37,
-   "claude-sonnet-5-5",
-   0.835
-  ],
   [
    "11/19 10:18 KST",
    24,
@@ -7289,6 +7361,18 @@
    36,
    "claude-sonnet-5-5",
    0.859
+  ],
+  [
+   "12/13 00:46 KST",
+   24,
+   9,
+   15,
+   "ok",
+   23,
+   3,
+   28,
+   "claude-sonnet-5-5",
+   0.601
   ]
  ]
 }
