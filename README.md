@@ -20,7 +20,7 @@ data/etf_meta.json       ETF 메타. screens 로 어느 화면에 들어가는�
 data/market_holidays.json  한국거래소·뉴욕증권거래소 평일 휴장일과 뉴욕 조기 폐장 시각 (Drivers 기간 달력). 해마다 갱신
 data/lists/              tradfi-ticker-lists 의 상장 목록 사본과 누적 상장 로그(log.json)
 output/                  수집·계산 결과 (prices_wide.csv, holdings/, stocks/, etf_ath.json, etf-chart-data.json, terminal-data.json, terminal-data-wk.json, breakout-data.json)
-docs/                    GitHub Pages 본문. docs/index.html 이 매트릭스, docs/breakout/index.html 이 돌파 지도
+docs/                    GitHub Pages 본문. docs/index.html 이 매트릭스, docs/breakout/index.html 이 돌파 지도(탭 아이콘 docs/icon.svg·icon-32.png·apple-touch-icon.png 은 두 화면이 함께 씀)
 .github/workflows/terminal.yml   아침 빌드(수집 → 계산 → 알림 → 생성 → 커밋)와 저녁 실행(장전 가격 → 생성 → 커밋)
 ```
 

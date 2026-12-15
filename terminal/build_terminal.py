@@ -70,6 +70,15 @@ SKELETON_HEAD = ('<!doctype html><html><head><meta charset=utf8><meta name=viewp
 SKELETON_TAIL = "\n</body></html>\n"
 
 
+def site_head(base=""):
+    """GitHub Pages 용 문서 머리: SKELETON_HEAD 에 탭 아이콘(docs/icon.svg, icon-32.png, apple-touch-icon.png)을 넣는다.
+    base 는 그 페이지에서 docs/ 까지의 상대 경로다(docs/breakout/index.html 은 "../"). 아티팩트 문서(artifact_doc)에는 넣지 않는다."""
+    icons = (f'<link rel=icon href="{base}icon-32.png" sizes=32x32 type=image/png>'
+             f'<link rel=icon href="{base}icon.svg" type=image/svg+xml>'
+             f'<link rel=apple-touch-icon href="{base}apple-touch-icon.png">')
+    return SKELETON_HEAD.replace("<style>", icons + "<style>", 1)
+
+
 def artifact_doc(page, built):
     """Claude 아티팩트 발행용 문서. 새 아티팩트 도구는 <!DOCTYPE html> 로 시작하는 완전한 문서만 받으므로 문서 골격을 씌우고,
     본문 맨 앞의 <title> 을 머리로 옮긴다. 첫 줄에 빌드 시각(rrg-build)을 적어 두어, 재발행 예약 작업이 아티팩트의 첫 줄만 읽고
@@ -967,7 +976,7 @@ def main():
     with open(os.path.join(args.docs, "terminal.artifact.html"), "w", encoding="utf-8") as f:
         f.write(artifact_doc(page_artifact, built))
     with open(os.path.join(args.docs, "index.html"), "w", encoding="utf-8") as f:
-        f.write(SKELETON_HEAD + page_site + SKELETON_TAIL)
+        f.write(site_head() + page_site + SKELETON_TAIL)
     with open(prev_path, "w", encoding="utf-8") as f:
         json.dump(cur, f, ensure_ascii=False, indent=1)
     with open(os.path.join(args.docs, "data", "alerts.json"), "w", encoding="utf-8") as f:
