@@ -27,7 +27,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "terminal"))
-from build_terminal import SKELETON_HEAD, SKELETON_TAIL, artifact_doc, built_at_kst, html_escape  # noqa: E402
+from build_terminal import SKELETON_TAIL, artifact_doc, built_at_kst, html_escape, site_head  # noqa: E402
 
 PAGE_URL = "https://tlzkrh1029.github.io/rrg/breakout/"
 TERMINAL_PAGE = "../"                                                   # Pages: 같은 사이트의 터미널
@@ -264,7 +264,7 @@ def main():
     with open(os.path.join(args.docs, "breakout.artifact.html"), "w", encoding="utf-8") as f:
         f.write(artifact_doc(page_artifact, built))
     with open(os.path.join(args.docs, "index.html"), "w", encoding="utf-8") as f:
-        f.write(SKELETON_HEAD + page_site + SKELETON_TAIL)
+        f.write(site_head("../") + page_site + SKELETON_TAIL)
     with open(prev_path, "w", encoding="utf-8") as f:
         json.dump(cur, f, ensure_ascii=False, separators=(",", ":"))
     with open(os.path.join(args.docs, "data", "alerts.json"), "w", encoding="utf-8") as f:
