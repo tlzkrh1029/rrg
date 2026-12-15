@@ -1,39 +1,22 @@
-🔔 섹터 전환 터미널 · 2026-12-11 종가 · 변화 18건
+🔔 섹터 전환 터미널 · 2026-12-14 종가 · 변화 9건
 1W 백분위 높은 순 · [1W/1M/3M/6M/12M 백분위] · RRG 는 벤치마크 대비 국면
 
-XLC 커뮤니케이션  [100/100/50/64/24]  Improving vs SPY
-  · ↑ 백분위 36점 상승 (6개월 → 1개월)
-ITA 항공우주·방산  [95/95/77/41/57]  Improving vs XLI
-  · ↑ 백분위 54점 상승 (6개월 → 1개월)
-XLRE 부동산  [91/86/82/55/62]  Leading vs SPY
-  · ↑ 백분위 31점 상승 (6개월 → 1개월)
-XHB 주택건설  [86/82/91/36/14]  Lagging vs XLY
-  · ↑ 백분위 46점 상승 (6개월 → 1개월)
-XLK 기술  [82/18/18/18/43]  Lagging vs SPY
+DRAM 메모리반도체  [95/23/5/0/n/a]  Lagging vs XLK
   · ≈ 1주 반등, 1개월 이상에서는 미확인
-SMH 반도체  [77/0/14/9/67]  Lagging vs XLK
-  · ≈ 1주 반등, 1개월 이상에서는 미확인
-XLV 헬스케어  [73/55/100/91/81]  Leading vs SPY
-  · ↓ 백분위 36점 하락 (6개월 → 1개월)
-XLF 금융  [64/32/41/68/38]  Leading vs SPY
-  · ↓ 백분위 36점 하락 (6개월 → 1개월)
-IGV 소프트웨어  [59/50/32/82/10]  Leading vs XLK
-  · ↘ SPY 비율 50일선 하향 이탈
-  · ↓ 백분위 32점 하락 (6개월 → 1개월)
-XLI 산업재  [50/73/45/32/52]  Improving vs SPY
-  · ↑ 백분위 41점 상승 (6개월 → 1개월)
-PAVE 미국 인프라  [32/64/59/27/48]  Improving vs XLI
+  · 전환순 상위 3 진입 (점수 59)
+XBI 바이오  [55/100/73/86/86]  Lagging vs XLV
+  · RRG Weakening → Leading (vs SPY)
+XLV 헬스케어  [41/45/95/91/81]  Leading vs SPY
+  · ↓ 백분위 46점 하락 (6개월 → 1개월)
+XHB 주택건설  [36/73/68/36/14]  Lagging vs XLY
   · ↑ 백분위 37점 상승 (6개월 → 1개월)
-XLU 유틸리티  [23/68/73/45/33]  Leading vs SPY
-  · ↘ SPY 비율 200일선 하향 이탈
-GNOM 유전체학  [18/45/55/100/95]  Lagging vs XLV
+XLU 유틸리티  [32/68/86/50/38]  Leading vs SPY
+  · ↗ SPY 비율 200일선 상향 돌파
+ARKG 유전체학 (액티브)  [18/55/27/95/100]  Lagging vs XLV
+  · ↓ 백분위 40점 하락 (6개월 → 1개월)
+KRE 지역은행  [9/5/23/23/19]  Lagging vs XLF
+  · RRG Lagging → Improving (vs SPY)
+XLE 에너지  [5/27/32/82/90]  Leading vs SPY
   · ↓ 백분위 55점 하락 (6개월 → 1개월)
-KRE 지역은행  [14/9/23/23/19]  Lagging vs XLF
-  · RRG Improving → Lagging (vs SPY)
-XLE 에너지  [9/36/36/73/90]  Leading vs SPY
-  · ↘ SPY 비율 50일선 하향 이탈
-  · ↓ 백분위 37점 하락 (6개월 → 1개월)
-ARKG 유전체학 (액티브)  [5/27/27/95/100]  Lagging vs XLV
-  · ↓ 백분위 68점 하락 (6개월 → 1개월)
 
 https://tlzkrh1029.github.io/rrg/#board

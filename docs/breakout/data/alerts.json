@@ -1,303 +1,178 @@
 {
- "asof": "2026-12-11",
- "prev_asof": "2026-12-10",
+ "asof": "2026-12-14",
+ "prev_asof": "2026-12-11",
  "alerts": [
   {
    "type": "up",
-   "H": "52w",
-   "key": "ULCC",
-   "name": "Frontier Group Holdings, Inc.",
+   "H": "55",
+   "key": "MCD",
+   "name": "McDonald's Corporation",
    "etfs": [
-    "JETS"
+    "XLY"
    ],
-   "over": 0.06876,
+   "over": 0.01012,
    "spy": "lit",
    "qqq": "lit"
   },
   {
-   "type": "up",
+   "type": "down",
    "H": "55",
-   "key": "HWM",
-   "name": "Howmet Aerospace Inc.",
+   "key": "NVDA",
+   "name": "NVIDIA Corporation",
    "etfs": [
+    "XLK",
+    "SMH"
+   ],
+   "over": -0.01364
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "GS",
+   "name": "The Goldman Sachs Group, Inc.",
+   "etfs": [
+    "XLF"
+   ],
+   "over": -0.00981
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "BA",
+   "name": "The Boeing Company",
+   "etfs": [
+    "XLI",
     "ITA"
    ],
-   "over": 0.0084,
-   "spy": "lit",
-   "qqq": "lit"
+   "over": -0.03028
   },
   {
-   "type": "up",
+   "type": "down",
+   "H": "55",
+   "key": "PSX",
+   "name": "Phillips 66",
+   "etfs": [
+    "XLE",
+    "XOP"
+   ],
+   "over": -0.00741
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "MPC",
+   "name": "Marathon Petroleum Corporation",
+   "etfs": [
+    "XLE",
+    "XOP"
+   ],
+   "over": -0.00598
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "QCOM",
+   "name": "QUALCOMM Incorporated",
+   "etfs": [
+    "SMH"
+   ],
+   "over": -0.00511
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "CMC",
+   "name": "Commercial Metals Company",
+   "etfs": [
+    "XME"
+   ],
+   "over": -0.00881
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "AXP",
+   "name": "American Express Company",
+   "etfs": [
+    "XLF"
+   ],
+   "over": -0.00527
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "GILD",
+   "name": "Gilead Sciences, Inc.",
+   "etfs": [
+    "XLV"
+   ],
+   "over": -0.04092
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "UNP",
+   "name": "Union Pacific Corporation",
+   "etfs": [
+    "XLI",
+    "PAVE"
+   ],
+   "over": -0.00608
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "KO",
+   "name": "The Coca-Cola Company",
+   "etfs": [
+    "XLP"
+   ],
+   "over": -0.00585
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "CL",
+   "name": "Colgate-Palmolive Company",
+   "etfs": [
+    "XLP"
+   ],
+   "over": -0.01022
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "ALLE",
+   "name": "Allegion plc",
+   "etfs": [
+    "XHB"
+   ],
+   "over": -0.00599
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "MAS",
+   "name": "Masco Corporation",
+   "etfs": [
+    "XHB"
+   ],
+   "over": -0.02748
+  },
+  {
+   "type": "failed",
    "H": "20",
    "key": "UAL",
    "name": "United Airlines Holdings, Inc.",
    "etfs": [
     "JETS"
    ],
-   "over": 0.01744,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "XOM",
-   "name": "ExxonMobil Holdings Corporation",
-   "etfs": [
-    "XLE",
-    "XOP"
-   ],
-   "over": -0.02779
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "CVX",
-   "name": "Chevron Corporation",
-   "etfs": [
-    "XLE",
-    "XOP"
-   ],
-   "over": -0.02004
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "SLB",
-   "name": "SLB N.V.",
-   "etfs": [
-    "XLE"
-   ],
-   "over": -0.03304
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "VLY",
-   "name": "Valley National Bancorp",
-   "etfs": [
-    "KRE"
-   ],
-   "over": -0.01934
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "CLF",
-   "name": "Cleveland-Cliffs Inc.",
-   "etfs": [
-    "XME"
-   ],
-   "over": -0.02343
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "APA",
-   "name": "APA Corporation",
-   "etfs": [
-    "XOP"
-   ],
-   "over": -0.03268
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "OVV",
-   "name": "Ovintiv Inc.",
-   "etfs": [
-    "XOP"
-   ],
-   "over": -0.03961
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "AAPL",
-   "name": "Apple Inc.",
-   "etfs": [
-    "XLK"
-   ],
-   "over": -0.01141
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "TMUS",
-   "name": "T-Mobile US, Inc.",
-   "etfs": [
-    "XLC"
-   ],
-   "over": -0.01935
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "COST",
-   "name": "Costco Wholesale Corporation",
-   "etfs": [
-    "XLP"
-   ],
-   "over": -0.01269
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "COP",
-   "name": "ConocoPhillips",
-   "etfs": [
-    "XLE",
-    "XOP"
-   ],
-   "over": -0.0289
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "EOG",
-   "name": "EOG Resources, Inc.",
-   "etfs": [
-    "XLE",
-    "XOP"
-   ],
-   "over": -0.03674
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "NEE",
-   "name": "NextEra Energy, Inc.",
-   "etfs": [
-    "XLU"
-   ],
-   "over": -0.03382
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "DUK",
-   "name": "Duke Energy Corporation",
-   "etfs": [
-    "XLU"
-   ],
-   "over": -0.00514
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "D",
-   "name": "Dominion Energy, Inc.",
-   "etfs": [
-    "XLU"
-   ],
-   "over": -0.02934
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "ETR",
-   "name": "Entergy Corporation",
-   "etfs": [
-    "XLU"
-   ],
-   "over": -0.03775
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "APD",
-   "name": "Air Products and Chemicals, Inc.",
-   "etfs": [
-    "XLB"
-   ],
-   "over": -0.00932
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "CNX",
-   "name": "CNX Resources Corporation",
-   "etfs": [
-    "XOP"
-   ],
-   "over": -0.00712
-  },
-  {
-   "type": "failed",
-   "H": "ath",
-   "key": "ADP",
-   "name": "Automatic Data Processing, Inc.",
-   "etfs": [
-    "XLI"
-   ],
-   "over": -0.02545
-  },
-  {
-   "type": "failed",
-   "H": "52w",
-   "key": "ADP",
-   "name": "Automatic Data Processing, Inc.",
-   "etfs": [
-    "XLI"
-   ],
-   "over": -0.02545
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "ADP",
-   "name": "Automatic Data Processing, Inc.",
-   "etfs": [
-    "XLI"
-   ],
-   "over": -0.02545
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "EOAN",
-   "name": "E.ON SE",
-   "etfs": [
-    "GRID"
-   ],
-   "over": -0.01156
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "ADP",
-   "name": "Automatic Data Processing, Inc.",
-   "etfs": [
-    "XLI"
-   ],
-   "over": -0.02545
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "EOAN",
-   "name": "E.ON SE",
-   "etfs": [
-    "GRID"
-   ],
-   "over": -0.01156
+   "over": -0.02166
   },
   {
    "type": "block_down",
-   "etf": "XLE",
-   "down": 5,
-   "n": 10
-  },
-  {
-   "type": "block_down",
-   "etf": "XLU",
-   "down": 8,
-   "n": 10
-  },
-  {
-   "type": "block_down",
-   "etf": "XOP",
-   "down": 7,
+   "etf": "XLP",
+   "down": 6,
    "n": 10
   }
  ]

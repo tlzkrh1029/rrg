@@ -337,11 +337,6 @@
    "at": "10/29 11:34 KST",
    "why": "당일 개별 원인 없음, 원자력주 약세 정도만 확인"
   },
-  "S:STX:2026-10-02": {
-   "none": 1,
-   "at": "10/29 11:34 KST",
-   "why": "날짜와 원인 확인 안 됨"
-  },
   "S:000660:2026-10-15": {
    "none": 1,
    "at": "10/29 11:34 KST",
@@ -7131,21 +7126,181 @@
    "tries": 1,
    "at": "12/13 00:46 KST",
    "why": "MPC 12/8 하락 원인을 시장 기사와 유가 기사에서 찾지 못함"
+  },
+  "E:XHB:2026-12-14": {
+   "k": "금리 인상 부담",
+   "ev": "Fed 인상 뒤 추가 인상 신호와 10년물 4.9% 안팎 고금리로 주택 관련주가 밀림",
+   "src": [
+    {
+     "t": "Stock market today Dec 14",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/15 10:19 KST"
+  },
+  "E:XLU:2026-12-14": {
+   "k": "방어주 순환매",
+   "ev": "AI주 약세 속에 자금이 유틸리티 등 방어 업종으로 이동했다는 분석이 나옴",
+   "src": [
+    {
+     "t": "Stock market today Dec 14",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/15 10:19 KST"
+  },
+  "E:XLY:2026-12-14": {
+   "k": "Tesla FSD 확대 반등",
+   "ev": "Tesla가 FSD 확대 소식에 약 4% 올라 지수가 하락한 날 경기소비재를 지탱함",
+   "src": [
+    {
+     "t": "Stock market today Dec 14",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/15 10:19 KST"
+  },
+  "E:XLRE:2026-12-14": {
+   "k": "방어주 순환매",
+   "ev": "기술주 급락 속에 자금이 방어 업종으로 옮겨 부동산이 시장보다 덜 밀림",
+   "src": [
+    {
+     "t": "Stock market today Dec 14",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/15 10:19 KST"
+  },
+  "S:TTWO:2026-12-14": {
+   "k": "OpenAI 영상 모델 충격",
+   "ev": "OpenAI가 영상 생성이 내장된 Astra 모델을 내놓은 뒤 게임 제작사 대체 우려로 약 9% 내림",
+   "src": [
+    {
+     "t": "Stock market today Dec 14",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/15 10:19 KST"
+  },
+  "S:BA:2026-12-14": {
+   "k": "777X 엔진 시험 실패",
+   "ev": "GE9X 엔진 씰 보완이 검증에 실패해 777X 인도 지연 우려가 커짐",
+   "src": [
+    {
+     "t": "Dow decliners Dec 14",
+     "u": "https://www.chartmill.com/news/SHW/Chartmill-59860-Dow-Jones-Decliners-in-Todays-US-Session-Boeing-Sherwin-Williams-Microsoft-and-JPMorgan-Chase"
+    },
+    {
+     "t": "Stock market today Dec 14",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/15 10:19 KST"
+  },
+  "S:GE:2026-12-14": {
+   "k": "GE9X 씰 검증 실패",
+   "ev": "GE9X 엔진 씰 보완이 검증을 통과하지 못해 777X 지연 우려가 번짐",
+   "src": [
+    {
+     "t": "Stock market today Dec 14",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/15 10:19 KST"
+  },
+  "S:NEM:2026-12-14": {
+   "k": "금값 하락",
+   "ev": "금 가격이 0.6% 안팎 내려 금광주가 약세를 보이고 증시도 전반적으로 하락함",
+   "src": [
+    {
+     "t": "US stocks slide as cyber fears hit banks",
+     "u": "https://time.news/us-stocks-slide-as-cyber-fears-hit-banks-tech/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/15 10:19 KST"
+  },
+  "E:URA:2026-12-14": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/15 10:19 KST",
+   "why": "우라늄 업종 뉴스 검색에서 12/14 원인을 찾지 못함"
+  },
+  "S:CRSP:2026-12-14": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/15 10:19 KST",
+   "why": "ASH zugo-cel 발표(12/13)는 확인했으나 주가 반응 기사는 찾지 못함"
+  },
+  "S:PRAX:2026-12-14": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/15 10:19 KST",
+   "why": "12/14 하락 원인 기사를 찾지 못함 (relutrigine PDUFA 12/27만 확인)"
+  },
+  "S:PDN:2026-12-14": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/15 10:19 KST",
+   "why": "ASX 12/14 Paladin 뉴스를 검색했으나 찾지 못함"
+  },
+  "S:TXN:2026-12-14": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/15 10:19 KST",
+   "why": "TXN 고유 원인이 검색에서 나오지 않음 (반도체 전반 약세만 확인)"
+  },
+  "S:CEG:2026-12-14": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/15 10:19 KST",
+   "why": "12/14 CEG 상승 원인 기사를 두 번 검색했으나 찾지 못함"
+  },
+  "S:SNPS:2026-12-14": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/15 10:19 KST",
+   "why": "12/14 SNPS 상승 원인을 찾지 못함 (임원 변동 공시 외 확인 불가)"
+  },
+  "S:META:2026-12-14": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/15 10:19 KST",
+   "why": "WhatsApp AI 접근 보도는 있으나 하락 원인으로 확인하지 못했고 마감 보도는 소폭 상승으로 엇갈림"
+  },
+  "S:UEC:2026-12-14": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/15 10:19 KST",
+   "why": "우라늄 업종 12/14 상승 원인을 찾지 못함"
+  },
+  "S:000660:2026-12-14": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/15 10:19 KST",
+   "why": "12/14 한국 증시와 SK hynix 기사를 찾지 못함"
+  },
+  "S:PLD:2026-12-14": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/15 10:19 KST",
+   "why": "12/14 PLD 개별 원인 기사를 찾지 못함"
+  },
+  "S:WELL:2026-12-03": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/15 10:19 KST",
+   "why": "12/3 WELL 상승 원인 검색 결과가 없고 제공된 기사에도 원인이 없음"
   }
  },
  "runs": [
-  [
-   "11/19 10:18 KST",
-   24,
-   6,
-   15,
-   "ok",
-   25,
-   2,
-   29,
-   "claude-sonnet-5-5",
-   0.644
-  ],
   [
    "11/20 10:29 KST",
    24,
@@ -7373,6 +7528,18 @@
    28,
    "claude-sonnet-5-5",
    0.601
+  ],
+  [
+   "12/15 10:19 KST",
+   24,
+   8,
+   12,
+   "ok",
+   20,
+   2,
+   24,
+   "claude-sonnet-5-5",
+   0.566
   ]
  ]
 }

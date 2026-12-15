@@ -1,4 +1,4 @@
-{"version":1,"updated":"2026-12-12T15:33:54Z","prev":"2026-12-12T01:06:45Z","counts":{"b":125,"p":243,"h":160},
+{"version":1,"updated":"2026-12-15T01:05:59Z","prev":"2026-12-12T15:33:54Z","counts":{"b":125,"p":243,"h":161},
 "state":{
 "b":{
 "AAOIBUSDT":{"u":"AAOI","lk":"AAOI","n":"Applied Optoelectronics","c":"stock","m":"US"},
@@ -469,6 +469,7 @@
 "xyz:JIO":{"u":"JIO","lk":"NSE:JPL","n":"JIO","c":"stock","m":"","dex":"xyz"},
 "xyz:KIOXIA":{"u":"KIOXIA","lk":"TSE:285A","n":"KIOXIA","c":"stock","m":"JP","dex":"xyz"},
 "xyz:KORU":{"u":"KORU","lk":"KORU","n":"Direxion Daily South Korea Bull 3X ETF","c":"etf","m":"US","dex":"xyz"},
+"xyz:KRE":{"u":"KRE","lk":"KRE","n":"","c":"unknown","m":"","dex":"xyz"},
 "xyz:KSTR":{"u":"KSTR","lk":"KSTR","n":"KraneShares China Technology & Semiconductor STAR 50 Index ETF","c":"etf","m":"US","dex":"xyz"},
 "xyz:LITE":{"u":"LITE","lk":"LITE","n":"Lumentum Holdings Inc.","c":"stock","m":"US","dex":"xyz"},
 "xyz:LLY":{"u":"LLY","lk":"LLY","n":"Eli Lilly and Company","c":"stock","m":"US","dex":"xyz"},
@@ -536,6 +537,7 @@
 }
 },
 "events":[
+{"v":"h","e":"add","s":"xyz:KRE","u":"KRE","lk":"KRE","n":"","c":"unknown","m":"","d":"2026-12-15","x":0,"t0":"2026-12-12T15:33:54Z","t1":"2026-12-15T01:05:59Z","dex":"xyz"},
 {"v":"h","e":"add","s":"io:AMD","u":"AMD","lk":"AMD","n":"","c":"unknown","m":"","d":"2026-12-12","x":0,"t0":"2026-12-11T01:05:54Z","t1":"2026-12-12T01:06:45Z","dex":"io"},
 {"v":"b","e":"add","s":"CYPHBUSDT","u":"CYPH","lk":"CYPH","n":"Cypherpunk Technologies","c":"stock","m":"US","d":"2026-12-12","x":0,"t0":"2026-12-11T01:05:54Z","t1":"2026-12-12T01:06:45Z"},
 {"v":"p","e":"del","s":"CYPHUSDT","u":"CYPH","lk":"CYPH","n":"Cypherpunk Technologies Inc.","c":"stock","m":"US","d":"2026-12-11","x":0,"t0":"2026-12-10T01:05:59Z","t1":"2026-12-11T01:05:54Z"},
