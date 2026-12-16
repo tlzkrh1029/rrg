@@ -11,7 +11,7 @@ AMZNBUSDT,AMZNB,USDT,AMZN,Amazon,stock,AMZN,"Amazon.com, Inc. - Common Stock",st
 ANTBUSDT,ANTB,USDT,ANT,Anthropic,stock,ANT,"Anthropic, PBC - Class A Common Stock",stock,TRADING,1
 APPBUSDT,APPB,USDT,APP,Applovin Corp,stock,APP,Applovin Corporation - Class A Common Stock,stock,TRADING,1
 ARMBUSDT,ARMB,USDT,ARM,ARM,stock,ARM,Arm Holdings plc - American Depositary Shares,stock,TRADING,1
-ARTYBUSDT,ARTYB,USDT,ARTY,iShares Future AI & Tech ETF（bStocks）,etf,ARTY,iShares Future AI & Tech ETF,etf,TRADING,1
+ARTYBUSDT,ARTYB,USDT,ARTY,iShares Future AI & Tech ETF（bStocks）,etf,ARTY,iShares Future AI & Tech ETF,etf,TRADING,1.143724879907118906
 ASMLBUSDT,ASMLB,USDT,ASML,ASML,stock,ASML,ASML Holding N.V. - New York Registry Shares,stock,TRADING,1.001120398374345428
 ASTSBUSDT,ASTSB,USDT,ASTS,AST SpaceMobile,stock,ASTS,"AST SpaceMobile, Inc. - Class A Common Stock",stock,TRADING,1
 AVGOBUSDT,AVGOB,USDT,AVGO,Broadcom,stock,AVGO,Broadcom Inc. - Common Stock,stock,TRADING,1.001269208611258122
@@ -37,11 +37,11 @@ CYPHBUSDT,CYPHB,USDT,CYPH,Cypherpunk Technologies,stock,CYPH,Cypherpunk Technolo
 DELLBUSDT,DELLB,USDT,DELL,Dell,stock,DELL,Dell Technologies Inc. Class C Common Stock,stock,TRADING,1.0009618320644203
 DJTBUSDT,DJTB,USDT,DJT,Trump Media & Technology Group,stock,DJT,Trump Media & Technology Group Corp. - Common Stock,stock,TRADING,1
 DRAMBUSDT,DRAMB,USDT,DRAM,Roundhill Memory ETF,etf,DRAM,Roundhill Memory ETF,etf,TRADING,1
-EWJBUSDT,EWJB,USDT,EWJ,iShares MSCI Japan ETF,etf,EWJ,iShares MSCI Japan Index Fund,etf,TRADING,1
-EWTBUSDT,EWTB,USDT,EWT,iShares MSCI Taiwan ETF,etf,EWT,iShares MSCI Taiwan ETF,etf,TRADING,1
-EWYBUSDT,EWYB,USDT,EWY,iShares MSCI South Korea ETF,etf,EWY,iShares MSCI South Korea ETF,etf,TRADING,1
-EWZBUSDT,EWZB,USDT,EWZ,iShares MSCI Brazil ETF,etf,EWZ,iShares MSCI Brazil ETF,etf,TRADING,1
-EWZSBUSDT,EWZSB,USDT,EWZS,iShares MSCI Brazil Small-Cap ETF,etf,EWZS,iShares MSCI Brazil Small-Cap ETF,etf,TRADING,1
+EWJBUSDT,EWJB,USDT,EWJ,iShares MSCI Japan ETF,etf,EWJ,iShares MSCI Japan Index Fund,etf,TRADING,1.002802379330323373
+EWTBUSDT,EWTB,USDT,EWT,iShares MSCI Taiwan ETF,etf,EWT,iShares MSCI Taiwan ETF,etf,TRADING,1.086852787165716075
+EWYBUSDT,EWYB,USDT,EWY,iShares MSCI South Korea ETF,etf,EWY,iShares MSCI South Korea ETF,etf,TRADING,1.101898115435130485
+EWZBUSDT,EWZB,USDT,EWZ,iShares MSCI Brazil ETF,etf,EWZ,iShares MSCI Brazil ETF,etf,TRADING,1.023229955028847272
+EWZSBUSDT,EWZSB,USDT,EWZS,iShares MSCI Brazil Small-Cap ETF,etf,EWZS,iShares MSCI Brazil Small-Cap ETF,etf,TRADING,1.018246946708772142
 FLNCBUSDT,FLNCB,USDT,FLNC,Fluence Energy,stock,FLNC,"Fluence Energy, Inc. - Class A Common Stock",stock,TRADING,1
 FRHCBUSDT,FRHCB,USDT,FRHC,Freedom Holding Corp（bStocks）,stock,FRHC,Freedom Holding Corp. - Common Stock,stock,TRADING,1
 FWDIBUSDT,FWDIB,USDT,FWDI,Forward Industries,stock,FWDI,"Forward Industries, Inc. - Common Stock",stock,TRADING,1
@@ -60,7 +60,7 @@ IGVBUSDT,IGVB,USDT,IGV,iShares Expanded Tech-Software Sector ETF（bStocks）,et
 INTCBUSDT,INTCB,USDT,INTC,Intel,stock,INTC,Intel Corporation - Common Stock,stock,TRADING,1
 INTWBUSDT,INTWB,USDT,INTW,GraniteShares 2X Long INTC ETF,etf,INTW,GraniteShares 2x Long INTC Daily ETF,etf,TRADING,1
 IRENBUSDT,IRENB,USDT,IREN,IREN Limited,stock,IREN,IREN Limited - Ordinary Shares,stock,TRADING,1
-IWMBUSDT,IWMB,USDT,IWM,iShares Russell 2000 Index Fund,etf,IWM,iShares Russell 2000 Index Fund,etf,TRADING,1
+IWMBUSDT,IWMB,USDT,IWM,iShares Russell 2000 Index Fund,etf,IWM,iShares Russell 2000 Index Fund,etf,TRADING,1.002818544750950226
 JPMBUSDT,JPMB,USDT,JPM,JPMorgan Chase,stock,JPM,JP Morgan Chase & Co. Common Stock,stock,TRADING,1
 KORUBUSDT,KORUB,USDT,KORU,South Korea Bull 3X ETF,etf,KORU,Direxion Daily South Korea Bull 3X ETF,etf,TRADING,1
 KSTRBUSDT,KSTRB,USDT,KSTR,KraneShares STAR Market 50 ETF (bStocks）,etf,KSTR,KraneShares China Technology & Semiconductor STAR 50 Index ETF,etf,TRADING,1
@@ -103,7 +103,7 @@ SNDKBUSDT,SNDKB,USDT,SNDK,SanDisk,stock,SNDK,Sandisk Corporation - Common Stock 
 SNXXBUSDT,SNXXB,USDT,SNXX,Tradr 2X Long SNDK ETF,etf,SNXX,Tradr 2X Long SNDK Daily ETF,etf,TRADING,0.125
 SOXLBUSDT,SOXLB,USDT,SOXL,Semicon Bull 3X ETF,etf,SOXL,Direxion Daily Semiconductor Bull 3X ETF,etf,TRADING,1.000441939278863313
 SOXSBUSDT,SOXSB,USDT,SOXS,Direxion Semiconductor Bear 3X ETF,etf,SOXS,Direxion Daily Semiconductor Bear 3X ETF,etf,TRADING,1.009026219854107205
-SOXXBUSDT,SOXXB,USDT,SOXX,iShares Semiconductor ETF（bStocks）,etf,SOXX,iShares PHLX SOX Semiconductor Sector Index Fund,etf,TRADING,1
+SOXXBUSDT,SOXXB,USDT,SOXX,iShares Semiconductor ETF（bStocks）,etf,SOXX,iShares PHLX SOX Semiconductor Sector Index Fund,etf,TRADING,1.00106352300562237
 SPCXBUSDT,SPCXB,USDT,SPCX,SpaceX,stock,SPCX,Space Exploration Technologies Corp. - Class A Common Stock,stock,TRADING,1
 SPYBUSDT,SPYB,USDT,SPY,SPY,etf,SPY,State Street SPDR S&P 500 ETF Trust,etf,TRADING,1.001729792036835231
 SQQQBUSDT,SQQQB,USDT,SQQQ,ProShares UltraPro Short QQQ,etf,SQQQ,ProShares UltraPro Short QQQ,etf,TRADING,1.009841016242566331

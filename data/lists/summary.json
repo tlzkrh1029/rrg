@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:05:59Z",
+  "generated_at": "2026-12-16T01:06:03Z",
   "binance_equity_catalog_error": null,
   "binance_spot_bstocks": {
     "count": 125,
@@ -22,7 +22,7 @@
       "unknown": 13
     },
     "exchange_info_source": "https://www.binance.com",
-    "exchange_info_server_time": "2026-12-15T01:01:02Z",
+    "exchange_info_server_time": "2026-12-16T01:01:02Z",
     "trading_but_not_in_exchange_info": [],
     "by_underlying_type": {
       "CN_EQUITY": 2,
@@ -113,7 +113,9 @@
         "MEDIATEKUSDT"
       ],
       "nasdaq_vs_binance_catalog": [],
-      "us_ticker_not_confirmed": [],
+      "us_ticker_not_confirmed": [
+        "AGPUUSDT"
+      ],
       "trading_but_not_in_exchange_info": []
     },
     "hyperliquid_hip3_stocks": {

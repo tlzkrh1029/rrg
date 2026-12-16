@@ -1,15 +1,30 @@
 {
- "asof": "2026-12-14",
- "prev_asof": "2026-12-11",
+ "asof": "2026-12-15",
+ "prev_asof": "2026-12-14",
  "alerts": [
+  {
+   "etf": "ITA",
+   "type": "shift",
+   "text": "ITA 항공우주·방산: 전환순 상위 3 진입 (점수 50)",
+   "detail": "전환순 상위 3 진입 (점수 50)",
+   "pct": [
+    91,
+    95,
+    68,
+    41,
+    43
+   ],
+   "phase": "Improving",
+   "bench": "XLI"
+  },
   {
    "etf": "DRAM",
    "type": "signal",
-   "text": "DRAM 메모리반도체: ≈ 1주 반등, 1개월 이상에서는 미확인",
-   "detail": "≈ 1주 반등, 1개월 이상에서는 미확인",
+   "text": "DRAM 메모리반도체: ↑ 백분위 32점 상승 (6개월 → 1개월)",
+   "detail": "↑ 백분위 32점 상승 (6개월 → 1개월)",
    "pct": [
-    95,
-    23,
+    77,
+    32,
     5,
     0,
     null
@@ -18,43 +33,28 @@
    "bench": "XLK"
   },
   {
-   "etf": "DRAM",
-   "type": "shift",
-   "text": "DRAM 메모리반도체: 전환순 상위 3 진입 (점수 59)",
-   "detail": "전환순 상위 3 진입 (점수 59)",
+   "etf": "XLC",
+   "type": "signal",
+   "text": "XLC 커뮤니케이션: ↑ 백분위 32점 상승 (6개월 → 1개월)",
+   "detail": "↑ 백분위 32점 상승 (6개월 → 1개월)",
    "pct": [
-    95,
-    23,
-    5,
-    0,
-    null
-   ],
-   "phase": "Lagging",
-   "bench": "XLK"
-  },
-  {
-   "etf": "XBI",
-   "type": "rrg",
-   "text": "XBI 바이오: RRG Weakening → Leading (vs SPY)",
-   "detail": "RRG Weakening → Leading (vs SPY)",
-   "pct": [
-    55,
-    100,
     73,
-    86,
-    86
+    91,
+    64,
+    59,
+    24
    ],
-   "phase": "Lagging",
-   "bench": "XLV"
+   "phase": "Improving",
+   "bench": "SPY"
   },
   {
    "etf": "XLV",
    "type": "signal",
-   "text": "XLV 헬스케어: ↓ 백분위 46점 하락 (6개월 → 1개월)",
-   "detail": "↓ 백분위 46점 하락 (6개월 → 1개월)",
+   "text": "XLV 헬스케어: ↓ 백분위 50점 하락 (6개월 → 1개월)",
+   "detail": "↓ 백분위 50점 하락 (6개월 → 1개월)",
    "pct": [
     41,
-    45,
+    41,
     95,
     91,
     81
@@ -65,73 +65,58 @@
   {
    "etf": "XHB",
    "type": "signal",
-   "text": "XHB 주택건설: ↑ 백분위 37점 상승 (6개월 → 1개월)",
-   "detail": "↑ 백분위 37점 상승 (6개월 → 1개월)",
+   "text": "XHB 주택건설: ↘ SPY 비율 200일선 하향 이탈",
+   "detail": "↘ SPY 비율 200일선 하향 이탈",
    "pct": [
     36,
+    45,
     73,
-    68,
-    36,
+    32,
     14
    ],
    "phase": "Lagging",
    "bench": "XLY"
   },
   {
-   "etf": "XLU",
+   "etf": "IGV",
    "type": "signal",
-   "text": "XLU 유틸리티: ↗ SPY 비율 200일선 상향 돌파",
-   "detail": "↗ SPY 비율 200일선 상향 돌파",
+   "text": "IGV 소프트웨어: ↗ SPY 비율 50일선 상향 돌파",
+   "detail": "↗ SPY 비율 50일선 상향 돌파",
    "pct": [
-    32,
-    68,
-    86,
-    50,
-    38
+    27,
+    73,
+    36,
+    82,
+    10
+   ],
+   "phase": "Leading",
+   "bench": "XLK"
+  },
+  {
+   "etf": "XLF",
+   "type": "signal",
+   "text": "XLF 금융: ↓ 백분위 37점 하락 (6개월 → 1개월)",
+   "detail": "↓ 백분위 37점 하락 (6개월 → 1개월)",
+   "pct": [
+    18,
+    27,
+    45,
+    64,
+    33
    ],
    "phase": "Leading",
    "bench": "SPY"
   },
   {
-   "etf": "ARKG",
-   "type": "signal",
-   "text": "ARKG 유전체학 (액티브): ↓ 백분위 40점 하락 (6개월 → 1개월)",
-   "detail": "↓ 백분위 40점 하락 (6개월 → 1개월)",
-   "pct": [
-    18,
-    55,
-    27,
-    95,
-    100
-   ],
-   "phase": "Lagging",
-   "bench": "XLV"
-  },
-  {
-   "etf": "KRE",
-   "type": "rrg",
-   "text": "KRE 지역은행: RRG Lagging → Improving (vs SPY)",
-   "detail": "RRG Lagging → Improving (vs SPY)",
-   "pct": [
-    9,
-    5,
-    23,
-    23,
-    19
-   ],
-   "phase": "Lagging",
-   "bench": "XLF"
-  },
-  {
    "etf": "XLE",
    "type": "signal",
-   "text": "XLE 에너지: ↓ 백분위 55점 하락 (6개월 → 1개월)",
-   "detail": "↓ 백분위 55점 하락 (6개월 → 1개월)",
+   "text": "XLE 에너지: ↓ 백분위 63점 하락 (6개월 → 1개월)",
+   "detail": "↓ 백분위 63점 하락 (6개월 → 1개월)",
    "pct": [
-    5,
-    27,
+    0,
+    14,
     32,
-    82,
+    77,
     90
    ],
    "phase": "Leading",

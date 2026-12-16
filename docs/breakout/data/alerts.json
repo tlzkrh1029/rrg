@@ -1,178 +1,345 @@
 {
- "asof": "2026-12-14",
- "prev_asof": "2026-12-11",
+ "asof": "2026-12-15",
+ "prev_asof": "2026-12-14",
  "alerts": [
   {
    "type": "up",
-   "H": "55",
-   "key": "MCD",
-   "name": "McDonald's Corporation",
-   "etfs": [
-    "XLY"
-   ],
-   "over": 0.01012,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "NVDA",
-   "name": "NVIDIA Corporation",
-   "etfs": [
-    "XLK",
-    "SMH"
-   ],
-   "over": -0.01364
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "GS",
-   "name": "The Goldman Sachs Group, Inc.",
-   "etfs": [
-    "XLF"
-   ],
-   "over": -0.00981
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "BA",
-   "name": "The Boeing Company",
-   "etfs": [
-    "XLI",
-    "ITA"
-   ],
-   "over": -0.03028
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "PSX",
-   "name": "Phillips 66",
-   "etfs": [
-    "XLE",
-    "XOP"
-   ],
-   "over": -0.00741
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "MPC",
-   "name": "Marathon Petroleum Corporation",
-   "etfs": [
-    "XLE",
-    "XOP"
-   ],
-   "over": -0.00598
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "QCOM",
-   "name": "QUALCOMM Incorporated",
-   "etfs": [
-    "SMH"
-   ],
-   "over": -0.00511
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "CMC",
-   "name": "Commercial Metals Company",
-   "etfs": [
-    "XME"
-   ],
-   "over": -0.00881
-  },
-  {
-   "type": "down",
    "H": "20",
+   "key": "PDN",
+   "name": "Paladin Energy Ltd",
+   "etfs": [
+    "URA"
+   ],
+   "over": 0.02069,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "down",
+   "H": "55",
    "key": "AXP",
    "name": "American Express Company",
    "etfs": [
     "XLF"
    ],
-   "over": -0.00527
+   "over": -0.03841
   },
   {
    "type": "down",
-   "H": "20",
-   "key": "GILD",
-   "name": "Gilead Sciences, Inc.",
+   "H": "55",
+   "key": "PFE",
+   "name": "Pfizer Inc.",
    "etfs": [
     "XLV"
    ],
-   "over": -0.04092
+   "over": -0.01575
   },
   {
    "type": "down",
-   "H": "20",
-   "key": "UNP",
-   "name": "Union Pacific Corporation",
+   "H": "55",
+   "key": "GOOGL",
+   "name": "Alphabet Inc.",
+   "etfs": [
+    "XLC"
+   ],
+   "over": -0.00949
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "GOOG",
+   "name": "Alphabet Inc.",
+   "etfs": [
+    "XLC"
+   ],
+   "over": -0.01848
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "ETN",
+   "name": "Eaton Corporation plc",
    "etfs": [
     "XLI",
+    "GRID"
+   ],
+   "over": -0.01603
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "COP",
+   "name": "ConocoPhillips",
+   "etfs": [
+    "XLE",
+    "XOP"
+   ],
+   "over": -0.01039
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "EOG",
+   "name": "EOG Resources, Inc.",
+   "etfs": [
+    "XLE",
+    "XOP"
+   ],
+   "over": -0.00884
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "ABSI",
+   "name": "Absci Corporation",
+   "etfs": [
+    "ARKG"
+   ],
+   "over": -0.08294
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "OZK",
+   "name": "Bank OZK",
+   "etfs": [
+    "KRE"
+   ],
+   "over": -0.01367
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "RS",
+   "name": "Reliance, Inc.",
+   "etfs": [
+    "XME"
+   ],
+   "over": -0.01111
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "EQT",
+   "name": "EQT Corporation",
+   "etfs": [
+    "XOP"
+   ],
+   "over": -0.04168
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "ABBV",
+   "name": "AbbVie Inc.",
+   "etfs": [
+    "XLV"
+   ],
+   "over": -0.01062
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "TMO",
+   "name": "Thermo Fisher Scientific Inc.",
+   "etfs": [
+    "XLV"
+   ],
+   "over": -0.01026
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "HD",
+   "name": "The Home Depot, Inc.",
+   "etfs": [
+    "XLY",
+    "XHB"
+   ],
+   "over": -0.01237
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "LOW",
+   "name": "Lowe's Companies, Inc.",
+   "etfs": [
+    "XLY",
+    "XHB"
+   ],
+   "over": -0.01095
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "MAR",
+   "name": "Marriott International, Inc.",
+   "etfs": [
+    "XLY"
+   ],
+   "over": -0.02122
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "HLT",
+   "name": "Hilton Worldwide Holdings Inc.",
+   "etfs": [
+    "XLY"
+   ],
+   "over": -0.01254
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "TGT",
+   "name": "Target Corporation",
+   "etfs": [
+    "XLP"
+   ],
+   "over": -0.00577
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "LIN",
+   "name": "Linde plc",
+   "etfs": [
+    "XLB"
+   ],
+   "over": -0.02676
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "SHW",
+   "name": "The Sherwin-Williams Company",
+   "etfs": [
+    "XLB"
+   ],
+   "over": -0.01327
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "CRH",
+   "name": "CRH plc",
+   "etfs": [
+    "XLB",
     "PAVE"
    ],
-   "over": -0.00608
+   "over": -0.03998
   },
   {
    "type": "down",
    "H": "20",
-   "key": "KO",
-   "name": "The Coca-Cola Company",
+   "key": "SPG",
+   "name": "Simon Property Group, Inc.",
    "etfs": [
-    "XLP"
+    "XLRE"
    ],
-   "over": -0.00585
+   "over": -0.00943
   },
   {
    "type": "down",
    "H": "20",
-   "key": "CL",
-   "name": "Colgate-Palmolive Company",
+   "key": "PSA",
+   "name": "Public Storage",
    "etfs": [
-    "XLP"
+    "XLRE"
    ],
-   "over": -0.01022
+   "over": -0.02305
   },
   {
    "type": "down",
    "H": "20",
-   "key": "ALLE",
-   "name": "Allegion plc",
+   "key": "TGTX",
+   "name": "TG Therapeutics, Inc.",
+   "etfs": [
+    "XBI"
+   ],
+   "over": -0.00558
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "IBP",
+   "name": "Installed Building Products, Inc.",
    "etfs": [
     "XHB"
    ],
-   "over": -0.00599
+   "over": -0.02543
   },
   {
    "type": "down",
    "H": "20",
-   "key": "MAS",
-   "name": "Masco Corporation",
+   "key": "RRC",
+   "name": "Range Resources Corporation",
    "etfs": [
-    "XHB"
+    "XOP"
    ],
-   "over": -0.02748
+   "over": -0.0448
+  },
+  {
+   "type": "failed",
+   "H": "52w",
+   "key": "ULCC",
+   "name": "Frontier Group Holdings, Inc.",
+   "etfs": [
+    "JETS"
+   ],
+   "over": -0.01282
+  },
+  {
+   "type": "failed",
+   "H": "55",
+   "key": "CMCSA",
+   "name": "Comcast Corporation",
+   "etfs": [
+    "XLC"
+   ],
+   "over": -0.01112
+  },
+  {
+   "type": "failed",
+   "H": "55",
+   "key": "ULCC",
+   "name": "Frontier Group Holdings, Inc.",
+   "etfs": [
+    "JETS"
+   ],
+   "over": -0.01282
   },
   {
    "type": "failed",
    "H": "20",
-   "key": "UAL",
-   "name": "United Airlines Holdings, Inc.",
+   "key": "CMCSA",
+   "name": "Comcast Corporation",
+   "etfs": [
+    "XLC"
+   ],
+   "over": -0.01112
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "ULCC",
+   "name": "Frontier Group Holdings, Inc.",
    "etfs": [
     "JETS"
    ],
-   "over": -0.02166
+   "over": -0.01282
   },
   {
    "type": "block_down",
-   "etf": "XLP",
-   "down": 6,
+   "etf": "XLV",
+   "down": 5,
+   "n": 10
+  },
+  {
+   "type": "block_down",
+   "etf": "XHB",
+   "down": 5,
    "n": 10
   }
  ]

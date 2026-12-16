@@ -7235,9 +7235,9 @@
   },
   "S:CRSP:2026-12-14": {
    "none": 1,
-   "tries": 1,
-   "at": "12/15 10:19 KST",
-   "why": "ASH zugo-cel 발표(12/13)는 확인했으나 주가 반응 기사는 찾지 못함"
+   "tries": 2,
+   "at": "12/16 10:20 KST",
+   "why": "CRSP 12월 14일 주가 원인 검색 2회. ASH 림프종 자료 발표는 확인했으나 주가 반응을 다룬 기사가 없음"
   },
   "S:PRAX:2026-12-14": {
    "none": 1,
@@ -7247,9 +7247,9 @@
   },
   "S:PDN:2026-12-14": {
    "none": 1,
-   "tries": 1,
-   "at": "12/15 10:19 KST",
-   "why": "ASX 12/14 Paladin 뉴스를 검색했으나 찾지 못함"
+   "tries": 2,
+   "at": "12/16 10:20 KST",
+   "why": "PDN 12월 14일 검색. 날짜가 확인되는 기사가 없음"
   },
   "S:TXN:2026-12-14": {
    "none": 1,
@@ -7259,9 +7259,9 @@
   },
   "S:CEG:2026-12-14": {
    "none": 1,
-   "tries": 1,
-   "at": "12/15 10:19 KST",
-   "why": "12/14 CEG 상승 원인 기사를 두 번 검색했으나 찾지 못함"
+   "tries": 2,
+   "at": "12/16 10:20 KST",
+   "why": "CEG 12월 14일 상승 검색 2회. 원자력주 랠리 기사는 10월 Google 계약 건뿐이고 그날 계기는 없음"
   },
   "S:SNPS:2026-12-14": {
    "none": 1,
@@ -7283,9 +7283,9 @@
   },
   "S:000660:2026-12-14": {
    "none": 1,
-   "tries": 1,
-   "at": "12/15 10:19 KST",
-   "why": "12/14 한국 증시와 SK hynix 기사를 찾지 못함"
+   "tries": 2,
+   "at": "12/16 10:20 KST",
+   "why": "12월 14일 SK hynix 코스피 기사 검색. 10월까지의 기사만 나옴"
   },
   "S:PLD:2026-12-14": {
    "none": 1,
@@ -7295,24 +7295,144 @@
   },
   "S:WELL:2026-12-03": {
    "none": 1,
+   "tries": 2,
+   "at": "12/16 10:20 KST",
+   "why": "12월 3일 WELL 상승 원인을 다룬 기사 제목이나 검색 결과가 없음"
+  },
+  "E:URA:2026-12-15": {
+   "k": "에너지주 급락 속 방어",
+   "ev": "유가 하락으로 에너지 업종이 가장 크게 내렸고 URA 는 낙폭이 작았음",
+   "src": [
+    {
+     "t": "Dow Jones falls 780 points as Nvidia sli",
+     "u": "https://invezz.com/news/2026/12/15/dow-jones-falls-780-points-as-nvidia-slides-oracle-jumps-10/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/16 10:20 KST"
+  },
+  "E:XLRE:2026-12-15": {
+   "k": "방어주 순환매",
+   "ev": "AI 투자 우려와 근원 PPI 로 S&P 500 이 1.3% 내린 날 EQIX 등 부동산주가 버팀",
+   "src": [
+    {
+     "t": "Dow Jones falls 780 points as Nvidia sli",
+     "u": "https://invezz.com/news/2026/12/15/dow-jones-falls-780-points-as-nvidia-slides-oracle-jumps-10/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/16 10:20 KST"
+  },
+  "E:IGV:2026-12-15": {
+   "k": "Oracle 실적 호조",
+   "ev": "Oracle 이 예상을 웃도는 분기 실적을 내 약 10% 오르며 소프트웨어주를 끌어올림",
+   "src": [
+    {
+     "t": "Dow Jones falls 780 points as Nvidia sli",
+     "u": "https://invezz.com/news/2026/12/15/dow-jones-falls-780-points-as-nvidia-slides-oracle-jumps-10/"
+    },
+    {
+     "t": "Nasdaq Falls 0.87% as Nvidia Slides to a",
+     "u": "https://www.bbntimes.com/technology/nasdaq-falls-0-87-to-23-106-43-as-nvidia-slides-to-a-2026-low-despite-oracle-s-10-jump"
+    }
+   ],
+   "by": "claude",
+   "at": "12/16 10:20 KST"
+  },
+  "S:ABSI:2026-12-15": {
+   "k": "탈모 중간 자료 실망",
+   "ev": "ABS-201 탈모 중간 자료가 소규모 표본이라는 평가에 장전 급등분을 반납하고 30%대 하락함",
+   "src": [
+    {
+     "t": "Absci Sinks 30% on Interim Hair-Loss Tri",
+     "u": "https://finance.yahoo.com/healthcare/articles/absci-sinks-30-interim-hair-172554209.html"
+    },
+    {
+     "t": "Absci shares plunge 38% despite positive",
+     "u": "https://proactiveinvestors.com/companies/news/1103600/absci-shares-plunge-38-despite-positive-hair-loss-drug-trial-results-1103600.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/16 10:20 KST"
+  },
+  "S:NVDA:2026-12-15": {
+   "k": "중국 출하 중단 보도",
+   "ev": "미국 허가 AI 칩의 중국 출하 중단 보도와 근원 PPI 급등으로 2026년 최저가로 내림",
+   "src": [
+    {
+     "t": "Dow Jones falls 780 points as Nvidia sli",
+     "u": "https://invezz.com/news/2026/12/15/dow-jones-falls-780-points-as-nvidia-slides-oracle-jumps-10/"
+    },
+    {
+     "t": "Nasdaq Falls 0.87% as Nvidia Slides to a",
+     "u": "https://www.bbntimes.com/technology/nasdaq-falls-0-87-to-23-106-43-as-nvidia-slides-to-a-2026-low-despite-oracle-s-10-jump"
+    }
+   ],
+   "by": "claude",
+   "at": "12/16 10:20 KST"
+  },
+  "E:DRAM:2026-12-15": {
+   "none": 1,
    "tries": 1,
-   "at": "12/15 10:19 KST",
-   "why": "12/3 WELL 상승 원인 검색 결과가 없고 제공된 기사에도 원인이 없음"
+   "at": "12/16 10:20 KST",
+   "why": "시장 기사에서 메모리 업종만의 원인을 찾지 못함. Nvidia 약세와 AI 우려는 보였으나 MU 는 올라 설명이 맞지 않음"
+  },
+  "S:MRNA:2026-12-15": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/16 10:20 KST",
+   "why": "MRNA 12월 15일 하락 검색 2회. 11월과 12월 초 기사만 나옴. Merck 시험 사망 건은 Moderna 와 무관해 보임"
+  },
+  "S:ILMN:2026-12-15": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/16 10:20 KST",
+   "why": "ILMN FDA 승인 검색 2회. 확인된 승인은 12월 2일 건이라 15일 상승 원인으로 보기 어려움"
+  },
+  "S:NTRA:2026-12-15": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/16 10:20 KST",
+   "why": "제공된 기사 제목에 원인이 없고 별도 검색에서도 그날 계기를 찾지 못함"
+  },
+  "S:TWST:2026-12-15": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/16 10:20 KST",
+   "why": "제공된 기사 제목은 Seeking Alpha 칼럼뿐이고 그날 계기를 찾지 못함"
+  },
+  "S:688825:2026-12-14": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/16 10:20 KST",
+   "why": "CXMT 12월 14일 상승 원인을 다룬 자료를 찾지 못함"
+  },
+  "S:MSFT:2026-12-15": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/16 10:20 KST",
+   "why": "MSFT 12월 15일 하락 검색 2회. 해당 날짜 기사 없음. Nvidia 와 AI 약세 외 개별 원인은 확인 못함"
+  },
+  "S:SN:2026-12-15": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/16 10:20 KST",
+   "why": "제공된 기사 제목에 관련 내용이 없고 주택 관련주 검색에서도 SN 원인을 찾지 못함"
+  },
+  "S:BRK.B:2026-12-14": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/16 10:20 KST",
+   "why": "제공된 기사 제목은 버핏 관련 칼럼뿐이고 그날 계기를 찾지 못함"
+  },
+  "S:MOD:2026-12-15": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/16 10:20 KST",
+   "why": "제공된 기사 제목에 원인이 없고 주택 관련주 검색에서도 MOD 계기를 찾지 못함"
   }
  },
  "runs": [
-  [
-   "11/20 10:29 KST",
-   24,
-   1,
-   21,
-   "ok",
-   18,
-   0,
-   20,
-   "claude-sonnet-5-5",
-   0.472
-  ],
   [
    "11/21 10:18 KST",
    40,
@@ -7540,6 +7660,18 @@
    24,
    "claude-sonnet-5-5",
    0.566
+  ],
+  [
+   "12/16 10:20 KST",
+   24,
+   5,
+   15,
+   "ok",
+   29,
+   5,
+   36,
+   "claude-sonnet-5-5",
+   0.777
   ]
  ]
 }
