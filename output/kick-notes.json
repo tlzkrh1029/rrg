@@ -767,18 +767,6 @@
    "at": "11/01 00:07 KST",
    "why": "Samsung 10/28 상승 검색에서 2026년 해당일 기사를 찾지 못함"
   },
-  "S:TXG:2026-10-06": {
-   "none": 1,
-   "tries": 2,
-   "at": "11/01 00:07 KST",
-   "why": "10x Genomics 10/6 검색 결과가 서로 엇갈리고 원인 기사가 없음"
-  },
-  "S:TWST:2026-10-06": {
-   "none": 1,
-   "tries": 2,
-   "at": "11/01 00:07 KST",
-   "why": "Twist 10/6 검색에서 원인 기사를 찾지 못함"
-  },
   "S:CVX:2026-10-14": {
    "none": 1,
    "tries": 2,
@@ -7379,9 +7367,9 @@
   },
   "S:MRNA:2026-12-15": {
    "none": 1,
-   "tries": 1,
-   "at": "12/16 10:20 KST",
-   "why": "MRNA 12월 15일 하락 검색 2회. 11월과 12월 초 기사만 나옴. Merck 시험 사망 건은 Moderna 와 무관해 보임"
+   "tries": 2,
+   "at": "12/17 10:18 KST",
+   "why": "Moderna 12/15 하락을 검색했으나 해당일 직접 원인 기사를 찾지 못함"
   },
   "S:ILMN:2026-12-15": {
    "none": 1,
@@ -7391,9 +7379,9 @@
   },
   "S:NTRA:2026-12-15": {
    "none": 1,
-   "tries": 1,
-   "at": "12/16 10:20 KST",
-   "why": "제공된 기사 제목에 원인이 없고 별도 검색에서도 그날 계기를 찾지 못함"
+   "tries": 2,
+   "at": "12/17 10:18 KST",
+   "why": "Natera 12/15 검색에서 ASH 2025 자료만 나오고 그날 주가 원인이 분명한 기사를 찾지 못함"
   },
   "S:TWST:2026-12-15": {
    "none": 1,
@@ -7409,9 +7397,9 @@
   },
   "S:MSFT:2026-12-15": {
    "none": 1,
-   "tries": 1,
-   "at": "12/16 10:20 KST",
-   "why": "MSFT 12월 15일 하락 검색 2회. 해당 날짜 기사 없음. Nvidia 와 AI 약세 외 개별 원인은 확인 못함"
+   "tries": 2,
+   "at": "12/17 10:18 KST",
+   "why": "제공된 제목에 Microsoft 하락 원인이 분명하지 않고 검색에서도 해당일 기사를 찾지 못함"
   },
   "S:SN:2026-12-15": {
    "none": 1,
@@ -7430,21 +7418,77 @@
    "tries": 1,
    "at": "12/16 10:20 KST",
    "why": "제공된 기사 제목에 원인이 없고 주택 관련주 검색에서도 MOD 계기를 찾지 못함"
+  },
+  "S:WDC:2026-12-14": {
+   "k": "JPMorgan 메모리 강세 전망",
+   "ev": "JPMorgan 이 메모리 업종 강세 의견을 유지하자 스토리지주가 반등하며 Western Digital 이 6% 안팎 오름",
+   "src": [
+    {
+     "t": "TIKR",
+     "u": "https://www.tikr.com/blog/western-digital-soars-6-as-jpmorgans-bullish-memory-call-sparks-storage-rebound"
+    }
+   ],
+   "by": "claude",
+   "at": "12/17 10:18 KST"
+  },
+  "S:TSLA:2026-12-14": {
+   "k": "FSD 확대·로보택시 발언",
+   "ev": "FSD 중남미 확대 계획과 Musk 의 AI4 차량 로보택시 가능 발언으로 5% 가까이 오름",
+   "src": [
+    {
+     "t": "TIKR",
+     "u": "https://www.tikr.com/blog/tesla-soars-5-on-fsd-expansion-musk-says-ai4-cars-are-capable-of-being-a-robotaxi"
+    },
+    {
+     "t": "24/7 Wall St.",
+     "u": "https://247wallst.com/investing/2026/12/14/tesla-stock-is-below-350-as-elon-musk-makes-a-big-new-robotaxi-claim-about-ai4-cars/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/17 10:18 KST"
+  },
+  "S:ORKA:2026-12-14": {
+   "k": "연 1회 건선 52주 자료",
+   "ev": "ORKA-001 이 52주 시점 PASI 100 을 유지해 연 1회 투여 가능성을 보였다고 발표함",
+   "src": [
+    {
+     "t": "BioPharma Dive",
+     "u": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/"
+    },
+    {
+     "t": "HCPLive",
+     "u": "https://www.hcplive.com/view/orka-001-once-yearly-dosing-psoriasis-pasi-100-week-52-everlast-a"
+    }
+   ],
+   "by": "claude",
+   "at": "12/17 10:18 KST"
+  },
+  "E:XLB:2026-12-16": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/17 10:18 KST",
+   "why": "XLB 소재 업종 12/16 시황을 2회 검색했으나 날짜가 맞는 기사를 찾지 못함"
+  },
+  "E:ITA:2026-12-16": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/17 10:18 KST",
+   "why": "항공우주·방산주 12/16 하락 기사를 검색했으나 그날 원인 기사를 찾지 못함"
+  },
+  "S:005930:2026-12-15": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/17 10:18 KST",
+   "why": "Samsung Electronics 12/15 하락 검색에서 해당일 기사를 찾지 못함"
+  },
+  "S:GE:2026-12-16": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/17 10:18 KST",
+   "why": "GE Aerospace 12/16 하락 원인을 검색했으나 해당일 기사를 찾지 못함"
   }
  },
  "runs": [
-  [
-   "11/21 10:18 KST",
-   40,
-   30,
-   0,
-   "ok",
-   18,
-   1,
-   21,
-   "claude-sonnet-5-5",
-   0.572
-  ],
   [
    "11/24 10:20 KST",
    24,
@@ -7672,6 +7716,18 @@
    36,
    "claude-sonnet-5-5",
    0.777
+  ],
+  [
+   "12/17 10:18 KST",
+   24,
+   3,
+   7,
+   "ok",
+   16,
+   0,
+   18,
+   "claude-sonnet-5-5",
+   0.443
   ]
  ]
 }

@@ -6,7 +6,7 @@ AAPLUSDT,AAPL,USDT,EQUITY,TradFi,US,AAPL,constituents,stock,AAPL,Apple Inc. - Co
 ABBVUSDT,ABBV,USDT,EQUITY,TradFi,US,ABBV,constituents,stock,ABBV,AbbVie Inc. Common Stock,stock,TRADING,2026-10-26
 ACNUSDT,ACN,USDT,EQUITY,TradFi,US,ACN,constituents,stock,ACN,Accenture plc Class A Ordinary Shares (Ireland),stock,TRADING,2026-09-29
 ADBEUSDT,ADBE,USDT,EQUITY,TradFi,US,ADBE,constituents,stock,ADBE,Adobe Inc. - Common Stock,stock,TRADING,2026-06-11
-AGPUUSDT,AGPU,USDT,EQUITY,TradFi,US,AGPU,baseAsset,stock,AGPU,Axe Compute Inc. - Common Stock,stock,TRADING,2026-09-18
+AGPUUSDT,AGPU,USDT,EQUITY,TradFi,US,AGPU,constituents,stock,AGPU,Axe Compute Inc. - Common Stock,stock,TRADING,2026-09-18
 AKAMUSDT,AKAM,USDT,EQUITY,TradFi,US,AKAM,constituents,stock,AKAM,"Akamai Technologies, Inc. - Common Stock",stock,TRADING,2026-10-06
 ALABUSDT,ALAB,USDT,EQUITY,TradFi,US,ALAB,constituents,stock,ALAB,"Astera Labs, Inc. - Common Stock",stock,TRADING,2026-06-22
 AMATUSDT,AMAT,USDT,EQUITY,TradFi,US,AMAT,constituents,stock,AMAT,"Applied Materials, Inc. - Common Stock",stock,TRADING,2026-06-08
@@ -75,6 +75,7 @@ EWZUSDT,EWZ,USDT,EQUITY,TradFi,US,EWZ,constituents,etf,EWZ,iShares MSCI Brazil E
 FLEXUSDT,FLEX,USDT,EQUITY,TradFi,US,FLEX,constituents,stock,FLEX,Flex Ltd. - Ordinary Shares,stock,TRADING,2026-07-02
 FLNCUSDT,FLNC,USDT,EQUITY,TradFi,US,FLNC,constituents,stock,FLNC,"Fluence Energy, Inc. - Class A Common Stock",stock,TRADING,2026-05-18
 FRHCUSDT,FRHC,USDT,EQUITY,TradFi,US,FRHC,constituents,stock,FRHC,Freedom Holding Corp. - Common Stock,stock,TRADING,2026-11-12
+FTNTUSDT,FTNT,USDT,EQUITY,TradFi,US,FTNT,constituents,stock,FTNT,"Fortinet, Inc. - Common Stock",stock,PENDING_TRADING,2026-12-17
 FWDIUSDT,FWDI,USDT,EQUITY,TradFi,US,FWDI,constituents,stock,FWDI,"Forward Industries, Inc. - Common Stock",stock,TRADING,2026-07-09
 GDXUSDT,GDX,USDT,EQUITY,TradFi,US,GDX,constituents,etf,GDX,VanEck Gold Miners ETF,etf,TRADING,2026-08-17
 GEVUSDT,GEV,USDT,EQUITY,TradFi,US,GEV,constituents,stock,GEV,GE Vernova Inc. Common Stock,stock,TRADING,2026-07-10
@@ -97,6 +98,7 @@ INTCUSDT,INTC,USDT,EQUITY,TradFi,US,INTC,constituents,stock,INTC,Intel Corporati
 INTWUSDT,INTW,USDT,EQUITY,TradFi,US,INTW,constituents,etf,INTW,GraniteShares 2x Long INTC Daily ETF,etf,TRADING,2026-07-09
 IONQUSDT,IONQ,USDT,EQUITY,TradFi,US,IONQ,constituents,stock,IONQ,"IonQ, Inc. Common Stock",stock,TRADING,2026-08-28
 IRENUSDT,IREN,USDT,EQUITY,TradFi,US,IREN,constituents,stock,IREN,IREN Limited - Ordinary Shares,stock,TRADING,2026-06-03
+IVVUSDT,IVV,USDT,EQUITY,TradFi,US,IVV,constituents,etf,IVV,iShares Core S&P 500 ETF,etf,PENDING_TRADING,2026-12-17
 IWMUSDT,IWM,USDT,EQUITY,TradFi,US,IWM,constituents,etf,IWM,iShares Russell 2000 Index Fund,etf,TRADING,2026-06-08
 JNJUSDT,JNJ,USDT,EQUITY,TradFi,US,JNJ,constituents,stock,JNJ,Johnson & Johnson Common Stock,stock,TRADING,2026-11-20
 JPMUSDT,JPM,USDT,EQUITY,TradFi,US,JPM,constituents,stock,JPM,JP Morgan Chase & Co. Common Stock,stock,TRADING,2026-05-18
@@ -152,6 +154,7 @@ QCOMUSDT,QCOM,USDT,EQUITY,TradFi,US,QCOM,constituents,stock,QCOM,QUALCOMM Incorp
 QNTXUSDT,QNTX,USDT,EQUITY,TradFi,US,QNT,constituents,stock,QNT,Quantinuum Inc. - Class A Common Stock,stock,TRADING,2026-05-29
 QQQUSDT,QQQ,USDT,EQUITY,TradFi,US,QQQ,constituents,etf,QQQ,"Invesco QQQ Trust, Series 1",etf,TRADING,2026-04-06
 RAMUSDT,RAM,USDT,EQUITY,TradFi,US,RAM,constituents,etf,RAM,Roundhill T-REX 2X Long DRAM Daily Target ETF,etf,TRADING,2026-08-25
+RBLXUSDT,RBLX,USDT,EQUITY,TradFi,US,RBLX,constituents,stock,RBLX,Roblox Corporation Class A Common Stock,stock,PENDING_TRADING,2026-12-17
 RDDTUSDT,RDDT,USDT,EQUITY,TradFi,US,RDDT,constituents,stock,RDDT,"Reddit, Inc. Class A Common Stock",stock,TRADING,2026-08-06
 RDWUSDT,RDW,USDT,EQUITY,TradFi,US,RDW,constituents,stock,RDW,Redwire Corporation Common Stock,stock,TRADING,2026-10-12
 RIVNUSDT,RIVN,USDT,EQUITY,TradFi,US,RIVN,constituents,stock,RIVN,"Rivian Automotive, Inc. - Class A Common Stock",stock,TRADING,2026-06-10
@@ -223,6 +226,7 @@ HK0700USDT,HK0700,USDT,HK_EQUITY,TradFi,HK,HKEX:0700,constituents,stock,HKEX:070
 HK0992USDT,HK0992,USDT,HK_EQUITY,TradFi,HK,HKEX:0992,constituents,stock,HKEX:0992,Lenovo Group Limited,,TRADING,2026-09-07
 HK1810USDT,HK1810,USDT,HK_EQUITY,TradFi,HK,HKEX:1810,constituents,stock,HKEX:1810,Xiaomi Corporation,,TRADING,2026-07-22
 HK1888USDT,HK1888,USDT,HK_EQUITY,TradFi,HK,HKEX:1888,constituents,unknown,HKEX:1888,,,TRADING,2026-11-27
+JDUSDT,JD,USDT,HK_EQUITY,TradFi,HK,JD,baseAsset,unknown,,,,PENDING_TRADING,2026-12-17
 KUAISHOUUSDT,KUAISHOU,USDT,HK_EQUITY,TradFi,HK,HKEX:1024,constituents,stock,HKEX:1024,Kuaishou Technology,,TRADING,2026-08-11
 MEITUANUSDT,MEITUAN,USDT,HK_EQUITY,TradFi,HK,HKEX:3690,constituents,stock,HKEX:3690,Meituan,,TRADING,2026-08-11
 MINIMAXUSDT,MINIMAX,USDT,HK_EQUITY,TradFi,HK,HKEX:0100,constituents,stock,HKEX:0100,MiniMax Group Inc.,,TRADING,2026-07-17
@@ -242,3 +246,4 @@ SKHYNIXUSDT,SKHYNIX,USDT,KR_EQUITY,TradFi,KR,SKHYNIX,constituents,unknown,KRX:00
 ASEUSDT,ASE,USDT,TW_EQUITY,TradFi,,ASE,constituents,unknown,ASE,,,TRADING,2026-12-03
 FOXCONNUSDT,FOXCONN,USDT,TW_EQUITY,TradFi,,FOXCONN,baseAsset,unknown,,,,TRADING,2026-12-03
 MEDIATEKUSDT,MEDIATEK,USDT,TW_EQUITY,TradFi,,MEDIATEK,constituents,unknown,MEDIATEK,,,TRADING,2026-12-03
+TSMCUSDT,TSMC,USDT,TW_EQUITY,TradFi,,TSMC,constituents,unknown,TSMC,,,PENDING_TRADING,2026-12-17

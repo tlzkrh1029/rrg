@@ -1,13 +1,15 @@
-돌파 지도 2026-12-15 (USD 기준, 직전 종가)
-켜진 칸 20일 9/279 (3%) · 55일 12 · 52주 5 · 사상 최고 4 · 이탈 94 · 실패 10
+돌파 지도 2026-12-16 (USD 기준, 직전 종가)
+켜진 칸 20일 17/279 (6%) · 55일 9 · 52주 6 · 사상 최고 3 · 이탈 92 · 실패 11
 
 새 돌파 (1일째)
-  20일: PDN(URA)
+  52주: ALKS(XBI)*, ORKA(XBI)*
+  55일: ENLT(TAN)*
+  20일: AVGO(XLK·SMH)*, MU(XLK·SMH·DRAM)*, GH(GNOM·ARKG), CDNA(GNOM)*, ILMN(ARKG), WDC(DRAM)*
   * SPY 대비로도 켜진 칸
 새 이탈 (1일째)
-  55일 바닥: AXP(XLF), PFE(XLV), GOOGL(XLC), GOOG(XLC), ETN(XLI·GRID), COP(XLE·XOP), EOG(XLE·XOP), ABSI(ARKG), OZK(KRE), RS(XME), EQT(XOP)
-  20일 바닥: ABBV(XLV), TMO(XLV), HD(XLY·XHB), LOW(XLY·XHB), MAR(XLY), HLT(XLY), TGT(XLP), LIN(XLB), SHW(XLB), CRH(XLB·PAVE), SPG(XLRE), PSA(XLRE), TGTX(XBI), IBP(XHB), RRC(XOP)
-오늘 실패한 돌파: ULCC(JETS, 52주), CMCSA(XLC, 55일), ULCC(JETS, 55일), CMCSA(XLC, 20일), ULCC(JETS, 20일)
-블록 알림 (20일): XLV ▼5/10 이탈 · XHB ▼5/10 이탈
+  55일 바닥: AAPL(XLK), DE(XLI·PAVE), PM(XLP), 3800(TAN), SKYW(JETS)
+  20일 바닥: LLY(XLV·ARKG), SBUX(XLY), TTWO(XLC), 8001(URA), NSC(PAVE)
+오늘 실패한 돌파: MCD(XLY, 55일), MCD(XLY, 20일)
+블록 알림 (20일): XLY ▼5/10 이탈
 
 https://tlzkrh1029.github.io/rrg/breakout/

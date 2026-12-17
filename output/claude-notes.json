@@ -1,53 +1,66 @@
 {
- "asof": "2026-12-15",
- "at": "12/16 10:20 KST",
+ "asof": "2026-12-16",
+ "at": "12/17 10:18 KST",
  "etfs": {
+  "ARKG": {
+   "text": [
+    "11월 말 Sanofi가 Insmed를 약 410억 달러에 인수하기로 하면서 바이오 업종 전반에 인수합병 기대가 번졌고, 같은 시기 바이오 ETF가 크게 올랐습니다.",
+    "반면 XLV는 J&J가 12/8 투자자 행사에서 2027년 주당순이익 전망을 시장 예상보다 낮게 제시했고 UNH도 11월 중순 이후 크게 밀려 상대적으로 부진했습니다."
+   ],
+   "src": [
+    {
+     "t": "BioSpace",
+     "u": "https://biospace.com/business/sanofis-41b-megadeal-lands-as-pharma-enjoys-macro-boost-in-turbid-markets"
+    },
+    {
+     "t": "BNN Bloomberg",
+     "u": "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/jj-sees-faster-sales-growth-in-2029-near-term-profit-outlook-falls-short/"
+    }
+   ],
+   "kick": "바이오 인수합병 훈풍"
+  },
   "XBI": {
    "text": [
-    "Sanofi가 11/24에 Insmed를 주당 175달러, 약 410억 달러 현금으로 인수하기로 합의했다고 발표했고, 올해 바이오 업계 최대 규모 인수로 평가되었습니다. Biogen은 12/3에 루푸스 치료제 litifilimab의 3상 결과를 내놓았고 피부 루푸스에서는 주요 평가변수를 충족했습니다.",
-    "XLV 쪽에서는 11/19 전후로 관리형 의료 지수가 사흘 동안 크게 내렸다는 보도가 있었고, 이 지수는 Medicare for All 계획 보도와 연결되어 설명되었습니다."
+    "Sanofi가 희귀질환 제약사 Insmed를 주당 175달러, 약 410억 달러 현금으로 인수하기로 발표하자 다른 바이오 기업도 인수 대상이 될 수 있다는 기대가 커졌습니다.",
+    "이 소식 뒤 헬스케어 ETF와 바이오 ETF가 함께 올랐고, XLV는 12/8 J&J의 2027년 이익 전망 부진으로 약해져 격차가 벌어졌습니다."
    ],
    "src": [
     {
-     "t": "BioPharma Dive",
-     "u": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/"
+     "t": "BioSpace",
+     "u": "https://biospace.com/business/sanofis-41b-megadeal-lands-as-pharma-enjoys-macro-boost-in-turbid-markets"
     },
     {
-     "t": "Trefis, Biogen 12/3",
-     "u": "https://www.trefis.com/stock/biib/articles/631456/what-just-happened-to-biogen-stock/2026-12-04"
+     "t": "Finimize",
+     "u": "https://finimize.com/content/healthcare-stocks-jump-after-sanofis-41-billion-insmed-deal"
     },
     {
-     "t": "Bloomberg Government",
-     "u": "https://news.bgov.com/insurance/unitedhealth-erases-most-of-2026-gain-on-medicare-for-all-plan"
+     "t": "BNN Bloomberg",
+     "u": "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/jj-sees-faster-sales-growth-in-2029-near-term-profit-outlook-falls-short/"
     }
    ],
-   "kick": "Insmed 인수 합의"
+   "kick": "Sanofi의 Insmed 인수"
   },
-  "XLC": {
+  "GNOM": {
    "text": [
-    "기준인 SPY는 12/4에 OpenAI의 연말 매출이 내부 목표에 못 미친다는 WSJ 보도가 나오면서 반도체지수가 크게 내렸고, 같은 날 Nvidia가 CEO 조사 때문에 분기보고서 제출을 미룬다고 알리며 약 8% 하락했습니다. XLC는 이런 반도체 충격에서 비켜 있었고, DIS는 11/17에 분기 실적이 예상을 웃돌았으며 배당을 33% 늘리겠다고 밝혔습니다.",
-    "XLC의 최대 비중인 Alphabet은 12/11에 Piper Sandler가 광고주 설문을 근거로 2027년 검색 매출 성장을 1% 안팎으로 전망하며 목표가를 낮춘 일 등으로 약세였습니다."
+    "Sanofi의 Insmed 인수 발표로 바이오 업종에 인수합병 기대가 퍼지며 바이오 종목이 전반적으로 올랐습니다.",
+    "기준인 XLV는 J&J가 12/8 2027년 주당순이익 전망을 예상보다 낮게 내놓은 영향으로 상대적으로 부진했습니다."
    ],
    "src": [
     {
-     "t": "Webull(Barchart), OpenAI 보도와 시장 반응",
-     "u": "https://www.webull.com/news/16036310758220800"
+     "t": "BioSpace",
+     "u": "https://biospace.com/business/sanofis-41b-megadeal-lands-as-pharma-enjoys-macro-boost-in-turbid-markets"
     },
     {
-     "t": "Finviz, Disney 4분기 실적",
-     "u": "https://finviz.com/news/424018/disney-beats-fourth-quarter-earnings-estimates-as-streaming-revenue-rises-19"
-    },
-    {
-     "t": "Wisevoter, Alphabet 12/11 종가",
-     "u": "https://wisevoter.com/world/2026/12/13/alphabet-goog-shares-lowest-close-december"
+     "t": "BNN Bloomberg",
+     "u": "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/jj-sees-faster-sales-growth-in-2029-near-term-profit-outlook-falls-short/"
     }
    ],
-   "kick": "AI 칩 약세 회피"
+   "kick": "바이오 M&A 반등"
   },
   "KRE": {
    "text": [
-    "KRE는 11/27 이후 7거래일 연속 내렸는데, 12/9 Fed 금리 인상을 앞두고 추가 인상 기대가 커졌고 10년물과 2년물 금리 차가 2024년 12월 이후 가장 좁아져 은행 순이자마진 압박이 부각되었습니다. Flagstar의 뉴욕 임대료 규제 아파트 대출 부실과 11/27 Indiana 소재 United Fidelity Bank 파산도 투자 심리를 눌렀습니다.",
-    "12/11에는 Huntington이 해커의 1테라바이트 데이터 탈취 주장 보도로 6.6% 하락해 지역은행 약세가 이어졌습니다."
+    "11/27 이후 지역은행주는 7거래일 연속 내렸고, 12/8에는 10년물과 2년물 금리 차가 0.18%p로 좁아져 순이자마진 부담이 커졌습니다.",
+    "Fed가 12/9 금리를 0.25%p 올려 4%~4.25%로 정했고 추가 인상 전망이 나오면서 약세가 이어졌습니다. Flagstar가 뉴욕 임대료 규제 아파트 대출 부실로 낙폭을 주도했습니다."
    ],
    "src": [
     {
@@ -55,56 +68,41 @@
      "u": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/"
     },
     {
-     "t": "Unusual Whales, Huntington",
-     "u": "https://unusualwhales.com/news/huntington-bancshares-falls-on-heavy-volume-after-hackers-claim-data-breach-2026-12-11"
-    },
-    {
-     "t": "Federal Reserve 12/9 보도자료",
-     "u": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+     "t": "Stocktwits",
+     "u": "https://stocktwits.com/news-articles/markets/equity/bank-stocks-get-crushed-more-fed-hikes-rbc/cN5tSjvR9zH"
     }
    ],
-   "kick": "금리 인상·평탄 곡선"
+   "kick": "금리 인상과 평탄한 금리차"
   },
-  "SMH": {
+  "XLE": {
    "text": [
-    "Nvidia 이사회는 11/8부터 젠슨 황 CEO의 관계와 수출통제 위반 가능성을 조사했고, 12/4에 이 때문에 3분기 10-Q 제출을 미룬다고 공시하며 내부통제 중대 결함도 밝혀 그날 주가가 7.8% 내렸습니다. 같은 날 OpenAI 연말 연환산 매출이 내부 목표보다 20% 가까이 낮다는 WSJ 보도로 반도체지수가 약 6.4% 하락했습니다.",
-    "12/9 Fed 금리 인상 뒤인 12/10에도 필라델피아 반도체지수가 4.69% 내려 AI 투자 부채 우려가 이어졌습니다."
+    "12/11 WTI가 5.75% 내린 77.20달러, 브렌트가 6.00% 내린 84.77달러로 모두 8월 이후 최저가였고, 이란 전쟁이 끝나간다는 기대와 미 하원의 전쟁 제한 표결로 지정학 위험 프리미엄이 줄었습니다.",
+    "XOM과 CVX는 이날 4월 이후 가장 큰 하루 낙폭을 기록했고, 원유 가격 하락이 통합 정유사의 상류 부문 이익에 직접 반영됩니다."
    ],
    "src": [
     {
-     "t": "StockAnalysis, Nvidia 10-Q 지연",
-     "u": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
-    },
-    {
-     "t": "Webull(Barchart), OpenAI 보도와 시장 반응",
-     "u": "https://www.webull.com/news/16036310758220800"
-    },
-    {
-     "t": "Herald, 12/11 한국 반도체주",
-     "u": "https://mbiz.heraldcorp.com/article/10966469"
+     "t": "24/7 Wall St.",
+     "u": "https://247wallst.com/investing/2026/12/12/exxon-and-chevron-stock-just-had-their-worst-day-since-the-tariff-crash/"
     }
    ],
-   "kick": "엔비디아 조사·OpenAI"
+   "kick": "유가 급락"
   },
-  "XME": {
+  "XLF": {
    "text": [
-    "구리 가격이 11월에 2011년 이후 가장 나쁜 달을 보내고 12월에 1년 저점까지 내려가면서 구리 광산주가 눌렸습니다. 중국 부동산·건설 수요 부진, 데이터센터 투자 의구심, 12/9 Fed 금리 인상 뒤의 달러 강세가 원인으로 꼽혔고, 12/14에는 Wells Fargo가 Freeport 의견을 낮추고 2027년 구리 가격 전망을 파운드당 5.40달러로 내렸습니다."
+    "Fed가 12/9 기준금리를 0.25%p 올려 4%~4.25%로 정했고, 은행 대출 둔화와 신용 부담에 대한 우려가 커지면서 은행주가 약해졌습니다.",
+    "지역은행이 7거래일 연속 하락하는 등 은행 업종 전반의 약세가 XLF의 상대 부진으로 이어졌습니다."
    ],
    "src": [
     {
-     "t": "Tickeron, 구리 1년 저점",
-     "u": "https://tickeron.com/blogs/freeport-mcmoran-fcx-and-the-copper-reset-what-a-one-year-low-means-for-the-stock-65027/"
+     "t": "Stocktwits",
+     "u": "https://stocktwits.com/news-articles/markets/equity/bank-stocks-get-crushed-more-fed-hikes-rbc/cN5tSjvR9zH"
     },
     {
-     "t": "Proactive Investors, 11/18 구리 하락",
-     "u": "https://www.proactiveinvestors.com/companies/news/1102033/copper-stocks-fall-as-lme-prices-plunge-to-seven-month-low-1102033.html"
-    },
-    {
-     "t": "GuruFocus, FCX 12/15",
-     "u": "https://www.gurufocus.com/news/9257535/freeportmcmoran-fcx-stock-slips-as-options-activity-surges-and-putcall-ratio-falls"
+     "t": "24/7 Wall St.",
+     "u": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/"
     }
    ],
-   "kick": "구리 1년 저점"
+   "kick": "Fed 인상과 은행주 약세"
   }
  },
  "stocks": {
@@ -190,25 +188,21 @@
   },
   "FTNT": {
    "text": [
-    "FTNT는 10/29 실적 직후 하루에 22%가량 급락했다가, 11/18 Palo Alto Networks 실적 이후 보안주가 함께 오르며 그날 약 6% 반등했습니다.",
-    "11/30 주의 27.8% 상승 구간인 12/4에는 Scotiabank가 투자의견을 Sector Outperform으로 올리고 목표가를 240달러로 제시했으며, BTIG도 목표가를 199달러로 올렸습니다. 그날 주가는 장중 8% 안팎 올랐고, 12/7 주의 하락은 이 급등 뒤에 나타났습니다."
+    "11/18에는 Nvidia의 실적 호조 이후 소프트웨어 저가 매수세와 이란 연계 해킹 경고로 보안주가 함께 올라 FTNT가 약 5% 상승했습니다. 12/3에는 NSA가 AI가 암호 체계에 주는 위험을 경고하자 FTNT가 장 시작 전 약 7.6% 올랐습니다.",
+    "12/11에는 Palo Alto CEO가 암호 체계 교체를 Y2K에 비유한 발언이 나오면서 FTNT가 약 3% 올랐습니다. 이런 보안 위협 경고가 11/30 주의 큰 상승과 이어집니다."
    ],
    "src": [
     {
-     "t": "Unusual Whales",
-     "u": "https://unusualwhales.com/news/fortinet-stock-extends-gain-scotiabank-upgrade-2026-12-04"
+     "t": "StockStory",
+     "u": "https://stockstory.org/us/stocks/nasdaq/panw/news/why-up-down/palo-alto-networks-and-fortinet-shares-skyrocket-what-you-need-to-know"
     },
     {
-     "t": "Trefis",
-     "u": "https://www.trefis.com/stock/ftnt/articles/626921/what-is-driving-fortinet-stock/2026-11-19"
-    },
-    {
-     "t": "Motley Fool",
-     "u": "https://www.fool.com/investing/2026/10/29/why-fortinet-stock-plunged-more-than-20-today/"
+     "t": "TIKR",
+     "u": "https://www.tikr.com/blog/fortinet-rises-3-as-palo-alto-ceo-says-updating-cryptography-will-be-like-a-y2k-event"
     }
    ],
-   "asof": "2026-12-07",
-   "at": "12/08 10:19 KST"
+   "asof": "2026-12-16",
+   "at": "12/17 10:18 KST"
   },
   "SN": {
    "text": [
@@ -304,25 +298,25 @@
   },
   "MU": {
    "text": [
-    "MU는 11/24 BNP Paribas Exane의 칼 애커먼이 투자의견을 중립으로 내리고 목표가를 1,700달러에서 775달러로 낮추면서 장중 최대 12% 떨어졌습니다. 그는 하이퍼스케일러 주문이 실수요를 앞서고 있어 2027년 중반에 메모리 가격이 내려갈 수 있다고 보았습니다.",
-    "12/3에는 Goldman Sachs가 투자의견을 매수로 올리고 목표가를 1,100달러로 낮췄으며, 주가는 이날 올랐습니다. CEO 산자이 메흐로트라는 12/1 콘퍼런스에서 2027년과 2028년 메모리 수급이 2026년보다 빡빡할 것이라고 말했습니다."
+    "12/16 Micron과 Apple이 약 85억 달러 규모의 금융 약정을 발표했습니다. Micron이 Virginia Manassas 공장에서 1-alpha 공정으로 Apple 5G 모뎀용 LPDDR5X를 만들고, 이 공장 증설에 10억 달러 넘게 투자해 Virginia 투자 누계가 35억 달러를 넘게 됩니다.",
+    "같은 날 반도체주가 중국 관련 협력 보도로 함께 올랐습니다. Micron은 12/17 장 마감 후 2027 회계연도 1분기 실적을 발표할 예정이며, 매출총이익률 가이던스가 약 86.25%였습니다."
    ],
    "src": [
     {
-     "t": "Motley Fool, 11/24 BNP 하향",
-     "u": "https://fool.com/investing/2026/11/24/why-micron-stock-dove-today"
+     "t": "Apple Newsroom",
+     "u": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
     },
     {
-     "t": "Motley Fool, 12/3 상승",
-     "u": "https://fool.com/investing/2026/12/03/why-micron-stock-is-up-today"
+     "t": "Tom's Hardware",
+     "u": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
     },
     {
-     "t": "TIKR, Goldman 상향",
-     "u": "https://www.tikr.com/blog/micron-soars-5-on-goldman-upgrade-analyst-sees-demand-holding-despite-a-reversal-in-investor-sentiment"
+     "t": "Motley Fool",
+     "u": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
     }
    ],
-   "asof": "2026-12-08",
-   "at": "12/09 10:18 KST"
+   "asof": "2026-12-16",
+   "at": "12/17 10:18 KST"
   },
   "000660": {
    "text": [
@@ -818,22 +812,93 @@
    ],
    "asof": "2026-12-15",
    "at": "12/16 10:20 KST"
+  },
+  "TXG": {
+   "text": [
+    "12/9 Wells Fargo가 10x Genomics의 분석을 투자의견 Equal-Weight, 목표가 65달러로 시작했습니다. 이 의견은 현재 가치평가에 상승 여력이 크지 않다는 판단을 담았고, Atera 출시는 성장에 도움이 되지만 Xenium과 Visium 수요 약화가 일부 상쇄한다고 밝혔습니다.",
+    "12/16에는 UC San Diego Moores 암센터와 췌장암, 신장암, 전립선암의 진단 응용 연구를 위한 다년 공동연구를 발표했습니다. 12/14 주의 큰 상승과 직접 이어지는 개별 사건은 확인하지 못했습니다."
+   ],
+   "src": [
+    {
+     "t": "MarketBeat",
+     "u": "https://www.marketbeat.com/instant-alerts/analyst-10x-genomics-nasdaq-txg-coverage-initiated-by-analysts-at-wells-fargo-company-2026-12-09/"
+    },
+    {
+     "t": "Investing.com",
+     "u": "https://www.investing.com/news/analyst-ratings/10x-genomics-stock-initiated-at-equal-weight-by-wells-fargo-on-ai-valuation-93CH-5075781"
+    },
+    {
+     "t": "MarketScreener",
+     "u": "https://www.marketscreener.com/news/10x-genomics-inc-announces-multi-year-research-collaboration-with-moores-cancer-center-at-uc-san-di-ce7850dcdb8df427"
+    }
+   ],
+   "asof": "2026-12-16",
+   "at": "12/17 10:18 KST"
+  },
+  "AAPL": {
+   "text": [
+    "12/10에는 물가 지표 이후 국채 금리가 오르며 대형 기술주가 함께 밀려 AAPL이 3.1% 내렸고, 같은 날 EU 법원에서 약 20억 달러 규모 반독점 과징금 항소 심리가 열렸습니다. 이 하락은 12/7 주와 12/14 주의 약세와 이어집니다.",
+    "12/16 Apple은 Micron과 약 85억 달러 규모의 미국산 메모리 구매 약정을 발표했습니다. Manassas 공장에서 자체 5G 모뎀용 LPDDR5X를 2028년부터 생산하는 내용이며, Apple의 미국 제조 프로그램에 Micron이 합류했습니다."
+   ],
+   "src": [
+    {
+     "t": "Apple Newsroom",
+     "u": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+    },
+    {
+     "t": "9to5Mac",
+     "u": "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/"
+    },
+    {
+     "t": "HeyGoTrade",
+     "u": "https://www.heygotrade.com/en/news/apple-aapl-stock-news-december-11-2026/"
+    }
+   ],
+   "asof": "2026-12-16",
+   "at": "12/17 10:18 KST"
+  },
+  "NTRA": {
+   "text": [
+    "12/9 Wells Fargo가 Natera 분석을 Equal-Weight, 목표가 320달러로 시작했고, 12/10부터 12/12 사이에는 Colorectal Cancer Alliance의 KLEOS 임상시험 플랫폼이 Signatera를 기본 MRD 검사로 지정했다고 알렸습니다.",
+    "12/15와 12/16에는 ASH 연례회의에서 구두 발표 2건을 포함해 12개 초록을 발표했고, 말초 T세포 림프종에서 Signatera MRD 음성이 더 나은 무사건 생존과 연관된다는 결과를 소개했습니다. 12/16에는 KSQ Therapeutics의 임상 1/2상에서 Signatera를 치료 반응 모니터링에 쓴다는 소식도 나왔고 주가는 6~7% 올랐습니다."
+   ],
+   "src": [
+    {
+     "t": "Benzinga",
+     "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64217760/nateras-signatera-poised-to-become-new-gatekeeper-for-blood-cancer-drug-trials"
+    },
+    {
+     "t": "MarketBeat",
+     "u": "https://www.marketbeat.com/instant-alerts/price-natera-nasdaq-ntra-stock-price-up-63-still-a-buy-2026-12-16/"
+    },
+    {
+     "t": "Ad-hoc-news",
+     "u": "https://www.ad-hoc-news.de/boerse/news/corporate-news/natera-stock-highlights-lymphoma-mrd-results-from-ash-meeting/70678312"
+    }
+   ],
+   "asof": "2026-12-16",
+   "at": "12/17 10:18 KST"
+  },
+  "WDC": {
+   "text": [
+    "12/16 중국 국영 매체가 트럼프와 시진핑이 G20 이후 비공개 만찬에서 반도체 분야 협력에 합의했다고 전하자 WDC가 약 7% 올랐고 Seagate와 Sandisk도 함께 올랐습니다. 백악관은 이에 대한 별도 설명을 내놓지 않았습니다.",
+    "앞선 주들의 상승은 저장장치 수요가 이어진다는 시장 평가와 맞물렸으며, 12/14 주 상승은 이 사건이 이끈 부분이 큽니다."
+   ],
+   "src": [
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/western-digital-soars-7-trump-170002891.html"
+    },
+    {
+     "t": "The Inference",
+     "u": "https://theinference.org/article/chip-stocks-rallied-on-a-chip-deal-only-beijing-has-described"
+    }
+   ],
+   "asof": "2026-12-16",
+   "at": "12/17 10:18 KST"
   }
  },
  "runs": [
-  [
-   "11/21 10:18 KST",
-   6,
-   5,
-   6,
-   5,
-   "ok",
-   26,
-   6,
-   34,
-   "claude-sonnet-5-5",
-   0.676
-  ],
   [
    "11/24 10:20 KST",
    6,
@@ -1080,6 +1145,19 @@
    48,
    "claude-sonnet-5-5",
    0.97
+  ],
+  [
+   "12/17 10:18 KST",
+   6,
+   6,
+   6,
+   6,
+   "ok",
+   25,
+   5,
+   32,
+   "claude-sonnet-5-5",
+   0.679
   ]
  ]
 }

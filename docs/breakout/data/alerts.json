@@ -1,344 +1,244 @@
 {
- "asof": "2026-12-15",
- "prev_asof": "2026-12-14",
+ "asof": "2026-12-16",
+ "prev_asof": "2026-12-15",
  "alerts": [
   {
    "type": "up",
-   "H": "20",
-   "key": "PDN",
-   "name": "Paladin Energy Ltd",
+   "H": "52w",
+   "key": "ALKS",
+   "name": "Alkermes plc",
    "etfs": [
-    "URA"
+    "XBI"
    ],
-   "over": 0.02069,
+   "over": 0.22981,
+   "spy": "lit",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "52w",
+   "key": "ORKA",
+   "name": "Oruka Therapeutics, Inc.",
+   "etfs": [
+    "XBI"
+   ],
+   "over": 0.07667,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "ENLT",
+   "name": "Enlight Renewable Energy Ltd",
+   "etfs": [
+    "TAN"
+   ],
+   "over": 0.00737,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "AVGO",
+   "name": "Broadcom Inc.",
+   "etfs": [
+    "XLK",
+    "SMH"
+   ],
+   "over": 0.01873,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "MU",
+   "name": "Micron Technology, Inc.",
+   "etfs": [
+    "XLK",
+    "SMH",
+    "DRAM"
+   ],
+   "over": 0.05346,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "GH",
+   "name": "Guardant Health, Inc.",
+   "etfs": [
+    "GNOM",
+    "ARKG"
+   ],
+   "over": 0.02852,
    "spy": "none",
    "qqq": "none"
   },
   {
-   "type": "down",
-   "H": "55",
-   "key": "AXP",
-   "name": "American Express Company",
+   "type": "up",
+   "H": "20",
+   "key": "CDNA",
+   "name": "CareDx, Inc.",
    "etfs": [
-    "XLF"
+    "GNOM"
    ],
-   "over": -0.03841
+   "over": 0.00506,
+   "spy": "lit",
+   "qqq": "lit"
   },
   {
-   "type": "down",
-   "H": "55",
-   "key": "PFE",
-   "name": "Pfizer Inc.",
-   "etfs": [
-    "XLV"
-   ],
-   "over": -0.01575
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "GOOGL",
-   "name": "Alphabet Inc.",
-   "etfs": [
-    "XLC"
-   ],
-   "over": -0.00949
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "GOOG",
-   "name": "Alphabet Inc.",
-   "etfs": [
-    "XLC"
-   ],
-   "over": -0.01848
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "ETN",
-   "name": "Eaton Corporation plc",
-   "etfs": [
-    "XLI",
-    "GRID"
-   ],
-   "over": -0.01603
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "COP",
-   "name": "ConocoPhillips",
-   "etfs": [
-    "XLE",
-    "XOP"
-   ],
-   "over": -0.01039
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "EOG",
-   "name": "EOG Resources, Inc.",
-   "etfs": [
-    "XLE",
-    "XOP"
-   ],
-   "over": -0.00884
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "ABSI",
-   "name": "Absci Corporation",
+   "type": "up",
+   "H": "20",
+   "key": "ILMN",
+   "name": "Illumina, Inc.",
    "etfs": [
     "ARKG"
    ],
-   "over": -0.08294
+   "over": 0.0328,
+   "spy": "failed",
+   "qqq": "failed"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "WDC",
+   "name": "Western Digital Corp",
+   "etfs": [
+    "DRAM"
+   ],
+   "over": 0.03192,
+   "spy": "lit",
+   "qqq": "lit"
   },
   {
    "type": "down",
    "H": "55",
-   "key": "OZK",
-   "name": "Bank OZK",
+   "key": "AAPL",
+   "name": "Apple Inc.",
    "etfs": [
-    "KRE"
+    "XLK"
    ],
-   "over": -0.01367
+   "over": -0.00784
   },
   {
    "type": "down",
    "H": "55",
-   "key": "RS",
-   "name": "Reliance, Inc.",
+   "key": "DE",
+   "name": "Deere & Company",
    "etfs": [
-    "XME"
+    "XLI",
+    "PAVE"
    ],
-   "over": -0.01111
+   "over": -0.0086
   },
   {
    "type": "down",
    "H": "55",
-   "key": "EQT",
-   "name": "EQT Corporation",
-   "etfs": [
-    "XOP"
-   ],
-   "over": -0.04168
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "ABBV",
-   "name": "AbbVie Inc.",
-   "etfs": [
-    "XLV"
-   ],
-   "over": -0.01062
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "TMO",
-   "name": "Thermo Fisher Scientific Inc.",
-   "etfs": [
-    "XLV"
-   ],
-   "over": -0.01026
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "HD",
-   "name": "The Home Depot, Inc.",
-   "etfs": [
-    "XLY",
-    "XHB"
-   ],
-   "over": -0.01237
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "LOW",
-   "name": "Lowe's Companies, Inc.",
-   "etfs": [
-    "XLY",
-    "XHB"
-   ],
-   "over": -0.01095
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "MAR",
-   "name": "Marriott International, Inc.",
-   "etfs": [
-    "XLY"
-   ],
-   "over": -0.02122
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "HLT",
-   "name": "Hilton Worldwide Holdings Inc.",
-   "etfs": [
-    "XLY"
-   ],
-   "over": -0.01254
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "TGT",
-   "name": "Target Corporation",
+   "key": "PM",
+   "name": "Philip Morris International Inc.",
    "etfs": [
     "XLP"
    ],
-   "over": -0.00577
+   "over": -0.01463
   },
   {
    "type": "down",
-   "H": "20",
-   "key": "LIN",
-   "name": "Linde plc",
+   "H": "55",
+   "key": "3800",
+   "name": "GCL Technology Holdings Limited",
    "etfs": [
-    "XLB"
+    "TAN"
    ],
-   "over": -0.02676
+   "over": -0.16854
   },
   {
    "type": "down",
-   "H": "20",
-   "key": "SHW",
-   "name": "The Sherwin-Williams Company",
+   "H": "55",
+   "key": "SKYW",
+   "name": "SkyWest, Inc.",
    "etfs": [
-    "XLB"
+    "JETS"
    ],
-   "over": -0.01327
+   "over": -0.0081
   },
   {
    "type": "down",
    "H": "20",
-   "key": "CRH",
-   "name": "CRH plc",
+   "key": "LLY",
+   "name": "Eli Lilly and Company",
    "etfs": [
-    "XLB",
+    "XLV",
+    "ARKG"
+   ],
+   "over": -0.01188
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "SBUX",
+   "name": "Starbucks Corporation",
+   "etfs": [
+    "XLY"
+   ],
+   "over": -0.02444
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "TTWO",
+   "name": "Take-Two Interactive Software, Inc.",
+   "etfs": [
+    "XLC"
+   ],
+   "over": -0.01152
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "8001",
+   "name": "ITOCHU Corporation",
+   "etfs": [
+    "URA"
+   ],
+   "over": -0.01218
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "NSC",
+   "name": "Norfolk Southern Corporation",
+   "etfs": [
     "PAVE"
    ],
-   "over": -0.03998
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "SPG",
-   "name": "Simon Property Group, Inc.",
-   "etfs": [
-    "XLRE"
-   ],
-   "over": -0.00943
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "PSA",
-   "name": "Public Storage",
-   "etfs": [
-    "XLRE"
-   ],
-   "over": -0.02305
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "TGTX",
-   "name": "TG Therapeutics, Inc.",
-   "etfs": [
-    "XBI"
-   ],
-   "over": -0.00558
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "IBP",
-   "name": "Installed Building Products, Inc.",
-   "etfs": [
-    "XHB"
-   ],
-   "over": -0.02543
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "RRC",
-   "name": "Range Resources Corporation",
-   "etfs": [
-    "XOP"
-   ],
-   "over": -0.0448
-  },
-  {
-   "type": "failed",
-   "H": "52w",
-   "key": "ULCC",
-   "name": "Frontier Group Holdings, Inc.",
-   "etfs": [
-    "JETS"
-   ],
-   "over": -0.01282
+   "over": -0.00659
   },
   {
    "type": "failed",
    "H": "55",
-   "key": "CMCSA",
-   "name": "Comcast Corporation",
+   "key": "MCD",
+   "name": "McDonald's Corporation",
    "etfs": [
-    "XLC"
+    "XLY"
    ],
-   "over": -0.01112
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "ULCC",
-   "name": "Frontier Group Holdings, Inc.",
-   "etfs": [
-    "JETS"
-   ],
-   "over": -0.01282
+   "over": -0.01981
   },
   {
    "type": "failed",
    "H": "20",
-   "key": "CMCSA",
-   "name": "Comcast Corporation",
+   "key": "MCD",
+   "name": "McDonald's Corporation",
    "etfs": [
-    "XLC"
+    "XLY"
    ],
-   "over": -0.01112
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "ULCC",
-   "name": "Frontier Group Holdings, Inc.",
-   "etfs": [
-    "JETS"
-   ],
-   "over": -0.01282
+   "over": -0.01981
   },
   {
    "type": "block_down",
-   "etf": "XLV",
-   "down": 5,
-   "n": 10
-  },
-  {
-   "type": "block_down",
-   "etf": "XHB",
+   "etf": "XLY",
    "down": 5,
    "n": 10
   }

@@ -24,6 +24,7 @@ BNCBUSDT,BNCB,USDT,BNC,BNB Standard Corporation,stock,BNC,BNB Standard Corporati
 BOTBUSDT,BOTB,USDT,BOT,RoboStrategy Inc,stock,BOT,"RoboStrategy, Inc. - Common Stock",stock,TRADING,1
 BRKBBUSDT,BRKBB,USDT,BRK.B,Berkshire Hathaway,stock,BRK.B,Berkshire Hathaway Inc. New Common Stock,stock,TRADING,1
 BSPBUSDT,BSPB,USDT,BSP,Bending Spoons (bStocks）,stock,BSP,Bending Spoons S.p.A. - Ordinary Shares,stock,TRADING,1
+BYDBUSDT,BYDB,USDT,01211,BYD Company Limited (bStocks) - HK 01211,unknown,,,,TRADING,1
 CBRSBUSDT,CBRSB,USDT,CBRS,Cerebras,stock,CBRS,Cerebras Systems Inc. - Class A Common Stock,stock,TRADING,1
 COHRBUSDT,COHRB,USDT,COHR,Coherent,stock,COHR,Coherent Corp. Common Stock,stock,TRADING,1
 COINBUSDT,COINB,USDT,COIN,Coinbase,stock,COIN,"Coinbase Global, Inc. - Class A Common Stock",stock,TRADING,1
@@ -46,6 +47,7 @@ FLNCBUSDT,FLNCB,USDT,FLNC,Fluence Energy,stock,FLNC,"Fluence Energy, Inc. - Clas
 FRHCBUSDT,FRHCB,USDT,FRHC,Freedom Holding Corp（bStocks）,stock,FRHC,Freedom Holding Corp. - Common Stock,stock,TRADING,1
 FWDIBUSDT,FWDIB,USDT,FWDI,Forward Industries,stock,FWDI,"Forward Industries, Inc. - Common Stock",stock,TRADING,1
 GEVBUSDT,GEVB,USDT,GEV,GE Vernova Inc (bStocks）,stock,GEV,GE Vernova Inc. Common Stock,stock,TRADING,1
+GIGADEVBUSDT,GIGADEVB,USDT,03986,GigaDevice Semiconductor Inc (bStocks) - HK 03986,unknown,,,,TRADING,1
 GLWBUSDT,GLWB,USDT,GLW,Corning,stock,GLW,Corning Incorporated Common Stock,stock,TRADING,1.002885821286458685
 GMEBUSDT,GMEB,USDT,GME,GameStop,stock,GME,GameStop Corporation Common Stock,stock,TRADING,1
 GOOGLBUSDT,GOOGLB,USDT,GOOGL,Alphabet,stock,GOOGL,Alphabet Inc. - Class A Common Stock,stock,TRADING,1.00102091579266331
@@ -86,6 +88,7 @@ ORCLBUSDT,ORCLB,USDT,ORCL,Oracle,stock,ORCL,Oracle Corporation Common Stock,stoc
 PDDBUSDT,PDDB,USDT,PDD,PDD Holdings,stock,PDD,PDD Holdings Inc. - American Depositary Shares,stock,TRADING,1
 PENGBUSDT,PENGB,USDT,PENG,Penguin Solutions (bStocks）,stock,PENG,"Penguin Solutions, Inc. - Common Stock",stock,TRADING,1
 PLTRBUSDT,PLTRB,USDT,PLTR,Palantir,stock,PLTR,Palantir Technologies Inc. - Class A Common Stock,stock,TRADING,1
+POPMARTBUSDT,POPMARTB,USDT,09992,Pop Mart International Group Ltd (bStocks) - HK 09992,unknown,,,,TRADING,1
 PYPLBUSDT,PYPLB,USDT,PYPL,Paypal,stock,PYPL,"PayPal Holdings, Inc. - Common Stock",stock,TRADING,1.003449673780801519
 QCOMBUSDT,QCOMB,USDT,QCOM,Qualcomm,stock,QCOM,QUALCOMM Incorporated - Common Stock,stock,TRADING,1.007652239796358677
 QNTBUSDT,QNTB,USDT,QNT,Quantinuum,stock,QNT,Quantinuum Inc. - Class A Common Stock,stock,TRADING,1
