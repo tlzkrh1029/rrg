@@ -1,4 +1,4 @@
-{"version":1,"updated":"2026-12-17T01:05:56Z","prev":"2026-12-16T01:06:03Z","counts":{"b":128,"p":248,"h":162},
+{"version":1,"updated":"2026-12-18T01:06:06Z","prev":"2026-12-17T01:05:56Z","counts":{"b":128,"p":248,"h":162},
 "state":{
 "b":{
 "AAOIBUSDT":{"u":"AAOI","lk":"AAOI","n":"Applied Optoelectronics","c":"stock","m":"US"},
@@ -244,7 +244,7 @@
 "IRENUSDT":{"u":"IREN","lk":"IREN","n":"IREN Limited","c":"stock","m":"US","od":"2026-06-03"},
 "IVVUSDT":{"u":"IVV","lk":"IVV","n":"iShares Core S&P 500 ETF","c":"etf","m":"US","od":"2026-12-17"},
 "IWMUSDT":{"u":"IWM","lk":"IWM","n":"iShares Russell 2000 Index Fund","c":"etf","m":"US","od":"2026-06-08"},
-"JDUSDT":{"u":"JD","lk":"JD","n":"","c":"unknown","m":"HK","od":"2026-12-17"},
+"JDUSDT":{"u":"JD","lk":"HKEX:9618","n":"","c":"unknown","m":"HK","od":"2026-12-17"},
 "JNJUSDT":{"u":"JNJ","lk":"JNJ","n":"Johnson & Johnson","c":"stock","m":"US","od":"2026-11-20"},
 "JPMUSDT":{"u":"JPM","lk":"JPM","n":"JP Morgan Chase & Co.","c":"stock","m":"US","od":"2026-05-18"},
 "KLACUSDT":{"u":"KLAC","lk":"KLAC","n":"KLA Corporation","c":"stock","m":"US","od":"2026-06-22"},

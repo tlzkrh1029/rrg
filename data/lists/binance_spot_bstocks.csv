@@ -31,7 +31,7 @@ COINBUSDT,COINB,USDT,COIN,Coinbase,stock,COIN,"Coinbase Global, Inc. - Class A C
 COSTBUSDT,COSTB,USDT,COST,Costco,stock,COST,Costco Wholesale Corporation - Common Stock,stock,TRADING,1
 CRCLBUSDT,CRCLB,USDT,CRCL,Circle Internet Group,stock,CRCL,"Circle Internet Group, Inc. Class A Common Stock",stock,TRADING,1
 CRDOBUSDT,CRDOB,USDT,CRDO,Credo Technology,stock,CRDO,Credo Technology Group Holding Ltd - Ordinary Shares,stock,TRADING,1
-CRMBUSDT,CRMB,USDT,CRM,Salesforce,stock,CRM,"Salesforce, Inc. Common Stock",stock,TRADING,1.001229509379034956
+CRMBUSDT,CRMB,USDT,CRM,Salesforce,stock,CRM,"Salesforce, Inc. Common Stock",stock,TRADING,1.003189958775718119
 CRWDBUSDT,CRWDB,USDT,CRWD,CrowdStrike,stock,CRWD,"CrowdStrike Holdings, Inc. - Class A Common Stock",stock,TRADING,1
 CRWVBUSDT,CRWVB,USDT,CRWV,CoreWeave,stock,CRWV,"CoreWeave, Inc. - Class A Common Stock",stock,TRADING,1
 CYPHBUSDT,CYPHB,USDT,CYPH,Cypherpunk Technologies,stock,CYPH,Cypherpunk Technologies Inc. - Common Stock,stock,TRADING,0.1
@@ -77,7 +77,7 @@ MRVLBUSDT,MRVLB,USDT,MRVL,Marvell Technology,stock,MRVL,"Marvell Technology, Inc
 MSFTBUSDT,MSFTB,USDT,MSFT,Microsoft,stock,MSFT,Microsoft Corporation - Common Stock,stock,TRADING,1.002667091814274126
 MSTRBUSDT,MSTRB,USDT,MSTR,Strategy,stock,MSTR,Strategy Inc - Class A Common Stock,stock,TRADING,1
 MUBUSDT,MUB,USDT,MU,Micron Technology,stock,MU,"Micron Technology, Inc. - Common Stock",stock,TRADING,1.000217357013353696
-MUUBUSDT,MUUB,USDT,MUU,Direxion MU Bull 2X ETF,etf,MUU,Direxion Daily MU Bull 2X ETF,etf,TRADING,1.003951968068627743
+MUUBUSDT,MUUB,USDT,MUU,Direxion MU Bull 2X ETF,etf,MUU,Direxion Daily MU Bull 2X ETF,etf,TRADING,1.037816343701661814
 MVLLBUSDT,MVLLB,USDT,MVLL,GraniteShares 2X Long MRVL ETF,etf,MVLL,GraniteShares 2x Long MRVL Daily ETF,etf,TRADING,1
 NBISBUSDT,NBISB,USDT,NBIS,Nebius,stock,NBIS,Nebius Group N.V. - Class A Ordinary Shares,stock,TRADING,1
 NFLXBUSDT,NFLXB,USDT,NFLX,Netflix,stock,NFLX,"Netflix, Inc. - Common Stock",stock,TRADING,1

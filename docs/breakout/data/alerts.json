@@ -1,244 +1,251 @@
 {
- "asof": "2026-12-16",
- "prev_asof": "2026-12-15",
+ "asof": "2026-12-17",
+ "prev_asof": "2026-12-16",
  "alerts": [
   {
    "type": "up",
-   "H": "52w",
-   "key": "ALKS",
-   "name": "Alkermes plc",
+   "H": "ath",
+   "key": "BBIO",
+   "name": "BridgeBio Pharma, Inc.",
    "etfs": [
     "XBI"
    ],
-   "over": 0.22981,
+   "over": 0.01086,
    "spy": "lit",
+   "qqq": "failed"
+  },
+  {
+   "type": "up",
+   "H": "52w",
+   "key": "AMT",
+   "name": "American Tower Corporation",
+   "etfs": [
+    "XLRE"
+   ],
+   "over": 0.00652,
+   "spy": "failed",
    "qqq": "none"
   },
   {
    "type": "up",
    "H": "52w",
-   "key": "ORKA",
-   "name": "Oruka Therapeutics, Inc.",
+   "key": "SYRE",
+   "name": "Spyre Therapeutics, Inc.",
    "etfs": [
     "XBI"
    ],
-   "over": 0.07667,
+   "over": 0.01394,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "52w",
+   "key": "CDNA",
+   "name": "CareDx, Inc.",
+   "etfs": [
+    "GNOM"
+   ],
+   "over": 0.01187,
    "spy": "lit",
    "qqq": "lit"
   },
   {
    "type": "up",
    "H": "55",
-   "key": "ENLT",
-   "name": "Enlight Renewable Energy Ltd",
-   "etfs": [
-    "TAN"
-   ],
-   "over": 0.00737,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "20",
    "key": "AVGO",
    "name": "Broadcom Inc.",
    "etfs": [
     "XLK",
     "SMH"
    ],
-   "over": 0.01873,
+   "over": 0.03331,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "CSCO",
+   "name": "Cisco Systems, Inc.",
+   "etfs": [
+    "XLK"
+   ],
+   "over": 0.03857,
+   "spy": "lit",
+   "qqq": "quiet"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "DORL",
+   "name": "Doral Group Renewable Energy Resources Ltd",
+   "etfs": [
+    "TAN"
+   ],
+   "over": 0.02146,
    "spy": "lit",
    "qqq": "lit"
   },
   {
    "type": "up",
    "H": "20",
-   "key": "MU",
-   "name": "Micron Technology, Inc.",
+   "key": "PLTR",
+   "name": "Palantir Technologies Inc.",
    "etfs": [
     "XLK",
-    "SMH",
-    "DRAM"
+    "IGV"
    ],
-   "over": 0.05346,
-   "spy": "lit",
+   "over": 0.03392,
+   "spy": "quiet",
    "qqq": "lit"
   },
   {
    "type": "up",
    "H": "20",
-   "key": "GH",
-   "name": "Guardant Health, Inc.",
+   "key": "CEG",
+   "name": "Constellation Energy Corporation",
    "etfs": [
-    "GNOM",
-    "ARKG"
+    "XLU"
    ],
-   "over": 0.02852,
+   "over": 0.01719,
    "spy": "none",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "CDNA",
-   "name": "CareDx, Inc.",
-   "etfs": [
-    "GNOM"
-   ],
-   "over": 0.00506,
-   "spy": "lit",
    "qqq": "lit"
   },
   {
    "type": "up",
    "H": "20",
-   "key": "ILMN",
-   "name": "Illumina, Inc.",
+   "key": "PLD",
+   "name": "Prologis, Inc.",
    "etfs": [
-    "ARKG"
+    "XLRE"
    ],
-   "over": 0.0328,
-   "spy": "failed",
+   "over": 0.0139,
+   "spy": "lit",
    "qqq": "failed"
   },
   {
    "type": "up",
    "H": "20",
-   "key": "WDC",
-   "name": "Western Digital Corp",
+   "key": "EQIX",
+   "name": "Equinix, Inc.",
    "etfs": [
-    "DRAM"
+    "XLRE"
    ],
-   "over": 0.03192,
+   "over": 0.01259,
+   "spy": "lit",
+   "qqq": "failed"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "ORCL",
+   "name": "Oracle Corporation",
+   "etfs": [
+    "IGV"
+   ],
+   "over": 0.05374,
    "spy": "lit",
    "qqq": "lit"
   },
   {
-   "type": "down",
-   "H": "55",
-   "key": "AAPL",
-   "name": "Apple Inc.",
+   "type": "up",
+   "H": "20",
+   "key": "SNPS",
+   "name": "Synopsys, Inc.",
    "etfs": [
-    "XLK"
+    "IGV"
    ],
-   "over": -0.00784
+   "over": 0.03715,
+   "spy": "lit",
+   "qqq": "lit"
   },
   {
-   "type": "down",
-   "H": "55",
-   "key": "DE",
-   "name": "Deere & Company",
+   "type": "up",
+   "H": "20",
+   "key": "CDNS",
+   "name": "Cadence Design Systems, Inc.",
    "etfs": [
-    "XLI",
-    "PAVE"
+    "IGV"
    ],
-   "over": -0.0086
+   "over": 0.03213,
+   "spy": "lit",
+   "qqq": "lit"
   },
   {
-   "type": "down",
-   "H": "55",
-   "key": "PM",
-   "name": "Philip Morris International Inc.",
+   "type": "up",
+   "H": "20",
+   "key": "TWST",
+   "name": "Twist Bioscience Corporation",
    "etfs": [
-    "XLP"
+    "ARKG"
    ],
-   "over": -0.01463
+   "over": 0.03486,
+   "spy": "lit",
+   "qqq": "lit"
   },
   {
-   "type": "down",
-   "H": "55",
-   "key": "3800",
-   "name": "GCL Technology Holdings Limited",
+   "type": "up",
+   "H": "20",
+   "key": "TEM",
+   "name": "Tempus AI, Inc.",
+   "etfs": [
+    "ARKG"
+   ],
+   "over": 0.0262,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "STX",
+   "name": "Seagate Technology Holdings PLC",
+   "etfs": [
+    "DRAM"
+   ],
+   "over": 0.06255,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "NVT",
+   "name": "nVent Electric plc",
+   "etfs": [
+    "GRID"
+   ],
+   "over": 0.01214,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "RUN",
+   "name": "Sunrun Inc.",
    "etfs": [
     "TAN"
    ],
-   "over": -0.16854
+   "over": 0.05616,
+   "spy": "none",
+   "qqq": "none"
   },
   {
    "type": "down",
    "H": "55",
-   "key": "SKYW",
-   "name": "SkyWest, Inc.",
+   "key": "STLD",
+   "name": "Steel Dynamics, Inc.",
    "etfs": [
-    "JETS"
+    "XLB",
+    "XME"
    ],
-   "over": -0.0081
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "LLY",
-   "name": "Eli Lilly and Company",
-   "etfs": [
-    "XLV",
-    "ARKG"
-   ],
-   "over": -0.01188
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "SBUX",
-   "name": "Starbucks Corporation",
-   "etfs": [
-    "XLY"
-   ],
-   "over": -0.02444
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "TTWO",
-   "name": "Take-Two Interactive Software, Inc.",
-   "etfs": [
-    "XLC"
-   ],
-   "over": -0.01152
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "8001",
-   "name": "ITOCHU Corporation",
-   "etfs": [
-    "URA"
-   ],
-   "over": -0.01218
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "NSC",
-   "name": "Norfolk Southern Corporation",
-   "etfs": [
-    "PAVE"
-   ],
-   "over": -0.00659
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "MCD",
-   "name": "McDonald's Corporation",
-   "etfs": [
-    "XLY"
-   ],
-   "over": -0.01981
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "MCD",
-   "name": "McDonald's Corporation",
-   "etfs": [
-    "XLY"
-   ],
-   "over": -0.01981
+   "over": -0.00558
   },
   {
    "type": "block_down",
-   "etf": "XLY",
+   "etf": "XLB",
    "down": 5,
    "n": 10
   }

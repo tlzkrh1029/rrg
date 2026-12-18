@@ -1,27 +1,27 @@
-돌파 지도 주간 브리핑 · 종가 2026-12-16 · 구성종목 2026-12-17
+돌파 지도 주간 브리핑 · 종가 2026-12-17 · 구성종목 2026-12-18
 
 켜진 칸 (지평별)
-  USD: 20일 17/279 (6%) · 55일 9 · 52주 6 · 사상 최고 3 · 이탈 92 · 실패 11
-  QQQ 대비: 20일 35/279 (13%) · 55일 28 · 52주 14 · 사상 최고 12 · 이탈 73 · 실패 21
-  SPY 대비: 20일 60/279 (22%) · 55일 45 · 52주 24 · 사상 최고 16 · 이탈 44 · 실패 17
+  USD: 20일 33/279 (12%) · 55일 15 · 52주 7 · 사상 최고 2 · 이탈 73 · 실패 6
+  QQQ 대비: 20일 31/279 (11%) · 55일 19 · 52주 10 · 사상 최고 9 · 이탈 100 · 실패 20
+  SPY 대비: 20일 47/279 (17%) · 55일 32 · 52주 17 · 사상 최고 15 · 이탈 59 · 실패 19
 
 켜진 비율이 높은 블록 (USD 20일)
-  XLK 기술 3/10 ▼2 · SPY 대비 3/10
-  SMH 반도체 2/10 ▼1 · SPY 대비 2/10
-  XBI 바이오 2/10 ▼1 · SPY 대비 7/10
-  GNOM 유전체학 2/10 ▼1 ×1 · SPY 대비 1/10
-  ARKG 유전체학 (액티브) 2/10 ▼1 ×1 · SPY 대비 2/10
-  DRAM 메모리반도체 2/10 · SPY 대비 4/10
-이탈이 몰린 블록 (USD 20일): XOP ▼9/10 · XLF ▼8/10 · XLP ▼7/10 · XLE ▼7/10
+  XLK 기술 4/10 ▼1 · SPY 대비 3/10
+  IGV 소프트웨어 4/10 · SPY 대비 4/10
+  ARKG 유전체학 (액티브) 4/10 ▼1 · SPY 대비 3/10
+  TAN 태양광 4/10 ▼1 · SPY 대비 4/10
+  XBI 바이오 3/10 · SPY 대비 7/10
+  DRAM 메모리반도체 3/10 · SPY 대비 4/10
+이탈이 몰린 블록 (USD 20일): XLP ▼7/10 · XLU ▼7/10 · XOP ▼7/10 · XLF ▼6/10
 
 켜진 칸 (USD, 가장 높은 지평; * 는 SPY 대비로도 켜짐)
-  사상 최고 2: WELL(XLRE) 9일*, PANW(XLK·IGV) 10일*
-  52주 3: ALKS(XBI) 1일*, ORKA(XBI) 1일*, BIIB(XBI) 10일*
-  55일 5: ENLT(TAN) 1일*, HWM(ITA) 4일, TDG(ITA) 6일*, MOD(XHB) 7일*, VZ(XLC) 9일*
-  20일 9: MU(XLK·SMH·DRAM) 1일*, ILMN(ARKG) 1일, WDC(DRAM) 1일*, GH(GNOM·ARKG) 1일, AVGO(XLK·SMH) 1일*, CDNA(GNOM) 1일*, PDN(URA) 2일, AC(JETS) 6일*, CSCO(XLK) 10일
+  사상 최고 2: BBIO(XBI) 1일*, WELL(XLRE) 10일*
+  52주 5: SYRE(XBI) 1일*, CDNA(GNOM) 1일*, AMT(XLRE) 1일, ALKS(XBI) 2일*, ORKA(XBI) 2일*
+  55일 9: CSCO(XLK) 1일*, AVGO(XLK·SMH) 1일*, DORL(TAN) 1일*, ENLT(TAN) 2일*, NOFR(TAN) 2일*, HWM(ITA) 5일, TDG(ITA) 7일, MOD(XHB) 8일*, VZ(XLC) 10일*
+  20일 18: STX(DRAM) 1일*, RUN(TAN) 1일, ORCL(IGV) 1일*, SNPS(IGV) 1일*, TWST(ARKG) 1일*, PLTR(XLK·IGV) 1일, CDNS(IGV) 1일*, TEM(ARKG) 1일*, CEG(XLU) 1일, PLD(XLRE) 1일*, EQIX(XLRE) 1일*, NVT(GRID) 1일*, MU(XLK·SMH·DRAM) 2일*, WDC(DRAM) 2일*, ILMN(ARKG) 2일, GH(GNOM·ARKG) 2일, PDN(URA) 3일, AC(JETS) 7일*
 
-약세 신호 97: AAPL(XLK) 55일 이탈 1일, NVDA(XLK·SMH) 55일 이탈 3일, CSCO(XLK) 실패, BRK.B(XLF) 20일 이탈 5일, JPM(XLF) 55일 이탈 5일, V(XLF) 실패, MA(XLF) 실패, BAC(XLF) 55일 이탈 6일, GS(XLF) 55일 이탈 3일, WFC(XLF) 55일 이탈 5일, MS(XLF) 55일 이탈 5일, C(XLF) 55일 이탈 5일, BLK(XLF) 20일 이탈 4일, LLY(XLV·ARKG) 20일 이탈 1일, JNJ(XLV) 20일 이탈 10일, ABBV(XLV) 20일 이탈 2일, GILD(XLV) 20일 이탈 3일, PFE(XLV) 55일 이탈 2일, HD(XLY·XHB) 20일 이탈 2일, MCD(XLY) 실패, LOW(XLY·XHB) 20일 이탈 2일, SBUX(XLY) 20일 이탈 1일, MAR(XLY) 20일 이탈 2일, HLT(XLY) 20일 이탈 2일, GOOGL(XLC) 55일 이탈 2일, GOOG(XLC) 55일 이탈 2일, CMCSA(XLC) 실패, TTWO(XLC) 20일 이탈 1일, TMUS(XLC) 20일 이탈 4일, GE(XLI·ITA) 실패, UNP(XLI·PAVE) 20일 이탈 3일, DE(XLI·PAVE) 55일 이탈 1일, ADP(XLI) 실패, BA(XLI·ITA) 55일 이탈 3일, WMT(XLP) 20일 이탈 5일, COST(XLP) 20일 이탈 4일, KO(XLP) 20일 이탈 3일, PM(XLP) 55일 이탈 1일, CL(XLP) 20일 이탈 3일, MDLZ(XLP) 20일 이탈 5일, PEP(XLP) 20일 이탈 6일, XOM(XLE·XOP) 55일 이탈 4일, CVX(XLE·XOP) 55일 이탈 4일, COP(XLE·XOP) 55일 이탈 2일, PSX(XLE·XOP) 55일 이탈 3일, MPC(XLE) 55일 이탈 3일, EOG(XLE·XOP) 55일 이탈 2일, SLB(XLE) 55일 이탈 4일, NEE(XLU) 20일 이탈 4일, DUK(XLU) 20일 이탈 4일, AEP(XLU) 20일 이탈 5일, D(XLU) 20일 이탈 4일, XEL(XLU) 20일 이탈 5일, ETR(XLU) 20일 이탈 4일, EXC(XLU) 20일 이탈 5일, LIN(XLB) 20일 이탈 2일, SHW(XLB) 20일 이탈 2일, APD(XLB) 20일 이탈 4일, CRH(XLB) 20일 이탈 2일, PSA(XLRE) 20일 이탈 2일, SPG(XLRE) 20일 이탈 2일, CRWD(IGV) 실패, CRM(IGV) 55일 이탈 6일, TGTX(XBI) 20일 이탈 2일, QGEN(GNOM) 20일 이탈 5일, TXG(GNOM·ARKG) 실패, BEAM(ARKG) 실패, OZK(KRE) 55일 이탈 2일, PB(KRE) 55일 이탈 5일, UBSI(KRE) 55일 이탈 10일, VLY(KRE) 55일 이탈 4일, EBC(KRE) 55일 이탈 8일, WSFS(KRE) 55일 이탈 10일, EWBC(KRE) 55일 이탈 10일, HOMB(KRE) 55일 이탈 10일, WTFC(KRE) 55일 이탈 6일, UCB(KRE) 55일 이탈 6일, ALLE(XHB) 20일 이탈 3일, MAS(XHB) 20일 이탈 3일, RS(XME) 20일 이탈 5일, CLF(XME) 55일 이탈 4일, CMC(XME) 55일 이탈 3일, 8001(URA) 20일 이탈 1일, NSC(PAVE) 20일 이탈 1일, CSX(PAVE) 20일 이탈 5일, FNV(GDX) 실패, EOAN(GRID) 실패, RRC(XOP) 20일 이탈 2일, CNX(XOP) 20일 이탈 4일, EQT(XOP) 55일 이탈 2일, APA(XOP) 55일 이탈 4일, HASI(TAN) 20일 이탈 5일, 3800(TAN) 55일 이탈 1일, UAL(JETS) 실패, LUV(JETS) 20일 이탈 6일, ULCC(JETS) 실패, SKYW(JETS) 55일 이탈 1일
+약세 신호 74: AAPL(XLK) 55일 이탈 2일, BRK.B(XLF) 20일 이탈 6일, JPM(XLF) 55일 이탈 6일, BAC(XLF) 55일 이탈 7일, WFC(XLF) 55일 이탈 6일, C(XLF) 55일 이탈 6일, BLK(XLF) 20일 이탈 5일, LLY(XLV·ARKG) 20일 이탈 2일, ABBV(XLV) 20일 이탈 3일, GILD(XLV) 20일 이탈 4일, PFE(XLV) 55일 이탈 3일, HD(XLY·XHB) 20일 이탈 3일, MCD(XLY) 실패, LOW(XLY·XHB) 20일 이탈 3일, SBUX(XLY) 20일 이탈 2일, MAR(XLY) 20일 이탈 3일, HLT(XLY) 20일 이탈 3일, CMCSA(XLC) 실패, TTWO(XLC) 20일 이탈 2일, TMUS(XLC) 20일 이탈 5일, UNP(XLI·PAVE) 20일 이탈 4일, DE(XLI·PAVE) 55일 이탈 2일, ADP(XLI) 실패, UBER(XLI) 55일 이탈 8일, BA(XLI·ITA) 55일 이탈 4일, WMT(XLP) 20일 이탈 6일, COST(XLP) 20일 이탈 5일, KO(XLP) 20일 이탈 4일, PM(XLP) 55일 이탈 2일, CL(XLP) 20일 이탈 4일, MDLZ(XLP) 20일 이탈 6일, PEP(XLP) 20일 이탈 7일, XOM(XLE·XOP) 55일 이탈 5일, CVX(XLE·XOP) 55일 이탈 5일, COP(XLE·XOP) 20일 이탈 5일, EOG(XLE·XOP) 20일 이탈 5일, SLB(XLE) 55일 이탈 5일, NEE(XLU) 20일 이탈 5일, DUK(XLU) 20일 이탈 5일, AEP(XLU) 20일 이탈 6일, D(XLU) 20일 이탈 5일, XEL(XLU) 20일 이탈 6일, ETR(XLU) 20일 이탈 5일, EXC(XLU) 20일 이탈 6일, LIN(XLB) 20일 이탈 3일, SHW(XLB) 20일 이탈 3일, APD(XLB) 20일 이탈 5일, CRH(XLB) 20일 이탈 3일, STLD(XLB·XME) 55일 이탈 1일, PSA(XLRE) 20일 이탈 3일, SPG(XLRE) 20일 이탈 3일, QGEN(GNOM) 20일 이탈 6일, OZK(KRE) 55일 이탈 3일, PB(KRE) 55일 이탈 6일, VLY(KRE) 55일 이탈 5일, COLB(KRE) 55일 이탈 9일, EBC(KRE) 55일 이탈 9일, WTFC(KRE) 55일 이탈 7일, ALLE(XHB) 20일 이탈 4일, MAS(XHB) 20일 이탈 4일, RS(XME) 20일 이탈 6일, CMC(XME) 55일 이탈 4일, 8001(URA) 20일 이탈 2일, NSC(PAVE) 20일 이탈 2일, CSX(PAVE) 20일 이탈 6일, EOAN(GRID) 실패, RRC(XOP) 20일 이탈 3일, APA(XOP) 55일 이탈 5일, EQT(XOP) 55일 이탈 3일, HASI(TAN) 20일 이탈 6일, UAL(JETS) 실패, LUV(JETS) 20일 이탈 7일, ULCC(JETS) 실패, SKYW(JETS) 55일 이탈 2일
 
-켜진 종목 19 중 크립토 거래소 상장 5 (목록 2026-12-17)
+켜진 종목 34 중 크립토 거래소 상장 11 (목록 2026-12-18)
 
 https://tlzkrh1029.github.io/rrg/breakout/

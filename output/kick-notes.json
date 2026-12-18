@@ -7470,37 +7470,337 @@
    "why": "XLB 소재 업종 12/16 시황을 2회 검색했으나 날짜가 맞는 기사를 찾지 못함"
   },
   "E:ITA:2026-12-16": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/17 10:18 KST",
-   "why": "항공우주·방산주 12/16 하락 기사를 검색했으나 그날 원인 기사를 찾지 못함"
+   "k": "GE9X 시험 실패",
+   "ev": "GE9X 엔진 인증 시험 실패와 Morgan Stanley의 Lockheed 목표가 인하로 방산주가 함께 내림",
+   "src": [
+    {
+     "t": "Why Lockheed Martin Stock Dropped Today",
+     "u": "https://www.fool.com/investing/2026/12/16/why-lockheed-martin-stock-dropped-today/"
+    },
+    {
+     "t": "GuruFocus",
+     "u": "https://www.gurufocus.com/news/9259808/why-lockheed-martin-lmt-stock-is-down-today-morgan-stanley-cuts-price-target"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
   },
   "S:005930:2026-12-15": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/17 10:18 KST",
-   "why": "Samsung Electronics 12/15 하락 검색에서 해당일 기사를 찾지 못함"
+   "k": "AI 투자 불확실성",
+   "ev": "AI 투자 불확실성과 미국 금리 인상 우려에 외국인이 순매도해 코스피가 2.36% 내리고 삼성전자가 2.39% 하락함",
+   "src": [
+    {
+     "t": "코스피, AI 투자 불확실성에 2%대 하락 MTN 마감시황",
+     "u": "https://news.mtn.co.kr/article/2026121516010691197"
+    },
+    {
+     "t": "마감시황 코스피, 외국인 2.8조원 매도",
+     "u": "https://news2day.co.kr/article/20261215500202"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
   },
   "S:GE:2026-12-16": {
    "none": 1,
    "tries": 1,
    "at": "12/17 10:18 KST",
    "why": "GE Aerospace 12/16 하락 원인을 검색했으나 해당일 기사를 찾지 못함"
+  },
+  "E:ARKG:2026-12-16": {
+   "k": "생명과학 도구주 반등",
+   "ev": "TXG 15%, TWST 12% 등 생명과학 도구주가 개별 재료 없이 함께 급등함",
+   "src": [
+    {
+     "t": "10x Genomics Soars 15% as Life Science T",
+     "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
+    },
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/10x-genomics-soars-15-life-192540435.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "E:GNOM:2026-12-16": {
+   "k": "생명과학 도구주 반등",
+   "ev": "TXG 15%, TWST 12% 등 유전체 도구주가 개별 재료 없이 함께 급등함",
+   "src": [
+    {
+     "t": "10x Genomics Soars 15% as Life Science T",
+     "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
+    },
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/10x-genomics-soars-15-life-192540435.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "E:URA:2026-12-17": {
+   "k": "AI 관련주 반등",
+   "ev": "Nvidia 12% 급등으로 S&P 500이 3.2% 오르며 AI 전력 관련주도 함께 반등함",
+   "src": [
+    {
+     "t": "S&P 500 rallies 2% as Nvidia and other A",
+     "u": "https://adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "E:XLB:2026-12-17": {
+   "k": "반도체 쏠림 랠리",
+   "ev": "Nvidia 12% 급등이 S&P 500을 3.2% 끌어올렸고 소재주는 상대적으로 덜 오름",
+   "src": [
+    {
+     "t": "S&P 500 rallies as Nvidia and other AI s",
+     "u": "https://adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again"
+    },
+    {
+     "t": "Chip Dispatch",
+     "u": "https://chipdispatch.com/articles/s-p-500-jumps-3-2-as-nvidia-rallies-12-on-chip-export-testimony"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "E:XLK:2026-12-17": {
+   "k": "중국 칩 수출 기대",
+   "ev": "트럼프의 대중국 AI 칩 판매 환영 발언과 Lutnick 증언에 Nvidia 12%, AMD 11.6% 급등함",
+   "src": [
+    {
+     "t": "Chip Dispatch",
+     "u": "https://chipdispatch.com/articles/s-p-500-jumps-3-2-as-nvidia-rallies-12-on-chip-export-testimony"
+    },
+    {
+     "t": "Invezz",
+     "u": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "E:DRAM:2026-12-16": {
+   "k": "중국 칩 수출 기대",
+   "ev": "트럼프·시진핑 회담으로 중국 칩 수출 기대가 커지고 Micron 실적 발표를 앞두고 반도체주가 오름",
+   "src": [
+    {
+     "t": "CNBC live updates",
+     "u": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "E:SMH:2026-12-17": {
+   "k": "중국 칩 수출 기대",
+   "ev": "트럼프의 대중국 AI 칩 판매 환영 발언과 Lutnick 증언에 Nvidia 12%, AMD 11.6% 급등함",
+   "src": [
+    {
+     "t": "Chip Dispatch",
+     "u": "https://chipdispatch.com/articles/s-p-500-jumps-3-2-as-nvidia-rallies-12-on-chip-export-testimony"
+    },
+    {
+     "t": "S&P 500 rallies as Nvidia and other AI s",
+     "u": "https://adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "E:XBI:2026-12-17": {
+   "k": "Moderna 암백신 자료",
+   "ev": "Moderna가 암 백신 임상 결과가 긍정적으로 나와 9.6% 오름",
+   "src": [
+    {
+     "t": "S&P 500 rallies as Nvidia and other AI s",
+     "u": "https://adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "E:XLP:2026-12-17": {
+   "k": "반도체 쏠림 랠리",
+   "ev": "Nvidia 12% 급등이 S&P 500을 3.2% 끌어올렸고 방어주인 필수소비재는 덜 오름",
+   "src": [
+    {
+     "t": "S&P 500 rallies as Nvidia and other AI s",
+     "u": "https://adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "E:XLV:2026-12-17": {
+   "k": "반도체 쏠림 랠리",
+   "ev": "Nvidia 12% 급등으로 S&P 500이 3.2% 올랐고 헬스케어는 0.5% 안팎 오르는 데 그침",
+   "src": [
+    {
+     "t": "S&P 500 rallies as Nvidia and other AI s",
+     "u": "https://adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again"
+    },
+    {
+     "t": "GuruFocus",
+     "u": "https://gurufocus.com/news/9262446/tempus-ai-tem-stock-is-up-125-today-in-broad-market-rally"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "E:XLF:2026-12-17": {
+   "k": "반도체 쏠림 랠리",
+   "ev": "Nvidia 12% 급등이 S&P 500을 3.2% 끌어올렸고 금융주는 상대적으로 덜 오름",
+   "src": [
+    {
+     "t": "S&P 500 rallies as Nvidia and other AI s",
+     "u": "https://adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "E:XLI:2026-12-17": {
+   "k": "반도체 쏠림 랠리",
+   "ev": "Nvidia 12% 급등이 S&P 500을 3.2% 끌어올렸고 산업재는 상대적으로 덜 오름",
+   "src": [
+    {
+     "t": "S&P 500 rallies as Nvidia and other AI s",
+     "u": "https://adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "E:XLY:2026-12-17": {
+   "k": "반도체 쏠림 랠리",
+   "ev": "Nvidia 12% 급등이 S&P 500을 3.2% 끌어올렸고 경기소비재는 상대적으로 덜 오름",
+   "src": [
+    {
+     "t": "S&P 500 rallies as Nvidia and other AI s",
+     "u": "https://adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "E:XLC:2026-12-17": {
+   "k": "반도체 쏠림 랠리",
+   "ev": "Nvidia 12% 급등이 S&P 500을 3.2% 끌어올렸고 커뮤니케이션은 상대적으로 덜 오름",
+   "src": [
+    {
+     "t": "S&P 500 rallies as Nvidia and other AI s",
+     "u": "https://adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "E:IGV:2026-12-17": {
+   "k": "반도체 쏠림 랠리",
+   "ev": "Nvidia 12%, AMD 11.6% 등 반도체가 장을 이끌어 소프트웨어는 상대적으로 덜 오름",
+   "src": [
+    {
+     "t": "Chip Dispatch",
+     "u": "https://chipdispatch.com/articles/s-p-500-jumps-3-2-as-nvidia-rallies-12-on-chip-export-testimony"
+    },
+    {
+     "t": "S&P 500 rallies as Nvidia and other AI s",
+     "u": "https://adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "S:TWST:2026-12-16": {
+   "k": "생명과학 도구주 반등",
+   "ev": "TXG 15%, TWST 12%, Bruker 6% 등 생명과학 도구주가 개별 재료 없이 함께 급등함",
+   "src": [
+    {
+     "t": "10x Genomics Soars 15% as Life Science T",
+     "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
+    },
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/10x-genomics-soars-15-life-192540435.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "S:AMD:2026-12-16": {
+   "k": "중국 칩 수출 기대",
+   "ev": "트럼프·시진핑 회담으로 Nvidia와 AMD 등 중국 대상 칩 수출 기대가 커져 반도체주가 오름",
+   "src": [
+    {
+     "t": "CNBC live updates",
+     "u": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "S:TEM:2026-12-17": {
+   "k": "AI 관련주 반등",
+   "ev": "개별 재료 없이 S&P 500이 3% 넘게 오른 장세에서 12.5% 오름",
+   "src": [
+    {
+     "t": "Tempus AI Stock Is Up 12.5% Today in Bro",
+     "u": "https://gurufocus.com/news/9262446/tempus-ai-tem-stock-is-up-125-today-in-broad-market-rally"
+    },
+    {
+     "t": "S&P 500 rallies as Nvidia and other AI s",
+     "u": "https://adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "S:CEG:2026-12-17": {
+   "k": "AI 전력주 반등",
+   "ev": "AI 전력 관련주가 반등하며 Constellation이 한때 4.85% 오르는 등 Nvidia 주도 랠리에 동참함",
+   "src": [
+    {
+     "t": "S&P 500 rallies as Nvidia and other AI s",
+     "u": "https://adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "S:TXG:2026-12-16": {
+   "k": "생명과학 도구주 반등",
+   "ev": "TXG가 15% 오르고 TWST, Bruker도 개별 재료 없이 생명과학 도구주 랠리에 동참함",
+   "src": [
+    {
+     "t": "10x Genomics Soars 15% as Life Science T",
+     "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
+    },
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/10x-genomics-soars-15-life-192540435.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/18 10:19 KST"
+  },
+  "S:LLY:2026-12-16": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/18 10:19 KST",
+   "why": "Lilly 12/16 news and EU Foundayo approval searched three times. Coverage gave no clear cause for the"
+  },
+  "E:XME:2026-12-17": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/18 10:19 KST",
+   "why": "XME and the main metals names (FCX, NUE) searched twice for 12/17. No article tied the metals and mi"
   }
  },
  "runs": [
-  [
-   "11/24 10:20 KST",
-   24,
-   16,
-   0,
-   "ok",
-   11,
-   0,
-   13,
-   "claude-sonnet-5-5",
-   0.333
-  ],
   [
    "11/25 10:19 KST",
    24,
@@ -7728,6 +8028,18 @@
    18,
    "claude-sonnet-5-5",
    0.443
+  ],
+  [
+   "12/18 10:19 KST",
+   24,
+   22,
+   2,
+   "ok",
+   22,
+   1,
+   25,
+   "claude-sonnet-5-5",
+   0.59
   ]
  ]
 }

@@ -1,31 +1,33 @@
-🔔 섹터 전환 터미널 · 2026-12-16 종가 · 변화 14건
+🔔 섹터 전환 터미널 · 2026-12-17 종가 · 변화 15건
 1W 백분위 높은 순 · [1W/1M/3M/6M/12M 백분위] · RRG 는 벤치마크 대비 국면
 
-DRAM 메모리반도체  [91/86/5/0/n/a]  Lagging vs XLK
-  · ↗ SPY 비율 50일선 상향 돌파
-  · ↑ 백분위 86점 상승 (6개월 → 1개월)
-ARKG 유전체학 (액티브)  [86/100/27/100/100]  Lagging vs XLV
-  · ↗ SPY 비율 50일선 상향 돌파
-MAGS 매그니피센트 7  [65/17/30/52/32]  Weakening vs SPY
-  · ↓ 백분위 35점 하락 (6개월 → 1개월)
-IGV 소프트웨어  [59/68/36/82/19]  Leading vs XLK
-  · 전환순 상위 3 진입 (점수 44)
-XLP 필수소비재  [55/41/100/77/71]  Leading vs SPY
-  · ↓ 백분위 36점 하락 (6개월 → 1개월)
-XLV 헬스케어  [45/27/95/91/76]  Leading vs SPY
-  · ↓ 백분위 64점 하락 (6개월 → 1개월)
-ITA 항공우주·방산  [32/77/68/27/43]  Improving vs XLI
-  · ↘ SPY 비율 200일선 하향 이탈
+SMH 반도체  [100/68/14/9/86]  Lagging vs XLK
+  · ↑ 백분위 59점 상승 (6개월 → 1개월)
+DRAM 메모리반도체  [95/95/5/0/n/a]  Lagging vs XLK
+  · ↑ 백분위 95점 상승 (6개월 → 1개월)
+XLK 기술  [86/59/23/23/71]  Lagging vs SPY
+  · ↑ 백분위 36점 상승 (6개월 → 1개월)
+URA 우라늄  [82/55/0/5/0]  Lagging vs XLE
   · ↑ 백분위 50점 상승 (6개월 → 1개월)
-XLF 금융  [27/14/59/59/33]  Leading vs SPY
-  · ↓ 백분위 45점 하락 (6개월 → 1개월)
-PAVE 미국 인프라  [23/64/55/32/52]  Improving vs XLI
-  · ↑ 백분위 32점 상승 (6개월 → 1개월)
-KRE 지역은행  [18/0/23/23/14]  Lagging vs XLF
-  · RRG Improving → Lagging (vs SPY)
-XLB 소재  [14/18/45/45/57]  Leading vs SPY
+  · 전환순 상위 3 진입 (점수 68)
+MAGS 매그니피센트 7  [74/35/35/57/32]  Weakening vs SPY
+  · ≈ 1주 반등, 1개월 이상에서는 미확인
+XLU 유틸리티  [41/36/86/50/38]  Leading vs SPY
   · ↘ SPY 비율 200일선 하향 이탈
-XLE 에너지  [5/5/32/73/90]  Leading vs SPY
+XLF 금융  [36/14/55/59/33]  Leading vs SPY
+  · ↘ SPY 비율 50일선 하향 이탈
+XLV 헬스케어  [27/23/95/91/76]  Leading vs SPY
   · ↓ 백분위 68점 하락 (6개월 → 1개월)
+ITA 항공우주·방산  [23/73/68/36/43]  Improving vs XLI
+  · ↑ 백분위 37점 상승 (6개월 → 1개월)
+XLP 필수소비재  [18/27/100/73/67]  Leading vs SPY
+  · ↓ 백분위 46점 하락 (6개월 → 1개월)
+XLB 소재  [14/18/50/45/57]  Leading vs SPY
+  · ↘ SPY 비율 50일선 하향 이탈
+XHB 주택건설  [9/32/64/27/10]  Lagging vs XLY
+  · ↘ SPY 비율 50일선 하향 이탈
+XLE 에너지  [0/5/32/77/90]  Leading vs SPY
+  · ↘ SPY 비율 200일선 하향 이탈
+  · ↓ 백분위 72점 하락 (6개월 → 1개월)
 
 https://tlzkrh1029.github.io/rrg/#board

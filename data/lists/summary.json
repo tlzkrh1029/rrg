@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:05:56Z",
+  "generated_at": "2026-12-18T01:06:06Z",
   "binance_equity_catalog_error": null,
   "binance_spot_bstocks": {
     "count": 128,
@@ -22,7 +22,7 @@
       "unknown": 15
     },
     "exchange_info_source": "https://www.binance.com",
-    "exchange_info_server_time": "2026-12-17T01:01:02Z",
+    "exchange_info_server_time": "2026-12-18T01:01:02Z",
     "trading_but_not_in_exchange_info": [],
     "by_underlying_type": {
       "CN_EQUITY": 2,
@@ -118,7 +118,10 @@
         "TSMCUSDT"
       ],
       "nasdaq_vs_binance_catalog": [],
-      "us_ticker_not_confirmed": [],
+      "us_ticker_not_confirmed": [
+        "EWZSUSDT",
+        "FRHCUSDT"
+      ],
       "trading_but_not_in_exchange_info": []
     },
     "hyperliquid_hip3_stocks": {

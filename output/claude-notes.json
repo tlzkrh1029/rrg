@@ -1,108 +1,124 @@
 {
- "asof": "2026-12-16",
- "at": "12/17 10:18 KST",
+ "asof": "2026-12-17",
+ "at": "12/18 10:19 KST",
  "etfs": {
   "ARKG": {
    "text": [
-    "11월 말 Sanofi가 Insmed를 약 410억 달러에 인수하기로 하면서 바이오 업종 전반에 인수합병 기대가 번졌고, 같은 시기 바이오 ETF가 크게 올랐습니다.",
-    "반면 XLV는 J&J가 12/8 투자자 행사에서 2027년 주당순이익 전망을 시장 예상보다 낮게 제시했고 UNH도 11월 중순 이후 크게 밀려 상대적으로 부진했습니다."
+    "11/24 Sanofi가 Insmed를 약 410억 달러에 인수하기로 하면서 바이오 업종 전반에 인수합병 기대가 붙었습니다. 12/16에는 별다른 회사 발표 없이 TXG가 약 15%, TWST가 약 12% 오르는 생명과학 도구주 동반 반등이 있었습니다.",
+    "GH는 12/2 D3 Bio와 3년 협력을 발표한 날 6.4% 올랐습니다. 반면 같은 기간 기준인 XLV는 시장 전반이 흔들린 12/10 급락 영향을 함께 받았습니다."
    ],
    "src": [
     {
-     "t": "BioSpace",
-     "u": "https://biospace.com/business/sanofis-41b-megadeal-lands-as-pharma-enjoys-macro-boost-in-turbid-markets"
+     "t": "Yahoo Finance, 생명과학 도구주 반등",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/10x-genomics-soars-15-life-192540435.html"
     },
     {
-     "t": "BNN Bloomberg",
-     "u": "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/jj-sees-faster-sales-growth-in-2029-near-term-profit-outlook-falls-short/"
+     "t": "Trefis, Guardant Health D3 Bio 협력",
+     "u": "https://www.trefis.com/stock/gh/articles/631059/why-is-guardant-health-stock-going-up/2026-12-03"
+    },
+    {
+     "t": "GEN, Sanofi Insmed 인수",
+     "u": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/"
     }
    ],
-   "kick": "바이오 인수합병 훈풍"
+   "kick": "유전체 도구주 반등"
   },
   "XBI": {
    "text": [
-    "Sanofi가 희귀질환 제약사 Insmed를 주당 175달러, 약 410억 달러 현금으로 인수하기로 발표하자 다른 바이오 기업도 인수 대상이 될 수 있다는 기대가 커졌습니다.",
-    "이 소식 뒤 헬스케어 ETF와 바이오 ETF가 함께 올랐고, XLV는 12/8 J&J의 2027년 이익 전망 부진으로 약해져 격차가 벌어졌습니다."
+    "11/24 Sanofi가 Insmed를 주당 175달러, 총 410억 달러 현금으로 인수하겠다고 발표했습니다. 올해 최대 규모의 바이오 인수로, 인수합병 물결과 12월 학회 시즌 기대가 겹치며 XBI가 11/17 이후 2주 만에 13% 올랐습니다.",
+    "같은 기간 XLV는 대형 제약주 약세로 뒤처졌고, 12/7 Lilly의 retatrutide 비교 임상 발표 이후에도 LLY 주가는 오르지 못했습니다."
    ],
    "src": [
     {
-     "t": "BioSpace",
-     "u": "https://biospace.com/business/sanofis-41b-megadeal-lands-as-pharma-enjoys-macro-boost-in-turbid-markets"
+     "t": "Fierce Biotech, Sanofi Insmed 인수",
+     "u": "https://www.fiercebiotech.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers"
     },
     {
-     "t": "Finimize",
-     "u": "https://finimize.com/content/healthcare-stocks-jump-after-sanofis-41-billion-insmed-deal"
+     "t": "Finviz, 바이오 ETF 2주 13% 상승",
+     "u": "https://finviz.com/news/429708/biotech-etf-gains-13-in-two-weeks-as-decembers-medical-meetings-near"
     },
     {
-     "t": "BNN Bloomberg",
-     "u": "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/jj-sees-faster-sales-growth-in-2029-near-term-profit-outlook-falls-short/"
+     "t": "STAT, 2027 바이오 전망",
+     "u": "https://www.statnews.com/2026/12/10/biotech-outlook-2027-clinical-trials-to-watch/"
     }
    ],
-   "kick": "Sanofi의 Insmed 인수"
+   "kick": "Sanofi-Insmed 인수"
   },
   "GNOM": {
    "text": [
-    "Sanofi의 Insmed 인수 발표로 바이오 업종에 인수합병 기대가 퍼지며 바이오 종목이 전반적으로 올랐습니다.",
-    "기준인 XLV는 J&J가 12/8 2027년 주당순이익 전망을 예상보다 낮게 내놓은 영향으로 상대적으로 부진했습니다."
+    "GH가 11/30 5.7%, 12/2 D3 Bio와의 3년 협력 발표 당일 6.4% 오르며 GNOM 상승을 이끌었습니다. 12/16에는 별다른 회사 소식 없이 TXG가 약 15% 오르는 생명과학 도구주 동반 반등도 있었습니다.",
+    "바이오 업종 전체에도 11/24 Sanofi의 Insmed 인수 발표 이후 인수합병 기대가 퍼졌습니다."
    ],
    "src": [
     {
-     "t": "BioSpace",
-     "u": "https://biospace.com/business/sanofis-41b-megadeal-lands-as-pharma-enjoys-macro-boost-in-turbid-markets"
+     "t": "Trefis, Guardant Health 상승",
+     "u": "https://www.trefis.com/stock/gh/articles/631059/why-is-guardant-health-stock-going-up/2026-12-03"
     },
     {
-     "t": "BNN Bloomberg",
-     "u": "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/jj-sees-faster-sales-growth-in-2029-near-term-profit-outlook-falls-short/"
+     "t": "Yahoo Finance, 생명과학 도구주 반등",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/10x-genomics-soars-15-life-192540435.html"
+    },
+    {
+     "t": "Fierce Biotech, Sanofi Insmed 인수",
+     "u": "https://www.fiercebiotech.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers"
     }
    ],
-   "kick": "바이오 M&A 반등"
+   "kick": "유전체 진단·도구주 강세"
   },
   "KRE": {
    "text": [
-    "11/27 이후 지역은행주는 7거래일 연속 내렸고, 12/8에는 10년물과 2년물 금리 차가 0.18%p로 좁아져 순이자마진 부담이 커졌습니다.",
-    "Fed가 12/9 금리를 0.25%p 올려 4%~4.25%로 정했고 추가 인상 전망이 나오면서 약세가 이어졌습니다. Flagstar가 뉴욕 임대료 규제 아파트 대출 부실로 낙폭을 주도했습니다."
+    "11/27 자산 약 59억 달러의 United Fidelity Bank가 규제당국에 의해 폐쇄된 뒤 KRE는 7거래일 연속 하락했고, 12/11까지 하락이 10거래일로 이어졌습니다. 12/8에는 2년물 금리가 4.83%로 올라 장단기 금리차가 0.18%p까지 좁아져 순이자마진 부담이 커졌습니다.",
+    "12/9 연준이 금리를 0.25%p 올렸고, 1월 추가 인상 가능성도 반영됐습니다. Flagstar는 뉴욕 임대료 규제 아파트 대출 부실로 업종에서 가장 크게 하락했습니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St.",
+     "t": "24/7 Wall St., 지역은행 7일 연속 하락",
      "u": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/"
     },
     {
-     "t": "Stocktwits",
-     "u": "https://stocktwits.com/news-articles/markets/equity/bank-stocks-get-crushed-more-fed-hikes-rbc/cN5tSjvR9zH"
+     "t": "Trefis, KRE 고점 대비 하락",
+     "u": "https://www.trefis.com/stock/kre/articles/632619/kre-down-16-from-high-what-past-drops-show/2026-12-10"
     }
    ],
-   "kick": "금리 인상과 평탄한 금리차"
+   "kick": "은행 파산·금리 인상"
   },
   "XLE": {
    "text": [
-    "12/11 WTI가 5.75% 내린 77.20달러, 브렌트가 6.00% 내린 84.77달러로 모두 8월 이후 최저가였고, 이란 전쟁이 끝나간다는 기대와 미 하원의 전쟁 제한 표결로 지정학 위험 프리미엄이 줄었습니다.",
-    "XOM과 CVX는 이날 4월 이후 가장 큰 하루 낙폭을 기록했고, 원유 가격 하락이 통합 정유사의 상류 부문 이익에 직접 반영됩니다."
+    "12/11 WTI가 5.75% 내린 77.20달러, 브렌트가 6.00% 내린 84.77달러로 마감해 모두 8월 이후 최저가를 기록했습니다. 미 하원의 이란 전쟁 제한 표결과 Netanyahu 총리 퇴진이 유가에 붙어 있던 지정학 프리미엄을 줄였습니다.",
+    "이날 XOM은 5.26%, CVX는 5.53% 떨어져 4월 이후 가장 큰 하루 낙폭을 보였습니다. 이후에도 2027년 공급 과잉 우려가 유가를 눌렀습니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St.",
+     "t": "24/7 Wall St., Exxon·Chevron 12/11 급락",
      "u": "https://247wallst.com/investing/2026/12/12/exxon-and-chevron-stock-just-had-their-worst-day-since-the-tariff-crash/"
+    },
+    {
+     "t": "FXEmpire, 브렌트유 하락",
+     "u": "https://www.fxempire.com/forecasts/article/brent-crude-oil-falls-to-85-as-war-risk-fades-and-supply-returns-1652431"
     }
    ],
    "kick": "유가 급락"
   },
   "XLF": {
    "text": [
-    "Fed가 12/9 기준금리를 0.25%p 올려 4%~4.25%로 정했고, 은행 대출 둔화와 신용 부담에 대한 우려가 커지면서 은행주가 약해졌습니다.",
-    "지역은행이 7거래일 연속 하락하는 등 은행 업종 전반의 약세가 XLF의 상대 부진으로 이어졌습니다."
+    "12/9 연준이 금리를 0.25%p 올리고 2027년 추가 인상 가능성을 시사했습니다. 이어 12/10 11월 물가가 높게 나오자 S&P 500이 2.9% 떨어지는 급락장이 왔습니다.",
+    "XLF 최대 비중인 JPM은 한 달 새 약 11% 내렸고, 대형 은행 여덟 곳이 고점 대비 20% 하락해 약세장에 들어갔다는 보도가 나왔습니다. 11/27 지역은행 United Fidelity Bank 폐쇄도 금융주 심리에 부담을 줬습니다."
    ],
    "src": [
     {
-     "t": "Stocktwits",
-     "u": "https://stocktwits.com/news-articles/markets/equity/bank-stocks-get-crushed-more-fed-hikes-rbc/cN5tSjvR9zH"
+     "t": "TIKR, JPMorgan 한 달 11% 하락",
+     "u": "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up"
     },
     {
-     "t": "24/7 Wall St.",
-     "u": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/"
+     "t": "FinanceFeeds, 대형 은행주 약세장",
+     "u": "https://financefeeds.com/bank-stocks-bear-market-goldman-bofa-capital-one/"
+    },
+    {
+     "t": "Times Free Press, 12/10 S&P 500 급락",
+     "u": "https://www.timesfreepress.com/news/2026/dec/10/the-sp-500-sinks-2-9-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high/"
     }
    ],
-   "kick": "Fed 인상과 은행주 약세"
+   "kick": "금리 인상·은행주 약세"
   }
  },
  "stocks": {
@@ -228,25 +244,25 @@
   },
   "LLY": {
    "text": [
-    "Moody's가 11/24 Lilly의 신용등급을 Aa3에서 Aa2로 올리고 전망을 안정적으로 제시했습니다. 마운자로·젭바운드와 새로 출시된 경구제 Foundayo의 이익 성장, 후보물질 retatrutide와 eloralintide를 근거로 들었습니다.",
-    "Lilly는 12/7 2027년 1분기 분기배당으로 주당 1.99달러를 선언했습니다."
+    "12/7 Lilly는 retatrutide를 Zepbound와 직접 비교한 3상 TRIUMPH-5에서 80주 체중 감소율 25.7% 대 20.3%로 우월성을 확인했다고 발표했습니다. 다만 이상반응에 따른 중단율이 7.9% 대 3.9%로 높았고 일부 애널리스트는 이상반응을 우려해 12/7 주 주가는 −3.5%였습니다.",
+    "Lilly는 2027년 1분기까지 FDA에 허가 신청을 낼 계획입니다. 12/17에는 PeptiDream이 확대된 펩타이드 발굴 계약에서 Lilly로부터 선급금 6,500만 달러를 받는다고 밝혔습니다."
    ],
    "src": [
     {
-     "t": "Longbridge",
-     "u": "https://longbridge.com/news/306783828"
+     "t": "Clinical Trials Arena, TRIUMPH-5",
+     "u": "https://www.clinicaltrialsarena.com/news/lillys-retatrutide-beats-zepbound-in-head-to-head-trial"
     },
     {
-     "t": "Goldesel",
-     "u": "https://goldesel.de/aktien/news/eli-lilly-aktie-moodys-hebt-bonitatsrating-auf-aa2-an"
+     "t": "Healio, retatrutide TRIUMPH-5",
+     "u": "https://www.healio.com/news/endocrinology/20261207/retatrutide-bests-zepbound-for-weight-loss"
     },
     {
-     "t": "Placera",
-     "u": "https://www.placera.se/telegram/eli-lilly-moody-s-hojer-eli-lillys-kreditbetyg-till-aa2-20261125"
+     "t": "Yahoo Finance, 3상 결과와 이상반응",
+     "u": "https://finance.yahoo.com/sectors/healthcare/articles/lilly-triple-g-agonist-triumphs-113219547.html"
     }
    ],
-   "asof": "2026-12-07",
-   "at": "12/08 10:19 KST"
+   "asof": "2026-12-17",
+   "at": "12/18 10:19 KST"
   },
   "SNDK": {
    "text": [
@@ -272,29 +288,25 @@
   },
   "NVDA": {
    "text": [
-    "NVDA는 11/17 실적 발표 뒤 11/19경 젠슨 황 CEO가 사임하고 CFO 콜레트 크레스가 임시 CEO를 맡으면서 첫 주에 22.9% 떨어졌습니다. 11/23에는 이사회가 만장일치로 황을 CEO와 이사로 복귀시켰다고 발표해 다음 주 +19.9%로 이어졌습니다.",
-    "11/24에는 AI 투자 회의론으로 반도체지수가 7.9% 급락했고 12/2에는 NVDA CFO가 다음 회계연도 매출 성장 전망을 올려 지수가 4.71% 반등했습니다. 같은 시기 황이 중국으로의 AI 칩 유통을 인정했다는 보도로 수출 규제 우려가 다시 나왔고 12/3 상원 청문회가 예정돼 있었습니다."
+    "12/3 Jensen Huang이 상원 은행위원회 청문회에서 중국 밀수와 Megaspeed 판매 의혹으로 양당 의원들의 추궁을 받았고, 주가는 초반 하락 뒤 대부분 회복했습니다. 12/7 주 −8.1%에는 12/10 물가 발표 뒤 AI주 중심의 시장 급락도 겹쳤습니다.",
+    "12/14 Trump가 G20에서 칩 대중 수출에 대한 견해를 밝히고 Lutnick 상무장관의 증언을 위해 행정특권을 포기할 수 있다고 말했습니다. 12/17에는 Lutnick이 상원 은행위원회에 출석하기로 예정되어 있었고, 12/14 주 +8.0%는 이런 수출 정책 보도와 반도체주 반등 속에 나왔습니다."
    ],
    "src": [
     {
-     "t": "NVIDIA 보도자료, CEO 교체",
-     "u": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+     "t": "24/7 Wall St., Trump 대중 칩 수출 발언",
+     "u": "https://247wallst.com/investing/2026/12/15/trump-makes-his-case-for-selling-ai-chips-to-china/"
     },
     {
-     "t": "NVIDIA 보도자료, 황 CEO 복귀",
-     "u": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+     "t": "24/7 Wall St., Lutnick과 Nvidia 칩 수출 조사",
+     "u": "https://247wallst.com/investing/2026/12/03/i-have-nothing-to-hide-lutnick-fires-back-at-senators-probing-nvidia-chip-exports/"
     },
     {
-     "t": "Finviz, 11/24 반도체 급락",
-     "u": "https://finviz.com/news/427219/us-semiconductor-stocks-extend-losses-as-ai-investment-concerns-tariff-risks-and-rate-expectations-weigh-on-markets"
-    },
-    {
-     "t": "경향신문, 12/2 시장 상황",
-     "u": "https://www.khan.co.kr/en/article/202612021719017"
+     "t": "KTVU, Huang 상원 청문회",
+     "u": "https://www.ktvu.com/news/nvidias-jensen-huang-faces-senate-showdown-thursday-after-unconvincing-house-session"
     }
    ],
-   "asof": "2026-12-08",
-   "at": "12/09 10:18 KST"
+   "asof": "2026-12-17",
+   "at": "12/18 10:19 KST"
   },
   "MU": {
    "text": [
@@ -360,21 +372,25 @@
   },
   "MOD": {
    "text": [
-    "11/18 시카고에서 Investor Day를 열었고, 11/19와 11/23에 Cantor Fitzgerald와 DA Davidson이 목표가를 각각 200달러와 250달러로 올렸습니다.",
-    "12/4에 Bloomberg가 Samsung이 약 150억 달러에 인수를 추진한다고 보도했고, 12/8에 Samsung Electronics가 주당 267.35달러 현금, 약 145억 달러에 인수하는 합병 계약을 체결했다고 발표했습니다. 이 소식이 12/7 주의 +77.4% 급등과 이어지고, 완료는 2027년 중반으로 예상됩니다."
+    "12/4 Bloomberg가 Samsung이 Modexus 인수를 150억 달러 안팎에 추진한다고 보도했고, 12/8 Samsung이 주당 267.35달러 현금, 지분가치 약 145억 달러에 인수하기로 합병 계약을 맺었습니다. 이 거래는 Samsung 역대 최대 규모이며 12/7 주에 +77.4%가 반영됐습니다.",
+    "인수는 2027년 중반에 완료될 예정이고 주주와 규제 당국의 승인이 필요합니다. 12/14 주에는 인수가 근처에 고정돼 +0.1%로 거의 움직이지 않았습니다."
    ],
    "src": [
     {
-     "t": "SEC 8-K 보도자료",
-     "u": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm"
+     "t": "Korea Times, Samsung Modexus 인수",
+     "u": "https://koreatimes.co.kr/business/companies/20261209/samsung-to-acquire-data-center-cooling-system-firm-modexus-in-largest-deal"
     },
     {
-     "t": "Bloomberg Government",
-     "u": "https://news.bgov.com/esg/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions"
+     "t": "Network World, Samsung Modexus 인수",
+     "u": "https://networkworld.com/article/4259391/samsung-lays-out-for-14-5b-for-data-center-cooling-specialists-modexus.html"
+    },
+    {
+     "t": "StockAnalysis, 145억 달러 현금 인수",
+     "u": "https://stockanalysis.com/news/samsung-to-buy-modexus-14-5b/"
     }
    ],
-   "asof": "2026-12-10",
-   "at": "12/11 10:18 KST"
+   "asof": "2026-12-17",
+   "at": "12/18 10:19 KST"
   },
   "CCJ": {
    "text": [
@@ -396,21 +412,21 @@
   },
   "TWST": {
    "text": [
-    "Twist는 11/12 회계 4분기 실적에서 매출 126.6M달러로 시장 예상치를 웃돌았고, 2027 회계연도 매출을 550~560M달러로 제시했으며 지분 매각과 ATM 프로그램으로 약 4억 2,500만 달러를 조달했다고 밝혔습니다. 그날 주가는 내렸습니다.",
-    "11/16에는 연간 보고서(10-K)를 제출했습니다. 이후 12/7 주의 −8.6% 하락에 대한 개별 사건은 확인하지 못했습니다."
+    "12/14에 TWST가 약 7% 올랐고 일부 매체는 Russell 지수 편입 변경을 이유로 꼽았지만 확인되지 않았습니다. 12/16에는 별다른 회사 발표 없이 TWST가 약 12~13% 올랐고, TXG와 Bruker도 함께 오르는 생명과학 도구주 반등이었습니다.",
+    "12/11 종가 98.44달러가 최소 60거래일 만의 최저가였고 공매도 잔량이 유통주식의 약 21%였던 점이 반등 폭을 키웠다는 해석이 있습니다. 12/14 주 +24.2%를 설명할 회사 고유의 공시는 찾지 못했습니다."
    ],
    "src": [
     {
-     "t": "SEC 8-K 보도자료",
-     "u": "https://www.sec.gov/Archives/edgar/data/0001581280/000158128026000053/twst-2026930xex991.htm"
+     "t": "GuruFocus, TWST 12/16 급등",
+     "u": "https://www.gurufocus.com/news/9260157/twist-bioscience-twst-stock-jumps-132-today"
     },
     {
-     "t": "Finviz (FY27 가이던스 분석)",
-     "u": "https://finviz.com/news/421897/twist-bioscience-beats-and-exits-fy26-at-28-growth-but-an-in-line-fy27-guide-implies-slower-growth-ahead"
+     "t": "Yahoo Finance, 생명과학 도구주 반등",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/10x-genomics-soars-15-life-192540435.html"
     }
    ],
-   "asof": "2026-12-10",
-   "at": "12/11 10:18 KST"
+   "asof": "2026-12-17",
+   "at": "12/18 10:19 KST"
   },
   "APP": {
    "text": [
@@ -896,22 +912,49 @@
    ],
    "asof": "2026-12-16",
    "at": "12/17 10:18 KST"
+  },
+  "TEM": {
+   "text": [
+    "11/25 AstraZeneca와 기존 서비스 계약을 2031년 말까지 5년 연장했고, 2027년 1월부터 5년간 2억 달러 이용을 약정받았습니다. 12/1 Stifel이 투자의견을 매수로 올렸고 12/9 Wells Fargo가 중립 의견으로 커버리지를 시작했습니다.",
+    "12/10 11월 물가 발표 뒤 시장이 급락하면서 TEM도 내려 12/7 주 −12.7%를 기록했습니다. 12/14 주 +19.5% 반등에는 회사 고유의 공시나 발표를 찾지 못했습니다."
+   ],
+   "src": [
+    {
+     "t": "TIKR, Tempus AI 한 달 하락과 애널리스트 의견",
+     "u": "https://www.tikr.com/blog/tempus-ai-lost-23-in-a-month-cantor-fitzgerald-sees-66-upside-from-here"
+    },
+    {
+     "t": "Benzinga, AstraZeneca 5년 연장",
+     "u": "https://www.benzinga.com/node/63444528"
+    }
+   ],
+   "asof": "2026-12-17",
+   "at": "12/18 10:19 KST"
+  },
+  "AMD": {
+   "text": [
+    "12/8 AMD는 8-K로 Mark Papermaster를 CTO 겸 사장으로 선임하고 데이터센터 사업부를 둘로 나누는 조직 개편을 알렸습니다. Forrest Norrod는 2027년 9월 퇴임 예정이고, 12/8 종가 418.96달러는 12/3 종가보다 14.6% 낮은 수준이었습니다.",
+    "12/9 오전에는 이 발표 이후 주가가 올랐지만 12/10 시장 급락으로 12/7 주는 −6.8%로 마감했습니다. 12/14 주 +20.7% 반등은 반도체주 동반 반등과 함께 나타났으며 AMD 고유 발표는 찾지 못했습니다."
+   ],
+   "src": [
+    {
+     "t": "24/7 Wall St., AMD 경영진 개편",
+     "u": "https://247wallst.com/investing/2026/12/09/amd-shakes-up-its-leadership-in-the-middle-of-the-ai-chip-race/"
+    },
+    {
+     "t": "AMD 보도자료, 임원 인사",
+     "u": "https://newsroom.amd.com/news/amd-executive-appointments-leadership-transitions/"
+    },
+    {
+     "t": "Unusual Whales, 12/9 AMD 주가",
+     "u": "https://unusualwhales.com/news/amd-stock-rises-leadership-reshuffle-papermaster-president-2026-12-09"
+    }
+   ],
+   "asof": "2026-12-17",
+   "at": "12/18 10:19 KST"
   }
  },
  "runs": [
-  [
-   "11/24 10:20 KST",
-   6,
-   6,
-   6,
-   6,
-   "ok",
-   38,
-   0,
-   40,
-   "claude-sonnet-5-5",
-   0.967
-  ],
   [
    "11/25 10:19 KST",
    6,
@@ -1158,6 +1201,19 @@
    32,
    "claude-sonnet-5-5",
    0.679
+  ],
+  [
+   "12/18 10:19 KST",
+   6,
+   6,
+   6,
+   6,
+   "ok",
+   23,
+   5,
+   30,
+   "claude-sonnet-5-5",
+   0.651
   ]
  ]
 }
