@@ -1,4 +1,4 @@
-{"version":1,"updated":"2026-12-18T01:06:06Z","prev":"2026-12-17T01:05:56Z","counts":{"b":128,"p":248,"h":162},
+{"version":1,"updated":"2026-12-19T01:06:11Z","prev":"2026-12-18T01:06:06Z","counts":{"b":128,"p":250,"h":163},
 "state":{
 "b":{
 "AAOIBUSDT":{"u":"AAOI","lk":"AAOI","n":"Applied Optoelectronics","c":"stock","m":"US"},
@@ -325,12 +325,14 @@
 "SMCIUSDT":{"u":"SMCI","lk":"SMCI","n":"Super Micro Computer, Inc.","c":"stock","m":"US","od":"2026-06-22"},
 "SMHUSDT":{"u":"SMH","lk":"SMH","n":"VanEck Semiconductor ETF","c":"etf","m":"US","od":"2026-07-29"},
 "SMRUSDT":{"u":"SMR","lk":"SMR","n":"NuScale Power Corporation","c":"stock","m":"US","od":"2026-10-29"},
+"SNDKUSDC":{"u":"SNDK","lk":"SNDK","n":"Sandisk Corporation","c":"stock","m":"US","od":"2026-12-21"},
 "SNDKUSDT":{"u":"SNDK","lk":"SNDK","n":"Sandisk Corporation","c":"stock","m":"US","od":"2026-04-07"},
 "SNOWUSDT":{"u":"SNOW","lk":"SNOW","n":"Snowflake Inc.","c":"stock","m":"US","od":"2026-07-10"},
 "SNPSUSDT":{"u":"SNPS","lk":"SNPS","n":"Synopsys, Inc.","c":"stock","m":"US","od":"2026-10-12"},
 "SNXXUSDT":{"u":"SNXX","lk":"SNXX","n":"Tr","c":"etf","m":"US","od":"2026-07-09"},
 "SOFIUSDT":{"u":"SOFI","lk":"SOFI","n":"SoFi Technologies, Inc.","c":"stock","m":"US","od":"2026-07-21"},
 "SONYUSDT":{"u":"SONY","lk":"SONY","n":"Sony Group Corporation","c":"stock","m":"US","od":"2026-06-22"},
+"SOXLUSDC":{"u":"SOXL","lk":"SOXL","n":"Direxion Daily Semiconductor Bull 3X ETF","c":"etf","m":"US","od":"2026-12-21"},
 "SOXLUSDT":{"u":"SOXL","lk":"SOXL","n":"Direxion Daily Semiconductor Bull 3X ETF","c":"etf","m":"US","od":"2026-05-15"},
 "SOXSUSDT":{"u":"SOXS","lk":"SOXS","n":"Direxion Daily Semiconductor Bear 3X ETF","c":"etf","m":"US","od":"2026-07-16"},
 "SOXXUSDT":{"u":"SOXX","lk":"SOXX","n":"iShares PHLX SOX Semiconductor Sector Index Fund","c":"etf","m":"US","od":"2026-11-18"},
@@ -392,6 +394,7 @@
 "io:INTC":{"u":"INTC","lk":"INTC","n":"Intel Corporation","c":"stock","m":"US","dex":"io"},
 "io:IONQ":{"u":"IONQ","lk":"IONQ","n":"IonQ, Inc.","c":"stock","m":"US","dex":"io"},
 "io:META":{"u":"META","lk":"META","n":"Meta Platforms, Inc.","c":"stock","m":"US","dex":"io"},
+"io:MSFT":{"u":"MSFT","lk":"MSFT","n":"","c":"unknown","m":"","dex":"io"},
 "io:MU":{"u":"MU","lk":"MU","n":"Micron Technology, Inc.","c":"stock","m":"US","dex":"io"},
 "io:NBIS":{"u":"NBIS","lk":"NBIS","n":"Nebius Group N.V.","c":"stock","m":"US","dex":"io"},
 "io:NVDA":{"u":"NVDA","lk":"NVDA","n":"NVIDIA Corporation","c":"stock","m":"US","dex":"io"},
@@ -546,6 +549,9 @@
 }
 },
 "events":[
+{"v":"p","e":"add","s":"SOXLUSDC","u":"SOXL","lk":"SOXL","n":"Direxion Daily Semiconductor Bull 3X ETF","c":"etf","m":"US","d":"2026-12-21","x":1,"t0":"2026-12-18T01:06:06Z","t1":"2026-12-19T01:06:11Z"},
+{"v":"p","e":"add","s":"SNDKUSDC","u":"SNDK","lk":"SNDK","n":"Sandisk Corporation","c":"stock","m":"US","d":"2026-12-21","x":1,"t0":"2026-12-18T01:06:06Z","t1":"2026-12-19T01:06:11Z"},
+{"v":"h","e":"add","s":"io:MSFT","u":"MSFT","lk":"MSFT","n":"","c":"unknown","m":"","d":"2026-12-19","x":0,"t0":"2026-12-18T01:06:06Z","t1":"2026-12-19T01:06:11Z","dex":"io"},
 {"v":"p","e":"add","s":"TSMCUSDT","u":"TSMC","lk":"TSMC","n":"","c":"unknown","m":"","d":"2026-12-17","x":1,"t0":"2026-12-16T01:06:03Z","t1":"2026-12-17T01:05:56Z"},
 {"v":"p","e":"add","s":"RBLXUSDT","u":"RBLX","lk":"RBLX","n":"Roblox Corporation","c":"stock","m":"US","d":"2026-12-17","x":1,"t0":"2026-12-16T01:06:03Z","t1":"2026-12-17T01:05:56Z"},
 {"v":"p","e":"add","s":"JDUSDT","u":"JD","lk":"JD","n":"","c":"unknown","m":"HK","d":"2026-12-17","x":1,"t0":"2026-12-16T01:06:03Z","t1":"2026-12-17T01:05:56Z"},

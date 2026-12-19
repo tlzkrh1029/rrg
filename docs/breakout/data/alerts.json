@@ -1,252 +1,134 @@
 {
- "asof": "2026-12-17",
- "prev_asof": "2026-12-16",
+ "asof": "2026-12-18",
+ "prev_asof": "2026-12-17",
  "alerts": [
   {
    "type": "up",
    "H": "ath",
-   "key": "BBIO",
-   "name": "BridgeBio Pharma, Inc.",
+   "key": "CSCO",
+   "name": "Cisco Systems, Inc.",
    "etfs": [
-    "XBI"
+    "XLK"
    ],
-   "over": 0.01086,
+   "over": 0.01515,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "ath",
+   "key": "PANW",
+   "name": "Palo Alto Networks, Inc.",
+   "etfs": [
+    "XLK",
+    "IGV"
+   ],
+   "over": 0.03468,
+   "spy": "lit",
+   "qqq": "near"
+  },
+  {
+   "type": "up",
+   "H": "ath",
+   "key": "ARE",
+   "name": "Aecon Group Inc.",
+   "etfs": [
+    "URA"
+   ],
+   "over": 0.0106,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "VZ",
+   "name": "Verizon Communications Inc.",
+   "etfs": [
+    "XLC"
+   ],
+   "over": 0.02203,
    "spy": "lit",
    "qqq": "failed"
   },
   {
    "type": "up",
-   "H": "52w",
-   "key": "AMT",
-   "name": "American Tower Corporation",
+   "H": "20",
+   "key": "AMZN",
+   "name": "Amazon.com, Inc.",
    "etfs": [
-    "XLRE"
+    "XLY"
    ],
-   "over": 0.00652,
-   "spy": "failed",
+   "over": 0.00724,
+   "spy": "near",
    "qqq": "none"
   },
   {
    "type": "up",
+   "H": "20",
+   "key": "T",
+   "name": "AT&T Inc.",
+   "etfs": [
+    "XLC"
+   ],
+   "over": 0.01766,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "TXN",
+   "name": "Texas Instruments Incorporated",
+   "etfs": [
+    "SMH"
+   ],
+   "over": 0.01661,
+   "spy": "lit",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "FTNT",
+   "name": "Fortinet, Inc.",
+   "etfs": [
+    "IGV"
+   ],
+   "over": 0.0285,
+   "spy": "lit",
+   "qqq": "none"
+  },
+  {
+   "type": "failed",
    "H": "52w",
    "key": "SYRE",
    "name": "Spyre Therapeutics, Inc.",
    "etfs": [
     "XBI"
    ],
-   "over": 0.01394,
-   "spy": "lit",
-   "qqq": "lit"
+   "over": -0.0244
   },
   {
-   "type": "up",
-   "H": "52w",
-   "key": "CDNA",
-   "name": "CareDx, Inc.",
-   "etfs": [
-    "GNOM"
-   ],
-   "over": 0.01187,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
+   "type": "failed",
    "H": "55",
-   "key": "AVGO",
-   "name": "Broadcom Inc.",
+   "key": "SYRE",
+   "name": "Spyre Therapeutics, Inc.",
    "etfs": [
-    "XLK",
-    "SMH"
+    "XBI"
    ],
-   "over": 0.03331,
-   "spy": "lit",
-   "qqq": "lit"
+   "over": -0.0244
   },
   {
-   "type": "up",
-   "H": "55",
-   "key": "CSCO",
-   "name": "Cisco Systems, Inc.",
-   "etfs": [
-    "XLK"
-   ],
-   "over": 0.03857,
-   "spy": "lit",
-   "qqq": "quiet"
+   "type": "block_on",
+   "etf": "XLK",
+   "lit": 5,
+   "n": 10
   },
   {
-   "type": "up",
-   "H": "55",
-   "key": "DORL",
-   "name": "Doral Group Renewable Energy Resources Ltd",
-   "etfs": [
-    "TAN"
-   ],
-   "over": 0.02146,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "PLTR",
-   "name": "Palantir Technologies Inc.",
-   "etfs": [
-    "XLK",
-    "IGV"
-   ],
-   "over": 0.03392,
-   "spy": "quiet",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "CEG",
-   "name": "Constellation Energy Corporation",
-   "etfs": [
-    "XLU"
-   ],
-   "over": 0.01719,
-   "spy": "none",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "PLD",
-   "name": "Prologis, Inc.",
-   "etfs": [
-    "XLRE"
-   ],
-   "over": 0.0139,
-   "spy": "lit",
-   "qqq": "failed"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "EQIX",
-   "name": "Equinix, Inc.",
-   "etfs": [
-    "XLRE"
-   ],
-   "over": 0.01259,
-   "spy": "lit",
-   "qqq": "failed"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "ORCL",
-   "name": "Oracle Corporation",
-   "etfs": [
-    "IGV"
-   ],
-   "over": 0.05374,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "SNPS",
-   "name": "Synopsys, Inc.",
-   "etfs": [
-    "IGV"
-   ],
-   "over": 0.03715,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "CDNS",
-   "name": "Cadence Design Systems, Inc.",
-   "etfs": [
-    "IGV"
-   ],
-   "over": 0.03213,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "TWST",
-   "name": "Twist Bioscience Corporation",
-   "etfs": [
-    "ARKG"
-   ],
-   "over": 0.03486,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "TEM",
-   "name": "Tempus AI, Inc.",
-   "etfs": [
-    "ARKG"
-   ],
-   "over": 0.0262,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "STX",
-   "name": "Seagate Technology Holdings PLC",
-   "etfs": [
-    "DRAM"
-   ],
-   "over": 0.06255,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "NVT",
-   "name": "nVent Electric plc",
-   "etfs": [
-    "GRID"
-   ],
-   "over": 0.01214,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "RUN",
-   "name": "Sunrun Inc.",
-   "etfs": [
-    "TAN"
-   ],
-   "over": 0.05616,
-   "spy": "none",
-   "qqq": "none"
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "STLD",
-   "name": "Steel Dynamics, Inc.",
-   "etfs": [
-    "XLB",
-    "XME"
-   ],
-   "over": -0.00558
-  },
-  {
-   "type": "block_down",
-   "etf": "XLB",
-   "down": 5,
+   "type": "block_on",
+   "etf": "IGV",
+   "lit": 6,
    "n": 10
   }
  ]

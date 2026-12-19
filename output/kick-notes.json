@@ -7372,10 +7372,16 @@
    "why": "Moderna 12/15 하락을 검색했으나 해당일 직접 원인 기사를 찾지 못함"
   },
   "S:ILMN:2026-12-15": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/16 10:20 KST",
-   "why": "ILMN FDA 승인 검색 2회. 확인된 승인은 12월 2일 건이라 15일 상승 원인으로 보기 어려움"
+   "k": "암 진단 검사 FDA 승인",
+   "ev": "FDA 가 Illumina 의 TruSight Oncology Comprehensive 동반진단 적응증을 승인함",
+   "src": [
+    {
+     "t": "AskTraders",
+     "u": "https://asktraders.com/analysis/illumina-shares-jump-5-8-as-fda-approves-cancer-test-kit"
+    }
+   ],
+   "by": "claude",
+   "at": "12/19 10:18 KST"
   },
   "S:NTRA:2026-12-15": {
    "none": 1,
@@ -7403,21 +7409,21 @@
   },
   "S:SN:2026-12-15": {
    "none": 1,
-   "tries": 1,
-   "at": "12/16 10:20 KST",
-   "why": "제공된 기사 제목에 관련 내용이 없고 주택 관련주 검색에서도 SN 원인을 찾지 못함"
+   "tries": 2,
+   "at": "12/19 10:18 KST",
+   "why": "원인 기사를 찾지 못함"
   },
   "S:BRK.B:2026-12-14": {
    "none": 1,
-   "tries": 1,
-   "at": "12/16 10:20 KST",
-   "why": "제공된 기사 제목은 버핏 관련 칼럼뿐이고 그날 계기를 찾지 못함"
+   "tries": 2,
+   "at": "12/19 10:18 KST",
+   "why": "검색하지 못함"
   },
   "S:MOD:2026-12-15": {
    "none": 1,
-   "tries": 1,
-   "at": "12/16 10:20 KST",
-   "why": "제공된 기사 제목에 원인이 없고 주택 관련주 검색에서도 MOD 계기를 찾지 못함"
+   "tries": 2,
+   "at": "12/19 10:18 KST",
+   "why": "검색하지 못함"
   },
   "S:WDC:2026-12-14": {
    "k": "JPMorgan 메모리 강세 전망",
@@ -7503,9 +7509,9 @@
   },
   "S:GE:2026-12-16": {
    "none": 1,
-   "tries": 1,
-   "at": "12/17 10:18 KST",
-   "why": "GE Aerospace 12/16 하락 원인을 검색했으나 해당일 기사를 찾지 못함"
+   "tries": 2,
+   "at": "12/19 10:18 KST",
+   "why": "검색하지 못함"
   },
   "E:ARKG:2026-12-16": {
    "k": "생명과학 도구주 반등",
@@ -7789,30 +7795,236 @@
   },
   "S:LLY:2026-12-16": {
    "none": 1,
-   "tries": 1,
-   "at": "12/18 10:19 KST",
-   "why": "Lilly 12/16 news and EU Foundayo approval searched three times. Coverage gave no clear cause for the"
+   "tries": 2,
+   "at": "12/19 10:18 KST",
+   "why": "Foundayo EU 승인 후 소폭 하락만 확인되고 원인은 불명확"
   },
   "E:XME:2026-12-17": {
    "none": 1,
    "tries": 1,
    "at": "12/18 10:19 KST",
    "why": "XME and the main metals names (FCX, NUE) searched twice for 12/17. No article tied the metals and mi"
+  },
+  "E:DRAM:2026-12-18": {
+   "k": "Micron 가이던스 실망",
+   "ev": "Micron 이 분기 매출 전망을 시장 예상치 근처로 내 메모리주가 함께 내림",
+   "src": [
+    {
+     "t": "CNBC 12/18 주요 종목",
+     "u": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html"
+    },
+    {
+     "t": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/19 10:18 KST"
+  },
+  "E:KRE:2026-12-18": {
+   "k": "대형은행 투자의견 상향",
+   "ev": "Oppenheimer 가 은행주를 outperform 으로 올려 Citi 와 Wells Fargo 가 2% 오름",
+   "src": [
+    {
+     "t": "CNBC 12/18 주요 종목",
+     "u": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/19 10:18 KST"
+  },
+  "S:GEV:2026-12-16": {
+   "k": "배당 2배 인상",
+   "ev": "GE Vernova 가 분기 배당을 0.50달러에서 1.00달러로 올리고 AI 전력주가 반등함",
+   "src": [
+    {
+     "t": "24/7 Wall St",
+     "u": "https://247wallst.com/investing/2026/12/16/ge-vernova-doubles-its-dividend-for-the-second-time-in-12-months/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/19 10:18 KST"
+  },
+  "S:APP:2026-12-18": {
+   "k": "목표가 상향과 신규 매수",
+   "ev": "Evercore ISI 가 목표가를 600달러로 올리고 Mizuho 가 outperform 으로 시작함",
+   "src": [
+    {
+     "t": "CNBC 12/18 주요 종목",
+     "u": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/19 10:18 KST"
+  },
+  "S:PEP:2026-12-14": {
+   "k": "CEO 교체 검토 보도",
+   "ev": "WSJ 가 이사회의 Laguarta 후임 검토와 병입사업 재프랜차이즈 논의를 보도함",
+   "src": [
+    {
+     "t": "Fortune",
+     "u": "https://fortune.com/2026/12/16/pepsico-ceo-wife-meetings-succession-planning-stock/"
+    },
+    {
+     "t": "Finimize",
+     "u": "https://finimize.com/content/pepsicos-stock-popped-on-talk-of-a-ceo-change"
+    }
+   ],
+   "by": "claude",
+   "at": "12/19 10:18 KST"
+  },
+  "S:TSM:2026-12-17": {
+   "k": "텍사스 신규 팹 발표",
+   "ev": "TSMC 가 텍사스 Brazos 카운티에 226억달러 반도체 단지를 짓기로 하고 장비주가 동반 상승함",
+   "src": [
+    {
+     "t": "Stocktwits",
+     "u": "https://stocktwits.com/news-articles/markets/equity/tsmc-selects-texas-for-22-6-b-chip-campus-ceo-wei-cites-immense-market-demand-for-advanced-silicon/cNdG4o4RaTR"
+    }
+   ],
+   "by": "claude",
+   "at": "12/19 10:18 KST"
+  },
+  "S:MAS:2026-12-15": {
+   "k": "주택경기 지표 부진",
+   "ev": "NAHB 주택시장지수가 24 로 2012년 4월 이후 최저를 기록하고 건설주가 내림",
+   "src": [
+    {
+     "t": "TheStreet",
+     "u": "https://pro.thestreet.com/market-commentary/homebuilder-sentiment-slips-to-15-year-low-as-nahb-flags-warning-sign-for-2027"
+    }
+   ],
+   "by": "claude",
+   "at": "12/19 10:18 KST"
+  },
+  "E:XME:2026-12-18": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "철강 급등 원인 검색 2회에서 12/18 기사 없음"
+  },
+  "E:MAGS:2026-12-18": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "12/18 시장 총평 검색에서 매그니피센트 7 원인을 찾지 못함"
+  },
+  "E:XLRE:2026-12-17": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "12/17 시장 총평 기사를 찾지 못함"
+  },
+  "S:PRAX:2026-12-18": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "CRL 은 12/15 장 마감 후 발표라 12/18 하락 원인은 확인 못함"
+  },
+  "S:AAPL:2026-12-17": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "검색에서 Apple 개별 원인을 찾지 못함"
+  },
+  "S:CLF:2026-12-18": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "ABL 연장 공시만 확인되고 철강주 동반 급등 원인은 못 찾음"
+  },
+  "S:AMZN:2026-12-17": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "개별 원인을 찾지 못함"
+  },
+  "S:PLTR:2026-12-17": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "12/17 기사를 찾지 못함"
+  },
+  "S:MSFT:2026-12-16": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "12/16 보합 원인 기사를 찾지 못함"
+  },
+  "S:NUE:2026-12-18": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "철강 급등 원인 검색에서 12/18 기사를 못 찾음"
+  },
+  "S:RTX:2026-12-17": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "검색하지 못함"
+  },
+  "S:HD:2026-12-14": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "검색하지 못함"
+  },
+  "S:KAP:2026-12-16": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "검색하지 못함"
+  },
+  "S:TMO:2026-12-16": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "12/16 급등 원인 기사를 찾지 못함"
+  },
+  "S:RGLD:2026-12-18": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "검색하지 못함"
+  },
+  "S:VLO:2026-12-17": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "검색하지 못함"
+  },
+  "S:HONA:2026-12-16": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "검색하지 못함"
+  },
+  "S:SSW:2026-12-14": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "검색하지 못함"
+  },
+  "S:SPG:2026-12-15": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "검색하지 못함"
+  },
+  "S:WMT:2026-12-14": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "소송 기사만 있고 원인 확정 못함"
+  },
+  "S:AMT:2026-12-16": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/19 10:18 KST",
+   "why": "검색하지 못함"
   }
  },
  "runs": [
-  [
-   "11/25 10:19 KST",
-   24,
-   3,
-   16,
-   "ok",
-   32,
-   0,
-   34,
-   "claude-sonnet-5-5",
-   0.811
-  ],
   [
    "11/26 10:19 KST",
    24,
@@ -8040,6 +8252,18 @@
    25,
    "claude-sonnet-5-5",
    0.59
+  ],
+  [
+   "12/19 10:18 KST",
+   40,
+   8,
+   26,
+   "ok",
+   24,
+   2,
+   28,
+   "claude-sonnet-5-5",
+   0.667
   ]
  ]
 }

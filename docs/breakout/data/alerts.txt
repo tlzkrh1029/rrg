@@ -1,14 +1,12 @@
-돌파 지도 2026-12-17 (USD 기준, 직전 종가)
-켜진 칸 20일 33/279 (12%) · 55일 15 · 52주 7 · 사상 최고 2 · 이탈 73 · 실패 6
+돌파 지도 2026-12-18 (USD 기준, 직전 종가)
+켜진 칸 20일 42/278 (15%) · 55일 17 · 52주 9 · 사상 최고 5 · 이탈 60 · 실패 4
 
 새 돌파 (1일째)
-  사상 최고: BBIO(XBI)*
-  52주: AMT(XLRE), SYRE(XBI)*, CDNA(GNOM)*
-  55일: AVGO(XLK·SMH)*, CSCO(XLK)*, DORL(TAN)*
-  20일: PLTR(XLK·IGV), CEG(XLU), PLD(XLRE)*, EQIX(XLRE)*, ORCL(IGV)*, SNPS(IGV)*, CDNS(IGV)*, TWST(ARKG)*, TEM(ARKG)*, STX(DRAM)*, NVT(GRID)*, RUN(TAN)
+  사상 최고: CSCO(XLK)*, PANW(XLK·IGV)*, ARE(URA)*
+  55일: VZ(XLC)*
+  20일: AMZN(XLY), T(XLC), TXN(SMH)*, FTNT(IGV)*
   * SPY 대비로도 켜진 칸
-새 이탈 (1일째)
-  55일 바닥: STLD(XLB·XME)
-블록 알림 (20일): XLB ▼5/10 이탈
+오늘 실패한 돌파: SYRE(XBI, 52주), SYRE(XBI, 55일)
+블록 알림 (20일): XLK 5/10 켜짐 · IGV 6/10 켜짐
 
 https://tlzkrh1029.github.io/rrg/breakout/

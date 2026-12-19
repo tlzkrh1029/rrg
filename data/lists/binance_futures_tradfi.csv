@@ -70,11 +70,11 @@ ETNUSDT,ETN,USDT,EQUITY,TradFi,US,ETN,constituents,stock,ETN,"Eaton Corporation,
 EWJUSDT,EWJ,USDT,EQUITY,TradFi,US,EWJ,constituents,etf,EWJ,iShares MSCI Japan Index Fund,etf,TRADING,2026-03-19
 EWTUSDT,EWT,USDT,EQUITY,TradFi,US,EWT,constituents,etf,EWT,iShares MSCI Taiwan ETF,etf,TRADING,2026-06-01
 EWYUSDT,EWY,USDT,EQUITY,TradFi,US,EWY,constituents,etf,EWY,iShares MSCI South Korea ETF,etf,TRADING,2026-03-16
-EWZSUSDT,EWZS,USDT,EQUITY,TradFi,US,EWZS,baseAsset,etf,EWZS,iShares MSCI Brazil Small-Cap ETF,etf,TRADING,2026-10-29
+EWZSUSDT,EWZS,USDT,EQUITY,TradFi,US,EWZS,constituents,etf,EWZS,iShares MSCI Brazil Small-Cap ETF,etf,TRADING,2026-10-29
 EWZUSDT,EWZ,USDT,EQUITY,TradFi,US,EWZ,constituents,etf,EWZ,iShares MSCI Brazil ETF,etf,TRADING,2026-06-10
 FLEXUSDT,FLEX,USDT,EQUITY,TradFi,US,FLEX,constituents,stock,FLEX,Flex Ltd. - Ordinary Shares,stock,TRADING,2026-07-02
 FLNCUSDT,FLNC,USDT,EQUITY,TradFi,US,FLNC,constituents,stock,FLNC,"Fluence Energy, Inc. - Class A Common Stock",stock,TRADING,2026-05-18
-FRHCUSDT,FRHC,USDT,EQUITY,TradFi,US,FRHC,baseAsset,stock,FRHC,Freedom Holding Corp. - Common Stock,stock,TRADING,2026-11-12
+FRHCUSDT,FRHC,USDT,EQUITY,TradFi,US,FRHC,constituents,stock,FRHC,Freedom Holding Corp. - Common Stock,stock,TRADING,2026-11-12
 FTNTUSDT,FTNT,USDT,EQUITY,TradFi,US,FTNT,constituents,stock,FTNT,"Fortinet, Inc. - Common Stock",stock,TRADING,2026-12-17
 FWDIUSDT,FWDI,USDT,EQUITY,TradFi,US,FWDI,constituents,stock,FWDI,"Forward Industries, Inc. - Common Stock",stock,TRADING,2026-07-09
 GDXUSDT,GDX,USDT,EQUITY,TradFi,US,GDX,constituents,etf,GDX,VanEck Gold Miners ETF,etf,TRADING,2026-08-17
@@ -169,12 +169,14 @@ SKUUUSDT,SKUU,USDT,EQUITY,TradFi,US,SKUU,constituents,etf,SKUU,GraniteShares 2x 
 SMCIUSDT,SMCI,USDT,EQUITY,TradFi,US,SMCI,constituents,stock,SMCI,"Super Micro Computer, Inc. - Common Stock",stock,TRADING,2026-06-22
 SMHUSDT,SMH,USDT,EQUITY,TradFi,US,SMH,constituents,etf,SMH,VanEck Semiconductor ETF,etf,TRADING,2026-07-29
 SMRUSDT,SMR,USDT,EQUITY,TradFi,US,SMR,constituents,stock,SMR,NuScale Power Corporation Class A Common Stock,stock,TRADING,2026-10-29
+SNDKUSDC,SNDK,USDC,EQUITY,TradFi,US,SNDK,constituents,stock,SNDK,Sandisk Corporation - Common Stock When-Issued,stock,PENDING_TRADING,2026-12-21
 SNDKUSDT,SNDK,USDT,EQUITY,TradFi,US,SNDK,constituents,stock,SNDK,Sandisk Corporation - Common Stock When-Issued,stock,TRADING,2026-04-07
 SNOWUSDT,SNOW,USDT,EQUITY,TradFi,US,SNOW,constituents,stock,SNOW,Snowflake Inc. Common Stock,stock,TRADING,2026-07-10
 SNPSUSDT,SNPS,USDT,EQUITY,TradFi,US,SNPS,constituents,stock,SNPS,"Synopsys, Inc. - Common Stock",stock,TRADING,2026-10-12
 SNXXUSDT,SNXX,USDT,EQUITY,TradFi,US,SNXX,constituents,etf,SNXX,Tradr 2X Long SNDK Daily ETF,etf,TRADING,2026-07-09
 SOFIUSDT,SOFI,USDT,EQUITY,TradFi,US,SOFI,constituents,stock,SOFI,"SoFi Technologies, Inc.  - Common Stock",stock,TRADING,2026-07-21
 SONYUSDT,SONY,USDT,EQUITY,TradFi,US,SONY,constituents,stock,SONY,Sony Group Corporation American Depositary Shares,stock,TRADING,2026-06-22
+SOXLUSDC,SOXL,USDC,EQUITY,TradFi,US,SOXL,constituents,etf,SOXL,Direxion Daily Semiconductor Bull 3X ETF,etf,PENDING_TRADING,2026-12-21
 SOXLUSDT,SOXL,USDT,EQUITY,TradFi,US,SOXL,constituents,etf,SOXL,Direxion Daily Semiconductor Bull 3X ETF,etf,TRADING,2026-05-15
 SOXSUSDT,SOXS,USDT,EQUITY,TradFi,US,SOXS,constituents,etf,SOXS,Direxion Daily Semiconductor Bear 3X ETF,etf,TRADING,2026-07-16
 SOXXUSDT,SOXX,USDT,EQUITY,TradFi,US,SOXX,constituents,etf,SOXX,iShares PHLX SOX Semiconductor Sector Index Fund,etf,TRADING,2026-11-18

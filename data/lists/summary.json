@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:06:06Z",
+  "generated_at": "2026-12-19T01:06:11Z",
   "binance_equity_catalog_error": null,
   "binance_spot_bstocks": {
     "count": 128,
@@ -15,29 +15,29 @@
     "missing_from_TRD_GRP_261": []
   },
   "binance_futures_tradfi": {
-    "count": 248,
+    "count": 250,
     "by_asset_class": {
-      "etf": 51,
-      "stock": 182,
+      "etf": 52,
+      "stock": 183,
       "unknown": 15
     },
     "exchange_info_source": "https://www.binance.com",
-    "exchange_info_server_time": "2026-12-18T01:01:02Z",
+    "exchange_info_server_time": "2026-12-18T10:57:25Z",
     "trading_but_not_in_exchange_info": [],
     "by_underlying_type": {
       "CN_EQUITY": 2,
-      "EQUITY": 216,
+      "EQUITY": 218,
       "HK_EQUITY": 18,
       "KR_EQUITY": 8,
       "TW_EQUITY": 4
     }
   },
   "hyperliquid_hip3_stocks": {
-    "count": 162,
+    "count": 163,
     "by_asset_class": {
       "etf": 26,
       "stock": 121,
-      "unknown": 15
+      "unknown": 16
     },
     "uncategorized_coins": [
       "xyz:ACN",
@@ -54,7 +54,8 @@
       "io:EWY",
       "io:AMD",
       "io:SOXS",
-      "io:SOXL"
+      "io:SOXL",
+      "io:MSFT"
     ],
     "uncategorized_kept": [
       "xyz:ACN",
@@ -69,7 +70,8 @@
       "xyz:KRE",
       "io:AMD",
       "io:SOXS",
-      "io:SOXL"
+      "io:SOXL",
+      "io:MSFT"
     ],
     "manual_references": [
       "io:EWY"
@@ -77,7 +79,7 @@
     "dex_errors": {},
     "annotation_errors": [],
     "by_dex": {
-      "io": 22,
+      "io": 23,
       "para": 24,
       "xyz": 116
     }
@@ -118,15 +120,13 @@
         "TSMCUSDT"
       ],
       "nasdaq_vs_binance_catalog": [],
-      "us_ticker_not_confirmed": [
-        "EWZSUSDT",
-        "FRHCUSDT"
-      ],
+      "us_ticker_not_confirmed": [],
       "trading_but_not_in_exchange_info": []
     },
     "hyperliquid_hip3_stocks": {
       "unknown": [
         "io:AMD",
+        "io:MSFT",
         "io:SOXL",
         "io:SOXS",
         "io:TCNT",
@@ -156,7 +156,8 @@
         "xyz:KRE",
         "io:AMD",
         "io:SOXS",
-        "io:SOXL"
+        "io:SOXL",
+        "io:MSFT"
       ],
       "dex_errors": {},
       "annotation_errors": []

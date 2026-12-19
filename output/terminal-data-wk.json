@@ -1,10 +1,10 @@
 {
  "asof": "2026-12-11",
- "first_date": "2024-12-19",
- "days": 496,
+ "first_date": "2024-12-20",
+ "days": 495,
  "weeks": 104,
- "generated_at": "2026-12-18T01:07:59Z",
- "price_generated_at": "2026-12-18T01:07:05Z",
+ "generated_at": "2026-12-19T01:07:51Z",
+ "price_generated_at": "2026-12-19T01:07:02Z",
  "source": [
   "yahoo"
  ],

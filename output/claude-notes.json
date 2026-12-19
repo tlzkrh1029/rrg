@@ -1,124 +1,112 @@
 {
- "asof": "2026-12-17",
- "at": "12/18 10:19 KST",
+ "asof": "2026-12-18",
+ "at": "12/19 10:18 KST",
  "etfs": {
   "ARKG": {
    "text": [
-    "11/24 Sanofi가 Insmed를 약 410억 달러에 인수하기로 하면서 바이오 업종 전반에 인수합병 기대가 붙었습니다. 12/16에는 별다른 회사 발표 없이 TXG가 약 15%, TWST가 약 12% 오르는 생명과학 도구주 동반 반등이 있었습니다.",
-    "GH는 12/2 D3 Bio와 3년 협력을 발표한 날 6.4% 올랐습니다. 반면 같은 기간 기준인 XLV는 시장 전반이 흔들린 12/10 급락 영향을 함께 받았습니다."
+    "12/16에 생명과학 도구주가 함께 올랐고 ARKG의 최대 비중 종목인 TXG가 15%, TWST가 12% 급등했습니다.",
+    "보도에서는 이 두 회사에 주가를 설명할 별도의 회사 소식이 없었다고 밝혔고, 같은 날 DHR도 바이오프로세싱과 도구 업종의 회복 기대로 올랐다고 전했습니다."
    ],
    "src": [
     {
-     "t": "Yahoo Finance, 생명과학 도구주 반등",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/10x-genomics-soars-15-life-192540435.html"
+     "t": "TIKR 12/16 도구주 반등",
+     "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
     },
     {
-     "t": "Trefis, Guardant Health D3 Bio 협력",
-     "u": "https://www.trefis.com/stock/gh/articles/631059/why-is-guardant-health-stock-going-up/2026-12-03"
-    },
-    {
-     "t": "GEN, Sanofi Insmed 인수",
-     "u": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/"
+     "t": "TradingKey 12/16 DHR",
+     "u": "https://www.tradingkey.com/news/market-movers/262351654-market-movers-dhr-20261216"
     }
    ],
-   "kick": "유전체 도구주 반등"
+   "kick": "생명과학 도구주 반등"
   },
   "XBI": {
    "text": [
-    "11/24 Sanofi가 Insmed를 주당 175달러, 총 410억 달러 현금으로 인수하겠다고 발표했습니다. 올해 최대 규모의 바이오 인수로, 인수합병 물결과 12월 학회 시즌 기대가 겹치며 XBI가 11/17 이후 2주 만에 13% 올랐습니다.",
-    "같은 기간 XLV는 대형 제약주 약세로 뒤처졌고, 12/7 Lilly의 retatrutide 비교 임상 발표 이후에도 LLY 주가는 오르지 못했습니다."
+    "11/24에 Sanofi가 Insmed를 주당 175달러, 총 410억 달러 현금으로 인수하기로 발표했습니다.",
+    "XBI에서 기여가 컸던 INSM이 이 인수 발표의 대상이어서 바이오 업종 전반의 인수합병 기대가 커졌습니다."
    ],
    "src": [
     {
-     "t": "Fierce Biotech, Sanofi Insmed 인수",
+     "t": "Fierce Biotech",
      "u": "https://www.fiercebiotech.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers"
     },
     {
-     "t": "Finviz, 바이오 ETF 2주 13% 상승",
-     "u": "https://finviz.com/news/429708/biotech-etf-gains-13-in-two-weeks-as-decembers-medical-meetings-near"
-    },
-    {
-     "t": "STAT, 2027 바이오 전망",
-     "u": "https://www.statnews.com/2026/12/10/biotech-outlook-2027-clinical-trials-to-watch/"
+     "t": "Sanofi 6-K 보도자료",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001121404/000119312526473314/d130092dex991.htm"
     }
    ],
-   "kick": "Sanofi-Insmed 인수"
+   "kick": "Sanofi의 Insmed 인수"
   },
   "GNOM": {
    "text": [
-    "GH가 11/30 5.7%, 12/2 D3 Bio와의 3년 협력 발표 당일 6.4% 오르며 GNOM 상승을 이끌었습니다. 12/16에는 별다른 회사 소식 없이 TXG가 약 15% 오르는 생명과학 도구주 동반 반등도 있었습니다.",
-    "바이오 업종 전체에도 11/24 Sanofi의 Insmed 인수 발표 이후 인수합병 기대가 퍼졌습니다."
+    "GNOM에서 TXG가 큰 기여를 했는데, TXG는 12/16에 도구주 반등으로 15% 급등했습니다.",
+    "보도에서는 TXG의 급등에 회사 고유의 소식이 없었다고 설명했고, 같은 날 TWST와 BRKR도 함께 올랐습니다."
    ],
    "src": [
     {
-     "t": "Trefis, Guardant Health 상승",
-     "u": "https://www.trefis.com/stock/gh/articles/631059/why-is-guardant-health-stock-going-up/2026-12-03"
+     "t": "TIKR 12/16 도구주 반등",
+     "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
     },
     {
-     "t": "Yahoo Finance, 생명과학 도구주 반등",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/10x-genomics-soars-15-life-192540435.html"
-    },
-    {
-     "t": "Fierce Biotech, Sanofi Insmed 인수",
-     "u": "https://www.fiercebiotech.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers"
+     "t": "TradingKey 12/16 DHR",
+     "u": "https://www.tradingkey.com/news/market-movers/262351654-market-movers-dhr-20261216"
     }
    ],
-   "kick": "유전체 진단·도구주 강세"
+   "kick": "생명과학 도구주 반등"
   },
   "KRE": {
    "text": [
-    "11/27 자산 약 59억 달러의 United Fidelity Bank가 규제당국에 의해 폐쇄된 뒤 KRE는 7거래일 연속 하락했고, 12/11까지 하락이 10거래일로 이어졌습니다. 12/8에는 2년물 금리가 4.83%로 올라 장단기 금리차가 0.18%p까지 좁아져 순이자마진 부담이 커졌습니다.",
-    "12/9 연준이 금리를 0.25%p 올렸고, 1월 추가 인상 가능성도 반영됐습니다. Flagstar는 뉴욕 임대료 규제 아파트 대출 부실로 업종에서 가장 크게 하락했습니다."
+    "지역은행주는 11/27 이후 7거래일 연속 내렸습니다. 12/8에는 2년물 금리가 4.83%, 10년물이 5.01%로 둘의 격차가 0.18%p까지 좁아져 은행의 마진 부담이 커졌습니다.",
+    "12/9에 연준이 기준금리를 0.25%p 올려 4~4.25%로 정했고, 같은 기간 Flagstar의 뉴욕 임대료 규제 아파트 대출 연체 문제도 부각됐습니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St., 지역은행 7일 연속 하락",
+     "t": "24/7 Wall St",
      "u": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/"
     },
     {
-     "t": "Trefis, KRE 고점 대비 하락",
-     "u": "https://www.trefis.com/stock/kre/articles/632619/kre-down-16-from-high-what-past-drops-show/2026-12-10"
+     "t": "Builder 연준 인상 보도",
+     "u": "https://www.builderonline.com/money/fed-raises-rates-for-second-time-in-2026/"
     }
    ],
-   "kick": "은행 파산·금리 인상"
+   "kick": "금리 인상과 평탄한 수익률곡선"
   },
-  "XLE": {
+  "XHB": {
    "text": [
-    "12/11 WTI가 5.75% 내린 77.20달러, 브렌트가 6.00% 내린 84.77달러로 마감해 모두 8월 이후 최저가를 기록했습니다. 미 하원의 이란 전쟁 제한 표결과 Netanyahu 총리 퇴진이 유가에 붙어 있던 지정학 프리미엄을 줄였습니다.",
-    "이날 XOM은 5.26%, CVX는 5.53% 떨어져 4월 이후 가장 큰 하루 낙폭을 보였습니다. 이후에도 2027년 공급 과잉 우려가 유가를 눌렀습니다."
+    "연준은 12/9에 기준금리를 0.25%p 올려 4~4.25%로 정했고 2027년에도 긴축이 이어질 수 있다는 신호를 냈습니다.",
+    "미국주택건설업협회(NAHB)는 이번 인상이 이미 부담이 큰 주택 시장에 압력을 더한다고 밝혔습니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St., Exxon·Chevron 12/11 급락",
-     "u": "https://247wallst.com/investing/2026/12/12/exxon-and-chevron-stock-just-had-their-worst-day-since-the-tariff-crash/"
+     "t": "NAHB",
+     "u": "https://www.nahb.org/blog/2026/12/fed-rate-hike"
     },
     {
-     "t": "FXEmpire, 브렌트유 하락",
-     "u": "https://www.fxempire.com/forecasts/article/brent-crude-oil-falls-to-85-as-war-risk-fades-and-supply-returns-1652431"
+     "t": "NAHB Eye on Housing",
+     "u": "https://eyeonhousing.org/2026/12/fed-raises-rates-signals-tightening-in-2027-and-cuts-in-2028/"
     }
    ],
-   "kick": "유가 급락"
+   "kick": "연준 금리 인상"
   },
-  "XLF": {
+  "XLB": {
    "text": [
-    "12/9 연준이 금리를 0.25%p 올리고 2027년 추가 인상 가능성을 시사했습니다. 이어 12/10 11월 물가가 높게 나오자 S&P 500이 2.9% 떨어지는 급락장이 왔습니다.",
-    "XLF 최대 비중인 JPM은 한 달 새 약 11% 내렸고, 대형 은행 여덟 곳이 고점 대비 20% 하락해 약세장에 들어갔다는 보도가 나왔습니다. 11/27 지역은행 United Fidelity Bank 폐쇄도 금융주 심리에 부담을 줬습니다."
+    "12/9 연준의 금리 인상과 추가 긴축 신호 뒤인 12/10에 증시가 크게 내렸고, 소재 업종 ETF도 3.9% 하락했습니다.",
+    "같은 날 XLB 2위 비중 종목인 CRH는 6.6% 떨어져 최근 1년 중 가장 큰 일간 낙폭을 보였고, BNP Paribas Exane이 투자의견을 Neutral로 낮췄다는 보도가 있었습니다."
    ],
    "src": [
     {
-     "t": "TIKR, JPMorgan 한 달 11% 하락",
-     "u": "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up"
+     "t": "Trefis 12/11",
+     "u": "https://www.trefis.com/stock/crh/articles/634249/what-sent-crh-stock-sharply-lower/2026-12-11"
     },
     {
-     "t": "FinanceFeeds, 대형 은행주 약세장",
-     "u": "https://financefeeds.com/bank-stocks-bear-market-goldman-bofa-capital-one/"
+     "t": "Quiver Quant CRH",
+     "u": "https://www.quiverquant.com/news/Why+CRH+plc+%28CRH%29+Stock+Is+Down+Today"
     },
     {
-     "t": "Times Free Press, 12/10 S&P 500 급락",
-     "u": "https://www.timesfreepress.com/news/2026/dec/10/the-sp-500-sinks-2-9-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high/"
+     "t": "PBS 연준 인상",
+     "u": "https://www.pbs.org/newshour/economy/u-s-stocks-slip-after-the-fed-raises-interest-rate-hints-more-hikes-may-be-on-the-way"
     }
    ],
-   "kick": "금리 인상·은행주 약세"
+   "kick": "12/10 증시 급락"
   }
  },
  "stocks": {
@@ -138,69 +126,17 @@
   },
   "META": {
    "text": [
-    "META는 11/20에 AI 관련주 급락 속에 5.9% 내렸고 이는 5거래일 연속 하락의 일부였습니다. 11/23에는 Nvidia가 Jensen Huang을 CEO로 복귀시킨다는 소식에 AI 관련주가 반등하면서 약 6% 올랐습니다. 두 날 모두 META 개별 발표는 없었습니다.",
-    "12/7에는 META가 Muse(개인 AI 에이전트)를 EU에서 출시했다고 밝힌 날 3.98% 올라 650.60달러로 마감했고, 같은 날 Nasdaq은 1.49% 내렸습니다. Morgan Stanley는 같은 날 비중확대 의견과 목표가 720달러를 유지했습니다."
+    "12/11에 META는 5.85% 올라 687.34달러로 마감했고 한 주 상승폭은 약 10%였습니다. 같은 날 JPMorgan의 Doug Anmuth가 2027년 인터넷 업종 최선호주로 META를 꼽으며 목표가 775달러를 유지했고, AI 비서 Muse는 가입자 1,000만 명 이상으로 순조롭게 출발했다고 평가했습니다.",
+    "Muse가 12/11 전후 EU에서 출시되기도 했으나, 이 두 사건이 주가 상승의 원인이었다고 확인된 것은 아닙니다. 12/8에는 임원 지정 검토에 관한 8-K가 공시됐습니다."
    ],
    "src": [
     {
-     "t": "Trefis 11/23, META 하락",
-     "u": "https://www.trefis.com/articles/627808/what-explains-the-fall-in-meta-stock/2026-11-23"
-    },
-    {
-     "t": "StockStory·TIKR 11/23 AI주 반등",
-     "u": "https://www.tikr.com/blog/meta-soars-6-cipher-up-17-as-ai-stocks-rebound-with-jensen-huang-back-at-nvidia"
-    },
-    {
-     "t": "24/7 Wall St. 12/8, META 12/7 상승",
-     "u": "https://247wallst.com/investing/2026/12/08/meta-stock-jumped-4-on-a-day-the-nasdaq-sank-heres-why/"
+     "t": "24/7 Wall St 12/12",
+     "u": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/"
     }
    ],
-   "asof": "2026-12-11",
-   "at": "12/13 00:46 KST"
-  },
-  "TSM": {
-   "text": [
-    "11/25 미국 무역대표부의 새 관세 대상 목록에 대만이 오르면서 TSM ADR이 장중 약 7% 내렸다가 약 2% 하락으로 마감했고, 대만 증시에서도 TSMC가 장중 큰 폭으로 밀렸습니다. 다만 관세안은 반도체와 PC·서버 등을 제외한 것으로 전해졌고 공청회를 거쳐야 하는 제안 단계입니다.",
-    "12/4에는 TSMC가 룽탄 부지 승인 이후 대만 내 증설 부지를 다시 검토한다는 시장 소문이 보도되었습니다. 이번 주 하락은 이 소식과 반도체 업종 약세가 겹친 것으로 읽을 수 있습니다."
-   ],
-   "src": [
-    {
-     "t": "TIKR",
-     "u": "https://www.tikr.com/blog/trumps-new-tariffs-hit-taiwan-but-spare-its-chips-thats-good-news-for-tsmc-and-apple"
-    },
-    {
-     "t": "Tom's Hardware",
-     "u": "https://www.tomshardware.com/tech-industry/tsmc-and-foxconn-hit-hard-in-taiwan-following-trumps-tariffs-announcement"
-    },
-    {
-     "t": "CNA",
-     "u": "https://cna.com.tw/news/afe/202611250053.aspx"
-    }
-   ],
-   "asof": "2026-12-07",
-   "at": "12/08 10:19 KST"
-  },
-  "OKLO": {
-   "text": [
-    "Oklo는 11/11 자회사를 통해 HALEU 연료 공급계약을 맺었고 11/17 8-K로 공시했습니다.",
-    "12/1 BofA가 Aurora 아이다호 첫 가동 시점을 2028년에서 2029년으로 미루며 목표가를 80달러에서 40달러로 낮췄고(투자의견 Buy 유지), UBS도 Aurora 일정이 2029년으로 늦어진다며 목표가를 내렸습니다. 이 일정 지연이 11/30 주와 12/7 주 약세의 배경입니다."
-   ],
-   "src": [
-    {
-     "t": "TIKR(BofA)",
-     "u": "https://www.tikr.com/blog/could-oklo-actually-climb-85-after-bank-of-america-halved-its-target-or-is-bofa-totally-wrong"
-    },
-    {
-     "t": "TIKR(UBS)",
-     "u": "https://www.tikr.com/blog/ubs-just-cut-its-oklo-target-from-41-to-26"
-    },
-    {
-     "t": "Stocktwits",
-     "u": "https://stocktwits.com/news-articles/markets/equity/oklo-stock-ubs-cuts-price-target-but-this-government-backed-nuclear-project-could-be-key-catalyst/cZMO4h2RBar"
-    }
-   ],
-   "asof": "2026-12-07",
-   "at": "12/08 10:19 KST"
+   "asof": "2026-12-18",
+   "at": "12/19 10:18 KST"
   },
   "FTNT": {
    "text": [
@@ -219,28 +155,6 @@
    ],
    "asof": "2026-12-16",
    "at": "12/17 10:18 KST"
-  },
-  "SN": {
-   "text": [
-    "SharkNinja는 11/4 3분기 매출이 21.2% 늘었다고 발표하며 연간 매출 성장률 가이던스를 16~17%에서 18~19%로 올렸습니다. 마진 개선에는 IEEPA 관세 환급이 크게 반영되었습니다.",
-    "11/23 S&P 500 편입이 발표되었고(12/2 AES 대신 편입), 주가는 그날 6% 올랐습니다. 이 소식이 11/23 주와 11/30 주 상승의 배경입니다."
-   ],
-   "src": [
-    {
-     "t": "SharkNinja 3분기 보도자료(SEC)",
-     "u": "https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm"
-    },
-    {
-     "t": "Boston Globe",
-     "u": "https://www.bostonglobe.com/2026/11/27/business/needham-based-sharkninja-joins-ranks-sp-500/"
-    },
-    {
-     "t": "Trefis",
-     "u": "https://www.trefis.com/stock/sn/articles/628642/why-is-sharkninja-stock-going-up/2026-11-25"
-    }
-   ],
-   "asof": "2026-12-07",
-   "at": "12/08 10:19 KST"
   },
   "LLY": {
    "text": [
@@ -263,28 +177,6 @@
    ],
    "asof": "2026-12-17",
    "at": "12/18 10:19 KST"
-  },
-  "SNDK": {
-   "text": [
-    "Sandisk는 11/20 NAND 가격 전망이 약해졌다는 TrendForce 분석과 AI 인프라주 약세 속에 내렸고, 11/16 주 28.4% 하락으로 이어졌습니다. 12/2 CEO는 데이터센터 고객이 장기계약 중심이라며 현물가 우려를 일축했습니다.",
-    "12/7에는 Goldman이 목표가를 250달러에서 180달러로 낮추고(Buy 유지) 중국 YMTC의 NAND 출하 증가와 가격 우려가 겹치며 주가가 약 12% 내렸습니다."
-   ],
-   "src": [
-    {
-     "t": "TradingView(GuruFocus)",
-     "u": "https://www.tradingview.com/news/gurufocus:2bd84840c094b:0-sandisk-stocks-fall-11-87-as-goldman-cuts-target-on-nand-pricing-worries/"
-    },
-    {
-     "t": "IBTimes",
-     "u": "https://www.ibtimes.com.au/sandisk-shares-fall-memory-price-chinese-competition-1879984"
-    },
-    {
-     "t": "Motley Fool",
-     "u": "https://fool.com/investing/2026/11/20/why-sandisk-stock-dropped-again-today"
-    }
-   ],
-   "asof": "2026-12-07",
-   "at": "12/08 10:19 KST"
   },
   "NVDA": {
    "text": [
@@ -350,25 +242,29 @@
   },
   "TSLA": {
    "text": [
-    "12/3 주주총회가 열렸고, 12/7에 Tesla와 SpaceX는 합병 협상을 끝냈다고 밝혔습니다. 양측 특별위원회가 합병 후 가치 산정에 합의하지 못했고, CNBC 보도로는 Tesla 주가에 10~30% 프리미엄을 두는 방안이 논의됐지만 간극이 좁혀지지 않았습니다.",
-    "이 소식이 12/7 주의 −15.3% 하락과 이어지며, 앞선 11/23 주의 +15.7% 반등은 합병 기대가 커졌던 시기와 겹칩니다."
+    "12/3 주주총회 결과가 12/4에 8-K로 공시됐고, 12/7에는 SpaceX와의 결합을 검토하던 이사회 특별위원회가 조건에 합의하지 못해 해산됐다는 8-K가 나왔습니다. 이 소식 뒤 TSLA는 시간외에서 약 8% 내렸고, 12/7 주 −15.0%로 이어졌습니다.",
+    "12/15에는 EU 회원국들이 'Tesla Assisted Driving'(구 FSD Supervised)을 지지하는 투표를 했고, 최종 결정은 1월로 예정돼 있습니다. 12/14 주에는 +12.6% 반등했고 12/15 당일 상승폭은 1~2%로 보도됐습니다."
    ],
    "src": [
     {
-     "t": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+     "t": "AI Chat Daily",
+     "u": "https://www.aichatdaily.com/ai-business/tesla-spacex-end-merger-talks-combined-robotics-xai"
     },
     {
-     "t": "NBC News",
-     "u": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248"
+     "t": "Fourweekmba",
+     "u": "https://fourweekmba.com/ai-what-teslas-dissolved-special-committee-means-for-spacex/"
     },
     {
-     "t": "InvestmentNews (Reuters 인용)",
-     "u": "https://www.investmentnews.com/equities/spacex-tesla-merger-talks-collapse-as-valuation-gap-sinks-megadeal/269343"
+     "t": "InvestingLive 12/15",
+     "u": "https://investinglive.com/stocks/tesla-wins-eu-vote-on-assisted-driving-after-three-concessions-final-nod-due-in-january/"
+    },
+    {
+     "t": "Finviz 12/15 EU 지지",
+     "u": "https://finviz.com/news/433486/tesla-gains-eu-member-state-backing-for-wider-rollout-of-assisted-driving-technology"
     }
    ],
-   "asof": "2026-12-10",
-   "at": "12/11 10:18 KST"
+   "asof": "2026-12-18",
+   "at": "12/19 10:18 KST"
   },
   "MOD": {
    "text": [
@@ -394,21 +290,17 @@
   },
   "CCJ": {
    "text": [
-    "Cameco는 3분기에 Key Lake 공장의 정비 기간이 길어져 생산이 줄고 비용이 늘면서 조정 순손실 C$2백만을 기록했고, 연간 생산 가이던스를 19.5~20.5백만 파운드로 좁혔습니다. 이 소식과 US$10억 규모의 신규 주식 매각 프로그램이 알려지며 11/16 주의 −18.0% 하락과 이어집니다.",
-    "Westinghouse 지분 몫의 조정 EBITDA는 15% 늘어 C$143백만이었고, 12월에는 Westinghouse IPO 가치를 따지는 기사가 이어졌습니다."
+    "12/17에 Cameco는 2027년 1월 1일자 경영진 개편을 6-K로 공시했습니다. Grant Isaac은 사장 겸 COO에서 사장으로, Dale Clark은 COO로, Lloyd Rowson은 최고 프로젝트 책임자로 각각 보직이 바뀝니다.",
+    "CEO Tim Gitzel은 후계 승계 계획의 일환이라고 설명했습니다. 이번 주 +6.7% 상승의 원인으로 이 발표를 직접 연결한 보도는 찾지 못했습니다."
    ],
    "src": [
     {
-     "t": "TIKR (Cameco 3분기)",
-     "u": "https://www.tikr.com/blog/cameco-slides-after-a-c2-million-q3-loss-as-westinghouse-holds-the-greatest-growth-potential"
-    },
-    {
-     "t": "RTTNews",
-     "u": "https://www.rttnews.com/3706590/cameco-9-month-profit-falls-narrows-fy26-guidance.aspx"
+     "t": "Cameco 6-K 12/17",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001009001/000119312526501004/d39882dex991.htm"
     }
    ],
-   "asof": "2026-12-10",
-   "at": "12/11 10:18 KST"
+   "asof": "2026-12-18",
+   "at": "12/19 10:18 KST"
   },
   "TWST": {
    "text": [
@@ -430,21 +322,25 @@
   },
   "APP": {
    "text": [
-    "AppLovin은 12/1에 Susquehanna가 Positive 의견과 목표가 550달러로 분석을 시작하면서 오른 데 이어, 12/8에는 Stifel이 Buy 의견과 550달러 목표가로 분석을 시작하며 Meta와 함께 최선호주로 꼽았습니다.",
-    "같은 12/8에 Culper Research가 AppLovin 공매도 포지션을 공개하며 전자상거래 광고 성장이 사기성 온라인 상점에서 나온다고 주장했습니다. CEO는 같은 날 콘퍼런스에서 다음 모델 전면 적용을 2027년 우선과제로 말했습니다."
+    "12/16에 APP는 Criteo를 주당 27.50달러 현금, 지분가치 약 15억 달러에 인수하겠다는 구속력 있는 제안을 냈고, Criteo와 풋옵션 계약을 체결했습니다(8-K). Criteo가 풋옵션을 행사하면 APP가 합병 계약을 맺어야 합니다.",
+    "APP는 소비자 광고 사업을 넓히려는 목적이라고 밝혔고, Wedbush는 2027년 조정 EBITDA 마진이 일시적으로 낮아질 수 있다고 언급했습니다. 12/18에는 델라웨어 법인 전환 관련 8-K도 공시됐습니다."
    ],
    "src": [
     {
-     "t": "TIKR (Stifel 개시, Culper)",
-     "u": "https://www.tikr.com/blog/applovin-soars-10-on-stifel-top-pick-call-as-ceo-touts-model-update-a-new-period-of-prosperity"
+     "t": "Digiday",
+     "u": "https://digiday.com/media-buying/applovin-makes-formal-1-5-billion-offer-for-criteo-after-years-of-takeover-specluation/"
     },
     {
-     "t": "TIKR (Susquehanna 개시)",
-     "u": "https://www.tikr.com/blog/applovin-soars-6-on-bullish-susquehanna-initiation-with-550-price-target"
+     "t": "AppLovin 8-K 보도자료",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001751008/000119312526498548/d175026dex991.htm"
+    },
+    {
+     "t": "Adweek",
+     "u": "https://www.adweek.com/commerce/applovin-makes-15b-binding-cash-offer-for-criteo/"
     }
    ],
-   "asof": "2026-12-10",
-   "at": "12/11 10:18 KST"
+   "asof": "2026-12-18",
+   "at": "12/19 10:18 KST"
   },
   "NEE": {
    "text": [
@@ -952,22 +848,31 @@
    ],
    "asof": "2026-12-17",
    "at": "12/18 10:19 KST"
+  },
+  "MAS": {
+   "text": [
+    "12/9에 Truist가 MAS의 투자의견을 Buy에서 Hold로 낮추고 목표가를 90달러에서 80달러로 내렸습니다.",
+    "같은 날 Wells Fargo는 Overweight를 유지하며 목표가를 98달러로 올렸지만, 12/7 주(−5.5%)에 이어 12/14 주에도 주가는 하락했습니다. 12/9에는 연준이 금리를 0.25%p 올려 주택 관련주 전반에 부담이 있었습니다."
+   ],
+   "src": [
+    {
+     "t": "Defense World 12/10",
+     "u": "https://www.defenseworld.net/2026/12/10/masco-nysemas-stock-moved-down-to-hold-by-truist-financial.html"
+    },
+    {
+     "t": "Daily Political 12/11",
+     "u": "https://www.dailypolitical.com/2026/12/11/masco-nysemas-cut-to-hold-at-truist-financial.html"
+    },
+    {
+     "t": "NAHB",
+     "u": "https://www.nahb.org/blog/2026/12/fed-rate-hike"
+    }
+   ],
+   "asof": "2026-12-18",
+   "at": "12/19 10:18 KST"
   }
  },
  "runs": [
-  [
-   "11/25 10:19 KST",
-   6,
-   6,
-   6,
-   6,
-   "ok",
-   34,
-   0,
-   36,
-   "claude-sonnet-5-5",
-   0.835
-  ],
   [
    "11/26 10:19 KST",
    6,
@@ -1214,6 +1119,19 @@
    30,
    "claude-sonnet-5-5",
    0.651
+  ],
+  [
+   "12/19 10:18 KST",
+   6,
+   6,
+   6,
+   5,
+   "ok",
+   24,
+   4,
+   30,
+   "claude-sonnet-5-5",
+   0.649
   ]
  ]
 }
