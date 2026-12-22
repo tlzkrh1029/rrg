@@ -1,112 +1,118 @@
 {
- "asof": "2026-12-18",
- "at": "12/19 10:18 KST",
+ "asof": "2026-12-21",
+ "at": "12/22 10:19 KST",
  "etfs": {
   "ARKG": {
    "text": [
-    "12/16에 생명과학 도구주가 함께 올랐고 ARKG의 최대 비중 종목인 TXG가 15%, TWST가 12% 급등했습니다.",
-    "보도에서는 이 두 회사에 주가를 설명할 별도의 회사 소식이 없었다고 밝혔고, 같은 날 DHR도 바이오프로세싱과 도구 업종의 회복 기대로 올랐다고 전했습니다."
+    "12/16에 생명과학 도구주가 한꺼번에 올라 TXG가 15%, TWST가 12% 상승했고 Bruker도 6% 올랐습니다. 이날 두 회사에는 시세를 설명할 만한 공시가 없었고, TWST가 제시한 2027 회계연도 매출 가이던스(5억5천만~5억6천만 달러)와 학계 수요 회복 기대가 배경으로 거론됐습니다."
    ],
    "src": [
     {
-     "t": "TIKR 12/16 도구주 반등",
+     "t": "TIKR 12/16 생명과학 도구주",
      "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
     },
     {
-     "t": "TradingKey 12/16 DHR",
-     "u": "https://www.tradingkey.com/news/market-movers/262351654-market-movers-dhr-20261216"
+     "t": "Trefis TXG 12/17",
+     "u": "https://www.trefis.com/stock/txg/articles/635862/what-next-for-10x-genomics-stock-after-the-jump/2026-12-17"
     }
    ],
    "kick": "생명과학 도구주 반등"
-  },
-  "XBI": {
-   "text": [
-    "11/24에 Sanofi가 Insmed를 주당 175달러, 총 410억 달러 현금으로 인수하기로 발표했습니다.",
-    "XBI에서 기여가 컸던 INSM이 이 인수 발표의 대상이어서 바이오 업종 전반의 인수합병 기대가 커졌습니다."
-   ],
-   "src": [
-    {
-     "t": "Fierce Biotech",
-     "u": "https://www.fiercebiotech.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers"
-    },
-    {
-     "t": "Sanofi 6-K 보도자료",
-     "u": "https://www.sec.gov/Archives/edgar/data/0001121404/000119312526473314/d130092dex991.htm"
-    }
-   ],
-   "kick": "Sanofi의 Insmed 인수"
   },
   "GNOM": {
    "text": [
-    "GNOM에서 TXG가 큰 기여를 했는데, TXG는 12/16에 도구주 반등으로 15% 급등했습니다.",
-    "보도에서는 TXG의 급등에 회사 고유의 소식이 없었다고 설명했고, 같은 날 TWST와 BRKR도 함께 올랐습니다."
+    "12/17에 Merck와 Moderna가 방광암 백신 임상 2상 INTerpath-005가 사전에 정한 중간 효능 기준을 충족했다고 발표했고, MRNA는 그날 9.6% 올라 마감했습니다. 12/16에는 생명과학 도구주 반등으로 TXG도 15% 올랐습니다."
    ],
    "src": [
     {
-     "t": "TIKR 12/16 도구주 반등",
-     "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
+     "t": "BioWorld",
+     "u": "https://www.bioworld.com/articles/736032"
     },
     {
-     "t": "TradingKey 12/16 DHR",
-     "u": "https://www.tradingkey.com/news/market-movers/262351654-market-movers-dhr-20261216"
+     "t": "Finviz Moderna 급등",
+     "u": "https://finviz.com/news/434682/moderna-shares-rise-more-than-31-as-bladder-cancer-vaccine-trial-with-merck-meets-interim-efficacy-threshold"
+    },
+    {
+     "t": "TIKR 12/16 생명과학 도구주",
+     "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
     }
    ],
-   "kick": "생명과학 도구주 반등"
+   "kick": "Moderna 방광암 백신"
+  },
+  "XLC": {
+   "text": [
+    "META는 12/7에 AI 비서 Muse를 EU 전역에 출시한 뒤 12/11에 5.9% 올랐고, 12/17에는 AI 낙관론이 되살아난 기술주 반등 속에 3.8% 올랐습니다. APP도 AI·광고기술주가 반등한 날 9% 올랐습니다."
+   ],
+   "src": [
+    {
+     "t": "Gotrade META 12/11",
+     "u": "https://www.heygotrade.com/en/news/meta-meta-stock-news-december-14-2026/"
+    },
+    {
+     "t": "Gotrade META 12/17",
+     "u": "https://www.heygotrade.com/en/news/meta-meta-stock-news-december-18-2026/"
+    },
+    {
+     "t": "TIKR AppLovin",
+     "u": "https://www.tikr.com/blog/applovin-soars-9-trade-desk-up-6-as-zacks-sees-ai-stocks-showing-encouraging-signs-of-life"
+    }
+   ],
+   "kick": "META 반등과 AI 광고주"
   },
   "KRE": {
    "text": [
-    "지역은행주는 11/27 이후 7거래일 연속 내렸습니다. 12/8에는 2년물 금리가 4.83%, 10년물이 5.01%로 둘의 격차가 0.18%p까지 좁아져 은행의 마진 부담이 커졌습니다.",
-    "12/9에 연준이 기준금리를 0.25%p 올려 4~4.25%로 정했고, 같은 기간 Flagstar의 뉴욕 임대료 규제 아파트 대출 연체 문제도 부각됐습니다."
+    "Fed가 12/9에 정책금리 목표 범위를 4~4.25%로 0.25%p 올렸고 2027년에 추가 인상을 예상했습니다. 2년물과 10년물 금리 차가 0.20%p까지 좁아지고 사이버 보안 비용 부담까지 겹쳐 은행주가 12/15까지 사상 최장인 12거래일 연속 하락해 약세장에 들어갔습니다. 11/27에는 인디애나주 은행 한 곳이 파산하기도 했습니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St",
+     "t": "Wealth Professional",
+     "u": "https://www.wealthprofessional.ca/investments/equity-markets/a-record-12-day-losing-streak-drags-us-bank-stocks-into-a-bear-market/394278"
+    },
+    {
+     "t": "24/7 Wall St. 12/9",
      "u": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/"
     },
     {
-     "t": "Builder 연준 인상 보도",
-     "u": "https://www.builderonline.com/money/fed-raises-rates-for-second-time-in-2026/"
+     "t": "Trefis KRE",
+     "u": "https://www.trefis.com/stock/kre/articles/632619/kre-down-16-from-high-what-past-drops-show/2026-12-10"
     }
    ],
-   "kick": "금리 인상과 평탄한 수익률곡선"
+   "kick": "Fed 인상과 평탄 곡선"
+  },
+  "XLP": {
+   "text": [
+    "TGT는 12/2에 Roth Capital이, 12/10에 Goldman Sachs가 투자의견을 매도로 낮췄고, Roth는 관세 환급이 이익을 부풀렸다는 점을 이유로 들었습니다. WMT는 12/14에 5주 최저가로 내려앉았고, 연속 하락의 배경으로 29억 달러 규모 관세 환급 소송이 거론됐습니다. COST는 12/10에 분기 실적을 냈는데 순이익 증가에는 일회성 세금·관세 환급 이익이 크게 작용했습니다."
+   ],
+   "src": [
+    {
+     "t": "Tradingpedia 12/2",
+     "u": "https://www.tradingpedia.com/2026/12/02/target-shares-slip-on-sell-call-as-tariff-boost-fades/"
+    },
+    {
+     "t": "Tradingpedia 12/10 Goldman",
+     "u": "https://tradingpedia.com/2026/12/10/goldman-cuts-target-on-valuation-2027-earnings-risk"
+    },
+    {
+     "t": "StockAnalysis Costco 실적",
+     "u": "https://stockanalysis.com/news/costco-q1-fy2027-earnings/"
+    }
+   ],
+   "kick": "Target 매도 하향과 Walmart 약세"
   },
   "XHB": {
    "text": [
-    "연준은 12/9에 기준금리를 0.25%p 올려 4~4.25%로 정했고 2027년에도 긴축이 이어질 수 있다는 신호를 냈습니다.",
-    "미국주택건설업협회(NAHB)는 이번 인상이 이미 부담이 큰 주택 시장에 압력을 더한다고 밝혔습니다."
+    "Fed가 12/9에 금리를 0.25%p 올렸고 이튿날 모기지 평균금리가 7.23%로 12주 연속 7%를 웃돌았습니다. 12/10에는 CPI 발표와 맞물려 XHB가 3.78% 내렸고, 12월 NAHB 주택시장지수는 24로 2012년 4월 이후 가장 낮았습니다."
    ],
    "src": [
     {
-     "t": "NAHB",
-     "u": "https://www.nahb.org/blog/2026/12/fed-rate-hike"
+     "t": "24/7 Wall St. 12/11",
+     "u": "https://247wallst.com/investing/2026/12/11/mortgage-rates-climb-to-7-23-a-full-point-above-last-year/"
     },
     {
-     "t": "NAHB Eye on Housing",
-     "u": "https://eyeonhousing.org/2026/12/fed-raises-rates-signals-tightening-in-2027-and-cuts-in-2028/"
+     "t": "TheStreet NAHB",
+     "u": "https://pro.thestreet.com/market-commentary/homebuilder-sentiment-slips-to-15-year-low-as-nahb-flags-warning-sign-for-2027"
     }
    ],
-   "kick": "연준 금리 인상"
-  },
-  "XLB": {
-   "text": [
-    "12/9 연준의 금리 인상과 추가 긴축 신호 뒤인 12/10에 증시가 크게 내렸고, 소재 업종 ETF도 3.9% 하락했습니다.",
-    "같은 날 XLB 2위 비중 종목인 CRH는 6.6% 떨어져 최근 1년 중 가장 큰 일간 낙폭을 보였고, BNP Paribas Exane이 투자의견을 Neutral로 낮췄다는 보도가 있었습니다."
-   ],
-   "src": [
-    {
-     "t": "Trefis 12/11",
-     "u": "https://www.trefis.com/stock/crh/articles/634249/what-sent-crh-stock-sharply-lower/2026-12-11"
-    },
-    {
-     "t": "Quiver Quant CRH",
-     "u": "https://www.quiverquant.com/news/Why+CRH+plc+%28CRH%29+Stock+Is+Down+Today"
-    },
-    {
-     "t": "PBS 연준 인상",
-     "u": "https://www.pbs.org/newshour/economy/u-s-stocks-slip-after-the-fed-raises-interest-rate-hints-more-hikes-may-be-on-the-way"
-    }
-   ],
-   "kick": "12/10 증시 급락"
+   "kick": "Fed 인상과 모기지 7%"
   }
  },
  "stocks": {
@@ -222,24 +228,6 @@
    "asof": "2026-12-16",
    "at": "12/17 10:18 KST"
   },
-  "000660": {
-   "text": [
-    "000660은 11/24 미국 반도체 급락의 영향을 받은 뒤, 11/30 주에 12.9% 올랐습니다. 12/2에는 필라델피아 반도체지수가 하루 4.71% 오르고 외국인이 000660을 3,613억 원 순매수하면서 종가 129만 1천 원(+2.46%)을 기록했습니다.",
-    "장중에는 12거래일 만에 130만 원을 회복했지만 차익 실현으로 일부 반납했습니다."
-   ],
-   "src": [
-    {
-     "t": "경향신문, 12/2 SK hynix",
-     "u": "https://www.khan.co.kr/en/article/202612021719017"
-    },
-    {
-     "t": "Finviz, 11/24 반도체 급락",
-     "u": "https://finviz.com/news/427219/us-semiconductor-stocks-extend-losses-as-ai-investment-concerns-tariff-risks-and-rate-expectations-weigh-on-markets"
-    }
-   ],
-   "asof": "2026-12-08",
-   "at": "12/09 10:18 KST"
-  },
   "TSLA": {
    "text": [
     "12/3 주주총회 결과가 12/4에 8-K로 공시됐고, 12/7에는 SpaceX와의 결합을 검토하던 이사회 특별위원회가 조건에 합의하지 못해 해산됐다는 8-K가 나왔습니다. 이 소식 뒤 TSLA는 시간외에서 약 8% 내렸고, 12/7 주 −15.0%로 이어졌습니다.",
@@ -341,24 +329,6 @@
    ],
    "asof": "2026-12-18",
    "at": "12/19 10:18 KST"
-  },
-  "NEE": {
-   "text": [
-    "NextEra는 12/8 Dominion Energy와 함께 사우스캐롤라이나 합병 심사에서 감독 당국 사무국 등과 합의서를 체결했습니다. 주주 부담 고객 혜택 4억 9,900만 달러를 제공하고, 이 중 4억 9,400만 달러로 V.C. Summer 부과금을 앞당겨 끝내는 내용입니다.",
-    "합병은 668억 달러 규모이며 사우스캐롤라이나 공공서비스위원회의 승인 등 절차가 남아 있습니다. 12/4와 12/2에는 자회사 FPL이 채권을 발행했다는 공시가 있었습니다. 12/7 주의 −5.7% 하락에 대한 개별 원인은 확인하지 못했습니다."
-   ],
-   "src": [
-    {
-     "t": "Finviz (NextEra·Dominion 보도자료)",
-     "u": "https://finviz.com/news/431278/nextera-energy-and-dominion-energy-reach-south-carolina-agreement-and-stipulation-of-settlement-to-end-vc-summer-surcharge-early-and-restore-sceg"
-    },
-    {
-     "t": "Placera (보도자료 전문)",
-     "u": "https://www.placera.se/pressmeddelanden/dominion-energy-nextera-energy-and-dominion-energy-reach-south-carolina-agreement-and-stipulation-of-settlement-to-end-v-c-summer-surcharge-early-and-restore-sceg-20261208"
-    }
-   ],
-   "asof": "2026-12-10",
-   "at": "12/11 10:18 KST"
   },
   "XOM": {
    "text": [
@@ -870,22 +840,144 @@
    ],
    "asof": "2026-12-18",
    "at": "12/19 10:18 KST"
+  },
+  "CRM": {
+   "text": [
+    "Salesforce는 12/2 장 마감 후 3분기 실적을 발표했고, 매출은 116억 3천만 달러로 13% 늘었지만 4분기 cRPO 성장률을 3분기 15%에서 약 10%로 낮춰 제시했습니다. 다음 거래일 주가가 4.9% 내려 11/30 주와 12/7 주의 큰 하락으로 이어졌습니다.",
+    "12/16에는 KeyBanc의 Jackson Ader가 투자의견을 Underweight로 내리고 목표가를 145달러로 제시했으며, 그날 주가가 2.7% 내렸습니다. KeyBanc의 CIO 설문에서 Salesforce와 ServiceNow가 예산 삭감 1순위로 함께 꼽혔고, 에이전트가 시트 수를 줄일 가능성과 AI·보안 투자와의 예산 경쟁이 하향 이유로 제시됐습니다."
+   ],
+   "src": [
+    {
+     "t": "24/7 Wall St. 12/17",
+     "u": "https://247wallst.com/investing/2026/12/17/salesforce-stock-is-down-57-and-just-got-a-sell-rating/"
+    },
+    {
+     "t": "InsiderFinance KeyBanc",
+     "u": "https://www.insiderfinance.io/news/keybanc-downgrades-salesforce-to-underweight-145-target"
+    },
+    {
+     "t": "Stocktwits KeyBanc 하향",
+     "u": "https://stocktwits.com/news-articles/markets/equity/salesforce-can-t-catch-a-break-analyst-downgrades-crm-stock-and-finds-little-proof-agentforce-is-gaining-speed/cZmo1d2R7Vh"
+    }
+   ],
+   "asof": "2026-12-21",
+   "at": "12/22 10:19 KST"
+  },
+  "WMT": {
+   "text": [
+    "Walmart는 12/14에 5주 최저가인 123.26달러까지 내려갔고, 이후에도 연속 하락해 120달러대로 밀렸습니다. 한 보도는 연속 하락의 배경으로 29억 달러 규모 관세 환급 소송을 꼽았지만, 다른 뚜렷한 사건은 확인되지 않았습니다.",
+    "같은 기간 12/9 Fed 금리 인상과 소매·필수소비재주 전반의 약세가 겹쳐 11/30 주 −4.8%에 이어 주간 하락이 이어졌습니다."
+   ],
+   "src": [
+    {
+     "t": "Kotak Neo",
+     "u": "https://www.kotakneo.com/news/global-markets/walmart-stock-falls-for-fifth-session-as-2-9-billion-tariff-refund-lawsuit-raises-investor-concerns/"
+    },
+    {
+     "t": "Trading Economics",
+     "u": "https://tradingeconomics.com/wmt:us/news/609519"
+    },
+    {
+     "t": "MarketBeat 12/15",
+     "u": "https://www.marketbeat.com/instant-alerts/price-walmart-nasdaq-wmt-stock-falls-18-whats-next-2026-12-15/"
+    }
+   ],
+   "asof": "2026-12-21",
+   "at": "12/22 10:19 KST"
+  },
+  "AMZN": {
+   "text": [
+    "Amazon은 12/5에 Evercore ISI가 Outperform을 유지하며 목표가 335달러를 제시했고, 3분기 AWS 매출이 39.3% 늘어 약 5년 만에 가장 빠른 성장세를 보였다는 점이 주가의 근거로 거론됐습니다. 12/17에는 AI 낙관론이 되살아난 기술주 반등 속에 3.65% 올랐고, 12/18에도 2% 넘게 올라 12/14 주 +4.8%에 이어 이번 주 상승으로 이어졌습니다."
+   ],
+   "src": [
+    {
+     "t": "IBTimes AU",
+     "u": "https://www.ibtimes.com.au/amazon-shares-rise-aws-growth-ai-spending-1880974"
+    },
+    {
+     "t": "Yahoo Finance Evercore",
+     "u": "https://finance.yahoo.com/news/amazon-amzn-aws-momentum-strengthens-220708794.html"
+    },
+    {
+     "t": "Gotrade 12/17 기술주 반등",
+     "u": "https://www.heygotrade.com/en/news/meta-meta-stock-news-december-18-2026/"
+    }
+   ],
+   "asof": "2026-12-21",
+   "at": "12/22 10:19 KST"
+  },
+  "TGT": {
+   "text": [
+    "Target은 12/2에 Roth Capital이 투자의견을 매도로 낮췄습니다. Roth는 관세 환급이 올해 EPS의 4분의 1 넘게 차지해 내년에는 지속되기 어렵고, 3분기 광고 사업 성장이 둔화됐다고 지적했습니다.",
+    "12/10에는 Goldman Sachs도 매도로 낮추고 목표가를 138달러로 제시했으며, 그날 주가는 장 초반 3.8% 내렸습니다. 이 두 건이 12/7 주 −7.1%로 이어졌고 12/21 주 −4.6%의 약세 흐름으로 이어졌습니다."
+   ],
+   "src": [
+    {
+     "t": "Tradingpedia 12/2",
+     "u": "https://www.tradingpedia.com/2026/12/02/target-shares-slip-on-sell-call-as-tariff-boost-fades/"
+    },
+    {
+     "t": "Stocktwits Roth",
+     "u": "https://stocktwits.com/news-articles/markets/equity/tgt-stock-gets-a-downgrade-from-roth-capital-firm-warns-of-competitive-risks-from-decision-to-not-fully-reinvest-tariff-refunds/cN5T0GLR9pa"
+    },
+    {
+     "t": "Unusual Whales 12/10",
+     "u": "https://unusualwhales.com/news/target-downgraded-goldman-sachs-sell-2026-12-10"
+    },
+    {
+     "t": "Tradingpedia 12/10",
+     "u": "https://tradingpedia.com/2026/12/10/goldman-cuts-target-on-valuation-2027-earnings-risk"
+    }
+   ],
+   "asof": "2026-12-21",
+   "at": "12/22 10:19 KST"
+  },
+  "KLAC": {
+   "text": [
+    "KLA는 12월 초 UBS 콘퍼런스에서 CFO가 수주 잔고가 늘고 있고 2027년 웨이퍼 장비 시장이 2천억 달러를 넘을 것이라는 기존 전망을 유지하며 시장 성장률을 웃돌겠다고 밝혀 12/14 주 +7.5%의 상승 분위기를 이어갔습니다.",
+    "12/17에는 이사회가 Kirsten Spears를 사외이사로 선임하고 감사위원회에 배정했다는 8-K를 냈습니다. 12/21 주 −3.8% 하락에 대응하는 회사 고유의 뚜렷한 악재는 확인되지 않았습니다."
+   ],
+   "src": [
+    {
+     "t": "SEC 8-K",
+     "u": "https://www.sec.gov/Archives/edgar/data/0000319201/000119312526501779/d192295d8k.htm"
+    },
+    {
+     "t": "Quartr UBS 콘퍼런스",
+     "u": "https://quartr.com/events/kla-corporation-klac-30th-annual-ubs-global-technology-and-ai-conference_3YEyeON2"
+    },
+    {
+     "t": "Barchart JPMorgan 콘퍼런스",
+     "u": "https://www.barchart.com/story/news/2145478/kla-flags-stronger-chip-equipment-demand-rare-2027-visibility-at-jpmorgan-conference"
+    }
+   ],
+   "asof": "2026-12-21",
+   "at": "12/22 10:19 KST"
+  },
+  "688825": {
+   "text": [
+    "CXMT(长鑫科技)는 12/9 임시 주주총회에서 자사주 매입 금액 상한을 20억 위안에서 50억 위안으로 올리는 안을 통과시켰습니다. 12/15 저녁에는 25억~50억 위안을 집중매매로 사들이고 가격 상한을 주당 63.78위안으로 두는 매입 보고서를 공시했습니다.",
+    "회사는 11/6 종가 40.41위안까지 20거래일 연속 누적 20% 하락해 기업가치와 주주 권익 보호가 필요하다고 밝혔고, 12월 주가는 39~41위안대에서 움직였습니다. 12/14 주 +4.0%에 이은 12/21 주 −2.1%의 하락을 설명하는 별도 사건은 확인되지 않았습니다."
+   ],
+   "src": [
+    {
+     "t": "Eastmoney 12/15 공시",
+     "u": "https://wap.eastmoney.com/a/202612153956138624.html"
+    },
+    {
+     "t": "Jiemian",
+     "u": "https://m.jiemian.com/article/15451171.html"
+    },
+    {
+     "t": "Caiwen News",
+     "u": "https://www.caiwennews.com/article/1751028"
+    }
+   ],
+   "asof": "2026-12-21",
+   "at": "12/22 10:19 KST"
   }
  },
  "runs": [
-  [
-   "11/26 10:19 KST",
-   6,
-   5,
-   6,
-   5,
-   "ok",
-   25,
-   6,
-   33,
-   "claude-sonnet-5-5",
-   0.677
-  ],
   [
    "11/27 10:18 KST",
    0,
@@ -1132,6 +1224,19 @@
    30,
    "claude-sonnet-5-5",
    0.649
+  ],
+  [
+   "12/22 10:19 KST",
+   6,
+   6,
+   6,
+   6,
+   "ok",
+   25,
+   6,
+   33,
+   "claude-sonnet-5-5",
+   0.684
   ]
  ]
 }

@@ -1,134 +1,145 @@
 {
- "asof": "2026-12-18",
- "prev_asof": "2026-12-17",
+ "asof": "2026-12-21",
+ "prev_asof": "2026-12-18",
  "alerts": [
   {
    "type": "up",
    "H": "ath",
-   "key": "CSCO",
-   "name": "Cisco Systems, Inc.",
+   "key": "CDNA",
+   "name": "CareDx, Inc.",
    "etfs": [
-    "XLK"
+    "GNOM"
    ],
-   "over": 0.01515,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "ath",
-   "key": "PANW",
-   "name": "Palo Alto Networks, Inc.",
-   "etfs": [
-    "XLK",
-    "IGV"
-   ],
-   "over": 0.03468,
-   "spy": "lit",
-   "qqq": "near"
-  },
-  {
-   "type": "up",
-   "H": "ath",
-   "key": "ARE",
-   "name": "Aecon Group Inc.",
-   "etfs": [
-    "URA"
-   ],
-   "over": 0.0106,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "55",
-   "key": "VZ",
-   "name": "Verizon Communications Inc.",
-   "etfs": [
-    "XLC"
-   ],
-   "over": 0.02203,
+   "over": 0.01491,
    "spy": "lit",
    "qqq": "failed"
   },
   {
    "type": "up",
-   "H": "20",
-   "key": "AMZN",
-   "name": "Amazon.com, Inc.",
+   "H": "55",
+   "key": "GE",
+   "name": "GE Aerospace",
    "etfs": [
-    "XLY"
+    "XLI",
+    "ITA"
    ],
-   "over": 0.00724,
-   "spy": "near",
+   "over": 0.00875,
+   "spy": "quiet",
    "qqq": "none"
   },
   {
    "type": "up",
    "H": "20",
-   "key": "T",
-   "name": "AT&T Inc.",
+   "key": "TMO",
+   "name": "Thermo Fisher Scientific Inc.",
    "etfs": [
-    "XLC"
+    "XLV"
    ],
-   "over": 0.01766,
+   "over": 0.0111,
+   "spy": "lit",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "WMB",
+   "name": "The Williams Companies, Inc.",
+   "etfs": [
+    "XLE"
+   ],
+   "over": 0.00538,
+   "spy": "quiet",
+   "qqq": "quiet"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "VLO",
+   "name": "Valero Energy Corporation",
+   "etfs": [
+    "XLE",
+    "XOP"
+   ],
+   "over": 0.01155,
    "spy": "none",
    "qqq": "none"
   },
   {
    "type": "up",
    "H": "20",
-   "key": "TXN",
-   "name": "Texas Instruments Incorporated",
+   "key": "LHX",
+   "name": "L3Harris Technologies, Inc.",
    "etfs": [
-    "SMH"
+    "ITA"
    ],
-   "over": 0.01661,
-   "spy": "lit",
-   "qqq": "none"
+   "over": 0.008,
+   "spy": "none",
+   "qqq": "failed"
   },
   {
-   "type": "up",
-   "H": "20",
-   "key": "FTNT",
-   "name": "Fortinet, Inc.",
+   "type": "failed",
+   "H": "ath",
+   "key": "BBIO",
+   "name": "BridgeBio Pharma, Inc.",
    "etfs": [
-    "IGV"
+    "XBI"
    ],
-   "over": 0.0285,
-   "spy": "lit",
-   "qqq": "none"
+   "over": -0.02645
   },
   {
    "type": "failed",
    "H": "52w",
-   "key": "SYRE",
-   "name": "Spyre Therapeutics, Inc.",
+   "key": "BBIO",
+   "name": "BridgeBio Pharma, Inc.",
    "etfs": [
     "XBI"
    ],
-   "over": -0.0244
+   "over": -0.02645
   },
   {
    "type": "failed",
    "H": "55",
-   "key": "SYRE",
-   "name": "Spyre Therapeutics, Inc.",
+   "key": "BBIO",
+   "name": "BridgeBio Pharma, Inc.",
    "etfs": [
     "XBI"
    ],
-   "over": -0.0244
+   "over": -0.02645
+  },
+  {
+   "type": "failed",
+   "H": "55",
+   "key": "NOFR",
+   "name": "O.Y. Nofar Energy Ltd",
+   "etfs": [
+    "TAN"
+   ],
+   "over": -0.05741
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "BBIO",
+   "name": "BridgeBio Pharma, Inc.",
+   "etfs": [
+    "XBI"
+   ],
+   "over": -0.02645
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "NOFR",
+   "name": "O.Y. Nofar Energy Ltd",
+   "etfs": [
+    "TAN"
+   ],
+   "over": -0.05741
   },
   {
    "type": "block_on",
-   "etf": "XLK",
+   "etf": "XBI",
    "lit": 5,
-   "n": 10
-  },
-  {
-   "type": "block_on",
-   "etf": "IGV",
-   "lit": 6,
    "n": 10
   }
  ]

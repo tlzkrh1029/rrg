@@ -1,24 +1,25 @@
-📊 섹터 전환 터미널 · 2026-12-18 종가 기준
+📊 섹터 전환 터미널 · 2026-12-21 종가 기준
 
 전환순 상위 3 (1W·1M 평균 − 12M 백분위)
-  DRAM 메모리반도체: +77  [77/77/0/0/n/a]
-  URA 우라늄: +75  [82/68/5/5/0]
-  IGV 소프트웨어: +57  [86/86/41/91/29]
+  DRAM 메모리반도체: +80  [82/77/0/0/n/a]
+  URA 우라늄: +66  [64/68/5/5/0]
+  IGV 소프트웨어: +56  [86/73/55/91/24]
 
 주도 종목 (1W · 가장 크게 움직인 ETF 기여 %p · 킥)
-  ▲ TWST ARKG +2.41 · 생명과학 도구주 반등 (12/16 +14.4%)
-  ▲ TSLA XLY +2.07 · FSD 확대·로보택시 발언 (12/14 +3.8%)
-  ▲ TEM ARKG +1.83 · AI 관련주 반등 (12/17 +12.7%)
-  ▼ PRAX GNOM −1.19 · 이유 미확인 (12/18 −13.1%)
-  ▼ ABSI ARKG −1.10 · 탈모 중간 자료 실망 (12/15 −33.3%)
-  ▼ LLY XLV −0.74 · 이유 미확인 (12/16 −1.2%)
+  ▲ 005930 DRAM +0.99 · 이유 미확인 (12/21 +4.2%)
+  ▲ GE ITA +0.62 · ITA 와 같이
+  ▲ TWST ARKG +0.59 · 이유 미확인 (12/21 +6.6%)
+  ▼ TGT XLP −0.20 · 이유 미확인 (12/21 −4.6%)
+  ▼ MU DRAM −0.19 · 여러 날에 나뉨
+  ▼ KLAC SMH −0.18 · 중국 칩 수출통제법 (12/21 −3.8%)
 
 1단 RRG (섹터 ÷ SPY)
-  Leading: XLF XLV XLY XLP XLE XLU XLB XLRE
-  Improving: XLC XLI
+  Leading: XLF XLV XLY XLC XLP XLU XLB XLRE
+  Improving: XLI
+  Weakening: XLE
   Lagging: XLK
 스타일·집중도 (÷ SPY · 섹터 집계 제외)
-  MAGS 매그니피센트 7: Weakening (RS-Ratio 100.7, RS-Mom 99.3)  [78/43/30/65/36]
+  MAGS 매그니피센트 7: Weakening (RS-Ratio 100.6, RS-Mom 99.2)  [83/48/30/70/36]
 
 2단 RRG (하위 ETF ÷ 상위 섹터)
   XLK: SMH Lagging · IGV Leading · DRAM Lagging
@@ -30,12 +31,12 @@
   XLB: XME Lagging
 
 신호
-  ↗ XLK: SPY 비율 50일선 상향 돌파
-  ↑ XLK: 백분위 41점 상승 (6개월 → 1개월)
+  ↑ XLK: 백분위 32점 상승 (6개월 → 1개월)
   ↘ XLF: SPY 비율 50일선 하향 이탈
-  ↓ XLF: 백분위 50점 하락 (6개월 → 1개월)
+  ↓ XLF: 백분위 41점 하락 (6개월 → 1개월)
   ↘ XLV: SPY 비율 50일선 하향 이탈
-  ↓ XLV: 백분위 59점 하락 (6개월 → 1개월)
+  ↓ XLV: 백분위 54점 하락 (6개월 → 1개월)
+  ↘ XLP: SPY 비율 50일선 하향 이탈
   ↓ XLP: 백분위 59점 하락 (6개월 → 1개월)
   ↗ XLE: SPY 비율 200일선 상향 돌파
   ↓ XLE: 백분위 59점 하락 (6개월 → 1개월)
@@ -45,44 +46,35 @@
   ↓ XLB: 백분위 36점 하락 (6개월 → 1개월)
   ↑ SMH: 백분위 50점 상승 (6개월 → 1개월)
   ↗ IGV: SPY 비율 50일선 상향 돌파
+  ↗ GNOM: SPY 비율 50일선 상향 돌파
   ↗ ARKG: SPY 비율 50일선 상향 돌파
   ↘ XHB: SPY 비율 200일선 하향 이탈
   ↘ XHB: SPY 비율 50일선 하향 이탈
   ↑ URA: 백분위 63점 상승 (6개월 → 1개월)
   ↘ ITA: SPY 비율 200일선 하향 이탈
-  ↑ ITA: 백분위 32점 상승 (6개월 → 1개월)
+  ↑ ITA: 백분위 41점 상승 (6개월 → 1개월)
   ↘ DRAM: SPY 비율 50일선 하향 이탈
   ↑ DRAM: 백분위 77점 상승 (6개월 → 1개월)
   ↗ MAGS: SPY 비율 200일선 상향 돌파
 
-직전 빌드(2026-12-17) 대비 변화 (1W 백분위 높은 순, [1W/1M/3M/6M/12M])
-  SMH 반도체  [95/59/9/9/90]  Lagging vs XLK
-    · ↑ 백분위 50점 상승 (6개월 → 1개월)
-  XLK 기술  [91/64/23/23/76]  Lagging vs SPY
-    · ↗ SPY 비율 50일선 상향 돌파
-    · ↑ 백분위 41점 상승 (6개월 → 1개월)
-  URA 우라늄  [82/68/5/5/0]  Lagging vs XLE
-    · ↑ 백분위 63점 상승 (6개월 → 1개월)
-  MAGS 매그니피센트 7  [78/43/30/65/36]  Weakening vs SPY
-    · ↗ SPY 비율 200일선 상향 돌파
-  DRAM 메모리반도체  [77/77/0/0/n/a]  Lagging vs XLK
-    · ↘ SPY 비율 50일선 하향 이탈
-    · ↑ 백분위 77점 상승 (6개월 → 1개월)
-  XLE 에너지  [55/23/36/82/86]  Leading vs SPY
-    · ↗ SPY 비율 200일선 상향 돌파
-    · ↓ 백분위 59점 하락 (6개월 → 1개월)
-  XLF 금융  [27/14/50/64/33]  Leading vs SPY
-    · ↓ 백분위 50점 하락 (6개월 → 1개월)
-  ITA 항공우주·방산  [23/73/77/41/43]  Improving vs XLI
+직전 빌드(2026-12-18) 대비 변화 (1W 백분위 높은 순, [1W/1M/3M/6M/12M])
+  XLK 기술  [91/64/23/32/76]  Lagging vs SPY
     · ↑ 백분위 32점 상승 (6개월 → 1개월)
-  XLP 필수소비재  [18/18/100/77/67]  Leading vs SPY
-    · ↓ 백분위 59점 하락 (6개월 → 1개월)
-  XLV 헬스케어  [14/27/91/86/71]  Leading vs SPY
+  GNOM 유전체학  [77/91/32/95/95]  Lagging vs XLV
+    · ↗ SPY 비율 50일선 상향 돌파
+  XLC 커뮤니케이션  [73/95/73/77/29]  Leading vs SPY
+    · RRG Improving → Leading (vs SPY)
+  XLE 에너지  [59/23/59/82/90]  Weakening vs SPY
+    · RRG Leading → Weakening (vs SPY)
+  ITA 항공우주·방산  [45/82/91/41/43]  Improving vs XLI
+    · ↑ 백분위 41점 상승 (6개월 → 1개월)
+  XLF 금융  [41/18/68/59/38]  Leading vs SPY
+    · ↓ 백분위 41점 하락 (6개월 → 1개월)
+  XLV 헬스케어  [18/32/86/86/71]  Leading vs SPY
+    · ↓ 백분위 54점 하락 (6개월 → 1개월)
+  XLP 필수소비재  [5/9/95/68/67]  Leading vs SPY
     · ↘ SPY 비율 50일선 하향 이탈
-    · ↓ 백분위 59점 하락 (6개월 → 1개월)
-  XLB 소재  [9/9/59/45/57]  Leading vs SPY
-    · ↓ 백분위 36점 하락 (6개월 → 1개월)
 
-구성종목 상위 10 변화: XLB(+1/−1), IGV(+1/−1), XBI(+1/−1), GNOM(+1/−1), KRE(+1/−1), DRAM(+1/−1)
+구성종목 상위 10 변화: XLV(+1/−1), XLY(+1/−1), XLB(+1/−1), IGV(+1/−1), XBI(+6/−6), KRE(+8/−8), XHB(+6/−6), XME(+2/−2), DRAM(+1/−1)
 
 https://tlzkrh1029.github.io/rrg/#board

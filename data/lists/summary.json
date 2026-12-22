@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:06:11Z",
+  "generated_at": "2026-12-22T01:06:27Z",
   "binance_equity_catalog_error": null,
   "binance_spot_bstocks": {
     "count": 128,
@@ -15,41 +15,31 @@
     "missing_from_TRD_GRP_261": []
   },
   "binance_futures_tradfi": {
-    "count": 250,
+    "count": 256,
     "by_asset_class": {
-      "etf": 52,
-      "stock": 183,
+      "etf": 53,
+      "stock": 188,
       "unknown": 15
     },
     "exchange_info_source": "https://www.binance.com",
-    "exchange_info_server_time": "2026-12-18T10:57:25Z",
+    "exchange_info_server_time": "2026-12-22T01:01:02Z",
     "trading_but_not_in_exchange_info": [],
     "by_underlying_type": {
       "CN_EQUITY": 2,
-      "EQUITY": 218,
+      "EQUITY": 224,
       "HK_EQUITY": 18,
       "KR_EQUITY": 8,
       "TW_EQUITY": 4
     }
   },
   "hyperliquid_hip3_stocks": {
-    "count": 163,
+    "count": 167,
     "by_asset_class": {
-      "etf": 26,
-      "stock": 121,
-      "unknown": 16
+      "etf": 28,
+      "stock": 133,
+      "unknown": 6
     },
     "uncategorized_coins": [
-      "xyz:ACN",
-      "xyz:STX",
-      "xyz:SNOW",
-      "xyz:SMCI",
-      "xyz:SOXS",
-      "xyz:RBLX",
-      "xyz:WULF",
-      "xyz:COHR",
-      "xyz:APP",
-      "xyz:KRE",
       "mkts:BVIV",
       "io:EWY",
       "io:AMD",
@@ -58,16 +48,6 @@
       "io:MSFT"
     ],
     "uncategorized_kept": [
-      "xyz:ACN",
-      "xyz:STX",
-      "xyz:SNOW",
-      "xyz:SMCI",
-      "xyz:SOXS",
-      "xyz:RBLX",
-      "xyz:WULF",
-      "xyz:COHR",
-      "xyz:APP",
-      "xyz:KRE",
       "io:AMD",
       "io:SOXS",
       "io:SOXL",
@@ -79,9 +59,9 @@
     "dex_errors": {},
     "annotation_errors": [],
     "by_dex": {
-      "io": 23,
+      "io": 24,
       "para": 24,
-      "xyz": 116
+      "xyz": 119
     }
   },
   "review": {
@@ -120,7 +100,14 @@
         "TSMCUSDT"
       ],
       "nasdaq_vs_binance_catalog": [],
-      "us_ticker_not_confirmed": [],
+      "us_ticker_not_confirmed": [
+        "INTCUSDC",
+        "KORUUSDC",
+        "MUUSDC",
+        "NVDAUSDC",
+        "SKHYUSDC",
+        "SPCXUSDC"
+      ],
       "trading_but_not_in_exchange_info": []
     },
     "hyperliquid_hip3_stocks": {
@@ -130,30 +117,10 @@
         "io:SOXL",
         "io:SOXS",
         "io:TCNT",
-        "io:XIAOMI",
-        "xyz:ACN",
-        "xyz:APP",
-        "xyz:COHR",
-        "xyz:KRE",
-        "xyz:RBLX",
-        "xyz:SMCI",
-        "xyz:SNOW",
-        "xyz:SOXS",
-        "xyz:STX",
-        "xyz:WULF"
+        "io:XIAOMI"
       ],
       "nasdaq_vs_binance_catalog": [],
       "uncategorized_kept": [
-        "xyz:ACN",
-        "xyz:STX",
-        "xyz:SNOW",
-        "xyz:SMCI",
-        "xyz:SOXS",
-        "xyz:RBLX",
-        "xyz:WULF",
-        "xyz:COHR",
-        "xyz:APP",
-        "xyz:KRE",
         "io:AMD",
         "io:SOXS",
         "io:SOXL",

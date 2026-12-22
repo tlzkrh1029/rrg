@@ -14,7 +14,7 @@ ARMBUSDT,ARMB,USDT,ARM,ARM,stock,ARM,Arm Holdings plc - American Depositary Shar
 ARTYBUSDT,ARTYB,USDT,ARTY,iShares Future AI & Tech ETF（bStocks）,etf,ARTY,iShares Future AI & Tech ETF,etf,TRADING,1.143724879907118906
 ASMLBUSDT,ASMLB,USDT,ASML,ASML,stock,ASML,ASML Holding N.V. - New York Registry Shares,stock,TRADING,1.001120398374345428
 ASTSBUSDT,ASTSB,USDT,ASTS,AST SpaceMobile,stock,ASTS,"AST SpaceMobile, Inc. - Class A Common Stock",stock,TRADING,1
-AVGOBUSDT,AVGOB,USDT,AVGO,Broadcom,stock,AVGO,Broadcom Inc. - Common Stock,stock,TRADING,1.001269208611258122
+AVGOBUSDT,AVGOB,USDT,AVGO,Broadcom,stock,AVGO,Broadcom Inc. - Common Stock,stock,TRADING,1.002556554737011255
 AXTIBUSDT,AXTIB,USDT,AXTI,AXT,stock,AXTI,AXT Inc - Common Stock,stock,TRADING,1
 BABABUSDT,BABAB,USDT,BABA,Alibaba,stock,BABA,Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share,stock,TRADING,1
 BBBUSDT,BBB,USDT,BB,Blackberry（bStocks）,stock,BB,BlackBerry Limited Common Stock,stock,TRADING,1
@@ -92,7 +92,7 @@ POPMARTBUSDT,POPMARTB,USDT,09992,Pop Mart International Group Ltd (bStocks) - HK
 PYPLBUSDT,PYPLB,USDT,PYPL,Paypal,stock,PYPL,"PayPal Holdings, Inc. - Common Stock",stock,TRADING,1.003449673780801519
 QCOMBUSDT,QCOMB,USDT,QCOM,Qualcomm,stock,QCOM,QUALCOMM Incorporated - Common Stock,stock,TRADING,1.007652239796358677
 QNTBUSDT,QNTB,USDT,QNT,Quantinuum,stock,QNT,Quantinuum Inc. - Class A Common Stock,stock,TRADING,1
-QQQBUSDT,QQQB,USDT,QQQ,Invesco QQQ Trust,etf,QQQ,"Invesco QQQ Trust, Series 1",etf,TRADING,1.000724838657573033
+QQQBUSDT,QQQB,USDT,QQQ,Invesco QQQ Trust,etf,QQQ,"Invesco QQQ Trust, Series 1",etf,TRADING,1.001949675307729908
 RDDTBUSDT,RDDTB,USDT,RDDT,Reddit,stock,RDDT,"Reddit, Inc. Class A Common Stock",stock,TRADING,1
 RKLBBUSDT,RKLBB,USDT,RKLB,Rocket Lab,stock,RKLB,Rocket Lab Corporation - Common Stock,stock,TRADING,1
 SECZBUSDT,SECZB,USDT,SECZ,Securitize,stock,SECZ,Securitize Corp. Common Stock,stock,TRADING,1
@@ -101,7 +101,7 @@ SKDDBUSDT,SKDDB,USDT,SKDD,GraniteShares 2x Short SK Hynix Daily ETF,etf,SKDD,Gra
 SKHYBUSDT,SKHYB,USDT,SKHY,SK Hynix,stock,SKHY,SK hynix Inc. - American Depositary Shares,stock,TRADING,1.009126923205415225
 SKUUBUSDT,SKUUB,USDT,SKUU,GraniteShares 2x Long SK Hynix Daily ETF,etf,SKUU,GraniteShares 2x Long SK Hynix Daily ETF,etf,TRADING,1
 SMCIBUSDT,SMCIB,USDT,SMCI,Super Micro Computer,stock,SMCI,"Super Micro Computer, Inc. - Common Stock",stock,TRADING,1
-SMHBUSDT,SMHB,USDT,SMH,VanEck Semiconductor ETF,etf,SMH,VanEck Semiconductor ETF,etf,TRADING,1
+SMHBUSDT,SMHB,USDT,SMH,VanEck Semiconductor ETF,etf,SMH,VanEck Semiconductor ETF,etf,TRADING,1.001863235957020181
 SNDKBUSDT,SNDKB,USDT,SNDK,SanDisk,stock,SNDK,Sandisk Corporation - Common Stock When-Issued,stock,TRADING,8
 SNXXBUSDT,SNXXB,USDT,SNXX,Tradr 2X Long SNDK ETF,etf,SNXX,Tradr 2X Long SNDK Daily ETF,etf,TRADING,0.125
 SOXLBUSDT,SOXLB,USDT,SOXL,Semicon Bull 3X ETF,etf,SOXL,Direxion Daily Semiconductor Bull 3X ETF,etf,TRADING,1.000441939278863313

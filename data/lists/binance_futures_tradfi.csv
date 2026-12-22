@@ -94,6 +94,7 @@ IBITUSDT,IBIT,USDT,EQUITY,TradFi,US,IBIT,constituents,etf,IBIT,iShares Bitcoin T
 IBKRUSDT,IBKR,USDT,EQUITY,TradFi,US,IBKR,constituents,stock,IBKR,"Interactive Brokers Group, Inc. - Class A Common Stock",stock,TRADING,2026-10-21
 IBMUSDT,IBM,USDT,EQUITY,TradFi,US,IBM,constituents,stock,IBM,International Business Machines Corporation Common Stock,stock,TRADING,2026-06-03
 IGVUSDT,IGV,USDT,EQUITY,TradFi,US,IGV,constituents,etf,IGV,iShares Expanded Tech-Software Sector ETF,etf,TRADING,2026-11-18
+INTCUSDC,INTC,USDC,EQUITY,TradFi,US,INTC,baseAsset,stock,INTC,Intel Corporation - Common Stock,stock,PENDING_TRADING,2026-12-23
 INTCUSDT,INTC,USDT,EQUITY,TradFi,US,INTC,constituents,stock,INTC,Intel Corporation - Common Stock,stock,TRADING,2026-02-02
 INTWUSDT,INTW,USDT,EQUITY,TradFi,US,INTW,constituents,etf,INTW,GraniteShares 2x Long INTC Daily ETF,etf,TRADING,2026-07-09
 IONQUSDT,IONQ,USDT,EQUITY,TradFi,US,IONQ,constituents,stock,IONQ,"IonQ, Inc. Common Stock",stock,TRADING,2026-08-28
@@ -103,6 +104,7 @@ IWMUSDT,IWM,USDT,EQUITY,TradFi,US,IWM,constituents,etf,IWM,iShares Russell 2000 
 JNJUSDT,JNJ,USDT,EQUITY,TradFi,US,JNJ,constituents,stock,JNJ,Johnson & Johnson Common Stock,stock,TRADING,2026-11-20
 JPMUSDT,JPM,USDT,EQUITY,TradFi,US,JPM,constituents,stock,JPM,JP Morgan Chase & Co. Common Stock,stock,TRADING,2026-05-18
 KLACUSDT,KLAC,USDT,EQUITY,TradFi,US,KLAC,constituents,stock,KLAC,KLA Corporation  - Common Stock,stock,TRADING,2026-06-22
+KORUUSDC,KORU,USDC,EQUITY,TradFi,US,KORU,baseAsset,etf,KORU,Direxion Daily South Korea Bull 3X ETF,etf,PENDING_TRADING,2026-12-23
 KORUUSDT,KORU,USDT,EQUITY,TradFi,US,KORU,constituents,etf,KORU,Direxion Daily South Korea Bull 3X ETF,etf,TRADING,2026-06-22
 KOUSDT,KO,USDT,EQUITY,TradFi,US,KO,constituents,stock,KO,Coca-Cola Company (The) Common Stock,stock,TRADING,2026-08-06
 KSTRUSDT,KSTR,USDT,EQUITY,TradFi,US,KSTR,constituents,etf,KSTR,KraneShares China Technology & Semiconductor STAR 50 Index ETF,etf,TRADING,2026-07-02
@@ -123,6 +125,7 @@ MRVLUSDT,MRVL,USDT,EQUITY,TradFi,US,MRVL,constituents,stock,MRVL,"Marvell Techno
 MSFTUSDT,MSFT,USDT,EQUITY,TradFi,US,MSFT,constituents,stock,MSFT,Microsoft Corporation - Common Stock,stock,TRADING,2026-04-20
 MSTRUSDT,MSTR,USDT,EQUITY,TradFi,US,MSTR,constituents,stock,MSTR,Strategy Inc - Class A Common Stock,stock,TRADING,2026-02-09
 MSTUUSDT,MSTU,USDT,EQUITY,TradFi,US,MSTU,constituents,etf,MSTU,T-Rex 2X Long MSTR Daily Target ETF,etf,TRADING,2026-10-12
+MUUSDC,MU,USDC,EQUITY,TradFi,US,MU,baseAsset,stock,MU,"Micron Technology, Inc. - Common Stock",stock,PENDING_TRADING,2026-12-23
 MUUSDT,MU,USDT,EQUITY,TradFi,US,MU,constituents,stock,MU,"Micron Technology, Inc. - Common Stock",stock,TRADING,2026-04-07
 MUUUSDT,MUU,USDT,EQUITY,TradFi,US,MUU,constituents,etf,MUU,Direxion Daily MU Bull 2X ETF,etf,TRADING,2026-07-16
 MVLLUSDT,MVLL,USDT,EQUITY,TradFi,US,MVLL,constituents,etf,MVLL,GraniteShares 2x Long MRVL Daily ETF,etf,TRADING,2026-06-29
@@ -134,6 +137,7 @@ NKEUSDT,NKE,USDT,EQUITY,TradFi,US,NKE,constituents,stock,NKE,"Nike, Inc. Common 
 NOKUSDT,NOK,USDT,EQUITY,TradFi,US,NOK,constituents,stock,NOK,Nokia Corporation Sponsored American Depositary Shares,stock,TRADING,2026-06-01
 NOWUSDT,NOW,USDT,EQUITY,TradFi,US,NOW,constituents,stock,NOW,"ServiceNow, Inc. Common Stock",stock,TRADING,2026-06-03
 NUUSDT,NU,USDT,EQUITY,TradFi,US,NU,constituents,stock,NU,Nu Holdings Ltd. Class A Ordinary Shares,stock,TRADING,2026-11-12
+NVDAUSDC,NVDA,USDC,EQUITY,TradFi,US,NVDA,baseAsset,stock,NVDA,NVIDIA Corporation - Common Stock,stock,PENDING_TRADING,2026-12-23
 NVDAUSDT,NVDA,USDT,EQUITY,TradFi,US,NVDA,constituents,stock,NVDA,NVIDIA Corporation - Common Stock,stock,TRADING,2026-03-26
 NVDLUSDT,NVDL,USDT,EQUITY,TradFi,US,NVDL,constituents,etf,NVDL,GraniteShares 2x Long NVDA Daily ETF,etf,TRADING,2026-09-02
 NVDUSDT,NVD,USDT,EQUITY,TradFi,US,NVD,constituents,etf,NVD,GraniteShares 2x Short NVDA Daily ETF,etf,TRADING,2026-12-08
@@ -164,23 +168,25 @@ SECZUSDT,SECZ,USDT,EQUITY,TradFi,US,SECZ,constituents,stock,SECZ,Securitize Corp
 SHAZUSDT,SHAZ,USDT,EQUITY,TradFi,US,SHAZ,constituents,stock,SHAZ,"SharonAI Holdings, Inc. - Class A Common Stock",stock,TRADING,2026-07-21
 SHOPUSDT,SHOP,USDT,EQUITY,TradFi,US,SHOP,constituents,stock,SHOP,Shopify Inc. - Class A Subordinate Voting Shares,stock,TRADING,2026-08-17
 SKDDUSDT,SKDD,USDT,EQUITY,TradFi,US,SKDD,constituents,etf,SKDD,GraniteShares 2x Short SK Hynix Daily ETF,etf,TRADING,2026-08-25
+SKHYUSDC,SKHY,USDC,EQUITY,TradFi,US,SKHY,baseAsset,stock,SKHY,SK hynix Inc. - American Depositary Shares,stock,PENDING_TRADING,2026-12-23
 SKHYUSDT,SKHY,USDT,EQUITY,TradFi,US,SKHY,constituents,stock,SKHY,SK hynix Inc. - American Depositary Shares,stock,TRADING,2026-07-10
 SKUUUSDT,SKUU,USDT,EQUITY,TradFi,US,SKUU,constituents,etf,SKUU,GraniteShares 2x Long SK Hynix Daily ETF,etf,TRADING,2026-08-25
 SMCIUSDT,SMCI,USDT,EQUITY,TradFi,US,SMCI,constituents,stock,SMCI,"Super Micro Computer, Inc. - Common Stock",stock,TRADING,2026-06-22
 SMHUSDT,SMH,USDT,EQUITY,TradFi,US,SMH,constituents,etf,SMH,VanEck Semiconductor ETF,etf,TRADING,2026-07-29
 SMRUSDT,SMR,USDT,EQUITY,TradFi,US,SMR,constituents,stock,SMR,NuScale Power Corporation Class A Common Stock,stock,TRADING,2026-10-29
-SNDKUSDC,SNDK,USDC,EQUITY,TradFi,US,SNDK,constituents,stock,SNDK,Sandisk Corporation - Common Stock When-Issued,stock,PENDING_TRADING,2026-12-21
+SNDKUSDC,SNDK,USDC,EQUITY,TradFi,US,SNDK,constituents,stock,SNDK,Sandisk Corporation - Common Stock When-Issued,stock,TRADING,2026-12-21
 SNDKUSDT,SNDK,USDT,EQUITY,TradFi,US,SNDK,constituents,stock,SNDK,Sandisk Corporation - Common Stock When-Issued,stock,TRADING,2026-04-07
 SNOWUSDT,SNOW,USDT,EQUITY,TradFi,US,SNOW,constituents,stock,SNOW,Snowflake Inc. Common Stock,stock,TRADING,2026-07-10
 SNPSUSDT,SNPS,USDT,EQUITY,TradFi,US,SNPS,constituents,stock,SNPS,"Synopsys, Inc. - Common Stock",stock,TRADING,2026-10-12
 SNXXUSDT,SNXX,USDT,EQUITY,TradFi,US,SNXX,constituents,etf,SNXX,Tradr 2X Long SNDK Daily ETF,etf,TRADING,2026-07-09
 SOFIUSDT,SOFI,USDT,EQUITY,TradFi,US,SOFI,constituents,stock,SOFI,"SoFi Technologies, Inc.  - Common Stock",stock,TRADING,2026-07-21
 SONYUSDT,SONY,USDT,EQUITY,TradFi,US,SONY,constituents,stock,SONY,Sony Group Corporation American Depositary Shares,stock,TRADING,2026-06-22
-SOXLUSDC,SOXL,USDC,EQUITY,TradFi,US,SOXL,constituents,etf,SOXL,Direxion Daily Semiconductor Bull 3X ETF,etf,PENDING_TRADING,2026-12-21
+SOXLUSDC,SOXL,USDC,EQUITY,TradFi,US,SOXL,constituents,etf,SOXL,Direxion Daily Semiconductor Bull 3X ETF,etf,TRADING,2026-12-21
 SOXLUSDT,SOXL,USDT,EQUITY,TradFi,US,SOXL,constituents,etf,SOXL,Direxion Daily Semiconductor Bull 3X ETF,etf,TRADING,2026-05-15
 SOXSUSDT,SOXS,USDT,EQUITY,TradFi,US,SOXS,constituents,etf,SOXS,Direxion Daily Semiconductor Bear 3X ETF,etf,TRADING,2026-07-16
 SOXXUSDT,SOXX,USDT,EQUITY,TradFi,US,SOXX,constituents,etf,SOXX,iShares PHLX SOX Semiconductor Sector Index Fund,etf,TRADING,2026-11-18
 SPCXUSD1,SPCX,USD1,EQUITY,TradFi,US,SPCX,constituents,stock,SPCX,Space Exploration Technologies Corp. - Class A Common Stock,stock,TRADING,2026-07-20
+SPCXUSDC,SPCX,USDC,EQUITY,TradFi,US,SPCX,baseAsset,stock,SPCX,Space Exploration Technologies Corp. - Class A Common Stock,stock,PENDING_TRADING,2026-12-23
 SPCXUSDT,SPCX,USDT,EQUITY,TradFi,US,SPCX,constituents,stock,SPCX,Space Exploration Technologies Corp. - Class A Common Stock,stock,TRADING,2026-05-21
 SPYUSDT,SPY,USDT,EQUITY,TradFi,US,SPY,constituents,etf,SPY,State Street SPDR S&P 500 ETF Trust,etf,TRADING,2026-04-06
 SQQQUSDT,SQQQ,USDT,EQUITY,TradFi,US,SQQQ,constituents,etf,SQQQ,ProShares UltraPro Short QQQ,etf,TRADING,2026-06-29

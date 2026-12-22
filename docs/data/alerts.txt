@@ -1,31 +1,21 @@
-🔔 섹터 전환 터미널 · 2026-12-18 종가 · 변화 15건
+🔔 섹터 전환 터미널 · 2026-12-21 종가 · 변화 8건
 1W 백분위 높은 순 · [1W/1M/3M/6M/12M 백분위] · RRG 는 벤치마크 대비 국면
 
-SMH 반도체  [95/59/9/9/90]  Lagging vs XLK
-  · ↑ 백분위 50점 상승 (6개월 → 1개월)
-XLK 기술  [91/64/23/23/76]  Lagging vs SPY
-  · ↗ SPY 비율 50일선 상향 돌파
-  · ↑ 백분위 41점 상승 (6개월 → 1개월)
-URA 우라늄  [82/68/5/5/0]  Lagging vs XLE
-  · ↑ 백분위 63점 상승 (6개월 → 1개월)
-MAGS 매그니피센트 7  [78/43/30/65/36]  Weakening vs SPY
-  · ↗ SPY 비율 200일선 상향 돌파
-DRAM 메모리반도체  [77/77/0/0/n/a]  Lagging vs XLK
-  · ↘ SPY 비율 50일선 하향 이탈
-  · ↑ 백분위 77점 상승 (6개월 → 1개월)
-XLE 에너지  [55/23/36/82/86]  Leading vs SPY
-  · ↗ SPY 비율 200일선 상향 돌파
-  · ↓ 백분위 59점 하락 (6개월 → 1개월)
-XLF 금융  [27/14/50/64/33]  Leading vs SPY
-  · ↓ 백분위 50점 하락 (6개월 → 1개월)
-ITA 항공우주·방산  [23/73/77/41/43]  Improving vs XLI
+XLK 기술  [91/64/23/32/76]  Lagging vs SPY
   · ↑ 백분위 32점 상승 (6개월 → 1개월)
-XLP 필수소비재  [18/18/100/77/67]  Leading vs SPY
-  · ↓ 백분위 59점 하락 (6개월 → 1개월)
-XLV 헬스케어  [14/27/91/86/71]  Leading vs SPY
+GNOM 유전체학  [77/91/32/95/95]  Lagging vs XLV
+  · ↗ SPY 비율 50일선 상향 돌파
+XLC 커뮤니케이션  [73/95/73/77/29]  Leading vs SPY
+  · RRG Improving → Leading (vs SPY)
+XLE 에너지  [59/23/59/82/90]  Weakening vs SPY
+  · RRG Leading → Weakening (vs SPY)
+ITA 항공우주·방산  [45/82/91/41/43]  Improving vs XLI
+  · ↑ 백분위 41점 상승 (6개월 → 1개월)
+XLF 금융  [41/18/68/59/38]  Leading vs SPY
+  · ↓ 백분위 41점 하락 (6개월 → 1개월)
+XLV 헬스케어  [18/32/86/86/71]  Leading vs SPY
+  · ↓ 백분위 54점 하락 (6개월 → 1개월)
+XLP 필수소비재  [5/9/95/68/67]  Leading vs SPY
   · ↘ SPY 비율 50일선 하향 이탈
-  · ↓ 백분위 59점 하락 (6개월 → 1개월)
-XLB 소재  [9/9/59/45/57]  Leading vs SPY
-  · ↓ 백분위 36점 하락 (6개월 → 1개월)
 
 https://tlzkrh1029.github.io/rrg/#board

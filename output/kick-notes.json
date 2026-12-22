@@ -567,22 +567,6 @@
    "by": "claude",
    "at": "10/31 07:19 KST"
   },
-  "S:MRNA:2026-10-09": {
-   "k": "NIH 암 백신 구상",
-   "ev": "미국 정부가 국가 차원의 암 백신 사업을 추진한다는 보도가 나와 4년 만의 고점을 냈음",
-   "src": [
-    {
-     "t": "TIKR",
-     "u": "https://www.tikr.com/blog/moderna-stock-soared-14-as-nih-plans-covid-style-push-for-cancer-vaccines"
-    },
-    {
-     "t": "Journal Arta",
-     "u": "https://journalarta.com/en/2026/10/10/moderna-stock-jumps-planned-cancer-vaccine-effort/"
-    }
-   ],
-   "by": "claude",
-   "at": "10/31 07:19 KST"
-  },
   "S:AMZN:2026-10-29": {
    "k": "Alphabet 급락 여파",
    "ev": "Alphabet이 실적 부진으로 사상 최대 하락을 보여 기술주가 밀렸고 Amazon 실적도 앞두고 있었음",
@@ -8022,21 +8006,207 @@
    "tries": 1,
    "at": "12/19 10:18 KST",
    "why": "검색하지 못함"
+  },
+  "E:XLP:2026-12-21": {
+   "k": "기술주 쏠림에 방어주 소외",
+   "ev": "대형 기술주와 에너지가 오르는 동안 필수소비재가 시장을 밑돌았다고 시장 리뷰가 전함",
+   "src": [
+    {
+     "t": "Market Review: December 21, 2026 (Invest",
+     "u": "https://investrade.com/market-review-december-21-2026/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/22 10:19 KST"
+  },
+  "E:ITA:2026-12-21": {
+   "k": "방산·드론 계약 강세",
+   "ev": "Army 대드론 IDIQ 계약 등으로 방산·드론 종목이 함께 오른 것으로 전해짐",
+   "src": [
+    {
+     "t": "Market Review: December 21, 2026 (Invest",
+     "u": "https://investrade.com/market-review-december-21-2026/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/22 10:19 KST"
+  },
+  "E:SMH:2026-12-21": {
+   "k": "대중국 반도체 수출통제",
+   "ev": "상원이 중국 칩 수출통제 강화안을 통과시키고 하원 표결을 앞두자 장비주가 밀리고 반도체가 약세였음",
+   "src": [
+    {
+     "t": "Wall Street today, 12/21 (aktiencheck)",
+     "u": "https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026"
+    },
+    {
+     "t": "Market Review: December 21, 2026 (Invest",
+     "u": "https://investrade.com/market-review-december-21-2026/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/22 10:19 KST"
+  },
+  "S:KLAC:2026-12-21": {
+   "k": "중국 칩 수출통제법",
+   "ev": "상원의 중국 칩 수출통제 강화안 통과 뒤 하원 표결 전망에 반도체 장비주가 하락함",
+   "src": [
+    {
+     "t": "Wall Street today, 12/21 (aktiencheck)",
+     "u": "https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/22 10:19 KST"
+  },
+  "S:PRAX:2026-12-21": {
+   "k": "진전 진행 확인",
+   "ev": "Praxis가 본태성 떨림 신약 심사가 2027년 1월 29일 PDUFA 일정대로 진행 중이라고 밝힘",
+   "src": [
+    {
+     "t": "Praxis regulatory update (RTTNews)",
+     "u": "https://www.rttnews.com/3723569/praxis-provides-regulatory-update-on-ulixacaltamide-and-relutrigine-programs-stock-down.aspx"
+    }
+   ],
+   "by": "claude",
+   "at": "12/22 10:19 KST"
+  },
+  "S:GOOGL:2026-12-21": {
+   "k": "Gemini Helium 공개",
+   "ev": "Alphabet이 비용을 20~30% 줄인다는 새 AI 모델 Gemini Helium을 내놓아 대형 기술주 상승을 이끎",
+   "src": [
+    {
+     "t": "Market Review: December 21, 2026 (Invest",
+     "u": "https://investrade.com/market-review-december-21-2026/"
+    },
+    {
+     "t": "Wall Street today, 12/21 (aktiencheck)",
+     "u": "https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/22 10:19 KST"
+  },
+  "S:AMZN:2026-12-21": {
+   "k": "소형 원전 전력 계약",
+   "ev": "Amazon이 Vistra 원전에서 전력을 20년간 공급받고 소형 원자로를 추진한다고 보도됨",
+   "src": [
+    {
+     "t": "Amazon plans to back Vistra nuclear proj",
+     "u": "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania/"
+    },
+    {
+     "t": "Wall Street today, 12/21 (aktiencheck)",
+     "u": "https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/22 10:19 KST"
+  },
+  "E:GNOM:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "시장 마감 리뷰와 바이오 검색에서 유전체 ETF 전체를 움직인 원인을 찾지 못함"
+  },
+  "E:ARKG:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "시장 마감 리뷰와 바이오 검색에서 ARKG 상승 원인을 찾지 못함"
+  },
+  "E:XLRE:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "시장 마감 리뷰에 부동산 업종 언급이 없고 검색에서도 원인을 찾지 못함"
+  },
+  "S:TWST:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "Twist Bioscience 12/21 검색에서 당일 기사를 찾지 못함"
+  },
+  "S:TEM:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "Tempus AI 기사 제목만 있고 당일 상승 원인을 확인하지 못함"
+  },
+  "S:TGT:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "Target 12/21 하락 검색에서 당일 원인 기사를 찾지 못함"
+  },
+  "S:005930:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "삼성전자 검색에서 12월 당일 기사를 찾지 못함"
+  },
+  "S:285A:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "Kioxia 검색에서 12월 당일 기사를 찾지 못함"
+  },
+  "S:TJX:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "TJX 당일 하락 원인을 제목과 시장 리뷰에서 찾지 못함"
+  },
+  "S:688825:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "CXMT 당일 기사를 찾지 못함"
+  },
+  "S:NXE:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "NexGen 당일 기사를 찾아보지 못했고 원인 근거가 없음"
+  },
+  "S:000660:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "SK hynix 검색에서 12월 당일 기사를 찾지 못함"
+  },
+  "S:TSLA:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "당일 하락 원인을 제목과 시장 리뷰에서 확인하지 못함"
+  },
+  "S:AVGO:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "Broadcom 당일 상승 원인을 확인하지 못함"
+  },
+  "S:WMT:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "Walmart는 필수소비재 약세 속 보합이었고 별도 원인 기사를 찾지 못함"
+  },
+  "S:CLF:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "Cleveland-Cliffs 12월 당일 기사를 검색에서 찾지 못함"
+  },
+  "S:LIN:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/22 10:19 KST",
+   "why": "Linde 당일 원인을 제목과 검색에서 찾지 못함"
   }
  },
  "runs": [
-  [
-   "11/26 10:19 KST",
-   24,
-   2,
-   17,
-   "ok",
-   24,
-   0,
-   26,
-   "claude-sonnet-5-5",
-   0.603
-  ],
   [
    "11/27 10:18 KST",
    24,
@@ -8264,6 +8434,18 @@
    28,
    "claude-sonnet-5-5",
    0.667
+  ],
+  [
+   "12/22 10:19 KST",
+   24,
+   7,
+   17,
+   "ok",
+   12,
+   2,
+   16,
+   "claude-sonnet-5-5",
+   0.344
   ]
  ]
 }
