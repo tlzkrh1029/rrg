@@ -1,135 +1,94 @@
 {
- "asof": "2026-12-21",
- "at": "12/22 10:19 KST",
+ "asof": "2026-12-22",
+ "at": "12/23 10:19 KST",
  "etfs": {
   "ARKG": {
    "text": [
-    "12/16에 생명과학 도구주가 한꺼번에 올라 TXG가 15%, TWST가 12% 상승했고 Bruker도 6% 올랐습니다. 이날 두 회사에는 시세를 설명할 만한 공시가 없었고, TWST가 제시한 2027 회계연도 매출 가이던스(5억5천만~5억6천만 달러)와 학계 수요 회복 기대가 배경으로 거론됐습니다."
+    "12/16 에 생명과학 도구 업종이 함께 올라 TXG 가 15%, TWST 가 12% 급등했습니다.",
+    "해당 기사는 이날 두 회사에 주가를 설명할 만한 뚜렷한 회사 소식은 없었다고 적었습니다. TXG 는 UC 샌디에이고 암센터와 공동연구 협약을 발표했고, TWST 는 11월에 회계연도 2027 매출 가이던스로 5억 5,000만~5억 6,000만 달러를 제시한 상태였습니다."
    ],
    "src": [
     {
-     "t": "TIKR 12/16 생명과학 도구주",
-     "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
-    },
-    {
-     "t": "Trefis TXG 12/17",
-     "u": "https://www.trefis.com/stock/txg/articles/635862/what-next-for-10x-genomics-stock-after-the-jump/2026-12-17"
-    }
-   ],
-   "kick": "생명과학 도구주 반등"
-  },
-  "GNOM": {
-   "text": [
-    "12/17에 Merck와 Moderna가 방광암 백신 임상 2상 INTerpath-005가 사전에 정한 중간 효능 기준을 충족했다고 발표했고, MRNA는 그날 9.6% 올라 마감했습니다. 12/16에는 생명과학 도구주 반등으로 TXG도 15% 올랐습니다."
-   ],
-   "src": [
-    {
-     "t": "BioWorld",
-     "u": "https://www.bioworld.com/articles/736032"
-    },
-    {
-     "t": "Finviz Moderna 급등",
-     "u": "https://finviz.com/news/434682/moderna-shares-rise-more-than-31-as-bladder-cancer-vaccine-trial-with-merck-meets-interim-efficacy-threshold"
-    },
-    {
-     "t": "TIKR 12/16 생명과학 도구주",
+     "t": "TIKR, 12/16 생명과학 도구주 반등",
      "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
     }
    ],
-   "kick": "Moderna 방광암 백신"
+   "kick": "생명과학 도구주 급등"
   },
   "XLC": {
    "text": [
-    "META는 12/7에 AI 비서 Muse를 EU 전역에 출시한 뒤 12/11에 5.9% 올랐고, 12/17에는 AI 낙관론이 되살아난 기술주 반등 속에 3.8% 올랐습니다. APP도 AI·광고기술주가 반등한 날 9% 올랐습니다."
+    "12/11 에 META 가 JPMorgan 의 2027년 인터넷 선호주 3종목 선정 소식과 Meta Muse 앱의 EU 앱스토어 1위 보도에 힘입어 하루 5%대 올랐습니다. JPMorgan 은 목표가를 940달러에서 775달러로 낮췄지만 비중확대 의견은 유지했습니다.",
+    "이어 12/16 에 Meta 가 Muse Video 2 와 Muse Image 2 모델을 공개했고, 12/17 에도 기술주 반등 속에 META 가 3%대 올랐습니다."
    ],
    "src": [
     {
-     "t": "Gotrade META 12/11",
-     "u": "https://www.heygotrade.com/en/news/meta-meta-stock-news-december-14-2026/"
+     "t": "Stocktwits, JPMorgan 선호주 보도",
+     "u": "https://stocktwits.com/news-articles/markets/equity/meta-stock-jumps-as-jp-morgan-names-it-among-top-internet-picks-for-2027-muse-tops-eu-app-store-charts/cN580FaR9yD"
     },
     {
-     "t": "Gotrade META 12/17",
+     "t": "Trefis, 12/11 META 주가 움직임",
+     "u": "https://www.trefis.com/stock/meta/articles/634664/what-explains-friday-s-move-in-meta-stock/2026-12-14"
+    },
+    {
+     "t": "HeyGoTrade, 12/17 META",
      "u": "https://www.heygotrade.com/en/news/meta-meta-stock-news-december-18-2026/"
-    },
-    {
-     "t": "TIKR AppLovin",
-     "u": "https://www.tikr.com/blog/applovin-soars-9-trade-desk-up-6-as-zacks-sees-ai-stocks-showing-encouraging-signs-of-life"
     }
    ],
-   "kick": "META 반등과 AI 광고주"
+   "kick": "META 2027 선호주 선정"
+  },
+  "DRAM": {
+   "text": [
+    "MU 는 12/17 에 분기 실적이 시장 예상을 웃돌았고 다음 분기 매출 가이던스로 약 680억 달러를 제시했습니다. 다만 일부의 더 높은 기대에는 못 미쳐 12/18 에 MU, SNDK, SK hynix 가 모두 5% 넘게 떨어졌습니다.",
+    "1개월 전체로는 메모리 부족과 AI 수요에 대한 기대가 MU 와 SK hynix 를 끌어올렸고, 그 기대가 이번 실적 직후 조정을 받은 모습입니다."
+   ],
+   "src": [
+    {
+     "t": "Finviz, 미국 반도체주 하락과 Micron 전망",
+     "u": "https://finviz.com/news/435149/us-semiconductor-shares-decline-as-micron-revenue-outlook-overshadows-first-quarter-earnings-beat"
+    }
+   ],
+   "kick": "AI 메모리 수요 부각"
   },
   "KRE": {
    "text": [
-    "Fed가 12/9에 정책금리 목표 범위를 4~4.25%로 0.25%p 올렸고 2027년에 추가 인상을 예상했습니다. 2년물과 10년물 금리 차가 0.20%p까지 좁아지고 사이버 보안 비용 부담까지 겹쳐 은행주가 12/15까지 사상 최장인 12거래일 연속 하락해 약세장에 들어갔습니다. 11/27에는 인디애나주 은행 한 곳이 파산하기도 했습니다."
+    "Fed 가 12/9 에 금리를 올리고 2027년 추가 인상 두 차례를 시사하면서 장단기 금리차가 좁아졌고, 은행의 순이자마진 부담이 커졌습니다. 12/16 에 10년물 금리는 4.90%로 2년물보다 0.18%p 높은 수준이었습니다.",
+    "여기에 기술 장애가 늘면서 사이버 보안 비용 부담이 부각됐고, KRE 는 12/15 까지 12거래일 연속 하락해 고점 대비 20%를 넘는 약세장에 들어섰습니다. Goldman Sachs 의 Privorotsky 는 규모가 작은 은행일수록 우려가 크다고 말했습니다."
    ],
    "src": [
     {
-     "t": "Wealth Professional",
-     "u": "https://www.wealthprofessional.ca/investments/equity-markets/a-record-12-day-losing-streak-drags-us-bank-stocks-into-a-bear-market/394278"
+     "t": "StockAnalysis, 은행주 12일 연속 하락",
+     "u": "https://stockanalysis.com/news/bank-stocks-bear-market-record-losing-streak/"
     },
     {
-     "t": "24/7 Wall St. 12/9",
+     "t": "24/7 Wall St, 지역은행 7일 연속 하락",
      "u": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/"
-    },
-    {
-     "t": "Trefis KRE",
-     "u": "https://www.trefis.com/stock/kre/articles/632619/kre-down-16-from-high-what-past-drops-show/2026-12-10"
     }
    ],
-   "kick": "Fed 인상과 평탄 곡선"
-  },
-  "XLP": {
-   "text": [
-    "TGT는 12/2에 Roth Capital이, 12/10에 Goldman Sachs가 투자의견을 매도로 낮췄고, Roth는 관세 환급이 이익을 부풀렸다는 점을 이유로 들었습니다. WMT는 12/14에 5주 최저가로 내려앉았고, 연속 하락의 배경으로 29억 달러 규모 관세 환급 소송이 거론됐습니다. COST는 12/10에 분기 실적을 냈는데 순이익 증가에는 일회성 세금·관세 환급 이익이 크게 작용했습니다."
-   ],
-   "src": [
-    {
-     "t": "Tradingpedia 12/2",
-     "u": "https://www.tradingpedia.com/2026/12/02/target-shares-slip-on-sell-call-as-tariff-boost-fades/"
-    },
-    {
-     "t": "Tradingpedia 12/10 Goldman",
-     "u": "https://tradingpedia.com/2026/12/10/goldman-cuts-target-on-valuation-2027-earnings-risk"
-    },
-    {
-     "t": "StockAnalysis Costco 실적",
-     "u": "https://stockanalysis.com/news/costco-q1-fy2027-earnings/"
-    }
-   ],
-   "kick": "Target 매도 하향과 Walmart 약세"
+   "kick": "금리 인상과 곡선 평탄화"
   },
   "XHB": {
    "text": [
-    "Fed가 12/9에 금리를 0.25%p 올렸고 이튿날 모기지 평균금리가 7.23%로 12주 연속 7%를 웃돌았습니다. 12/10에는 CPI 발표와 맞물려 XHB가 3.78% 내렸고, 12월 NAHB 주택시장지수는 24로 2012년 4월 이후 가장 낮았습니다."
+    "NAHB 주택시장지수가 12월에 24로 1포인트 내려 2012년 4월 이후 가장 낮았고, 시장 예상치 25에도 못 미쳤습니다.",
+    "Freddie Mac 30년 모기지 금리는 12/10 에 7.23%로 12주 연속 7%를 넘었습니다. NAHB 는 높은 모기지 금리와 경제 불확실성 때문에 2027년 단독주택 건설이 더 약해질 수 있다고 경고했습니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St. 12/11",
-     "u": "https://247wallst.com/investing/2026/12/11/mortgage-rates-climb-to-7-23-a-full-point-above-last-year/"
+     "t": "CRE Daily, 12월 주택시장지수",
+     "u": "https://www.credaily.com/briefs/homebuilder-sentiment-falls-to-24-matching-a-15-year-low/"
     },
     {
-     "t": "TheStreet NAHB",
-     "u": "https://pro.thestreet.com/market-commentary/homebuilder-sentiment-slips-to-15-year-low-as-nahb-flags-warning-sign-for-2027"
+     "t": "Builder, 2026년 말 건설업자 신뢰",
+     "u": "https://www.builderonline.com/data-analysis/builder-confidence-remains-frozen-to-end-2026/"
+    },
+    {
+     "t": "Mortgage News Daily, 12/18 NAHB HMI",
+     "u": "https://www.mortgagenewsdaily.com/news/12182026-nahb-builder-confidence-hmi"
     }
    ],
-   "kick": "Fed 인상과 모기지 7%"
+   "kick": "주택시장지수 15년 저점"
   }
  },
  "stocks": {
-  "MSFT": {
-   "text": [
-    "MSFT는 12/4로 끝난 주에 8.7% 내려 2020년 3월 이후 가장 큰 주간 낙폭을 기록했고, 종가는 450달러였습니다. OpenAI가 11월 말 연환산 매출 약 500억 달러로 내부 목표보다 약 20% 낮았다는 보도가 나온 12/4에 3.66% 내렸고, MSFT는 OpenAI 지분 약 27%를 보유하고 있습니다.",
-    "회계연도 1분기 설비투자는 394억 달러로 전년 동기 194억 달러의 두 배를 넘었고, 경영진은 2분기 설비투자가 500억 달러를 넘을 것으로 내다봤습니다. 같은 분기 Azure 매출은 48% 늘었습니다."
-   ],
-   "src": [
-    {
-     "t": "24/7 Wall St. 12/5, MSFT 주간 낙폭",
-     "u": "https://247wallst.com/investing/2026/12/05/microsoft-stock-just-had-its-worst-week-since-march-2020/"
-    }
-   ],
-   "asof": "2026-12-11",
-   "at": "12/13 00:46 KST"
-  },
   "META": {
    "text": [
     "12/11에 META는 5.85% 올라 687.34달러로 마감했고 한 주 상승폭은 약 10%였습니다. 같은 날 JPMorgan의 Doug Anmuth가 2027년 인터넷 업종 최선호주로 META를 꼽으며 목표가 775달러를 유지했고, AI 비서 Muse는 가입자 1,000만 명 이상으로 순조롭게 출발했다고 평가했습니다.",
@@ -330,178 +289,27 @@
    "asof": "2026-12-18",
    "at": "12/19 10:18 KST"
   },
-  "XOM": {
-   "text": [
-    "XOM은 12/1에 2027년 가이던스를 내놓고 2030년 계획을 재확인했습니다. 상류 생산량은 2027년에 하루 약 500만 석유환산배럴로 늘리고 설비투자는 280억~300억 달러, 자사주 매입은 200억 달러로 제시했으며, 생산 목표는 호르무즈 해협이 연중 열려 있다는 가정을 전제로 합니다.",
-    "11월에는 이란 관련 긴장이 완화되고 OPEC+가 2027년 감산 쿼터 결정을 6월로 미루면서 유가의 전쟁 프리미엄이 빠졌고, 이것이 XOM 약세와 맞물려 있습니다. 12/10에는 가이아나 정부로부터 새 국경 인근 해상 광구 승인을 받았다는 보도가 있었습니다."
-   ],
-   "src": [
-    {
-     "t": "Reuters/StreetInsider, 2027 가이던스",
-     "u": "https://www.streetinsider.com/Reuters/ExxonMobil+forecasts+higher+output+in+2027/27423159.html"
-    },
-    {
-     "t": "ExxonMobil 보도자료",
-     "u": "https://corporate.exxonmobil.com/news/news-releases/2026/1201-exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans"
-    },
-    {
-     "t": "Oilprice, OPEC 2027 쿼터",
-     "u": "https://oilprice.com/Energy/Energy-General/5-Oil-Stocks-to-Watch-as-OPEC-Leaves-2027-Wide-Open.amp.html"
-    }
-   ],
-   "asof": "2026-12-11",
-   "at": "12/12 10:19 KST"
-  },
-  "GE": {
-   "text": [
-    "GE는 11/18에 BNP Paribas가 투자의견을 낮추고 11/24에는 기술주 약세 속에서 1% 내리는 등 11월 중순 한 주 동안 약세였습니다.",
-    "이후 12/9에 Evercore ISI가 아웃퍼폼 의견과 목표가 390달러로 분석을 시작했고, 그날 주가는 약 3% 올랐습니다. Evercore는 애프터마켓 매출, 운용 항공기 증가, 생산성 개선을 근거로 들었습니다. 3분기에는 상업엔진·서비스 매출이 21% 늘고 수주는 58% 늘었습니다."
-   ],
-   "src": [
-    {
-     "t": "Financial Modeling Prep, Evercore 분석 개시",
-     "u": "https://site.financialmodelingprep.com/market-news/evercore-isi-initiates-ge-aerospace-nyse-ge-with-outperform-rating"
-    },
-    {
-     "t": "Quiver Quant, GE 주가 상승",
-     "u": "https://www.quiverquant.com/news/GE+Aerospace+Gains+as+Fresh+Wall+Street+Coverage+Adds+to+Demand+Story"
-    },
-    {
-     "t": "Journal Arta, GE 11/24 하락",
-     "u": "https://journalarta.com/en/2026/11/25/ge-aerospace-stock-falls-1-to-318-03-as-tech-selloff-weighs-on-market/"
-    }
-   ],
-   "asof": "2026-12-11",
-   "at": "12/12 10:19 KST"
-  },
-  "AVGO": {
-   "text": [
-    "AVGO는 11월 한 달 동안 다른 AI 반도체주에 뒤처져 290달러 아래까지 내렸지만, 11/30에 애널리스트 두 곳이 최선호주로 꼽으면서 장중 약 5% 반등했습니다.",
-    "12/9 장 마감 후 발표한 4분기(FY2026) 실적에서 매출은 354억 달러로 97% 늘었고 AI 반도체 매출은 223억 달러로 자체 가이던스를 넘었습니다. 다음 분기 매출은 약 387억 달러, AI 반도체 매출은 260억 달러로 제시했고 분기 배당은 11% 올렸습니다."
-   ],
-   "src": [
-    {
-     "t": "StockAnalysis, Broadcom 4분기 실적",
-     "u": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
-    },
-    {
-     "t": "Broadcom 실적 보도자료",
-     "u": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
-    },
-    {
-     "t": "Crypto Briefing, 11/30 반등",
-     "u": "https://cryptobriefing.com/broadcom-stock-rebounds-ai-chip-growth/"
-    }
-   ],
-   "asof": "2026-12-11",
-   "at": "12/12 10:19 KST"
-  },
-  "ABSI": {
-   "text": [
-    "ABSI는 11/12에 3분기 실적을 발표하면서 탈모 치료제 ABS-201의 13주 중간 개념증명 데이터를 다음 달에 내놓겠다고 밝혔습니다. 자궁내막증 2상 시작은 2027년 중반으로 미뤘고, 현금은 1억 7370만 달러로 2028년 하반기까지 쓸 수 있다고 했습니다.",
-    "11/18과 12/2에는 주가가 각각 약 15%와 8% 올랐지만, 이 움직임을 설명하는 회사 발표는 찾지 못했습니다. 12월 중간 데이터는 12/11 기준으로 아직 공개되지 않았습니다."
-   ],
-   "src": [
-    {
-     "t": "Absci 3분기 실적 보도자료(SEC 8-K)",
-     "u": "https://www.sec.gov/Archives/edgar/data/0001672688/000167268826000150/exhibit991-2026q310xqpr.htm"
-    },
-    {
-     "t": "24/7 Wall St, Absci 3분기",
-     "u": "https://247wallst.com/cards/absci-q3-2026-earnings-absi-01m77twz9q5kwab17n8sn5ped8"
-    }
-   ],
-   "asof": "2026-12-11",
-   "at": "12/12 10:19 KST"
-  },
-  "CMCSA": {
-   "text": [
-    "CMCSA는 12/8에 AT&T CEO가 UBS 콘퍼런스에서 4분기 브로드밴드 순증이 약할 것이라고 말한 뒤 약 7% 올랐고, Charter는 13% 올랐습니다. 투자자들은 이를 광섬유 가입자 증가세 둔화로 읽어 케이블 이탈이 줄 것으로 해석했습니다.",
-    "같은 날 Wolfe Research가 투자의견을 아웃퍼폼으로 올렸다는 보도도 있었습니다. 직전인 12/7에는 Charter가 20억 달러 비용 절감 계획을 밝혔습니다."
-   ],
-   "src": [
-    {
-     "t": "TIKR, Charter·Comcast 급등",
-     "u": "https://www.tikr.com/blog/charter-soars-13-comcast-up-7-as-att-ceo-calls-q4-typically-just-not-a-great-broadband-quarter"
-    },
-    {
-     "t": "24/7 Wall St, AT&T CEO 발언",
-     "u": "https://247wallst.com/investing/2026/12/09/atts-ceo-just-sparked-a-rally-in-comcast-and-charter-stock/"
-    }
-   ],
-   "asof": "2026-12-11",
-   "at": "12/12 10:19 KST"
-  },
-  "CVX": {
-   "text": [
-    "CVX는 12/2에 2027년 설비투자 예산을 185억~195억 달러로 발표했고, 상류 부문 투자의 대부분을 미국 밖에 쓰겠다고 밝혔습니다. 해외 상류 투자는 최대 105억 달러로 2026년 예산 81억 달러보다 늘고, 미국 투자는 약 70억 달러로 2026년보다 약 20억 달러 줄어듭니다.",
-    "12/7 주의 −6.5% 하락에 대해서는 CVX 개별 사건을 확인하지 못했습니다. 다만 같은 시기 분석 기사는 유가가 고점 대비 크게 내리면서 대형 정유·에너지주도 함께 약해졌다고 설명했습니다."
-   ],
-   "src": [
-    {
-     "t": "Reuters(BOE Report 전재) 12/2 설비투자 계획",
-     "u": "https://boereport.com/2026/12/02/chevron-to-shift-2027-upstream-spending-outside-us-to-pursue-international-growth/amp/"
-    },
-    {
-     "t": "Chevron 2027 설비투자 예산 발표",
-     "u": "https://boereport.com/2026/12/02/chevron-announces-2027-capex-budget-of-18-5-to-19-5-billion/"
-    },
-    {
-     "t": "Trefis 12/7 유가와 대형 정유주",
-     "u": "https://www.trefis.com/stock/xom/articles/631573/oil-fell-21-exxon-stock-9-what-s-priced-in/2026-12-07"
-    }
-   ],
-   "asof": "2026-12-11",
-   "at": "12/13 00:46 KST"
-  },
   "PANW": {
    "text": [
-    "PANW는 11/18 장 마감 후 2027 회계연도 1분기 실적을 발표했고, 매출이 39% 늘어난 34억 4천만 달러로 시장 예상(약 33억 1천만 달러)을 웃돌았습니다. 연간 조정 주당순이익 가이던스도 4.16~4.19달러에서 4.26~4.30달러로 올렸고, 같은 날 AI 스타트업 Applied Compute를 45억 달러 규모의 주식 거래로 인수한다고 발표했습니다.",
-    "Bloomberg에 따르면 시간외에서 약 9% 올랐고 다음 거래일 장 초반에도 8% 넘게 올랐습니다.",
-    "11/23에는 CrowdStrike가 Zscaler를 약 439억 달러에 인수한다고 발표했고, 경쟁사인 PANW는 이날 약 2.8% 올랐습니다."
+    "Palo Alto Networks 는 12/17 에 AI 에이전트 신원 보안 스타트업 Clutch Security 인수 계약을 발표했습니다. 가격은 공개하지 않았고 언론은 약 5억 달러로 보도했으며, 올해 아홉 번째 인수로 2027 회계연도 3분기 종료를 예상합니다.",
+    "12/4 에 BTIG 가 매수 의견을 유지하며 목표가를 517달러로 올렸고, 12/5 에는 사이버보안주 반등 속에 14% 올랐다는 보도가 나왔습니다. 12/9 에는 Arora CEO 가 양자 암호 전환을 Y2K 에 비유했습니다. 이 일들이 11/30 주 +27.2%와 이후 주들과 이어집니다."
    ],
    "src": [
     {
-     "t": "Dow Jones(Morningstar) 실적과 가이던스",
-     "u": "https://www.morningstar.com/news/dow-jones/202611188465/palo-alto-networks-raises-outlook-after-profit-sales-jump"
+     "t": "SecurityWeek, Clutch 인수 확인",
+     "u": "https://securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks"
     },
     {
-     "t": "Bloomberg Government, Applied Compute 인수",
-     "u": "https://news.bgov.com/mergers-and-acquisitions/palo-alto-networks-buys-applied-compute-in-4-5-billion-deal-1"
+     "t": "Palo Alto Networks 보도자료(Finviz)",
+     "u": "https://finviz.com/news/434764/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise"
     },
     {
-     "t": "SecurityWeek, Applied Compute 인수",
-     "u": "https://securityweek.com/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion"
-    },
-    {
-     "t": "Benzinga, CrowdStrike·Zscaler 거래 당일 PANW",
-     "u": "https://www.benzinga.com/node/63553801"
+     "t": "TNW, Clutch 인수",
+     "u": "https://thenextweb.com/news/palo-alto-networks-clutch-security-ai-agent-identities"
     }
    ],
-   "asof": "2026-12-11",
-   "at": "12/13 00:46 KST"
-  },
-  "TDG": {
-   "text": [
-    "TDG는 11/10에 2026 회계연도 4분기 실적을 발표했습니다. 조정 주당순이익 12.44달러, 매출 29.9억 달러로 예상을 웃돌았지만 2027 회계연도 조정 주당순이익 가이던스(47.09~47.94달러)가 시장 예상보다 낮아 발표 당일 장 초반에는 약세를 보였습니다.",
-    "12/9에는 TDG가 5.8% 올랐습니다. 이날 실적 발표나 지수 편입 변경은 없었고, 항공우주·방산 업종 대부분이 오른 가운데 TDG의 상승 폭이 동종 기업의 약 네 배였다고 Trefis는 전했습니다."
-   ],
-   "src": [
-    {
-     "t": "Finviz, TDG FY2027 가이던스와 주가 반응",
-     "u": "https://finviz.com/news/420228/transdigm-shares-fall-4-as-fy2027-earnings-outlook-misses-estimates-despite-q4-revenue-growth"
-    },
-    {
-     "t": "Zacks, TDG 4분기 실적",
-     "u": "https://www.zacks.com/stock/news/3027384/transdigms-q4-earnings-surpass-estimates-sales-increase-yy"
-    },
-    {
-     "t": "Trefis 12/10, TDG 12/9 상승",
-     "u": "https://www.trefis.com/stock/tdg/articles/633698/what-explains-the-move-in-transdigm-stock/2026-12-10"
-    }
-   ],
-   "asof": "2026-12-11",
-   "at": "12/13 00:46 KST"
+   "asof": "2026-12-22",
+   "at": "12/23 10:19 KST"
   },
   "CSCO": {
    "text": [
@@ -975,22 +783,67 @@
    ],
    "asof": "2026-12-21",
    "at": "12/22 10:19 KST"
+  },
+  "000660": {
+   "text": [
+    "SK hynix 는 12/3 에 메모리 공급 부족이 길어질 것이라는 업황 전망과 Goldman Sachs 의 Micron 투자의견 상향이 겹쳐 7% 안팎 올랐고, 이것이 11/30 주의 +12.9%로 이어졌습니다.",
+    "12/12 에는 하루 8%대 하락했고 12/14 에 2.2% 반등했습니다. 12/17 에 Micron 이 실적과 함께 가이던스를 내놓은 뒤 12/18 에 메모리주 전반이 약세를 보여 SK hynix ADR 도 장전 거래에서 5.5% 내렸습니다. 같은 시기 SK hynix 는 20조 원 규모 자사주 매입을 마쳤다고 알려졌습니다."
+   ],
+   "src": [
+    {
+     "t": "Finviz, SK hynix 하락 이유",
+     "u": "https://finviz.com/news/435193/why-is-sk-hynix-stock-falling-today"
+    },
+    {
+     "t": "Journal Arta, 12/14 SK hynix 서울 마감",
+     "u": "https://journalarta.com/en/2026/12/15/sk-hynix-rises-percent-seoul-buyers/"
+    },
+    {
+     "t": "Finviz, Micron 전망과 반도체주",
+     "u": "https://finviz.com/news/435149/us-semiconductor-shares-decline-as-micron-revenue-outlook-overshadows-first-quarter-earnings-beat"
+    }
+   ],
+   "asof": "2026-12-22",
+   "at": "12/23 10:19 KST"
+  },
+  "CLF": {
+   "text": [
+    "Cleveland-Cliffs 는 12/2 에 Goncalves 회장이 2027년에 executive chairman 으로 물러나고 Celso Goncalves 가 후임이 되는 승계 계획을 발표했습니다.",
+    "12/16 에 Goldman Sachs 가 투자의견을 Buy 로 올리고 목표가를 13달러에서 16달러로 높였으며, 근거로 철강 가격 상승과 국내 수급 타이트를 들었습니다. 12/18 에는 43억 2,500만 달러 규모 ABL 대출 한도를 2031년 12월까지 연장했고, 12/22 에 새 United Steelworkers 노동협약이 전면 비준됐다고 발표했습니다. 이 일들이 12/14 주 +14.3%와 이번 주 +8.5%와 맞물렸습니다."
+   ],
+   "src": [
+    {
+     "t": "Finviz, Goldman Sachs 의 Cliffs 상향",
+     "u": "https://finviz.com/news/434322/goldman-sachs-backs-steel-stock-on-supply-outlook"
+    },
+    {
+     "t": "Finviz, USW 4년 노동협약 합의",
+     "u": "https://finviz.com/news/418583/cleveland-cliffs-reaches-new-four-year-labor-agreements-with-united-steelworkers"
+    }
+   ],
+   "asof": "2026-12-22",
+   "at": "12/23 10:19 KST"
+  },
+  "SNPS": {
+   "text": [
+    "Synopsys 는 12/8 장 마감 후 4분기 조정 EPS 4.42달러와 매출 26억 1,200만 달러로 예상치(4.12달러, 25억 5,900만 달러)를 웃돌았고, 다음 거래일에 8.9% 올라 12/7 주의 +7.0%를 만들었습니다.",
+    "12/21 에 Anthropic 이 Claude 신모델과 3D 모델링 도구 Claude 3D Builds 를 내놓자 Synopsys 는 1.7% 안팎, Autodesk 는 3% 안팎 내렸습니다. 이번 주 하락폭 전체를 설명하는 별도의 회사 소식은 확인하지 못했습니다."
+   ],
+   "src": [
+    {
+     "t": "Yahoo Finance, Anthropic 신제품과 Autodesk·S",
+     "u": "https://finance.yahoo.com/technology/ai/articles/anthropic-latest-launch-hits-autodesk-211616350.html"
+    },
+    {
+     "t": "Asktraders, Synopsys 1.7% 하락",
+     "u": "https://www.asktraders.com/analysis/synopsys-shares-fall-1-7-amid-anthropic-3d-tool-launch/"
+    }
+   ],
+   "asof": "2026-12-22",
+   "at": "12/23 10:19 KST"
   }
  },
  "runs": [
-  [
-   "11/27 10:18 KST",
-   0,
-   0,
-   6,
-   4,
-   "ok",
-   16,
-   2,
-   20,
-   "claude-sonnet-5-5",
-   0.411
-  ],
   [
    "11/28 10:19 KST",
    6,
@@ -1237,6 +1090,19 @@
    33,
    "claude-sonnet-5-5",
    0.684
+  ],
+  [
+   "12/23 10:19 KST",
+   6,
+   5,
+   6,
+   4,
+   "ok",
+   15,
+   3,
+   20,
+   "claude-sonnet-5-5",
+   0.437
   ]
  ]
 }

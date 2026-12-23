@@ -74,7 +74,7 @@ EWZSUSDT,EWZS,USDT,EQUITY,TradFi,US,EWZS,constituents,etf,EWZS,iShares MSCI Braz
 EWZUSDT,EWZ,USDT,EQUITY,TradFi,US,EWZ,constituents,etf,EWZ,iShares MSCI Brazil ETF,etf,TRADING,2026-06-10
 FLEXUSDT,FLEX,USDT,EQUITY,TradFi,US,FLEX,constituents,stock,FLEX,Flex Ltd. - Ordinary Shares,stock,TRADING,2026-07-02
 FLNCUSDT,FLNC,USDT,EQUITY,TradFi,US,FLNC,constituents,stock,FLNC,"Fluence Energy, Inc. - Class A Common Stock",stock,TRADING,2026-05-18
-FRHCUSDT,FRHC,USDT,EQUITY,TradFi,US,FRHC,constituents,stock,FRHC,Freedom Holding Corp. - Common Stock,stock,TRADING,2026-11-12
+FRHCUSDT,FRHC,USDT,EQUITY,TradFi,US,FRHC,baseAsset,stock,FRHC,Freedom Holding Corp. - Common Stock,stock,TRADING,2026-11-12
 FTNTUSDT,FTNT,USDT,EQUITY,TradFi,US,FTNT,constituents,stock,FTNT,"Fortinet, Inc. - Common Stock",stock,TRADING,2026-12-17
 FWDIUSDT,FWDI,USDT,EQUITY,TradFi,US,FWDI,constituents,stock,FWDI,"Forward Industries, Inc. - Common Stock",stock,TRADING,2026-07-09
 GDXUSDT,GDX,USDT,EQUITY,TradFi,US,GDX,constituents,etf,GDX,VanEck Gold Miners ETF,etf,TRADING,2026-08-17
@@ -125,7 +125,7 @@ MRVLUSDT,MRVL,USDT,EQUITY,TradFi,US,MRVL,constituents,stock,MRVL,"Marvell Techno
 MSFTUSDT,MSFT,USDT,EQUITY,TradFi,US,MSFT,constituents,stock,MSFT,Microsoft Corporation - Common Stock,stock,TRADING,2026-04-20
 MSTRUSDT,MSTR,USDT,EQUITY,TradFi,US,MSTR,constituents,stock,MSTR,Strategy Inc - Class A Common Stock,stock,TRADING,2026-02-09
 MSTUUSDT,MSTU,USDT,EQUITY,TradFi,US,MSTU,constituents,etf,MSTU,T-Rex 2X Long MSTR Daily Target ETF,etf,TRADING,2026-10-12
-MUUSDC,MU,USDC,EQUITY,TradFi,US,MU,baseAsset,stock,MU,"Micron Technology, Inc. - Common Stock",stock,PENDING_TRADING,2026-12-23
+MUUSDC,MU,USDC,EQUITY,TradFi,US,MU,constituents,stock,MU,"Micron Technology, Inc. - Common Stock",stock,PENDING_TRADING,2026-12-23
 MUUSDT,MU,USDT,EQUITY,TradFi,US,MU,constituents,stock,MU,"Micron Technology, Inc. - Common Stock",stock,TRADING,2026-04-07
 MUUUSDT,MUU,USDT,EQUITY,TradFi,US,MUU,constituents,etf,MUU,Direxion Daily MU Bull 2X ETF,etf,TRADING,2026-07-16
 MVLLUSDT,MVLL,USDT,EQUITY,TradFi,US,MVLL,constituents,etf,MVLL,GraniteShares 2x Long MRVL Daily ETF,etf,TRADING,2026-06-29
@@ -137,7 +137,7 @@ NKEUSDT,NKE,USDT,EQUITY,TradFi,US,NKE,constituents,stock,NKE,"Nike, Inc. Common 
 NOKUSDT,NOK,USDT,EQUITY,TradFi,US,NOK,constituents,stock,NOK,Nokia Corporation Sponsored American Depositary Shares,stock,TRADING,2026-06-01
 NOWUSDT,NOW,USDT,EQUITY,TradFi,US,NOW,constituents,stock,NOW,"ServiceNow, Inc. Common Stock",stock,TRADING,2026-06-03
 NUUSDT,NU,USDT,EQUITY,TradFi,US,NU,constituents,stock,NU,Nu Holdings Ltd. Class A Ordinary Shares,stock,TRADING,2026-11-12
-NVDAUSDC,NVDA,USDC,EQUITY,TradFi,US,NVDA,baseAsset,stock,NVDA,NVIDIA Corporation - Common Stock,stock,PENDING_TRADING,2026-12-23
+NVDAUSDC,NVDA,USDC,EQUITY,TradFi,US,NVDA,constituents,stock,NVDA,NVIDIA Corporation - Common Stock,stock,PENDING_TRADING,2026-12-23
 NVDAUSDT,NVDA,USDT,EQUITY,TradFi,US,NVDA,constituents,stock,NVDA,NVIDIA Corporation - Common Stock,stock,TRADING,2026-03-26
 NVDLUSDT,NVDL,USDT,EQUITY,TradFi,US,NVDL,constituents,etf,NVDL,GraniteShares 2x Long NVDA Daily ETF,etf,TRADING,2026-09-02
 NVDUSDT,NVD,USDT,EQUITY,TradFi,US,NVD,constituents,etf,NVD,GraniteShares 2x Short NVDA Daily ETF,etf,TRADING,2026-12-08

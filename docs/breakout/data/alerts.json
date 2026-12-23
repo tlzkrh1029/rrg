@@ -1,145 +1,201 @@
 {
- "asof": "2026-12-21",
- "prev_asof": "2026-12-18",
+ "asof": "2026-12-22",
+ "prev_asof": "2026-12-21",
  "alerts": [
   {
    "type": "up",
+   "H": "ath",
+   "key": "WELL",
+   "name": "Welltower Inc.",
+   "etfs": [
+    "XLRE"
+   ],
+   "over": 0.01635,
+   "spy": "quiet",
+   "qqq": "failed"
+  },
+  {
+   "type": "up",
+   "H": "ath",
+   "key": "FTNT",
+   "name": "Fortinet, Inc.",
+   "etfs": [
+    "IGV"
+   ],
+   "over": 0.01017,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "AMZN",
+   "name": "Amazon.com, Inc.",
+   "etfs": [
+    "XLY"
+   ],
+   "over": 0.00724,
+   "spy": "lit",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "CLF",
+   "name": "Cleveland-Cliffs Inc.",
+   "etfs": [
+    "XME"
+   ],
+   "over": 0.03113,
+   "spy": "lit",
+   "qqq": "lit"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "HCC",
+   "name": "Warrior Met Coal, Inc.",
+   "etfs": [
+    "XME"
+   ],
+   "over": 0.02387,
+   "spy": "lit",
+   "qqq": "near"
+  },
+  {
+   "type": "down",
+   "H": "55",
+   "key": "CDNS",
+   "name": "Cadence Design Systems, Inc.",
+   "etfs": [
+    "IGV"
+   ],
+   "over": -0.01374
+  },
+  {
+   "type": "failed",
    "H": "ath",
    "key": "CDNA",
    "name": "CareDx, Inc.",
    "etfs": [
     "GNOM"
    ],
-   "over": 0.01491,
-   "spy": "lit",
-   "qqq": "failed"
-  },
-  {
-   "type": "up",
-   "H": "55",
-   "key": "GE",
-   "name": "GE Aerospace",
-   "etfs": [
-    "XLI",
-    "ITA"
-   ],
-   "over": 0.00875,
-   "spy": "quiet",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "TMO",
-   "name": "Thermo Fisher Scientific Inc.",
-   "etfs": [
-    "XLV"
-   ],
-   "over": 0.0111,
-   "spy": "lit",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "WMB",
-   "name": "The Williams Companies, Inc.",
-   "etfs": [
-    "XLE"
-   ],
-   "over": 0.00538,
-   "spy": "quiet",
-   "qqq": "quiet"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "VLO",
-   "name": "Valero Energy Corporation",
-   "etfs": [
-    "XLE",
-    "XOP"
-   ],
-   "over": 0.01155,
-   "spy": "none",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "LHX",
-   "name": "L3Harris Technologies, Inc.",
-   "etfs": [
-    "ITA"
-   ],
-   "over": 0.008,
-   "spy": "none",
-   "qqq": "failed"
+   "over": -0.05857
   },
   {
    "type": "failed",
    "H": "ath",
-   "key": "BBIO",
-   "name": "BridgeBio Pharma, Inc.",
+   "key": "ARE",
+   "name": "Aecon Group Inc.",
    "etfs": [
-    "XBI"
+    "URA"
    ],
-   "over": -0.02645
+   "over": -0.01889
   },
   {
    "type": "failed",
    "H": "52w",
-   "key": "BBIO",
-   "name": "BridgeBio Pharma, Inc.",
+   "key": "CDNA",
+   "name": "CareDx, Inc.",
    "etfs": [
-    "XBI"
+    "GNOM"
    ],
-   "over": -0.02645
+   "over": -0.02611
+  },
+  {
+   "type": "failed",
+   "H": "52w",
+   "key": "ARE",
+   "name": "Aecon Group Inc.",
+   "etfs": [
+    "URA"
+   ],
+   "over": -0.01889
   },
   {
    "type": "failed",
    "H": "55",
-   "key": "BBIO",
-   "name": "BridgeBio Pharma, Inc.",
+   "key": "ERAS",
+   "name": "Erasca, Inc.",
    "etfs": [
     "XBI"
    ],
-   "over": -0.02645
+   "over": -0.04555
   },
   {
    "type": "failed",
    "H": "55",
-   "key": "NOFR",
-   "name": "O.Y. Nofar Energy Ltd",
+   "key": "CDNA",
+   "name": "CareDx, Inc.",
    "etfs": [
-    "TAN"
+    "GNOM"
    ],
-   "over": -0.05741
+   "over": -0.02611
+  },
+  {
+   "type": "failed",
+   "H": "55",
+   "key": "ARE",
+   "name": "Aecon Group Inc.",
+   "etfs": [
+    "URA"
+   ],
+   "over": -0.01889
   },
   {
    "type": "failed",
    "H": "20",
-   "key": "BBIO",
-   "name": "BridgeBio Pharma, Inc.",
+   "key": "TXN",
+   "name": "Texas Instruments Incorporated",
+   "etfs": [
+    "SMH"
+   ],
+   "over": -0.01064
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "SNPS",
+   "name": "Synopsys, Inc.",
+   "etfs": [
+    "IGV"
+   ],
+   "over": -0.07703
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "SYRE",
+   "name": "Spyre Therapeutics, Inc.",
    "etfs": [
     "XBI"
    ],
-   "over": -0.02645
+   "over": -0.02482
   },
   {
    "type": "failed",
    "H": "20",
-   "key": "NOFR",
-   "name": "O.Y. Nofar Energy Ltd",
+   "key": "ERAS",
+   "name": "Erasca, Inc.",
    "etfs": [
-    "TAN"
+    "XBI"
    ],
-   "over": -0.05741
+   "over": -0.04555
   },
   {
-   "type": "block_on",
+   "type": "failed",
+   "H": "20",
+   "key": "ARE",
+   "name": "Aecon Group Inc.",
+   "etfs": [
+    "URA"
+   ],
+   "over": -0.01889
+  },
+  {
+   "type": "block_fail",
    "etf": "XBI",
-   "lit": 5,
+   "failed": 3,
    "n": 10
   }
  ]

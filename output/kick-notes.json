@@ -315,18 +315,6 @@
    "by": "claude",
    "at": "10/29 11:34 KST"
   },
-  "S:COP:2026-10-12": {
-   "k": "사우디 공항 피격",
-   "ev": "리야드 킹 칼리드 공항 피격으로 중동 공급 불안이 커져 대형 석유주가 매수세를 받음",
-   "src": [
-    {
-     "t": "Argus Media",
-     "u": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2889398-strike-on-riyadh-airport-kills-12-injures-309-update"
-    }
-   ],
-   "by": "claude",
-   "at": "10/29 11:34 KST"
-  },
   "S:AMZN:2026-10-22": {
    "none": 1,
    "at": "10/29 11:34 KST",
@@ -8128,10 +8116,16 @@
    "why": "Twist Bioscience 12/21 검색에서 당일 기사를 찾지 못함"
   },
   "S:TEM:2026-12-21": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/22 10:19 KST",
-   "why": "Tempus AI 기사 제목만 있고 당일 상승 원인을 확인하지 못함"
+   "k": "암 데이터 Arc 출시 기대",
+   "ev": "별도 공시 없이 Arc 출시 기대와 직전 주 반등세로 장중 7%가량 오름",
+   "src": [
+    {
+     "t": "Tempus AI Climbs 7% Today",
+     "u": "https://www.timothysykes.com/news/tempus-ai-inc-tem-news-2026-12-21/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
   },
   "S:TGT:2026-12-21": {
    "none": 1,
@@ -8140,10 +8134,16 @@
    "why": "Target 12/21 하락 검색에서 당일 원인 기사를 찾지 못함"
   },
   "S:005930:2026-12-21": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/22 10:19 KST",
-   "why": "삼성전자 검색에서 12월 당일 기사를 찾지 못함"
+   "k": "기관 매수에 코스피 반등",
+   "ev": "기관이 1조 3천억원 가까이 순매수해 코스피가 2.72% 오르자 삼성전자가 4.21% 상승함",
+   "src": [
+    {
+     "t": "Institutional Investors Buy 1.3 Trillion",
+     "u": "https://finance.biggo.com/news/4e9a13bf-a058-4941-bc26-cb96db920ea5"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
   },
   "S:285A:2026-12-21": {
    "none": 1,
@@ -8182,10 +8182,20 @@
    "why": "당일 하락 원인을 제목과 시장 리뷰에서 확인하지 못함"
   },
   "S:AVGO:2026-12-21": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/22 10:19 KST",
-   "why": "Broadcom 당일 상승 원인을 확인하지 못함"
+   "k": "OpenAI 칩 금융 보증",
+   "ev": "Broadcom이 OpenAI 맞춤형 칩 도입 자금 대부분을 보증하기로 했다고 FT가 보도함",
+   "src": [
+    {
+     "t": "Why Broadcom Is Stepping In as Lenders T",
+     "u": "https://247wallst.com/investing/2026/12/21/why-broadcom-is-stepping-in-as-lenders-tighten-the-leash-on-openai/"
+    },
+    {
+     "t": "Broadcom Soars 15% in a Week as Chips Re",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/broadcom-soars-15-week-chips-121920057.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
   },
   "S:WMT:2026-12-21": {
    "none": 1,
@@ -8194,31 +8204,325 @@
    "why": "Walmart는 필수소비재 약세 속 보합이었고 별도 원인 기사를 찾지 못함"
   },
   "S:CLF:2026-12-21": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/22 10:19 KST",
-   "why": "Cleveland-Cliffs 12월 당일 기사를 검색에서 찾지 못함"
+   "k": "철강주 강세 지속",
+   "ev": "Nucor 가이던스 이후 철강주 상승이 이어져 CLF가 5.0% 올라 12.50달러가 됨",
+   "src": [
+    {
+     "t": "Cleveland-Cliffs (CLF) Jumps 5.0%",
+     "u": "https://www.gurufocus.com/news/9266640/clevelandcliffs-clf-jumps-50-gf-score-76100"
+    },
+    {
+     "t": "Why Is Nucor Stock Going Up?",
+     "u": "https://www.trefis.com/stock/nue/articles/637317/why-is-nucor-stock-going-up/2026-12-21"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
   },
   "S:LIN:2026-12-21": {
    "none": 1,
    "tries": 1,
    "at": "12/22 10:19 KST",
    "why": "Linde 당일 원인을 제목과 검색에서 찾지 못함"
+  },
+  "E:URA:2026-12-22": {
+   "k": "AI 인프라주 매도",
+   "ev": "AI 인프라주 매도로 Oklo가 6~8% 내리고 NuScale도 7% 약세를 보임",
+   "src": [
+    {
+     "t": "Oklo falls 8.2% as AI-infrastructure sto",
+     "u": "https://unusualwhales.com/news/why-is-oklo-stock-down-ai-infrastructure-selloff-2026-12-22"
+    },
+    {
+     "t": "Oklo Sinks 6%, NuScale Down 7% as AI Sel",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/oklo-sinks-6-nuscale-down-174757790.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "E:SMH:2026-12-22": {
+   "k": "AI 칩 수출통제법 통과",
+   "ev": "미 의회가 AI 칩 수출통제법을 하원 331대0으로 통과시켜 SMH가 4.74% 내림",
+   "src": [
+    {
+     "t": "Stock Market Today, December 22, 2026",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    },
+    {
+     "t": "AI export curbs hit global chip stocks",
+     "u": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "E:ARKG:2026-12-22": {
+   "k": "소형 바이오 동반 매도",
+   "ev": "Twist가 7~9% 내리고 Sana, Cullinan 등 소형 바이오주도 급락해 업종 매도가 이어짐",
+   "src": [
+    {
+     "t": "Sana Biotechnology Stock Falls 11.8% Tod",
+     "u": "https://www.gurufocus.com/news/9267920/sana-biotechnology-sana-stock-falls-118-today"
+    },
+    {
+     "t": "Stock Market Today, December 22, 2026",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "E:XLE:2026-12-22": {
+   "k": "호르무즈 피격에 유가 급등",
+   "ev": "호르무즈 해협 선박 공격으로 2월물 WTI가 3.3% 올라 84.34달러에 마감함",
+   "src": [
+    {
+     "t": "Stock Market Today, December 22, 2026",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    },
+    {
+     "t": "Markets live updates: oil price rise",
+     "u": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "E:XBI:2026-12-22": {
+   "k": "소형 바이오 동반 매도",
+   "ev": "Cullinan이 15.7% 내리고 Legend, Sana 등이 급락한 가운데 Twist도 7~9% 내림",
+   "src": [
+    {
+     "t": "Stock Market Today, December 22, 2026",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    },
+    {
+     "t": "Sana Biotechnology Stock Falls 11.8% Tod",
+     "u": "https://www.gurufocus.com/news/9267920/sana-biotechnology-sana-stock-falls-118-today"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "E:XLK:2026-12-22": {
+   "k": "AI 칩 수출통제법 통과",
+   "ev": "수출통제법 통과와 S&P의 Nvidia 등급 하향으로 Nvidia 4.6%, AMD 5.8% 하락함",
+   "src": [
+    {
+     "t": "Stock Market Today, December 22, 2026",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    },
+    {
+     "t": "AI export curbs hit global chip stocks",
+     "u": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "E:DRAM:2026-12-22": {
+   "k": "AI 칩 수출통제법 통과",
+   "ev": "미 의회의 수출통제법 통과로 글로벌 반도체주가 내려 Micron 3.3%, SK하이닉스 5.2% 하락함",
+   "src": [
+    {
+     "t": "AI export curbs hit global chip stocks",
+     "u": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+    },
+    {
+     "t": "AI chip curbs passed by U.S. Congress",
+     "u": "https://www.japantimes.co.jp/business/2026/12/22/tech/ai-chip-curbs-congress-nvidia/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "E:XLC:2026-12-22": {
+   "k": "반도체 급락 속 방어",
+   "ev": "Nasdaq이 1.08% 내린 반도체 매도장에서 Meta, 통신사 등 비반도체 종목은 올라 지수를 방어함",
+   "src": [
+    {
+     "t": "Stock Market Today, December 22, 2026",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "E:GNOM:2026-12-22": {
+   "k": "소형 바이오 동반 매도",
+   "ev": "Twist, Sana 등 유전체와 소형 바이오주가 업종 매도에 함께 내림",
+   "src": [
+    {
+     "t": "Sana Biotechnology Stock Falls 11.8% Tod",
+     "u": "https://www.gurufocus.com/news/9267920/sana-biotechnology-sana-stock-falls-118-today"
+    },
+    {
+     "t": "Twist Bioscience Shares Down 7.5%",
+     "u": "https://www.marketbeat.com/instant-alerts/price-twist-bioscience-nasdaq-twst-shares-down-75-should-you-sell-2026-12-22/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "E:IGV:2026-12-22": {
+   "k": "EDA 급락에 수출통제 여파",
+   "ev": "Cadence가 13.9%, Synopsys가 10.7% 내렸으나 나머지 소프트웨어는 비교적 버팀",
+   "src": [
+    {
+     "t": "Stock Market Today, December 22, 2026",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "S:CDNS:2026-12-22": {
+   "k": "칩 수출통제법 여파",
+   "ev": "수출통제법 통과로 중국 매출 16% 노출 우려가 커져 2008년 12월 이후 최대 낙폭을 기록함",
+   "src": [
+    {
+     "t": "Stock Market Today, December 22, 2026",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    },
+    {
+     "t": "Synopsys stock falls as chip shares sink",
+     "u": "https://unusualwhales.com/news/synopsys-stock-falls-chip-export-curbs-2026-12-22"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "S:SNPS:2026-12-22": {
+   "k": "칩 수출통제법 여파",
+   "ev": "수출통제법 통과로 반도체 설계 수요 둔화 우려가 커져 장중 8%대 낙폭을 보임",
+   "src": [
+    {
+     "t": "Synopsys stock falls as chip shares sink",
+     "u": "https://unusualwhales.com/news/synopsys-stock-falls-chip-export-curbs-2026-12-22"
+    },
+    {
+     "t": "Stock Market Today, December 22, 2026",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "S:688825:2026-12-22": {
+   "k": "AI 칩 수출통제법 통과",
+   "ev": "미 의회의 수출통제법 통과로 글로벌 반도체주가 내리고 중국 메모리주도 하락함",
+   "src": [
+    {
+     "t": "AI export curbs hit global chip stocks, ",
+     "u": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "S:AMD:2026-12-22": {
+   "k": "AI 칩 수출통제법 통과",
+   "ev": "수출통제법이 하원을 331대0으로 통과하자 시간외에서 AMD가 4.5% 하락함",
+   "src": [
+    {
+     "t": "AI export curbs hit global chip stocks",
+     "u": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+    },
+    {
+     "t": "Stock Market Today, December 22, 2026",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "S:NVDA:2026-12-22": {
+   "k": "S&P 등급 강등과 수출통제",
+   "ev": "S&P가 Nvidia 등급을 AA-로 한 단계 내리고 수출통제법이 통과됨",
+   "src": [
+    {
+     "t": "Stock Market Today, December 22, 2026",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    },
+    {
+     "t": "Congress passes AI chip export controls ",
+     "u": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "S:AAPL:2026-12-22": {
+   "k": "반도체 급락 속 방어",
+   "ev": "반도체가 4~6% 급락하고 Nasdaq이 1.08% 내린 날 반도체 비중이 낮은 Apple은 보합권에 머묾",
+   "src": [
+    {
+     "t": "Stock Market Today, December 22, 2026",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "S:MSFT:2026-12-22": {
+   "k": "반도체 급락 속 방어",
+   "ev": "반도체 수출통제 충격에 Nasdaq이 1.08% 내린 날 반도체 비중이 낮은 MSFT는 보합을 지킴",
+   "src": [
+    {
+     "t": "Stock Market Today, December 22, 2026",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "S:TSM:2026-12-22": {
+   "k": "AI 칩 수출통제법 통과",
+   "ev": "의회가 대중국 칩 규제법을 통과시켜 반도체주가 일제히 내림",
+   "src": [
+    {
+     "t": "AI export curbs hit global chip stocks, ",
+     "u": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+    },
+    {
+     "t": "Stock Market Today, December 22, 2026",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "S:OKLO:2026-12-22": {
+   "k": "AI 인프라주 매도",
+   "ev": "별도 악재 없이 AI 인프라주가 매도돼 Oklo가 장중 6~8% 내림",
+   "src": [
+    {
+     "t": "Oklo falls 8.2% as AI-infrastructure sto",
+     "u": "https://unusualwhales.com/news/why-is-oklo-stock-down-ai-infrastructure-selloff-2026-12-22"
+    },
+    {
+     "t": "Oklo Sinks 6%, NuScale Down 7%",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/oklo-sinks-6-nuscale-down-174757790.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
+  },
+  "S:META:2026-12-22": {
+   "k": "반도체 급락 속 방어",
+   "ev": "반도체 수출통제 충격에 Nasdaq이 1.08% 내린 날 Meta는 1.3% 올라 상대 강세를 보임",
+   "src": [
+    {
+     "t": "Stock Market Today, December 22, 2026",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/23 10:19 KST"
   }
  },
  "runs": [
-  [
-   "11/27 10:18 KST",
-   24,
-   14,
-   10,
-   "ok",
-   34,
-   3,
-   39,
-   "claude-sonnet-5-5",
-   0.862
-  ],
   [
    "11/28 10:19 KST",
    40,
@@ -8446,6 +8750,18 @@
    16,
    "claude-sonnet-5-5",
    0.344
+  ],
+  [
+   "12/23 10:19 KST",
+   24,
+   24,
+   0,
+   "ok",
+   27,
+   2,
+   31,
+   "claude-sonnet-5-5",
+   0.72
   ]
  ]
 }

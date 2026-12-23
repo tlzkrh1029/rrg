@@ -1,4 +1,4 @@
-{"version":1,"updated":"2026-12-22T01:06:27Z","prev":"2026-12-19T01:06:11Z","counts":{"b":128,"p":256,"h":167},
+{"version":1,"updated":"2026-12-23T01:05:58Z","prev":"2026-12-22T01:06:27Z","counts":{"b":128,"p":256,"h":171},
 "state":{
 "b":{
 "AAOIBUSDT":{"u":"AAOI","lk":"AAOI","n":"Applied Optoelectronics","c":"stock","m":"US"},
@@ -440,8 +440,10 @@
 "xyz:AAOI":{"u":"AAOI","lk":"AAOI","n":"Applied Optoelectronics, Inc.","c":"stock","m":"US","dex":"xyz"},
 "xyz:AAPL":{"u":"AAPL","lk":"AAPL","n":"Apple Inc.","c":"stock","m":"US","dex":"xyz"},
 "xyz:ACN":{"u":"ACN","lk":"ACN","n":"Accenture plc","c":"stock","m":"US","dex":"xyz"},
+"xyz:ADVANTEST":{"u":"ADVANTEST","lk":"TSE:6857","n":"ADVANTEST","c":"stock","m":"JP","dex":"xyz"},
 "xyz:AMAT":{"u":"AMAT","lk":"AMAT","n":"Applied Materials, Inc.","c":"stock","m":"US","dex":"xyz"},
 "xyz:AMD":{"u":"AMD","lk":"AMD","n":"Advanced Micro Devices, Inc.","c":"stock","m":"US","dex":"xyz"},
+"xyz:AMEC":{"u":"AMEC","lk":"SSE:688012","n":"AMEC","c":"stock","m":"CN","dex":"xyz"},
 "xyz:AMZN":{"u":"AMZN","lk":"AMZN","n":"Amazon.com, Inc.","c":"stock","m":"US","dex":"xyz"},
 "xyz:ANT":{"u":"ANT","lk":"ANT","n":"Anthropic, PBC","c":"stock","m":"US","dex":"xyz"},
 "xyz:APP":{"u":"APP","lk":"APP","n":"Applovin Corporation","c":"stock","m":"US","dex":"xyz"},
@@ -481,6 +483,7 @@
 "xyz:HIMS":{"u":"HIMS","lk":"HIMS","n":"Hims & Hers Health, Inc.","c":"stock","m":"US","dex":"xyz"},
 "xyz:HOOD":{"u":"HOOD","lk":"HOOD","n":"Robinhood Markets, Inc.","c":"stock","m":"US","dex":"xyz"},
 "xyz:HYUNDAI":{"u":"HYUNDAI","lk":"KRX:005380","n":"HYUNDAI","c":"stock","m":"KR","dex":"xyz"},
+"xyz:IBIDEN":{"u":"IBIDEN","lk":"TSE:4062","n":"IBIDEN","c":"stock","m":"JP","dex":"xyz"},
 "xyz:IBM":{"u":"IBM","lk":"IBM","n":"International Business Machines Corporation","c":"stock","m":"US","dex":"xyz"},
 "xyz:ICE":{"u":"ICE","lk":"ICE","n":"Intercontinental Exchange Inc.","c":"stock","m":"US","dex":"xyz"},
 "xyz:INTC":{"u":"INTC","lk":"INTC","n":"Intel Corporation","c":"stock","m":"US","dex":"xyz"},
@@ -539,6 +542,7 @@
 "xyz:SPCX":{"u":"SPCX","lk":"SPCX","n":"Space Exploration Technologies Corp.","c":"stock","m":"US","dex":"xyz"},
 "xyz:STRC":{"u":"STRC","lk":"STRC","n":"Strategy Inc - Variable Rate Series A Perpetual Stretch Preferred Stock","c":"stock","m":"US","dex":"xyz"},
 "xyz:STX":{"u":"STX","lk":"STX","n":"Seagate Technology Holdings PLC","c":"stock","m":"US","dex":"xyz"},
+"xyz:TENCENT":{"u":"TENCENT","lk":"HKEX:00700","n":"TENCENT","c":"stock","m":"HK","dex":"xyz"},
 "xyz:TLT":{"u":"TLT","lk":"TLT","n":"iShares 20+ Year Treasury Bond ETF","c":"etf","m":"US","dex":"xyz"},
 "xyz:TQQQ":{"u":"TQQQ","lk":"TQQQ","n":"ProShares UltraPro QQQ","c":"etf","m":"US","dex":"xyz"},
 "xyz:TSLA":{"u":"TSLA","lk":"TSLA","n":"Tesla, Inc.","c":"stock","m":"US","dex":"xyz"},
@@ -559,6 +563,10 @@
 }
 },
 "events":[
+{"v":"h","e":"add","s":"xyz:TENCENT","u":"TENCENT","lk":"HKEX:00700","n":"TENCENT","c":"stock","m":"HK","d":"2026-12-23","x":0,"t0":"2026-12-22T01:06:27Z","t1":"2026-12-23T01:05:58Z","dex":"xyz"},
+{"v":"h","e":"add","s":"xyz:IBIDEN","u":"IBIDEN","lk":"TSE:4062","n":"IBIDEN","c":"stock","m":"JP","d":"2026-12-23","x":0,"t0":"2026-12-22T01:06:27Z","t1":"2026-12-23T01:05:58Z","dex":"xyz"},
+{"v":"h","e":"add","s":"xyz:AMEC","u":"AMEC","lk":"SSE:688012","n":"AMEC","c":"stock","m":"CN","d":"2026-12-23","x":0,"t0":"2026-12-22T01:06:27Z","t1":"2026-12-23T01:05:58Z","dex":"xyz"},
+{"v":"h","e":"add","s":"xyz:ADVANTEST","u":"ADVANTEST","lk":"TSE:6857","n":"ADVANTEST","c":"stock","m":"JP","d":"2026-12-23","x":0,"t0":"2026-12-22T01:06:27Z","t1":"2026-12-23T01:05:58Z","dex":"xyz"},
 {"v":"p","e":"add","s":"SPCXUSDC","u":"SPCX","lk":"SPCX","n":"Space Exploration Technologies Corp.","c":"stock","m":"US","d":"2026-12-23","x":1,"t0":"2026-12-19T01:06:11Z","t1":"2026-12-22T01:06:27Z"},
 {"v":"p","e":"add","s":"SKHYUSDC","u":"SKHY","lk":"SKHY","n":"SK hynix Inc.","c":"stock","m":"US","d":"2026-12-23","x":1,"t0":"2026-12-19T01:06:11Z","t1":"2026-12-22T01:06:27Z"},
 {"v":"p","e":"add","s":"NVDAUSDC","u":"NVDA","lk":"NVDA","n":"NVIDIA Corporation","c":"stock","m":"US","d":"2026-12-23","x":1,"t0":"2026-12-19T01:06:11Z","t1":"2026-12-22T01:06:27Z"},
