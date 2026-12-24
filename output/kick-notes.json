@@ -8128,10 +8128,20 @@
    "at": "12/23 10:19 KST"
   },
   "S:TGT:2026-12-21": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/22 10:19 KST",
-   "why": "Target 12/21 하락 검색에서 당일 원인 기사를 찾지 못함"
+   "k": "소매주 약세",
+   "ev": "회사 발표 없이 소매 업종이 약세였고, 앞서 Goldman Sachs 가 매도로 낮춘 영향이 이어짐",
+   "src": [
+    {
+     "t": "Warum fällt Target Aktie heute (21. Deze",
+     "u": "https://aktiencheck.de/en/artikel/warum-faellt-target-aktie-heute-21-dezember-2026"
+    },
+    {
+     "t": "Target stock extends pullback from 2-yea",
+     "u": "https://finviz.com/news/432427/target-stock-extends-pullback-from-2-year-high-after-downgrade"
+    }
+   ],
+   "by": "claude",
+   "at": "12/24 10:18 KST"
   },
   "S:005930:2026-12-21": {
    "k": "기관 매수에 코스피 반등",
@@ -8177,9 +8187,9 @@
   },
   "S:TSLA:2026-12-21": {
    "none": 1,
-   "tries": 1,
-   "at": "12/22 10:19 KST",
-   "why": "당일 하락 원인을 제목과 시장 리뷰에서 확인하지 못함"
+   "tries": 2,
+   "at": "12/24 10:18 KST",
+   "why": "TSLA 12/21 검색 2회. 출처마다 주가와 내용이 어긋나 원인 확정 불가"
   },
   "S:AVGO:2026-12-21": {
    "k": "OpenAI 칩 금융 보증",
@@ -8199,9 +8209,9 @@
   },
   "S:WMT:2026-12-21": {
    "none": 1,
-   "tries": 1,
-   "at": "12/22 10:19 KST",
-   "why": "Walmart는 필수소비재 약세 속 보합이었고 별도 원인 기사를 찾지 못함"
+   "tries": 2,
+   "at": "12/24 10:18 KST",
+   "why": "WMT 12/21 검색 없이 제목만 확인. 필수소비재 약세 기사 주소를 확보 못 함"
   },
   "S:CLF:2026-12-21": {
    "k": "철강주 강세 지속",
@@ -8520,21 +8530,155 @@
    ],
    "by": "claude",
    "at": "12/23 10:19 KST"
+  },
+  "S:GE:2026-12-23": {
+   "k": "유가 하락 항공주 강세",
+   "ev": "트럼프의 이란 군사행동 보류 시사로 유가가 3.8% 내려 항공주와 산업재 ETF가 오름",
+   "src": [
+    {
+     "t": "Stocks close higher: Nvidia bounces 4.4%",
+     "u": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/24 10:18 KST"
+  },
+  "S:NVDA:2026-12-23": {
+   "k": "SpaceX 칩 주문 보도",
+   "ev": "SpaceX 가 2500억 달러 규모 엔비디아 칩을 산다는 보도와 칩 수출 규제 법안 우려 완화로 4.36% 오름",
+   "src": [
+    {
+     "t": "Stock Market Today, Dec. 23: Nvidia Rise",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+    },
+    {
+     "t": "Stocks close higher: Nvidia bounces 4.4%",
+     "u": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+    }
+   ],
+   "by": "claude",
+   "at": "12/24 10:18 KST"
+  },
+  "S:1548:2026-12-21": {
+   "k": "생산능력 확대 보도",
+   "ev": "2027년 생산능력을 크게 늘릴 계획이라는 중국 업계 매체 보도가 나와 홍콩 주가가 12% 넘게 오름",
+   "src": [
+    {
+     "t": "Genscript shares surge 13% in Hong Kong ",
+     "u": "https://scmp.com/business/china-business/article/3378846/genscript-shares-surge-13-hong-kong-ai-drug-discovery-fuels-reports-expansion"
+    }
+   ],
+   "by": "claude",
+   "at": "12/24 10:18 KST"
+  },
+  "S:VST:2026-12-21": {
+   "k": "Amazon 원전 공급 계약",
+   "ev": "Amazon 과 Beaver Valley 원전 1,872MW 를 20년간 공급하는 계약을 공시함",
+   "src": [
+    {
+     "t": "Amazon signs 20-year deal for Vistra's B",
+     "u": "https://stockanalysis.com/news/amazon-vistra-beaver-valley-nuclear-x-energy/"
+    },
+    {
+     "t": "Vistra Soars 6% on 20-Year Amazon Nuclea",
+     "u": "https://www.tikr.com/blog/vistra-soars-6-on-20-year-amazon-nuclear-deal-and-12-reactor-beaver-valley-study"
+    }
+   ],
+   "by": "claude",
+   "at": "12/24 10:18 KST"
+  },
+  "S:ABSI:2026-12-22": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/24 10:18 KST",
+   "why": "ABSI 12/22 검색 2회. 12/15 임상 결과 급락만 나오고 12/22 원인은 찾지 못함"
+  },
+  "S:TWST:2026-12-22": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/24 10:18 KST",
+   "why": "TWST 12/22 검색 2회. 날짜가 맞는 기사 없음"
+  },
+  "S:MU:2026-12-23": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/24 10:18 KST",
+   "why": "MU 12/23 검색 3회. 수출 법안 매도 후 반등 기사는 있으나 MU 가 XLK 보다 덜 오른 이유는 확인 못 함"
+  },
+  "S:MRNA:2026-12-22": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/24 10:18 KST",
+   "why": "MRNA 12/22 검색 2회. Jefferies 의견 기사는 제목뿐이고 원문 주소와 날짜를 확인 못 함"
+  },
+  "S:MTRN:2026-12-22": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/24 10:18 KST",
+   "why": "MTRN 12/22 검색 1회와 시장 기사 확인. 개별 기사 없음"
+  },
+  "S:GE:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/24 10:18 KST",
+   "why": "GE 12/21 검색 2회. 777X 엔진 문제는 12/14 건이고 12/21 상승 원인은 못 찾음"
+  },
+  "S:NXE:2026-12-22": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/24 10:18 KST",
+   "why": "NXE 12/22 검색 2회. 해당일 기사 없음"
+  },
+  "S:028260:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/24 10:18 KST",
+   "why": "삼성물산 12/21 영문과 한글 검색 1회씩. 해당일 기사 없음"
+  },
+  "S:ABSI:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/24 10:18 KST",
+   "why": "ABSI 12/21 검색. 제목상 JPM 컨퍼런스 참가 발표뿐이고 원인 기사 없음"
+  },
+  "S:NFLX:2026-12-23": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/24 10:18 KST",
+   "why": "NFLX 12/23 검색 2회. 해당일 원인 기사 없음"
+  },
+  "S:STLD:2026-12-22": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/24 10:18 KST",
+   "why": "STLD 12/22 검색 1회. 12/16 실적 전망만 나오고 12/22 원인 없음"
+  },
+  "S:RTX:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/24 10:18 KST",
+   "why": "RTX 12/21 검색 없이 제목만 확인. 제목에 뚜렷한 원인 없음"
+  },
+  "S:RTX:2026-12-22": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/24 10:18 KST",
+   "why": "RTX 12/22 검색 없이 제목만 확인. 제목에 뚜렷한 원인 없음"
+  },
+  "S:MA:2026-12-22": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/24 10:18 KST",
+   "why": "MA 12/22 검색 2회. 연말 소비 5.7% 증가 자료는 확인 못 해 원인 확정 불가"
+  },
+  "S:MLM:2026-12-23": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/24 10:18 KST",
+   "why": "MLM 12/23 검색 1회와 시장 기사 확인. 해당일 개별 기사 없음"
   }
  },
  "runs": [
-  [
-   "11/28 10:19 KST",
-   40,
-   5,
-   28,
-   "ok",
-   28,
-   0,
-   30,
-   "claude-sonnet-5-5",
-   0.739
-  ],
   [
    "12/01 10:20 KST",
    24,
@@ -8762,6 +8906,18 @@
    31,
    "claude-sonnet-5-5",
    0.72
+  ],
+  [
+   "12/24 10:18 KST",
+   24,
+   5,
+   17,
+   "ok",
+   34,
+   3,
+   39,
+   "claude-sonnet-5-5",
+   0.85
   ]
  ]
 }

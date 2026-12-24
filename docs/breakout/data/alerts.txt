@@ -1,14 +1,14 @@
-돌파 지도 2026-12-22 (USD 기준, 직전 종가)
-켜진 칸 20일 50/279 (18%) · 55일 18 · 52주 8 · 사상 최고 5 · 이탈 37 · 실패 8
+돌파 지도 2026-12-23 (USD 기준, 직전 종가)
+켜진 칸 20일 54/278 (19%) · 55일 22 · 52주 9 · 사상 최고 5 · 이탈 29 · 실패 5
 
 새 돌파 (1일째)
-  사상 최고: WELL(XLRE), FTNT(IGV)*
-  55일: AMZN(XLY)*
-  20일: CLF(XME)*, HCC(XME)*
+  52주: DIS(XLC)
+  55일: RTX(XLI·ITA), VTR(XLRE), VMRK(XLRE), TDG(ITA)
+  20일: BRK.B(XLF), HONA(ITA)
   * SPY 대비로도 켜진 칸
 새 이탈 (1일째)
-  55일 바닥: CDNS(IGV)
-오늘 실패한 돌파: CDNA(GNOM, 사상 최고), ARE(URA, 사상 최고), CDNA(GNOM, 52주), ARE(URA, 52주), ERAS(XBI, 55일), CDNA(GNOM, 55일), ARE(URA, 55일), TXN(SMH, 20일), SNPS(IGV, 20일), SYRE(XBI, 20일), ERAS(XBI, 20일), ARE(URA, 20일)
-블록 알림 (20일): XBI ×3/10 실패
+  20일 바닥: 2408(DRAM)
+오늘 실패한 돌파: CDNA(GNOM, 20일)
+블록 알림 (20일): XLRE 5/10 켜짐 · ITA 5/10 켜짐
 
 https://tlzkrh1029.github.io/rrg/breakout/

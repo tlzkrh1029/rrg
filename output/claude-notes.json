@@ -1,91 +1,120 @@
 {
- "asof": "2026-12-22",
- "at": "12/23 10:19 KST",
+ "asof": "2026-12-23",
+ "at": "12/24 10:18 KST",
  "etfs": {
   "ARKG": {
    "text": [
-    "12/16 에 생명과학 도구 업종이 함께 올라 TXG 가 15%, TWST 가 12% 급등했습니다.",
-    "해당 기사는 이날 두 회사에 주가를 설명할 만한 뚜렷한 회사 소식은 없었다고 적었습니다. TXG 는 UC 샌디에이고 암센터와 공동연구 협약을 발표했고, TWST 는 11월에 회계연도 2027 매출 가이던스로 5억 5,000만~5억 6,000만 달러를 제시한 상태였습니다."
+    "12/16에 10x Genomics와 Twist가 각각 15%, 12% 오른 것은 개별 호재가 아니라 생명과학 도구주 전반의 반등 때문이라고 보도됐습니다.",
+    "같은 날 10x의 발표는 UC 샌디에이고 암센터와의 다년 연구 협력뿐이었고, Twist는 11월에 2027 회계연도 매출 성장률을 약 21%로 제시한 바 있습니다. TEM의 12월 개별 사건은 찾지 못했습니다."
    ],
    "src": [
     {
-     "t": "TIKR, 12/16 생명과학 도구주 반등",
+     "t": "TIKR 12/16 생명과학 도구주 반등",
      "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
+    },
+    {
+     "t": "TIKR Twist·10x 반등",
+     "u": "https://www.tikr.com/blog/twist-bioscience-soars-12-10x-genomics-up-12-as-genomics-stocks-rebound"
     }
    ],
-   "kick": "생명과학 도구주 급등"
+   "kick": "생명과학 도구주 반등"
   },
   "XLC": {
    "text": [
-    "12/11 에 META 가 JPMorgan 의 2027년 인터넷 선호주 3종목 선정 소식과 Meta Muse 앱의 EU 앱스토어 1위 보도에 힘입어 하루 5%대 올랐습니다. JPMorgan 은 목표가를 940달러에서 775달러로 낮췄지만 비중확대 의견은 유지했습니다.",
-    "이어 12/16 에 Meta 가 Muse Video 2 와 Muse Image 2 모델을 공개했고, 12/17 에도 기술주 반등 속에 META 가 3%대 올랐습니다."
+    "META는 12/11에 JPMorgan이 2027년 인터넷 업종 선호주로 꼽고 AI 에이전트 Muse가 가입자 1,000만 명을 넘었다고 평가한 날 5.85% 올랐습니다. 같은 무렵 Muse가 EU에 출시되어 27개국 중 26개국 앱스토어 1위에 올랐습니다.",
+    "12/18에는 META가 광고 추천 AI 모델 확대로 앱 광고 전환이 9.6% 늘었다고 밝혔습니다. APP는 12/16에 Criteo를 현금으로 인수하겠다는 구속력 있는 제안을 냈고, 12/18에는 AI·광고기술주 반등에 함께 올랐습니다."
    ],
    "src": [
     {
-     "t": "Stocktwits, JPMorgan 선호주 보도",
-     "u": "https://stocktwits.com/news-articles/markets/equity/meta-stock-jumps-as-jp-morgan-names-it-among-top-internet-picks-for-2027-muse-tops-eu-app-store-charts/cN580FaR9yD"
+     "t": "24/7 Wall St. Meta 주간 상승",
+     "u": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/"
     },
     {
-     "t": "Trefis, 12/11 META 주가 움직임",
-     "u": "https://www.trefis.com/stock/meta/articles/634664/what-explains-friday-s-move-in-meta-stock/2026-12-14"
+     "t": "Finviz AI 반등 주도주 Meta·APP",
+     "u": "https://finviz.com/news/435320/3-ai-stocks-leading-the-market-rebound-meta-app-anet"
     },
     {
-     "t": "HeyGoTrade, 12/17 META",
-     "u": "https://www.heygotrade.com/en/news/meta-meta-stock-news-december-18-2026/"
+     "t": "TIKR AppLovin 반등",
+     "u": "https://www.tikr.com/blog/applovin-soars-9-trade-desk-up-6-as-zacks-sees-ai-stocks-showing-encouraging-signs-of-life"
     }
    ],
-   "kick": "META 2027 선호주 선정"
+   "kick": "Meta AI 기대 회복"
   },
-  "DRAM": {
+  "XBI": {
    "text": [
-    "MU 는 12/17 에 분기 실적이 시장 예상을 웃돌았고 다음 분기 매출 가이던스로 약 680억 달러를 제시했습니다. 다만 일부의 더 높은 기대에는 못 미쳐 12/18 에 MU, SNDK, SK hynix 가 모두 5% 넘게 떨어졌습니다.",
-    "1개월 전체로는 메모리 부족과 AI 수요에 대한 기대가 MU 와 SK hynix 를 끌어올렸고, 그 기대가 이번 실적 직후 조정을 받은 모습입니다."
+    "11/23에 Sanofi가 Insmed를 약 410억 달러 현금에 인수하기로 했고, 올해 제약업계 인수합병이 사상 최대 규모로 갈 것이라는 보도가 나왔습니다.",
+    "이어 12월 의학 학회를 앞두고 바이오 ETF가 2주 사이 13% 올랐다는 보도가 있었습니다. 임상 결과와 인수합병 기대가 함께 반영된 것으로 해석됩니다."
    ],
    "src": [
     {
-     "t": "Finviz, 미국 반도체주 하락과 Micron 전망",
-     "u": "https://finviz.com/news/435149/us-semiconductor-shares-decline-as-micron-revenue-outlook-overshadows-first-quarter-earnings-beat"
+     "t": "GEN Sanofi의 Insmed 410억 달러 인수",
+     "u": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/"
+    },
+    {
+     "t": "Finviz 바이오 ETF 2주 13% 상승",
+     "u": "https://finviz.com/news/429708/biotech-etf-gains-13-in-two-weeks-as-decembers-medical-meetings-near"
     }
    ],
-   "kick": "AI 메모리 수요 부각"
+   "kick": "제약 인수합병 확대"
   },
   "KRE": {
    "text": [
-    "Fed 가 12/9 에 금리를 올리고 2027년 추가 인상 두 차례를 시사하면서 장단기 금리차가 좁아졌고, 은행의 순이자마진 부담이 커졌습니다. 12/16 에 10년물 금리는 4.90%로 2년물보다 0.18%p 높은 수준이었습니다.",
-    "여기에 기술 장애가 늘면서 사이버 보안 비용 부담이 부각됐고, KRE 는 12/15 까지 12거래일 연속 하락해 고점 대비 20%를 넘는 약세장에 들어섰습니다. Goldman Sachs 의 Privorotsky 는 규모가 작은 은행일수록 우려가 크다고 말했습니다."
+    "지역은행주는 11월 중순부터 밀렸고 12/16에 KRE와 KBE가 12거래일 연속 하락해 8월 고점보다 20% 넘게 낮아졌습니다. 2년물과 10년물 금리 차이가 0.18%p로 좁아진 점과 은행 사이버 보안 위험이 원인으로 꼽혔습니다.",
+    "12/9에는 연준이 금리를 올리고 2027년에 두 차례 더 올릴 것으로 전망했습니다. 11/27에는 인디애나주 United Fidelity Bank가 파산해 소형 은행의 신용 불안도 커졌습니다."
    ],
    "src": [
     {
-     "t": "StockAnalysis, 은행주 12일 연속 하락",
+     "t": "StockAnalysis 은행주 약세장 진입",
      "u": "https://stockanalysis.com/news/bank-stocks-bear-market-record-losing-streak/"
     },
     {
-     "t": "24/7 Wall St, 지역은행 7일 연속 하락",
+     "t": "24/7 Wall St. 지역은행 7일 연속 하락",
      "u": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/"
+    },
+    {
+     "t": "Trefis KRE 고점 대비 하락",
+     "u": "https://www.trefis.com/stock/kre/articles/632619/kre-down-16-from-high-what-past-drops-show/2026-12-10"
     }
    ],
-   "kick": "금리 인상과 곡선 평탄화"
+   "kick": "장단기 금리차 축소"
   },
   "XHB": {
    "text": [
-    "NAHB 주택시장지수가 12월에 24로 1포인트 내려 2012년 4월 이후 가장 낮았고, 시장 예상치 25에도 못 미쳤습니다.",
-    "Freddie Mac 30년 모기지 금리는 12/10 에 7.23%로 12주 연속 7%를 넘었습니다. NAHB 는 높은 모기지 금리와 경제 불확실성 때문에 2027년 단독주택 건설이 더 약해질 수 있다고 경고했습니다."
+    "12월 NAHB 주택시장지수가 24로 한 달 전보다 1포인트 내렸고, 예비 구매자 방문 지수는 팬데믹 시기를 빼면 15년 만의 최저였습니다. NAHB 회장은 금리가 높아 구매 수요가 얼어붙었다고 밝혔습니다.",
+    "가격을 내린 건설사 비중은 42%였지만 평균 인하폭은 7%로 2022년 12월 이후 가장 컸습니다. NAHB 수석 이코노미스트는 2027년에 단독주택 착공이 더 줄 것으로 내다봤습니다."
    ],
    "src": [
     {
-     "t": "CRE Daily, 12월 주택시장지수",
-     "u": "https://www.credaily.com/briefs/homebuilder-sentiment-falls-to-24-matching-a-15-year-low/"
-    },
-    {
-     "t": "Builder, 2026년 말 건설업자 신뢰",
-     "u": "https://www.builderonline.com/data-analysis/builder-confidence-remains-frozen-to-end-2026/"
-    },
-    {
-     "t": "Mortgage News Daily, 12/18 NAHB HMI",
+     "t": "Mortgage News Daily 12/18 NAHB 지수",
      "u": "https://www.mortgagenewsdaily.com/news/12182026-nahb-builder-confidence-hmi"
+    },
+    {
+     "t": "MPA 건설사 신뢰 15년 만의 최저",
+     "u": "https://mpamag.com/us/mortgage-industry/industry-trends/builder-confidence-hits-15-year-low-as-price-cuts-fail-to-work/601350"
     }
    ],
-   "kick": "주택시장지수 15년 저점"
+   "kick": "주택 수요 동결"
+  },
+  "SMH": {
+   "text": [
+    "NVDA는 SEC, 법무부, 상무부가 수출 통제 준수와 공시 등을 들여다보고 있고 캘리포니아 검찰총장도 11/19에 조사 소환장을 보냈다는 보도가 이어지면서, 12/10 CNBC 보도 기준으로 10월 고점보다 40% 넘게 낮아졌습니다.",
+    "MU는 12/17에 사상 최대 분기 실적을 냈지만 다음 분기 매출 가이던스가 시장 기대를 크게 웃돌지 못해 시간외에서 약 7% 내렸고, 12/18에 반도체주 전반의 매도로 번졌습니다."
+   ],
+   "src": [
+    {
+     "t": "Finviz NVDA 법무부 소환장 보도",
+     "u": "https://finviz.com/news/428977/nvidia-shares-fall-after-report-of-doj-subpoenas-as-lawmakers-prepare-wider-chip-export-investigation"
+    },
+    {
+     "t": "Kotak Neo 마이크론 실적 후 하락",
+     "u": "https://www.kotakneo.com/news/stocks/micron-stock-price-falls-over-7-despite-record-q1-fy27-results-as-nvidia-amd-and-intel-stock-prices-decline"
+    },
+    {
+     "t": "Finviz 마이크론 가이던스에 반도체주 하락",
+     "u": "https://finviz.com/news/435149/us-semiconductor-shares-decline-as-micron-revenue-outlook-overshadows-first-quarter-earnings-beat"
+    }
+   ],
+   "kick": "엔비디아 수사 부담"
   }
  },
  "stocks": {
@@ -786,25 +815,17 @@
   },
   "000660": {
    "text": [
-    "SK hynix 는 12/3 에 메모리 공급 부족이 길어질 것이라는 업황 전망과 Goldman Sachs 의 Micron 투자의견 상향이 겹쳐 7% 안팎 올랐고, 이것이 11/30 주의 +12.9%로 이어졌습니다.",
-    "12/12 에는 하루 8%대 하락했고 12/14 에 2.2% 반등했습니다. 12/17 에 Micron 이 실적과 함께 가이던스를 내놓은 뒤 12/18 에 메모리주 전반이 약세를 보여 SK hynix ADR 도 장전 거래에서 5.5% 내렸습니다. 같은 시기 SK hynix 는 20조 원 규모 자사주 매입을 마쳤다고 알려졌습니다."
+    "12/11에 SK hynix 주가가 8.12% 내렸고 외국인이 9,000억 원 넘게 순매도했습니다. 자사주 매입 지지력이 끝나간다는 우려가 있었던 것으로 보도됐습니다.",
+    "12/15에는 자사주 매입이 목표 수량의 99.2%까지 진행돼 조기 종료가 예상되었고, 같은 날 KOSPI가 3.76% 내리는 가운데 주가가 5.29% 내렸습니다. 12/14 주 +2.6%에서 12/21 주 −3.6%로 이어진 흐름과 맞물립니다."
    ],
    "src": [
     {
-     "t": "Finviz, SK hynix 하락 이유",
-     "u": "https://finviz.com/news/435193/why-is-sk-hynix-stock-falling-today"
-    },
-    {
-     "t": "Journal Arta, 12/14 SK hynix 서울 마감",
-     "u": "https://journalarta.com/en/2026/12/15/sk-hynix-rises-percent-seoul-buyers/"
-    },
-    {
-     "t": "Finviz, Micron 전망과 반도체주",
-     "u": "https://finviz.com/news/435149/us-semiconductor-shares-decline-as-micron-revenue-outlook-overshadows-first-quarter-earnings-beat"
+     "t": "KuCoin SK hynix 자사주 매입 종료 임박",
+     "u": "https://www.kucoin.com/blog/en-sk-hynix-buyback-nears-end-krw-20-trillion-plan-99-complete"
     }
    ],
-   "asof": "2026-12-22",
-   "at": "12/23 10:19 KST"
+   "asof": "2026-12-23",
+   "at": "12/24 10:18 KST"
   },
   "CLF": {
    "text": [
@@ -841,22 +862,129 @@
    ],
    "asof": "2026-12-22",
    "at": "12/23 10:19 KST"
+  },
+  "GE": {
+   "text": [
+    "12/14에 GE Aerospace가 보잉 777X용 GE9X 엔진의 mid-seal 내구성 수정안이 검증 시험을 통과하지 못했다고 보잉에 알렸고, 보잉과 GE 주가가 함께 내렸습니다. 12/14 주 −1.9%와 이어 읽을 수 있습니다.",
+    "12/15에 Larry Culp CEO는 병행해 개발하던 재설계안으로 전환하고 200명 넘는 인력을 투입했다고 밝혔습니다. 12/21 주의 반등(+4.9%)에 해당하는 뚜렷한 개별 사건은 찾지 못했습니다."
+   ],
+   "src": [
+    {
+     "t": "AviationPros GE 엔진 수정안 검증 실패",
+     "u": "https://www.aviationpros.com/aircraft-maintenance-technology/engines-parts/news/55425619/ge-aerospace-engine-fix-for-boeing-777x-fails-validation-testing"
+    },
+    {
+     "t": "Bloomberg Government GE 200명 투입",
+     "u": "https://news.bgov.com/safety/ge-says-over-200-people-working-to-fix-777x-engine-seal-issue"
+    },
+    {
+     "t": "Air Cargo Week 보잉 주가 하락",
+     "u": "https://aircargoweek.com/boeing-shares-fall-777x-engine-fix-fails-test/"
+    }
+   ],
+   "asof": "2026-12-23",
+   "at": "12/24 10:18 KST"
+  },
+  "AVGO": {
+   "text": [
+    "12/9 장 마감 후 4분기(10/31 마감 분기) 실적에서 매출 354억 달러(+97%), AI 반도체 매출 223억 달러(+245%)를 발표했습니다. 다음 분기 매출 가이던스는 약 387억 달러, AI 반도체 매출은 260억 달러였고 분기 배당도 11% 올렸습니다.",
+    "경영진은 AI 비중 확대와 메모리 함량 증가로 다음 분기 총이익률이 약 71%로 내려갈 것이라고 밝혔습니다. 12/7 주 +10.6%, 12/14 주 +11.5%의 상승이 이 발표 전후에 이어졌고, 12/16에는 10-K를 제출했습니다."
+   ],
+   "src": [
+    {
+     "t": "StockAnalysis 브로드컴 4분기 실적",
+     "u": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+    },
+    {
+     "t": "SDxCentral 브로드컴 4분기 실적",
+     "u": "https://www.sdxcentral.com/news/broadcom-posts-record-q4-revenue-driven-by-booming-ai-chip-and-software-demand/"
+    },
+    {
+     "t": "Broadcom 8-K 실적 보도자료",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    }
+   ],
+   "asof": "2026-12-23",
+   "at": "12/24 10:18 KST"
+  },
+  "SKHY": {
+   "text": [
+    "12/11에 SK hynix 주가가 8.12% 내렸고 외국인이 9,000억 원 넘게 순매도했습니다. 자사주 매입 지지력이 끝나간다는 우려가 있었던 것으로 보도됐습니다.",
+    "12/15에는 자사주 매입이 목표 수량의 99.2%까지 진행돼 조기 종료가 예상되었고, 같은 날 KOSPI가 3.76% 내리는 가운데 주가가 5.29% 내렸습니다. 12/14 주 +2.6%에서 12/21 주 −3.6%로 이어진 흐름과 맞물립니다."
+   ],
+   "src": [
+    {
+     "t": "KuCoin SK hynix 자사주 매입 종료 임박",
+     "u": "https://www.kucoin.com/blog/en-sk-hynix-buyback-nears-end-krw-20-trillion-plan-99-complete"
+    }
+   ],
+   "asof": "2026-12-23",
+   "at": "12/24 10:18 KST"
+  },
+  "MSFT": {
+   "text": [
+    "12/9에 MSFT가 4.0% 내려 6/2 이후 가장 큰 하루 낙폭을 기록했습니다. 유럽위원회가 Azure를 디지털시장법상 게이트키퍼로 지정했고, Brad Smith 사장이 AI 기반 사이버 공격 급증을 들어 의회에 AI 안전법 제정을 촉구한 직후였습니다.",
+    "11/30 주에는 −8.7%로 2020년 3월 이후 가장 나쁜 한 주였다는 보도가 있었습니다. 이후 12/14 주와 12/21 주에는 반등했습니다."
+   ],
+   "src": [
+    {
+     "t": "StockAnalysis MSFT 4% 하락",
+     "u": "https://stockanalysis.com/news/microsoft-stock-falls-cybersecurity-eu-cloud-rules/"
+    },
+    {
+     "t": "24/7 Wall St. MSFT 최악의 주간",
+     "u": "https://247wallst.com/investing/2026/12/05/microsoft-stock-just-had-its-worst-week-since-march-2020/"
+    }
+   ],
+   "asof": "2026-12-23",
+   "at": "12/24 10:18 KST"
+  },
+  "XOM": {
+   "text": [
+    "12/11에 브렌트와 WTI가 5% 넘게 내려 XOM이 약 5% 하락했고, 이는 4월 이후 가장 큰 하루 낙폭이었습니다. IEA 12월 보고서가 2027년 공급 과잉을 약 하루 250만 배럴로 전망한 것이 배경으로 꼽혔고, 이는 12/7 주 −6.0%에 해당합니다.",
+    "12/17에 Papua LNG의 최종 투자 결정(약 138.5억 달러, 연 약 600만 톤, 2031년 가동 목표)을 발표했습니다. 12/21 주에는 유가가 약 4개월 저점에서 반등하며 XOM도 +3.2% 올랐습니다."
+   ],
+   "src": [
+    {
+     "t": "24/7 Wall St. 엑슨·셰브론 낙폭",
+     "u": "https://247wallst.com/investing/2026/12/12/exxon-and-chevron-stock-just-had-their-worst-day-since-the-tariff-crash/"
+    },
+    {
+     "t": "ExxonMobil Papua LNG 최종 투자 결정 보도자료",
+     "u": "https://corporate.exxonmobil.com/news/news-releases/2026/1217-exxonmobil-reaches-final-investment-decision-on-papua-lng"
+    },
+    {
+     "t": "Bloomberg Government 유가 4개월 저점",
+     "u": "https://news.bgov.com/international-trade/oil-near-four-month-low-as-glut-outlook-outweighs-hormuz-risks"
+    }
+   ],
+   "asof": "2026-12-23",
+   "at": "12/24 10:18 KST"
+  },
+  "CVX": {
+   "text": [
+    "12/11에 유가가 5% 넘게 급락해 CVX도 XOM과 함께 4월 이후 가장 큰 하루 낙폭을 보였고, 12/7 주 −6.5%의 주된 원인이었습니다. 같은 날 Lukoil 공동 창업자는 이라크 West Qurna-2 지분을 Chevron에 팔았다고 밝혔고, Chevron은 확인하지 않은 채 관련 계약을 앞으로 몇 달 안에 마무리하겠다고 했습니다.",
+    "12/21 주에는 유가 반등과 함께 +4.0% 올랐습니다. 12/23에는 카자흐스탄과 가스 탐사 계약을 체결했다는 기사가 있었으나 그 내용은 확인하지 못했습니다."
+   ],
+   "src": [
+    {
+     "t": "24/7 Wall St. 엑슨·셰브론 낙폭",
+     "u": "https://247wallst.com/investing/2026/12/12/exxon-and-chevron-stock-just-had-their-worst-day-since-the-tariff-crash/"
+    },
+    {
+     "t": "The National Lukoil의 West Qurna-2 지분 매각",
+     "u": "https://www.thenationalnews.com/business/energy/2026/12/11/lukoil-says-it-has-sold-iraqs-west-qurna-2-stake-to-chevron/"
+    },
+    {
+     "t": "Bloomberg Government 유가 4개월 저점",
+     "u": "https://news.bgov.com/international-trade/oil-near-four-month-low-as-glut-outlook-outweighs-hormuz-risks"
+    }
+   ],
+   "asof": "2026-12-23",
+   "at": "12/24 10:18 KST"
   }
  },
  "runs": [
-  [
-   "11/28 10:19 KST",
-   6,
-   5,
-   6,
-   5,
-   "ok",
-   37,
-   0,
-   39,
-   "claude-sonnet-5-5",
-   0.886
-  ],
   [
    "12/01 10:20 KST",
    6,
@@ -1103,6 +1231,19 @@
    20,
    "claude-sonnet-5-5",
    0.437
+  ],
+  [
+   "12/24 10:18 KST",
+   6,
+   6,
+   6,
+   6,
+   "ok",
+   20,
+   8,
+   30,
+   "claude-sonnet-5-5",
+   0.592
   ]
  ]
 }

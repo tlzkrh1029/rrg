@@ -1,201 +1,122 @@
 {
- "asof": "2026-12-22",
- "prev_asof": "2026-12-21",
+ "asof": "2026-12-23",
+ "prev_asof": "2026-12-22",
  "alerts": [
   {
    "type": "up",
-   "H": "ath",
-   "key": "WELL",
-   "name": "Welltower Inc.",
+   "H": "52w",
+   "key": "DIS",
+   "name": "The Walt Disney Company",
    "etfs": [
-    "XLRE"
+    "XLC"
    ],
-   "over": 0.01635,
-   "spy": "quiet",
-   "qqq": "failed"
-  },
-  {
-   "type": "up",
-   "H": "ath",
-   "key": "FTNT",
-   "name": "Fortinet, Inc.",
-   "etfs": [
-    "IGV"
-   ],
-   "over": 0.01017,
-   "spy": "lit",
-   "qqq": "lit"
+   "over": 0.02116,
+   "spy": "none",
+   "qqq": "none"
   },
   {
    "type": "up",
    "H": "55",
-   "key": "AMZN",
-   "name": "Amazon.com, Inc.",
+   "key": "RTX",
+   "name": "RTX Corporation",
    "etfs": [
-    "XLY"
+    "XLI",
+    "ITA"
    ],
-   "over": 0.00724,
-   "spy": "lit",
+   "over": 0.01518,
+   "spy": "quiet",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "VTR",
+   "name": "Ventas, Inc.",
+   "etfs": [
+    "XLRE"
+   ],
+   "over": 0.01113,
+   "spy": "failed",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "VMRK",
+   "name": "Vivmark Residential",
+   "etfs": [
+    "XLRE"
+   ],
+   "over": 0.01762,
+   "spy": "none",
+   "qqq": "failed"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "TDG",
+   "name": "TransDigm Group Incorporated",
+   "etfs": [
+    "ITA"
+   ],
+   "over": 0.00509,
+   "spy": "quiet",
+   "qqq": "quiet"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "BRK.B",
+   "name": "Berkshire Hathaway Inc.",
+   "etfs": [
+    "XLF"
+   ],
+   "over": 0.00596,
+   "spy": "quiet",
    "qqq": "none"
   },
   {
    "type": "up",
    "H": "20",
-   "key": "CLF",
-   "name": "Cleveland-Cliffs Inc.",
+   "key": "HONA",
+   "name": "Honeywell Aerospace Inc.",
    "etfs": [
-    "XME"
+    "ITA"
    ],
-   "over": 0.03113,
-   "spy": "lit",
-   "qqq": "lit"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "HCC",
-   "name": "Warrior Met Coal, Inc.",
-   "etfs": [
-    "XME"
-   ],
-   "over": 0.02387,
-   "spy": "lit",
-   "qqq": "near"
+   "over": 0.00598,
+   "spy": "quiet",
+   "qqq": "none"
   },
   {
    "type": "down",
-   "H": "55",
-   "key": "CDNS",
-   "name": "Cadence Design Systems, Inc.",
+   "H": "20",
+   "key": "2408",
+   "name": "Nanya Technology Corp",
    "etfs": [
-    "IGV"
+    "DRAM"
    ],
-   "over": -0.01374
+   "over": -0.00718
   },
   {
    "type": "failed",
-   "H": "ath",
+   "H": "20",
    "key": "CDNA",
    "name": "CareDx, Inc.",
    "etfs": [
     "GNOM"
    ],
-   "over": -0.05857
+   "over": -0.04988
   },
   {
-   "type": "failed",
-   "H": "ath",
-   "key": "ARE",
-   "name": "Aecon Group Inc.",
-   "etfs": [
-    "URA"
-   ],
-   "over": -0.01889
+   "type": "block_on",
+   "etf": "XLRE",
+   "lit": 5,
+   "n": 10
   },
   {
-   "type": "failed",
-   "H": "52w",
-   "key": "CDNA",
-   "name": "CareDx, Inc.",
-   "etfs": [
-    "GNOM"
-   ],
-   "over": -0.02611
-  },
-  {
-   "type": "failed",
-   "H": "52w",
-   "key": "ARE",
-   "name": "Aecon Group Inc.",
-   "etfs": [
-    "URA"
-   ],
-   "over": -0.01889
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "ERAS",
-   "name": "Erasca, Inc.",
-   "etfs": [
-    "XBI"
-   ],
-   "over": -0.04555
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "CDNA",
-   "name": "CareDx, Inc.",
-   "etfs": [
-    "GNOM"
-   ],
-   "over": -0.02611
-  },
-  {
-   "type": "failed",
-   "H": "55",
-   "key": "ARE",
-   "name": "Aecon Group Inc.",
-   "etfs": [
-    "URA"
-   ],
-   "over": -0.01889
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "TXN",
-   "name": "Texas Instruments Incorporated",
-   "etfs": [
-    "SMH"
-   ],
-   "over": -0.01064
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "SNPS",
-   "name": "Synopsys, Inc.",
-   "etfs": [
-    "IGV"
-   ],
-   "over": -0.07703
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "SYRE",
-   "name": "Spyre Therapeutics, Inc.",
-   "etfs": [
-    "XBI"
-   ],
-   "over": -0.02482
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "ERAS",
-   "name": "Erasca, Inc.",
-   "etfs": [
-    "XBI"
-   ],
-   "over": -0.04555
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "ARE",
-   "name": "Aecon Group Inc.",
-   "etfs": [
-    "URA"
-   ],
-   "over": -0.01889
-  },
-  {
-   "type": "block_fail",
-   "etf": "XBI",
-   "failed": 3,
+   "type": "block_on",
+   "etf": "ITA",
+   "lit": 5,
    "n": 10
   }
  ]
