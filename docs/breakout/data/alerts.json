@@ -1,123 +1,128 @@
 {
- "asof": "2026-12-23",
- "prev_asof": "2026-12-22",
+ "asof": "2026-12-24",
+ "prev_asof": "2026-12-23",
  "alerts": [
   {
    "type": "up",
-   "H": "52w",
-   "key": "DIS",
-   "name": "The Walt Disney Company",
-   "etfs": [
-    "XLC"
-   ],
-   "over": 0.02116,
-   "spy": "none",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "55",
-   "key": "RTX",
-   "name": "RTX Corporation",
-   "etfs": [
-    "XLI",
-    "ITA"
-   ],
-   "over": 0.01518,
-   "spy": "quiet",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "55",
-   "key": "VTR",
-   "name": "Ventas, Inc.",
-   "etfs": [
-    "XLRE"
-   ],
-   "over": 0.01113,
-   "spy": "failed",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "55",
-   "key": "VMRK",
-   "name": "Vivmark Residential",
-   "etfs": [
-    "XLRE"
-   ],
-   "over": 0.01762,
-   "spy": "none",
-   "qqq": "failed"
-  },
-  {
-   "type": "up",
-   "H": "55",
-   "key": "TDG",
-   "name": "TransDigm Group Incorporated",
-   "etfs": [
-    "ITA"
-   ],
-   "over": 0.00509,
-   "spy": "quiet",
-   "qqq": "quiet"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "BRK.B",
-   "name": "Berkshire Hathaway Inc.",
+   "H": "ath",
+   "key": "V",
+   "name": "Visa Inc.",
    "etfs": [
     "XLF"
    ],
-   "over": 0.00596,
+   "over": 0.01749,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "ath",
+   "key": "MA",
+   "name": "Mastercard Incorporated",
+   "etfs": [
+    "XLF"
+   ],
+   "over": 0.0119,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "ath",
+   "key": "TMO",
+   "name": "Thermo Fisher Scientific Inc.",
+   "etfs": [
+    "XLV"
+   ],
+   "over": 0.00991,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "ath",
+   "key": "VZ",
+   "name": "Verizon Communications Inc.",
+   "etfs": [
+    "XLC"
+   ],
+   "over": 0.01235,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "WMB",
+   "name": "The Williams Companies, Inc.",
+   "etfs": [
+    "XLE"
+   ],
+   "over": 0.00649,
+   "spy": "quiet",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "MLM",
+   "name": "Martin Marietta Materials, Inc.",
+   "etfs": [
+    "XLB"
+   ],
+   "over": 0.00871,
+   "spy": "quiet",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "EQIX",
+   "name": "Equinix, Inc.",
+   "etfs": [
+    "XLRE"
+   ],
+   "over": 0.00519,
+   "spy": "lit",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "55",
+   "key": "GD",
+   "name": "General Dynamics Corporation",
+   "etfs": [
+    "ITA"
+   ],
+   "over": 0.00501,
    "spy": "quiet",
    "qqq": "none"
   },
   {
    "type": "up",
    "H": "20",
-   "key": "HONA",
-   "name": "Honeywell Aerospace Inc.",
+   "key": "TRGP",
+   "name": "Targa Resources Corp.",
    "etfs": [
-    "ITA"
+    "XLE"
    ],
-   "over": 0.00598,
+   "over": 0.00601,
    "spy": "quiet",
    "qqq": "none"
   },
   {
-   "type": "down",
+   "type": "up",
    "H": "20",
-   "key": "2408",
-   "name": "Nanya Technology Corp",
+   "key": "NUE",
+   "name": "Nucor Corporation",
    "etfs": [
-    "DRAM"
+    "XLB",
+    "XME",
+    "PAVE"
    ],
-   "over": -0.00718
-  },
-  {
-   "type": "failed",
-   "H": "20",
-   "key": "CDNA",
-   "name": "CareDx, Inc.",
-   "etfs": [
-    "GNOM"
-   ],
-   "over": -0.04988
-  },
-  {
-   "type": "block_on",
-   "etf": "XLRE",
-   "lit": 5,
-   "n": 10
-  },
-  {
-   "type": "block_on",
-   "etf": "ITA",
-   "lit": 5,
-   "n": 10
+   "over": 0.00584,
+   "spy": "none",
+   "qqq": "none"
   }
  ]
 }

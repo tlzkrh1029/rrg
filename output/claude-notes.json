@@ -1,66 +1,28 @@
 {
- "asof": "2026-12-23",
- "at": "12/24 10:18 KST",
+ "asof": "2026-12-24",
+ "at": "12/25 10:20 KST",
  "etfs": {
-  "ARKG": {
-   "text": [
-    "12/16에 10x Genomics와 Twist가 각각 15%, 12% 오른 것은 개별 호재가 아니라 생명과학 도구주 전반의 반등 때문이라고 보도됐습니다.",
-    "같은 날 10x의 발표는 UC 샌디에이고 암센터와의 다년 연구 협력뿐이었고, Twist는 11월에 2027 회계연도 매출 성장률을 약 21%로 제시한 바 있습니다. TEM의 12월 개별 사건은 찾지 못했습니다."
-   ],
-   "src": [
-    {
-     "t": "TIKR 12/16 생명과학 도구주 반등",
-     "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
-    },
-    {
-     "t": "TIKR Twist·10x 반등",
-     "u": "https://www.tikr.com/blog/twist-bioscience-soars-12-10x-genomics-up-12-as-genomics-stocks-rebound"
-    }
-   ],
-   "kick": "생명과학 도구주 반등"
-  },
   "XLC": {
    "text": [
-    "META는 12/11에 JPMorgan이 2027년 인터넷 업종 선호주로 꼽고 AI 에이전트 Muse가 가입자 1,000만 명을 넘었다고 평가한 날 5.85% 올랐습니다. 같은 무렵 Muse가 EU에 출시되어 27개국 중 26개국 앱스토어 1위에 올랐습니다.",
-    "12/18에는 META가 광고 추천 AI 모델 확대로 앱 광고 전환이 9.6% 늘었다고 밝혔습니다. APP는 12/16에 Criteo를 현금으로 인수하겠다는 구속력 있는 제안을 냈고, 12/18에는 AI·광고기술주 반등에 함께 올랐습니다."
+    "XLC 안에서는 META가 12/11 하루 약 5.9% 올라 그 주에 약 10% 상승했고, 같은 날 JPMorgan이 META를 2027년 인터넷 업종 최선호주로 꼽고 목표가 $775를 유지했습니다.",
+    "META의 AI 에이전트 Muse가 유럽연합에서 출시되어 27개국 중 26개국 애플 앱스토어 1위에 올랐지만, 기사는 이 사건들이 당일 주가 상승의 원인이라고 확인하지는 않았습니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St. Meta 주간 상승",
+     "t": "24/7 Wall St. META 주간 상승",
      "u": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/"
     },
     {
-     "t": "Finviz AI 반등 주도주 Meta·APP",
-     "u": "https://finviz.com/news/435320/3-ai-stocks-leading-the-market-rebound-meta-app-anet"
-    },
-    {
-     "t": "TIKR AppLovin 반등",
-     "u": "https://www.tikr.com/blog/applovin-soars-9-trade-desk-up-6-as-zacks-sees-ai-stocks-showing-encouraging-signs-of-life"
+     "t": "Trefis META 12/11 주가 움직임",
+     "u": "https://www.trefis.com/stock/meta/articles/634664/what-explains-friday-s-move-in-meta-stock/2026-12-14"
     }
    ],
-   "kick": "Meta AI 기대 회복"
-  },
-  "XBI": {
-   "text": [
-    "11/23에 Sanofi가 Insmed를 약 410억 달러 현금에 인수하기로 했고, 올해 제약업계 인수합병이 사상 최대 규모로 갈 것이라는 보도가 나왔습니다.",
-    "이어 12월 의학 학회를 앞두고 바이오 ETF가 2주 사이 13% 올랐다는 보도가 있었습니다. 임상 결과와 인수합병 기대가 함께 반영된 것으로 해석됩니다."
-   ],
-   "src": [
-    {
-     "t": "GEN Sanofi의 Insmed 410억 달러 인수",
-     "u": "https://www.genengnews.com/topics/translational-medicine/with-planned-41b-insmed-acquisition-sanofi-inks-years-biggest-ma-deal/"
-    },
-    {
-     "t": "Finviz 바이오 ETF 2주 13% 상승",
-     "u": "https://finviz.com/news/429708/biotech-etf-gains-13-in-two-weeks-as-decembers-medical-meetings-near"
-    }
-   ],
-   "kick": "제약 인수합병 확대"
+   "kick": "Meta 호재 이어짐"
   },
   "KRE": {
    "text": [
-    "지역은행주는 11월 중순부터 밀렸고 12/16에 KRE와 KBE가 12거래일 연속 하락해 8월 고점보다 20% 넘게 낮아졌습니다. 2년물과 10년물 금리 차이가 0.18%p로 좁아진 점과 은행 사이버 보안 위험이 원인으로 꼽혔습니다.",
-    "12/9에는 연준이 금리를 올리고 2027년에 두 차례 더 올릴 것으로 전망했습니다. 11/27에는 인디애나주 United Fidelity Bank가 파산해 소형 은행의 신용 불안도 커졌습니다."
+    "지역은행주는 11월 중간선거 이후 약세였고, 12/15까지 KBE와 KRE가 기록적인 12거래일 연속 하락해 은행주가 약세장에 들어섰습니다.",
+    "10년물과 2년물 금리 차이가 0.18%p까지 좁아져 순이자마진 압박 우려가 커졌고, 연준이 12/9 금리를 올린 데다 기술 장애와 사이버 보안 비용 부담까지 겹쳤습니다."
    ],
    "src": [
     {
@@ -68,53 +30,83 @@
      "u": "https://stockanalysis.com/news/bank-stocks-bear-market-record-losing-streak/"
     },
     {
-     "t": "24/7 Wall St. 지역은행 7일 연속 하락",
-     "u": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/"
+     "t": "Wealth Professional 12일 연속 하락",
+     "u": "https://www.wealthprofessional.ca/investments/equity-markets/a-record-12-day-losing-streak-drags-us-bank-stocks-into-a-bear-market/394278"
     },
     {
-     "t": "Trefis KRE 고점 대비 하락",
-     "u": "https://www.trefis.com/stock/kre/articles/632619/kre-down-16-from-high-what-past-drops-show/2026-12-10"
+     "t": "24/7 Wall St. 지역은행 7일 연속 하락",
+     "u": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/"
     }
    ],
-   "kick": "장단기 금리차 축소"
+   "kick": "은행주 12일 연속 하락"
+  },
+  "XME": {
+   "text": [
+    "XME 안에서는 MP가 12/22 약 12% 올랐습니다. 12/21 미 하원이 중국 대상 반도체 수출통제 법안을 만장일치로 통과시키자 중국 상무부가 대응 조치를 예고했고, 희토류 공급 차질 우려가 커졌기 때문입니다.",
+    "미중 휴전이 2027/1/10에 끝나는 점도 중국 밖 희토류 공급업체에 관심이 쏠린 배경으로 거론됐습니다."
+   ],
+   "src": [
+    {
+     "t": "24/7 Wall St. MP Materials 급등",
+     "u": "https://247wallst.com/investing/2026/12/22/the-concern-that-matters-is-beijing-and-that-is-where-rare-earths-come-in-says-dan-ives-mp-materials-just-jumped-13-as-traders-brace-for-china-retaliation/"
+    },
+    {
+     "t": "Unusual Whales 희토류주 상승",
+     "u": "https://unusualwhales.com/news/mp-materials-stock-rises-rare-earths-ai-export-controls-2026-12-22"
+    }
+   ],
+   "kick": "희토류 중국 보복 우려"
   },
   "XHB": {
    "text": [
-    "12월 NAHB 주택시장지수가 24로 한 달 전보다 1포인트 내렸고, 예비 구매자 방문 지수는 팬데믹 시기를 빼면 15년 만의 최저였습니다. NAHB 회장은 금리가 높아 구매 수요가 얼어붙었다고 밝혔습니다.",
-    "가격을 내린 건설사 비중은 42%였지만 평균 인하폭은 7%로 2022년 12월 이후 가장 컸습니다. NAHB 수석 이코노미스트는 2027년에 단독주택 착공이 더 줄 것으로 내다봤습니다."
+    "미국 주택건설업협회(NAHB)의 12월 주택건설업 지수가 24로 떨어져 15년 만의 최저 수준과 같아졌습니다.",
+    "30년 고정 모기지 금리가 12/10 기준 약 7.23%로 12주 연속 7%를 웃돌았고, 건설업체들의 평균 가격 인하 폭은 2022/12 이후 가장 큰 7%였습니다."
    ],
    "src": [
     {
-     "t": "Mortgage News Daily 12/18 NAHB 지수",
-     "u": "https://www.mortgagenewsdaily.com/news/12182026-nahb-builder-confidence-hmi"
+     "t": "CRE Daily 건설업체 심리 지수",
+     "u": "https://www.credaily.com/briefs/homebuilder-sentiment-falls-to-24-matching-a-15-year-low/"
     },
     {
-     "t": "MPA 건설사 신뢰 15년 만의 최저",
-     "u": "https://mpamag.com/us/mortgage-industry/industry-trends/builder-confidence-hits-15-year-low-as-price-cuts-fail-to-work/601350"
+     "t": "TheStreet 건설업체 심리 15년 저점",
+     "u": "https://pro.thestreet.com/market-commentary/homebuilder-sentiment-slips-to-15-year-low-as-nahb-flags-warning-sign-for-2027"
     }
    ],
-   "kick": "주택 수요 동결"
+   "kick": "건설업체 심리 15년 저점"
   },
-  "SMH": {
+  "XLP": {
    "text": [
-    "NVDA는 SEC, 법무부, 상무부가 수출 통제 준수와 공시 등을 들여다보고 있고 캘리포니아 검찰총장도 11/19에 조사 소환장을 보냈다는 보도가 이어지면서, 12/10 CNBC 보도 기준으로 10월 고점보다 40% 넘게 낮아졌습니다.",
-    "MU는 12/17에 사상 최대 분기 실적을 냈지만 다음 분기 매출 가이던스가 시장 기대를 크게 웃돌지 못해 시간외에서 약 7% 내렸고, 12/18에 반도체주 전반의 매도로 번졌습니다."
+    "XLP 비중이 큰 WMT는 12/21 약 1.5% 내려 다우 종목 중 가장 부진했고, 특별한 회사 발표 없이 방어주에서 기술·AI 주식으로 자금이 옮겨 간 영향으로 해석됐습니다.",
+    "12/3 기준 업종 주간 하락(−1.5%)도 WMT의 4% 하락이 주도했으며, 12/18에는 Morgan Stanley가 WMT 목표가를 $125에서 $135로 올렸습니다."
    ],
    "src": [
     {
-     "t": "Finviz NVDA 법무부 소환장 보도",
-     "u": "https://finviz.com/news/428977/nvidia-shares-fall-after-report-of-doj-subpoenas-as-lawmakers-prepare-wider-chip-export-investigation"
+     "t": "Aktiencheck WMT 12/21 하락",
+     "u": "https://aktiencheck.de/en/artikel/warum-faellt-walmart-aktie-heute-21-dezember-2026"
     },
     {
-     "t": "Kotak Neo 마이크론 실적 후 하락",
-     "u": "https://www.kotakneo.com/news/stocks/micron-stock-price-falls-over-7-despite-record-q1-fy27-results-as-nvidia-amd-and-intel-stock-prices-decline"
-    },
-    {
-     "t": "Finviz 마이크론 가이던스에 반도체주 하락",
-     "u": "https://finviz.com/news/435149/us-semiconductor-shares-decline-as-micron-revenue-outlook-overshadows-first-quarter-earnings-beat"
+     "t": "KuCoin WMT 기술주 순환매",
+     "u": "https://www.kucoin.com/news/flash/walmart-stock-falls-2-62-amid-sector-rotation-toward-tech"
     }
    ],
-   "kick": "엔비디아 수사 부담"
+   "kick": "방어주에서 기술주로 이동"
+  },
+  "ARKG": {
+   "text": [
+    "ARKG 상위 종목인 TXG는 12/16 약 15~17% 올랐고 TWST도 12% 올라 생명과학 도구주 전반이 반등했으며, 이 움직임을 설명할 회사별 발표는 없었습니다.",
+    "ARKG는 12/10 하루 6.12% 내렸다가 이후 회복하는 등 변동이 컸습니다."
+   ],
+   "src": [
+    {
+     "t": "TIKR 생명과학 도구주 반등",
+     "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
+    },
+    {
+     "t": "Trefis 10x Genomics 급등",
+     "u": "https://www.trefis.com/stock/txg/articles/635862/what-next-for-10x-genomics-stock-after-the-jump/2026-12-17"
+    }
+   ],
+   "kick": "생명과학 도구주 반등"
   }
  },
  "stocks": {
@@ -400,21 +392,25 @@
   },
   "PRAX": {
    "text": [
-    "Praxis는 SCN2A·SCN8A 발작 치료제 relutrigine의 신약 허가 신청 심사 기간이 FDA의 3개월 연장으로 12/27로 미뤄진 상태입니다. 8월 중간 점검에서 FDA는 큰 안전성·효능 우려가 없다고 밝혔고 자문위원회 계획도 없었습니다.",
-    "본态질 essential tremor 치료제 ulixacaltamide의 PDUFA 목표일은 2027년 1/29입니다. 11/23 주와 11/30 주의 큰 상승은 이런 승인 기대가 쌓인 흐름으로 보이지만, 그 주에 나온 개별 사건은 확인하지 못했습니다."
+    "PRAX는 12/15 FDA가 SCN2A·SCN8A 발달성 뇌전증성 뇌병증 치료제 relutrigine 신약 신청에 보완 요구서(CRL)를 보냈다고 밝혔습니다. FDA는 2상 EMBOLD 연구가 적절하고 잘 통제된 연구로 보기 어렵다고 했고, 안전성이나 제조 문제는 지적하지 않았습니다.",
+    "회사는 FDA 판단에 동의하지 않는다며 협의하겠다고 했고, 더 큰 EMERALD 연구 결과는 2027년 1분기에 나올 예정입니다. 본态 진전 중인 본태성 떨림 치료제 ulixacaltamide의 심사 기한(2027/1/29)은 유지됩니다. 이 발표로 12/14 주에 −18.4%를 기록했고, 12/16에 RBC가 목표가를 $446으로 낮췄습니다."
    ],
    "src": [
     {
-     "t": "Barchart, relutrigine PDUFA 12/27",
-     "u": "https://www.barchart.com/story/news/3040512/praxis-precision-medicines-announces-extension-period-for-relutrigine-for-treatment-of-scn2a-and-scn8a-developmental-and-epileptic-encephalopathies"
+     "t": "Fierce Biotech FDA 거절",
+     "u": "https://www.fiercebiotech.com/biotech/praxis-deeply-disappointed-fda-rejects-epilepsy-drug-over-trial-design"
     },
     {
-     "t": "NeurologyLive, relutrigine 심사 연장",
-     "u": "https://www.neurologylive.com/view/fda-extends-relutrigine-review-delays-pdufa-to-december"
+     "t": "RTTNews Praxis 규제 업데이트",
+     "u": "https://www.rttnews.com/3723569/praxis-provides-regulatory-update-on-ulixacaltamide-and-relutrigine-programs-stock-down.aspx"
+    },
+    {
+     "t": "Pharmaphorum FDA 거절",
+     "u": "https://pharmaphorum.com/news/fda-turns-down-praxis-rare-epilepsy-therapy"
     }
    ],
-   "asof": "2026-12-14",
-   "at": "12/15 10:19 KST"
+   "asof": "2026-12-24",
+   "at": "12/25 10:20 KST"
   },
   "005930": {
    "text": [
@@ -502,17 +498,25 @@
   },
   "PLTR": {
    "text": [
-    "Palantir는 12/10 연례 고객 행사 AIPCon에서 Thinking Machines Lab과의 협력을 발표했습니다. Thinking Machines의 오픈 가중치 모델 Inkling과 미세조정 플랫폼 Tinker를 AIP로 상업 고객에게 제공하며, 고객이 미세조정한 모델의 가중치를 소유하는 방식입니다.",
-    "이 소식은 11/23 주의 큰 상승 뒤 보합권에 머문 최근 두 주의 흐름과 함께 읽을 수 있습니다."
+    "PLTR은 12/1 Bernstein이 아웃퍼폼 의견과 목표가 $274로 분석을 시작하고 Stifel도 매수 의견으로 개시하면서 약 5~7% 올랐습니다.",
+    "12/17에는 AI 관련주가 일제히 오르는 가운데 약 6.5% 상승했는데, Trefis는 이날 회사 공시나 일정이 없었다고 밝혔습니다. 12/14 주 +13.6%는 이 상승이 이끌었으며, 12/15에는 Zeta와의 파트너십 확대가 발표됐습니다."
    ],
    "src": [
     {
-     "t": "Palantir·Thinking Machines 공동 발표(Finviz)",
-     "u": "https://finviz.com/news/432171/palantir-and-thinking-machines-lab-partner-to-enable-commercial-customers-to-train-and-own-their-ai-models"
+     "t": "Motley Fool 12/1 PLTR 상승",
+     "u": "https://fool.com/investing/2026/12/01/why-palantir-stock-just-popped"
+    },
+    {
+     "t": "Stocktwits Bernstein·Stifel 개시",
+     "u": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-bernstein-100-billion-ai-business-stifel-price-targets/cNPCxLwR98Z"
+    },
+    {
+     "t": "Trefis PLTR 12/17 움직임",
+     "u": "https://www.trefis.com/stock/pltr/articles/636752/what-explains-the-move-in-palantir-stock/2026-12-18"
     }
    ],
-   "asof": "2026-12-15",
-   "at": "12/16 10:20 KST"
+   "asof": "2026-12-24",
+   "at": "12/25 10:20 KST"
   },
   "CEG": {
    "text": [
@@ -982,22 +986,89 @@
    ],
    "asof": "2026-12-23",
    "at": "12/24 10:18 KST"
+  },
+  "MP": {
+   "text": [
+    "MP는 12/5에 연방 자금 지원과 관련한 의회 조사를 받는다는 보도가 나왔고, 12/10에는 Morgan Stanley가 투자의견 비중확대를 유지하면서 목표가를 $58로 낮췄습니다. 12/17에는 이사회 규모를 7명에서 8명으로 늘렸다고 8-K로 공시했습니다.",
+    "12/21 미 하원이 중국 대상 반도체 수출통제 법안을 만장일치로 통과시키자 중국 상무부가 대응 조치를 예고했고, MP는 12/22 약 12~13% 올랐습니다. 이 상승이 이번 주 +18.4%의 대부분을 설명합니다."
+   ],
+   "src": [
+    {
+     "t": "24/7 Wall St. MP 12/22 급등",
+     "u": "https://247wallst.com/investing/2026/12/22/the-concern-that-matters-is-beijing-and-that-is-where-rare-earths-come-in-says-dan-ives-mp-materials-just-jumped-13-as-traders-brace-for-china-retaliation/"
+    },
+    {
+     "t": "Unusual Whales 희토류주",
+     "u": "https://unusualwhales.com/news/mp-materials-stock-rises-rare-earths-ai-export-controls-2026-12-22"
+    }
+   ],
+   "asof": "2026-12-24",
+   "at": "12/25 10:20 KST"
+  },
+  "ABSI": {
+   "text": [
+    "ABSI는 12/15 탈모 치료 후보 ABS-201의 1/2a상 중간 개념증명 데이터를 발표했습니다. 최저 용량군(300mg)에서 26주째 위약 대비 모발 수가 평균 52.3개/cm² 늘었고 안전성도 양호했다고 회사는 밝혔습니다.",
+    "그러나 주가는 장전에 큰 폭으로 올랐다가 반전해 이날 기록적인 하락을 보였고, 이는 12/14 주 −15.1%로 이어졌습니다. 전체 26주 결과는 2027년 초에 나올 예정이며, 12/21에는 J.P. Morgan 2027 헬스케어 컨퍼런스 참가를 알렸습니다."
+   ],
+   "src": [
+    {
+     "t": "Absci 보도자료",
+     "u": "https://investors.absci.com/news-releases/news-release-details/absci-announces-positive-interim-phase-1-data-headlinetm-trial"
+    },
+    {
+     "t": "RTTNews 중간 데이터와 주가",
+     "u": "https://www.rttnews.com/3723394/absci-reports-positive-interim-phase-1-2a-data-for-abs-201-in-pattern-hair-loss-stock-plunges.aspx"
+    },
+    {
+     "t": "TIKR ABSI 하락",
+     "u": "https://www.tikr.com/blog/absci-sinks-30-on-interim-hair-loss-trial-data-cmo-says-results-exceeded-our-expectations"
+    }
+   ],
+   "asof": "2026-12-24",
+   "at": "12/25 10:20 KST"
+  },
+  "ASML": {
+   "text": [
+    "ASML은 12/15에 미 의회가 중국 대상 반도체 장비 판매 제한을 추진한다는 소식에 Lam Research와 함께 내렸습니다.",
+    "이후 12/21에 하원이 331대 0으로 수출통제 패키지(MATCH Act 포함)를 통과시켜 트럼프 대통령에게 넘겼고, ASML은 12/22 4.4% 하락했습니다. 중국은 ASML 매출의 약 20%를 차지하며, 회사는 이번 표결이 당장 운영을 바꾸지는 않지만 중국 내 장비 서비스 의무 이행이 어려워질 수 있다고 우려했습니다."
+   ],
+   "src": [
+    {
+     "t": "Motley Fool ASML 12/22 하락",
+     "u": "https://www.fool.com/investing/2026/12/22/why-asml-holding-stock-slumped-today/"
+    },
+    {
+     "t": "StockAnalysis ASML MATCH Act 경고",
+     "u": "https://stockanalysis.com/news/asml-warns-match-act-chip-shortages/"
+    },
+    {
+     "t": "AsiaTraders ASML 하락",
+     "u": "https://www.asktraders.com/analysis/asml-shares-fall-as-us-congress-passes-china-chip-bill/"
+    }
+   ],
+   "asof": "2026-12-24",
+   "at": "12/25 10:20 KST"
+  },
+  "285A": {
+   "text": [
+    "285A는 12/9 도쿄 종가가 9,377엔으로 5.68% 내려, 자사주 매입 발표 이후 올랐던 상승분을 모두 반납했습니다.",
+    "앞서 Kioxia는 11/2 10~12월 분기 실적 전망이 거의 늘지 않는다고 밝혀 주가가 크게 내렸고, 이 영향으로 메모리 반도체주 전반이 약세를 보였습니다. 12/21부터는 자사주 매입이 시작될 예정이었습니다."
+   ],
+   "src": [
+    {
+     "t": "Coinotag Kioxia 12/9 하락",
+     "u": "https://en.coinotag.com/kioxia-shares-slide-5-68-to-9377-yen-buyback-gains-erased"
+    },
+    {
+     "t": "24/7 Wall St. Kioxia 전망과 메모리주",
+     "u": "https://247wallst.com/investing/2026/11/02/micron-falls-4-as-kioxias-cautious-outlook-hits-memory-stocks-western-digital-drops-5-sandisk-slides-3/"
+    }
+   ],
+   "asof": "2026-12-24",
+   "at": "12/25 10:20 KST"
   }
  },
  "runs": [
-  [
-   "12/01 10:20 KST",
-   6,
-   4,
-   6,
-   2,
-   "ok",
-   37,
-   0,
-   39,
-   "claude-sonnet-5-5",
-   0.9
-  ],
   [
    "12/02 10:18 KST",
    6,
@@ -1244,6 +1315,19 @@
    30,
    "claude-sonnet-5-5",
    0.592
+  ],
+  [
+   "12/25 10:20 KST",
+   6,
+   6,
+   6,
+   6,
+   "ok",
+   17,
+   4,
+   23,
+   "claude-sonnet-5-5",
+   0.506
   ]
  ]
 }
