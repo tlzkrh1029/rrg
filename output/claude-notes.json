@@ -126,21 +126,26 @@
   },
   "FTNT": {
    "text": [
-    "11/18에는 Nvidia의 실적 호조 이후 소프트웨어 저가 매수세와 이란 연계 해킹 경고로 보안주가 함께 올라 FTNT가 약 5% 상승했습니다. 12/3에는 NSA가 AI가 암호 체계에 주는 위험을 경고하자 FTNT가 장 시작 전 약 7.6% 올랐습니다.",
-    "12/11에는 Palo Alto CEO가 암호 체계 교체를 Y2K에 비유한 발언이 나오면서 FTNT가 약 3% 올랐습니다. 이런 보안 위협 경고가 11/30 주의 큰 상승과 이어집니다."
+    "Scotiabank는 12/4에 Fortinet의 투자의견을 Sector Perform에서 Sector Outperform으로 올리고 목표가를 140달러에서 240달러로 높였으며, 이날 주가는 약 8% 올랐습니다.",
+    "12/18에는 Wells Fargo가 Underweight 의견을 유지한 채 목표가를 115달러에서 145달러로 올렸는데도 주가가 약 9% 올라 사이버보안주가 함께 강세를 보였습니다.",
+    "이런 움직임이 12/14 주 +9.7%와 12/21 주 +6.5%로 이어졌고, 1개월 수익률은 +40.0%입니다."
    ],
    "src": [
     {
-     "t": "StockStory",
-     "u": "https://stockstory.org/us/stocks/nasdaq/panw/news/why-up-down/palo-alto-networks-and-fortinet-shares-skyrocket-what-you-need-to-know"
+     "t": "Unusual Whales 12/4 Scotiabank",
+     "u": "https://unusualwhales.com/news/fortinet-upgraded-scotiabank-btig-target-2026-12-04"
     },
     {
-     "t": "TIKR",
-     "u": "https://www.tikr.com/blog/fortinet-rises-3-as-palo-alto-ceo-says-updating-cryptography-will-be-like-a-y2k-event"
+     "t": "IBTimes Wells Fargo 목표가",
+     "u": "https://www.ibtimes.com.au/fortinet-shares-rise-wells-fargo-bearish-target-1880950"
+    },
+    {
+     "t": "Motley Fool 12/11",
+     "u": "https://www.fool.com/investing/2026/12/11/why-fortinet-stock-bumped-higher-today/"
     }
    ],
-   "asof": "2026-12-16",
-   "at": "12/17 10:18 KST"
+   "asof": "2026-12-24",
+   "at": "12/26 10:22 KST"
   },
   "LLY": {
    "text": [
@@ -166,47 +171,50 @@
   },
   "NVDA": {
    "text": [
-    "12/3 Jensen Huang이 상원 은행위원회 청문회에서 중국 밀수와 Megaspeed 판매 의혹으로 양당 의원들의 추궁을 받았고, 주가는 초반 하락 뒤 대부분 회복했습니다. 12/7 주 −8.1%에는 12/10 물가 발표 뒤 AI주 중심의 시장 급락도 겹쳤습니다.",
-    "12/14 Trump가 G20에서 칩 대중 수출에 대한 견해를 밝히고 Lutnick 상무장관의 증언을 위해 행정특권을 포기할 수 있다고 말했습니다. 12/17에는 Lutnick이 상원 은행위원회에 출석하기로 예정되어 있었고, 12/14 주 +8.0%는 이런 수출 정책 보도와 반도체주 반등 속에 나왔습니다."
+    "NVDA는 12/9에 제출한 8-K에서 12/7에 보상위원회가 임원 보상 변경을 승인했다고 공시했습니다.",
+    "12/23에는 뉴욕타임스가 SpaceX가 2027년에 약 2500억 달러어치의 NVDA 칩을 살 계획이며 할인과 우선 공급을 받았다고 보도했고, NVDA 측은 보도 일부에 이의를 제기했습니다.",
+    "양사 모두 금액을 확인하지 않았으며, 12/21 주 수익률은 +0.4%였고 1개월 수익률은 −6.9%입니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St., Trump 대중 칩 수출 발언",
-     "u": "https://247wallst.com/investing/2026/12/15/trump-makes-his-case-for-selling-ai-chips-to-china/"
+     "t": "Tribune 12/23 보도",
+     "u": "https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report"
     },
     {
-     "t": "24/7 Wall St., Lutnick과 Nvidia 칩 수출 조사",
-     "u": "https://247wallst.com/investing/2026/12/03/i-have-nothing-to-hide-lutnick-fires-back-at-senators-probing-nvidia-chip-exports/"
+     "t": "LetsDataScience NYT 인용",
+     "u": "https://letsdatascience.com/news/nvidia-reportedly-gave-spacex-outsized-discounts-as-planned-98d3ea66"
     },
     {
-     "t": "KTVU, Huang 상원 청문회",
-     "u": "https://www.ktvu.com/news/nvidias-jensen-huang-faces-senate-showdown-thursday-after-unconvincing-house-session"
+     "t": "American Bazaar 12/23",
+     "u": "https://americanbazaaronline.com/2026/12/23/spacex-plans-250b-nvidia-chip-purchase-in-2027-report-says-495232/"
     }
    ],
-   "asof": "2026-12-17",
-   "at": "12/18 10:19 KST"
+   "asof": "2026-12-24",
+   "at": "12/26 10:22 KST"
   },
   "MU": {
    "text": [
-    "12/16 Micron과 Apple이 약 85억 달러 규모의 금융 약정을 발표했습니다. Micron이 Virginia Manassas 공장에서 1-alpha 공정으로 Apple 5G 모뎀용 LPDDR5X를 만들고, 이 공장 증설에 10억 달러 넘게 투자해 Virginia 투자 누계가 35억 달러를 넘게 됩니다.",
-    "같은 날 반도체주가 중국 관련 협력 보도로 함께 올랐습니다. Micron은 12/17 장 마감 후 2027 회계연도 1분기 실적을 발표할 예정이며, 매출총이익률 가이던스가 약 86.25%였습니다."
+    "Micron은 12/17 장 마감 후 2026 회계연도 1분기 매출 636억 달러와 조정 EPS 39.93달러를 발표해 시장 예상치를 웃돌았고, 2분기 매출 가이던스로 680억 달러를 제시했습니다.",
+    "이사회는 자사주 매입 한도도 늘렸지만 다음 거래일인 12/18에 주가는 6.2% 내렸고, 2분기 전망이 일부 애널리스트 기대에 못 미쳤다는 평가가 나왔습니다.",
+    "이 하락이 12/21 주 −5.7%의 대부분이며, 앞선 3주는 +12.4%, +4.1%, +6.6%로 올랐습니다.",
+    "12/18에는 Wells Fargo가 AMD와 Micron에 대한 시각을 바꿨다는 보도가 있었습니다."
    ],
    "src": [
     {
-     "t": "Apple Newsroom",
-     "u": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+     "t": "StockAnalysis 실적 요약",
+     "u": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
     },
     {
-     "t": "Tom's Hardware",
-     "u": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
+     "t": "Finviz 2분기 매출 전망 보도",
+     "u": "https://finviz.com/news/435109/micron-technology-shares-fall-6-as-second-quarter-revenue-outlook-falls-short-of-some-analyst-expectations"
     },
     {
-     "t": "Motley Fool",
-     "u": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
+     "t": "Motley Fool 12/18",
+     "u": "https://www.fool.com/investing/2026/12/18/why-micron-stock-is-down-today/"
     }
    ],
-   "asof": "2026-12-16",
-   "at": "12/17 10:18 KST"
+   "asof": "2026-12-24",
+   "at": "12/26 10:22 KST"
   },
   "TSLA": {
    "text": [
@@ -414,65 +422,68 @@
   },
   "005930": {
    "text": [
-    "삼성전자는 12/3에 2.8% 올라 20만 원대에 오른 뒤 12/4에 OpenAI의 매출 목표 미달 보도로 아시아 기술주가 급락하면서 6% 넘게 내렸고, 코스피도 같은 날 5% 하락했습니다. 12/8에는 미국 반도체지수가 약 4% 내린 영향으로 약세였고, 12/11에는 월가의 AI 투자 부채 우려가 번지며 장중 4~5%대 하락해 17만 원대 중반까지 밀렸습니다.",
-    "이런 흐름이 11/30 주의 상승을 12/7 주 이후 하락이 되돌리는 모양으로 이어졌습니다."
+    "삼성전자는 12/21에 약 4% 올라 코스피가 5300선 가까이 오르는 데 힘을 보탰고, 이 상승이 12/21 주 +3.1%의 대부분을 이룹니다.",
+    "같은 시기 외국인은 코스피에서 연속으로 순매도를 이어 갔고, 12/22 보도에서는 외국인이 판 SK하이닉스 물량이 삼성전자의 두 배를 넘는 것으로 전해졌습니다.",
+    "12/7 주의 −6.8% 하락과 1개월 −4.5%를 설명할 개별 사건은 이번 검색에서 확인하지 못했습니다."
    ],
    "src": [
     {
-     "t": "Webull(Barchart), OpenAI 보도와 코스피",
-     "u": "https://www.webull.com/news/16036310758220800"
+     "t": "머니투데이 12/21 시황",
+     "u": "https://www.mt.co.kr/article/2026122117040916588"
     },
     {
-     "t": "Herald, 12/11 삼성전자·SK하이닉스",
-     "u": "https://mbiz.heraldcorp.com/article/10966469"
+     "t": "뉴시스 12/22 외국인 매도",
+     "u": "https://www.newsis.com/view/NISX20261222_0003919375"
     }
    ],
-   "asof": "2026-12-15",
-   "at": "12/16 10:20 KST"
+   "asof": "2026-12-24",
+   "at": "12/26 10:22 KST"
   },
   "GOOGL": {
    "text": [
-    "Alphabet은 11/24에 캐나다달러 60억 규모 선순위 채권 발행을 마쳤고, 11/25에는 AI 관련주 전반이 약했던 날 4% 넘게 내렸습니다. 12/9 Fed 금리 인상과 추가 인상 전망 뒤인 12/10에는 시장 전반 약세 속에 3%대 하락했습니다.",
-    "12/11에는 Piper Sandler가 광고주 설문에서 광고 지출이 검색에서 AI 등으로 옮겨 간다고 보고 2027년 검색 매출 성장률을 약 1%로 전망하며 목표가를 345달러에서 342달러로 낮췄습니다. 이 때문에 12/7 주와 12/14 주의 하락이 이어졌고, 12/15에는 New York Times와 AI 라이선스 계약을 확대했다는 소식으로 소폭 올랐습니다."
+    "Alphabet 주가는 12/17에 기술주가 오르는 가운데 약 5% 상승했고, 이 흐름이 12/14 주 +5.1%에 반영됐습니다.",
+    "12/22에는 캘리포니아 공공시설위원회 직원들이 Waymo가 미성년자 탑승 규정을 387건 어겼다며 250만 달러의 과징금을 부과하자고 제안했습니다.",
+    "Waymo는 이 제안에 이의를 제기하며 청문을 요청하겠다고 밝혔고, 12/21 주는 +3.7%로 마감했습니다."
    ],
    "src": [
     {
-     "t": "Wisevoter, GOOG 12/11 종가",
-     "u": "https://wisevoter.com/world/2026/12/13/alphabet-goog-shares-lowest-close-december"
+     "t": "캘리포니아 공공시설위원회 보도자료",
+     "u": "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations"
     },
     {
-     "t": "Wisevoter, 12/10 하락",
-     "u": "https://wisevoter.com/world/us/2026/12/11/alphabet-goog-shares-fall-lowest-close"
+     "t": "InsiderFinance 12/17 주가",
+     "u": "https://www.insiderfinance.io/news/alphabet-shares-rise-about-5-on-dec-17"
     },
     {
-     "t": "Motley Fool, 11/25",
-     "u": "https://fool.com/investing/2026/11/25/why-alphabet-stock-fell-today"
+     "t": "StockAnalysis Waymo 과징금",
+     "u": "https://stockanalysis.com/news/waymo-california-penalty-unaccompanied-minors/"
     }
    ],
-   "asof": "2026-12-15",
-   "at": "12/16 10:20 KST"
+   "asof": "2026-12-24",
+   "at": "12/26 10:22 KST"
   },
   "GOOG": {
    "text": [
-    "Alphabet은 11/24에 캐나다달러 60억 규모 선순위 채권 발행을 마쳤고, 11/25에는 AI 관련주 전반이 약했던 날 4% 넘게 내렸습니다. 12/9 Fed 금리 인상과 추가 인상 전망 뒤인 12/10에는 시장 전반 약세 속에 3%대 하락했습니다.",
-    "12/11에는 Piper Sandler가 광고주 설문에서 광고 지출이 검색에서 AI 등으로 옮겨 간다고 보고 2027년 검색 매출 성장률을 약 1%로 전망하며 목표가를 345달러에서 342달러로 낮췄습니다. 이 때문에 12/7 주와 12/14 주의 하락이 이어졌고, 12/15에는 New York Times와 AI 라이선스 계약을 확대했다는 소식으로 소폭 올랐습니다."
+    "Alphabet 주가는 12/17에 기술주가 오르는 가운데 약 5% 상승했고, 이 흐름이 12/14 주 +5.1%에 반영됐습니다.",
+    "12/22에는 캘리포니아 공공시설위원회 직원들이 Waymo가 미성년자 탑승 규정을 387건 어겼다며 250만 달러의 과징금을 부과하자고 제안했습니다.",
+    "Waymo는 이 제안에 이의를 제기하며 청문을 요청하겠다고 밝혔고, 12/21 주는 +3.7%로 마감했습니다."
    ],
    "src": [
     {
-     "t": "Wisevoter, GOOG 12/11 종가",
-     "u": "https://wisevoter.com/world/2026/12/13/alphabet-goog-shares-lowest-close-december"
+     "t": "캘리포니아 공공시설위원회 보도자료",
+     "u": "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations"
     },
     {
-     "t": "Wisevoter, 12/10 하락",
-     "u": "https://wisevoter.com/world/us/2026/12/11/alphabet-goog-shares-fall-lowest-close"
+     "t": "InsiderFinance 12/17 주가",
+     "u": "https://www.insiderfinance.io/news/alphabet-shares-rise-about-5-on-dec-17"
     },
     {
-     "t": "Motley Fool, 11/25",
-     "u": "https://fool.com/investing/2026/11/25/why-alphabet-stock-fell-today"
+     "t": "StockAnalysis Waymo 과징금",
+     "u": "https://stockanalysis.com/news/waymo-california-penalty-unaccompanied-minors/"
     }
    ],
-   "asof": "2026-12-15",
-   "at": "12/16 10:20 KST"
+   "asof": "2026-12-24",
+   "at": "12/26 10:22 KST"
   },
   "ORCL": {
    "text": [
@@ -538,25 +549,22 @@
   },
   "TXG": {
    "text": [
-    "12/9 Wells Fargo가 10x Genomics의 분석을 투자의견 Equal-Weight, 목표가 65달러로 시작했습니다. 이 의견은 현재 가치평가에 상승 여력이 크지 않다는 판단을 담았고, Atera 출시는 성장에 도움이 되지만 Xenium과 Visium 수요 약화가 일부 상쇄한다고 밝혔습니다.",
-    "12/16에는 UC San Diego Moores 암센터와 췌장암, 신장암, 전립선암의 진단 응용 연구를 위한 다년 공동연구를 발표했습니다. 12/14 주의 큰 상승과 직접 이어지는 개별 사건은 확인하지 못했습니다."
+    "10x Genomics는 12/16에 UC샌디에이고 무어스 암센터와 췌장암, 신장암, 전립선암의 진단 응용 연구를 위한 단일세포·공간 기술 협력을 발표했습니다.",
+    "발표 당일 주가는 약 15% 올랐고 다른 생명과학 도구 종목도 함께 올랐으며, 이 상승이 12/14 주 +19.0%의 대부분입니다.",
+    "12/21 주는 −0.7%로 상승분을 대체로 유지했고, 1개월 수익률은 +21.7%입니다."
    ],
    "src": [
     {
-     "t": "MarketBeat",
-     "u": "https://www.marketbeat.com/instant-alerts/analyst-10x-genomics-nasdaq-txg-coverage-initiated-by-analysts-at-wells-fargo-company-2026-12-09/"
+     "t": "10x Genomics 보도자료",
+     "u": "https://www.nasdaq.com/press-release/10x-genomics-advance-research-diagnostic-applications-tumor-single-cell-and-spatial"
     },
     {
-     "t": "Investing.com",
-     "u": "https://www.investing.com/news/analyst-ratings/10x-genomics-stock-initiated-at-equal-weight-by-wells-fargo-on-ai-valuation-93CH-5075781"
-    },
-    {
-     "t": "MarketScreener",
-     "u": "https://www.marketscreener.com/news/10x-genomics-inc-announces-multi-year-research-collaboration-with-moores-cancer-center-at-uc-san-di-ce7850dcdb8df427"
+     "t": "TIKR 생명과학 도구주 랠리",
+     "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
     }
    ],
-   "asof": "2026-12-16",
-   "at": "12/17 10:18 KST"
+   "asof": "2026-12-24",
+   "at": "12/26 10:22 KST"
   },
   "AAPL": {
    "text": [
@@ -1070,19 +1078,6 @@
  },
  "runs": [
   [
-   "12/02 10:18 KST",
-   6,
-   5,
-   6,
-   6,
-   "ok",
-   32,
-   0,
-   34,
-   "claude-sonnet-5-5",
-   0.787
-  ],
-  [
    "12/03 07:54 KST",
    6,
    4,
@@ -1328,6 +1323,19 @@
    23,
    "claude-sonnet-5-5",
    0.506
+  ],
+  [
+   "12/26 10:22 KST",
+   0,
+   0,
+   6,
+   6,
+   "ok",
+   12,
+   0,
+   14,
+   "claude-sonnet-5-5",
+   0.323
   ]
  ]
 }

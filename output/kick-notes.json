@@ -7852,16 +7852,32 @@
    "why": "철강 급등 원인 검색 2회에서 12/18 기사 없음"
   },
   "E:MAGS:2026-12-18": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/19 10:18 KST",
-   "why": "12/18 시장 총평 검색에서 매그니피센트 7 원인을 찾지 못함"
+   "k": "Micron 실적 후 AI 반등",
+   "ev": "Micron이 기록적인 실적과 완판 소식을 내놓아 AI 관련 대형주 상승세가 이어짐",
+   "src": [
+    {
+     "t": "AOL",
+     "u": "https://www.aol.com/finance/stock-market-today-dec-18-232316386.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/26 10:22 KST"
   },
   "E:XLRE:2026-12-17": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/19 10:18 KST",
-   "why": "12/17 시장 총평 기사를 찾지 못함"
+   "k": "기술주 주도 반등",
+   "ev": "반도체가 이끈 기술주 반등으로 S&P 500이 3% 넘게 오르는 동안 금리에 민감한 부동산은 상대 부진",
+   "src": [
+    {
+     "t": "Kiplinger",
+     "u": "https://kiplinger.com/investing/stocks/nasdaq-adds-342-points-in-tech-stock-relief-rally-stock-market-today"
+    },
+    {
+     "t": "Business Today",
+     "u": "https://www.businesstoday.com.my/2026/12/17/wall-street-climbs-as-tech-stocks-lead-broad-market-rally/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/26 10:22 KST"
   },
   "S:PRAX:2026-12-18": {
    "k": "FDA 거절서 공개",
@@ -7880,10 +7896,20 @@
    "at": "12/25 10:20 KST"
   },
   "S:AAPL:2026-12-17": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/19 10:18 KST",
-   "why": "검색에서 Apple 개별 원인을 찾지 못함"
+   "k": "반도체 주도 기술주 급등",
+   "ev": "Micron 실적을 앞두고 반도체가 주도한 기술주 반등으로 XLK가 크게 오르는 동안 Apple은 소폭 상승에 그침",
+   "src": [
+    {
+     "t": "Business Today",
+     "u": "https://www.businesstoday.com.my/2026/12/17/wall-street-climbs-as-tech-stocks-lead-broad-market-rally/"
+    },
+    {
+     "t": "Kiplinger",
+     "u": "https://kiplinger.com/investing/stocks/nasdaq-adds-342-points-in-tech-stock-relief-rally-stock-market-today"
+    }
+   ],
+   "by": "claude",
+   "at": "12/26 10:22 KST"
   },
   "S:CLF:2026-12-18": {
    "none": 1,
@@ -8784,10 +8810,20 @@
    "at": "12/25 10:20 KST"
   },
   "S:SKHY:2026-12-24": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/25 10:20 KST",
-   "why": "SK hynix 12/24 종목 검색과 서울 반도체주 12/24 검색에서 그날 기사를 찾지 못함"
+   "k": "미국 반도체 수출 규제 부담",
+   "ev": "미 하원의 대중 반도체 수출통제 법안 통과 여파와 SK hynix의 100억 달러 AI 투자 발표가 겹침",
+   "src": [
+    {
+     "t": "Korea Times",
+     "u": "https://www.koreatimes.co.kr/world/20261223/drops-for-nvidia-other-chip-stocks-threaten-wall-streets-4-day-winning-streak"
+    },
+    {
+     "t": "Anadolu",
+     "u": "https://aa.com.tr/en/economy/us-stocks-close-lower-as-chipmakers-tumble-over-export-restrictions/4167915"
+    }
+   ],
+   "by": "claude",
+   "at": "12/26 10:22 KST"
   },
   "S:GH:2026-12-22": {
    "none": 1,
@@ -8806,21 +8842,53 @@
    "tries": 1,
    "at": "12/25 10:20 KST",
    "why": "Lennox와 주택 관련 XHB 검색에서 12/21 기사를 찾지 못함"
+  },
+  "S:AVGO:2026-12-10": {
+   "k": "실적 호조, 반도체 급락 방어",
+   "ev": "12/9 장 마감 후 AI 매출 245% 증가를 발표해 반도체 투매 속에서도 상승 마감",
+   "src": [
+    {
+     "t": "Trefis",
+     "u": "https://www.trefis.com/stock/avgo/articles/632630/ai-sales-jump-245-is-broadcom-s-drop-overdone/2026-12-10"
+    },
+    {
+     "t": "Motley Fool",
+     "u": "https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again"
+    }
+   ],
+   "by": "claude",
+   "at": "12/26 10:22 KST"
+  },
+  "S:OKLO:2026-12-18": {
+   "k": "원전주 랠리, Lightbridge 협력",
+   "ev": "Lightbridge 연료 협력 확대 후 AI 자금 조달 우려가 줄며 원전주가 일제히 상승",
+   "src": [
+    {
+     "t": "TIKR",
+     "u": "https://www.tikr.com/blog/oklo-soars-6-on-expanded-lightbridge-fuel-pact-as-ai-rally-lifts-nuclear-stocks"
+    },
+    {
+     "t": "Proactive Investors",
+     "u": "https://www.proactiveinvestors.com/companies/news/1103896/nuclear-stocks-rally-as-ai-funding-fears-ease-wedbush-says-1103896.html"
+    }
+   ],
+   "by": "claude",
+   "at": "12/26 10:22 KST"
+  },
+  "S:DLR:2026-12-22": {
+   "k": "AI 반도체 규제 불안",
+   "ev": "하원이 반도체 수출통제 법안을 통과시켜 AI 투자 불안이 재연되며 데이터센터 관련주가 약세",
+   "src": [
+    {
+     "t": "Khaleej Times",
+     "u": "https://www.khaleejtimes.com/business/wall-st-seesaws-as-megacaps-decline-but-defensive-stocks-gain-rate-hike-bets-intact"
+    }
+   ],
+   "by": "claude",
+   "at": "12/26 10:22 KST"
   }
  },
  "runs": [
-  [
-   "12/02 10:18 KST",
-   24,
-   0,
-   15,
-   "ok",
-   27,
-   1,
-   30,
-   "claude-sonnet-5-5",
-   0.665
-  ],
   [
    "12/03 07:54 KST",
    24,
@@ -9048,6 +9116,18 @@
    38,
    "claude-sonnet-5-5",
    0.849
+  ],
+  [
+   "12/26 10:22 KST",
+   40,
+   7,
+   0,
+   "ok",
+   16,
+   0,
+   18,
+   "claude-sonnet-5-5",
+   0.485
   ]
  ]
 }
