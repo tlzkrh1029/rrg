@@ -1,10 +1,13 @@
-돌파 지도 2026-12-24 (USD 기준, 직전 종가)
-켜진 칸 20일 62/278 (22%) · 55일 29 · 52주 13 · 사상 최고 9 · 이탈 15 · 실패 6
+돌파 지도 2026-12-28 (USD 기준, 직전 종가)
+켜진 칸 20일 63/279 (23%) · 55일 30 · 52주 13 · 사상 최고 9 · 이탈 16 · 실패 5
 
 새 돌파 (1일째)
-  사상 최고: V(XLF), MA(XLF), TMO(XLV), VZ(XLC)
-  55일: WMB(XLE), MLM(XLB), EQIX(XLRE)*, GD(ITA)
-  20일: TRGP(XLE), NUE(XLB·XME·PAVE)
+  55일: CMCSA(XLC), PLD(XLRE)*
+  20일: MP(XME), TPL(XOP)
   * SPY 대비로도 켜진 칸
+새 이탈 (1일째)
+  55일 바닥: 603986(DRAM)
+  20일 바닥: BNTX(GNOM), 688825(DRAM)
+블록 알림 (20일): XLC 5/10 켜짐
 
 https://tlzkrh1029.github.io/rrg/breakout/

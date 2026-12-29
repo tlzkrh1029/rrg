@@ -1,4 +1,4 @@
-{"version":1,"updated":"2026-12-26T01:06:24Z","prev":"2026-12-25T01:06:15Z","counts":{"b":131,"p":256,"h":173},
+{"version":1,"updated":"2026-12-29T01:06:18Z","prev":"2026-12-26T01:06:24Z","counts":{"b":131,"p":256,"h":174},
 "state":{
 "b":{
 "AAOIBUSDT":{"u":"AAOI","lk":"AAOI","n":"Applied Optoelectronics","c":"stock","m":"US"},
@@ -417,6 +417,7 @@
 "io:TCNT":{"u":"TCNT","lk":"TCNT","n":"TENCENT","c":"unknown","m":"","dex":"io"},
 "io:TSLA":{"u":"TSLA","lk":"TSLA","n":"Tesla, Inc.","c":"stock","m":"US","dex":"io"},
 "io:U":{"u":"U","lk":"U","n":"Unity Software Inc.","c":"stock","m":"US","dex":"io"},
+"io:UVXY":{"u":"UVXY","lk":"UVXY","n":"","c":"unknown","m":"","dex":"io"},
 "io:XIAOMI":{"u":"XIAOMI","lk":"XIAOMI","n":"XIAOMI","c":"unknown","m":"","dex":"io"},
 "para:AAOI":{"u":"AAOI","lk":"AAOI","n":"Applied Optoelectronics, Inc.","c":"stock","m":"US","dex":"para"},
 "para:ANTH":{"u":"ANTH","lk":"ANT","n":"Anthropic, PBC","c":"stock","m":"US","dex":"para"},
@@ -568,6 +569,7 @@
 }
 },
 "events":[
+{"v":"h","e":"add","s":"io:UVXY","u":"UVXY","lk":"UVXY","n":"","c":"unknown","m":"","d":"2026-12-29","x":0,"t0":"2026-12-26T01:06:24Z","t1":"2026-12-29T01:06:18Z","dex":"io"},
 {"v":"h","e":"add","s":"io:LMT","u":"LMT","lk":"LMT","n":"Lockheed Martin Corporation","c":"stock","m":"US","d":"2026-12-24","x":0,"t0":"2026-12-23T01:05:58Z","t1":"2026-12-24T01:06:27Z","dex":"io"},
 {"v":"h","e":"add","s":"io:BA","u":"BA","lk":"BA","n":"Boeing Company (The)","c":"stock","m":"US","d":"2026-12-24","x":0,"t0":"2026-12-23T01:05:58Z","t1":"2026-12-24T01:06:27Z","dex":"io"},
 {"v":"b","e":"add","s":"NVDLBUSDT","u":"NVDL","lk":"NVDL","n":"GraniteShares 2x Long NVDA ETF","c":"etf","m":"US","d":"2026-12-24","x":0,"t0":"2026-12-23T01:05:58Z","t1":"2026-12-24T01:06:27Z"},

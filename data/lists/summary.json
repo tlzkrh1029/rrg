@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:06:24Z",
+  "generated_at": "2026-12-29T01:06:18Z",
   "binance_equity_catalog_error": null,
   "binance_spot_bstocks": {
     "count": 131,
@@ -22,11 +22,8 @@
       "unknown": 15
     },
     "exchange_info_source": "https://www.binance.com",
-    "exchange_info_server_time": "2026-12-25T08:47:06Z",
-    "trading_but_not_in_exchange_info": [
-      "BTCUSDT_261225",
-      "ETHUSDT_261225"
-    ],
+    "exchange_info_server_time": "2026-12-29T01:06:19Z",
+    "trading_but_not_in_exchange_info": [],
     "by_underlying_type": {
       "CN_EQUITY": 2,
       "EQUITY": 224,
@@ -36,28 +33,25 @@
     }
   },
   "hyperliquid_hip3_stocks": {
-    "count": 173,
+    "count": 174,
     "by_asset_class": {
       "etf": 30,
       "stock": 141,
-      "unknown": 2
+      "unknown": 3
     },
     "uncategorized_coins": [
-      "xyz:STRIPE",
-      "xyz:RAMP",
-      "xyz:KALSHI",
-      "xyz:POLY",
-      "xyz:KRAKEN",
-      "mkts:BVIV"
+      "io:UVXY"
     ],
-    "uncategorized_kept": [],
+    "uncategorized_kept": [
+      "io:UVXY"
+    ],
     "manual_references": [
       "io:EWY"
     ],
     "dex_errors": {},
     "annotation_errors": [],
     "by_dex": {
-      "io": 26,
+      "io": 27,
       "para": 24,
       "xyz": 123
     }
@@ -100,19 +94,21 @@
         "TSMCUSDT"
       ],
       "nasdaq_vs_binance_catalog": [],
-      "us_ticker_not_confirmed": [],
-      "trading_but_not_in_exchange_info": [
-        "BTCUSDT_261225",
-        "ETHUSDT_261225"
-      ]
+      "us_ticker_not_confirmed": [
+        "FRHCUSDT"
+      ],
+      "trading_but_not_in_exchange_info": []
     },
     "hyperliquid_hip3_stocks": {
       "unknown": [
         "io:TCNT",
+        "io:UVXY",
         "io:XIAOMI"
       ],
       "nasdaq_vs_binance_catalog": [],
-      "uncategorized_kept": [],
+      "uncategorized_kept": [
+        "io:UVXY"
+      ],
       "dex_errors": {},
       "annotation_errors": []
     }

@@ -1,100 +1,11 @@
 {
- "asof": "2026-12-24",
- "at": "12/25 10:20 KST",
+ "asof": "2026-12-28",
+ "at": "12/29 10:19 KST",
  "etfs": {
-  "XLC": {
-   "text": [
-    "XLC 안에서는 META가 12/11 하루 약 5.9% 올라 그 주에 약 10% 상승했고, 같은 날 JPMorgan이 META를 2027년 인터넷 업종 최선호주로 꼽고 목표가 $775를 유지했습니다.",
-    "META의 AI 에이전트 Muse가 유럽연합에서 출시되어 27개국 중 26개국 애플 앱스토어 1위에 올랐지만, 기사는 이 사건들이 당일 주가 상승의 원인이라고 확인하지는 않았습니다."
-   ],
-   "src": [
-    {
-     "t": "24/7 Wall St. META 주간 상승",
-     "u": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/"
-    },
-    {
-     "t": "Trefis META 12/11 주가 움직임",
-     "u": "https://www.trefis.com/stock/meta/articles/634664/what-explains-friday-s-move-in-meta-stock/2026-12-14"
-    }
-   ],
-   "kick": "Meta 호재 이어짐"
-  },
-  "KRE": {
-   "text": [
-    "지역은행주는 11월 중간선거 이후 약세였고, 12/15까지 KBE와 KRE가 기록적인 12거래일 연속 하락해 은행주가 약세장에 들어섰습니다.",
-    "10년물과 2년물 금리 차이가 0.18%p까지 좁아져 순이자마진 압박 우려가 커졌고, 연준이 12/9 금리를 올린 데다 기술 장애와 사이버 보안 비용 부담까지 겹쳤습니다."
-   ],
-   "src": [
-    {
-     "t": "StockAnalysis 은행주 약세장 진입",
-     "u": "https://stockanalysis.com/news/bank-stocks-bear-market-record-losing-streak/"
-    },
-    {
-     "t": "Wealth Professional 12일 연속 하락",
-     "u": "https://www.wealthprofessional.ca/investments/equity-markets/a-record-12-day-losing-streak-drags-us-bank-stocks-into-a-bear-market/394278"
-    },
-    {
-     "t": "24/7 Wall St. 지역은행 7일 연속 하락",
-     "u": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/"
-    }
-   ],
-   "kick": "은행주 12일 연속 하락"
-  },
-  "XME": {
-   "text": [
-    "XME 안에서는 MP가 12/22 약 12% 올랐습니다. 12/21 미 하원이 중국 대상 반도체 수출통제 법안을 만장일치로 통과시키자 중국 상무부가 대응 조치를 예고했고, 희토류 공급 차질 우려가 커졌기 때문입니다.",
-    "미중 휴전이 2027/1/10에 끝나는 점도 중국 밖 희토류 공급업체에 관심이 쏠린 배경으로 거론됐습니다."
-   ],
-   "src": [
-    {
-     "t": "24/7 Wall St. MP Materials 급등",
-     "u": "https://247wallst.com/investing/2026/12/22/the-concern-that-matters-is-beijing-and-that-is-where-rare-earths-come-in-says-dan-ives-mp-materials-just-jumped-13-as-traders-brace-for-china-retaliation/"
-    },
-    {
-     "t": "Unusual Whales 희토류주 상승",
-     "u": "https://unusualwhales.com/news/mp-materials-stock-rises-rare-earths-ai-export-controls-2026-12-22"
-    }
-   ],
-   "kick": "희토류 중국 보복 우려"
-  },
-  "XHB": {
-   "text": [
-    "미국 주택건설업협회(NAHB)의 12월 주택건설업 지수가 24로 떨어져 15년 만의 최저 수준과 같아졌습니다.",
-    "30년 고정 모기지 금리가 12/10 기준 약 7.23%로 12주 연속 7%를 웃돌았고, 건설업체들의 평균 가격 인하 폭은 2022/12 이후 가장 큰 7%였습니다."
-   ],
-   "src": [
-    {
-     "t": "CRE Daily 건설업체 심리 지수",
-     "u": "https://www.credaily.com/briefs/homebuilder-sentiment-falls-to-24-matching-a-15-year-low/"
-    },
-    {
-     "t": "TheStreet 건설업체 심리 15년 저점",
-     "u": "https://pro.thestreet.com/market-commentary/homebuilder-sentiment-slips-to-15-year-low-as-nahb-flags-warning-sign-for-2027"
-    }
-   ],
-   "kick": "건설업체 심리 15년 저점"
-  },
-  "XLP": {
-   "text": [
-    "XLP 비중이 큰 WMT는 12/21 약 1.5% 내려 다우 종목 중 가장 부진했고, 특별한 회사 발표 없이 방어주에서 기술·AI 주식으로 자금이 옮겨 간 영향으로 해석됐습니다.",
-    "12/3 기준 업종 주간 하락(−1.5%)도 WMT의 4% 하락이 주도했으며, 12/18에는 Morgan Stanley가 WMT 목표가를 $125에서 $135로 올렸습니다."
-   ],
-   "src": [
-    {
-     "t": "Aktiencheck WMT 12/21 하락",
-     "u": "https://aktiencheck.de/en/artikel/warum-faellt-walmart-aktie-heute-21-dezember-2026"
-    },
-    {
-     "t": "KuCoin WMT 기술주 순환매",
-     "u": "https://www.kucoin.com/news/flash/walmart-stock-falls-2-62-amid-sector-rotation-toward-tech"
-    }
-   ],
-   "kick": "방어주에서 기술주로 이동"
-  },
   "ARKG": {
    "text": [
-    "ARKG 상위 종목인 TXG는 12/16 약 15~17% 올랐고 TWST도 12% 올라 생명과학 도구주 전반이 반등했으며, 이 움직임을 설명할 회사별 발표는 없었습니다.",
-    "ARKG는 12/10 하루 6.12% 내렸다가 이후 회복하는 등 변동이 컸습니다."
+    "ARKG 최대 기여 종목인 TXG는 12/16에 약 15% 올랐고, 같은 날 TWST(+12%)와 BRKR(+6%) 등 생명과학 도구주가 함께 오르는 업종 단위 반등이었습니다. 이 보도는 TXG에 뚜렷한 개별 호재가 없었다고 전하며, TXG가 낸 발표는 UC 샌디에이고 암센터와의 임상 연구 협력 계약뿐이었습니다.",
+    "TEM은 12/1에 Personalis 인수를 마무리했고, 12/17에는 회사 발표 없이 약 12% 올랐습니다."
    ],
    "src": [
     {
@@ -102,27 +13,136 @@
      "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
     },
     {
-     "t": "Trefis 10x Genomics 급등",
+     "t": "Trefis TXG",
      "u": "https://www.trefis.com/stock/txg/articles/635862/what-next-for-10x-genomics-stock-after-the-jump/2026-12-17"
+    },
+    {
+     "t": "Kalkine TEM",
+     "u": "https://www.kalkine.com/news/healthcare/why-is-tempus-ai-nasdaqtem-up-1222-thursday-with-no-new-company-announcement"
     }
    ],
    "kick": "생명과학 도구주 반등"
+  },
+  "XME": {
+   "text": [
+    "CLF는 12/16에 Goldman Sachs가 투자의견을 매수로 올렸고, 12/18에는 43억 2,500만 달러 규모 신용한도 만기를 2031년 12월로 연장했습니다. 미국철강노조 조합원 약 1만 2천 명이 4년 단협을 비준했고, 열연강판 가격이 올해 50% 넘게 올랐다는 점도 함께 거론됐습니다.",
+    "MP는 12/22 주에 미중 갈등으로 미국 내 희토류 생산이 부각되며 크게 올랐습니다. 다만 12/24에는 Bessent 재무장관이 중국의 희토류 수출통제 유예와 미국 관세 인하를 묶은 합의를 언급하면서 하락했습니다."
+   ],
+   "src": [
+    {
+     "t": "Motley Fool CLF",
+     "u": "https://www.fool.com/coverage/market-movers/2026/12/25/why-cleveland-cliffs-stock-surged-this-week/"
+    },
+    {
+     "t": "Motley Fool MP",
+     "u": "https://www.fool.com/coverage/market-movers/2026/12/26/why-mp-materials-stock-soared-nearly-20-this-week/"
+    },
+    {
+     "t": "Trefis NUE",
+     "u": "https://www.trefis.com/stock/nue/articles/637317/why-is-nucor-stock-going-up/2026-12-21"
+    }
+   ],
+   "kick": "철강 호조와 희토류 급등"
+  },
+  "XLC": {
+   "text": [
+    "META는 Muse AI 에이전트가 12/7에 EU에서, 12/16에 인도에서 출시되면서 올랐고, 12/10에는 EU 27개국 무료 iPhone 앱 1위에 올랐습니다. 12/11에는 JPMorgan이 META를 2027년 인터넷 업종 선호주로 꼽아 5.85% 올랐습니다.",
+    "KeyBanc는 12/22에 목표가를 낮추면서 2027년 비용을 2,290억 달러로 추정해 지출 부담을 지적했습니다."
+   ],
+   "src": [
+    {
+     "t": "24/7 Wall St. META",
+     "u": "https://247wallst.com/investing/2026/12/24/meta-stock-is-having-its-best-december-since-2013/"
+    },
+    {
+     "t": "FinanceFeeds META",
+     "u": "https://financefeeds.com/why-meta-stock-keeps-rising-into-christmas/"
+    }
+   ],
+   "kick": "Meta Muse AI 에이전트"
+  },
+  "KRE": {
+   "text": [
+    "KRE는 12/15까지 12거래일 연속 하락해 70.35달러에서 60.24달러로 떨어졌고, 이는 상장 이후 가장 긴 연속 하락이었습니다. 연준이 12월에 기준금리를 0.25%p 올렸고 시장이 2027년 추가 인상 두 번 이상을 반영했으며, 12/16 장단기 금리차는 2년 만에 가장 평탄한 19bp였습니다.",
+    "11/27에는 아파트 대출 비중이 89%였던 United Fidelity Bank가 올해 일곱 번째 미국 은행 파산으로 폐쇄되어 신용 우려도 겹쳤습니다."
+   ],
+   "src": [
+    {
+     "t": "24/7 Wall St. KRE",
+     "u": "https://247wallst.com/investing/2026/12/26/regional-bank-stocks-just-hit-their-weakest-point-vs-the-sp-500-in-kres-20-year-history/"
+    },
+    {
+     "t": "Wealth Professional",
+     "u": "https://www.wealthprofessional.ca/investments/equity-markets/a-record-12-day-losing-streak-drags-us-bank-stocks-into-a-bear-market/394278"
+    },
+    {
+     "t": "Trefis KRE",
+     "u": "https://www.trefis.com/stock/kre/articles/632619/kre-down-16-from-high-what-past-drops-show/2026-12-10"
+    }
+   ],
+   "kick": "연준 인상과 은행주 투매"
+  },
+  "XHB": {
+   "text": [
+    "연준이 12월 회의에서 만장일치로 기준금리를 0.25%p 올렸고, 이는 올해 두 번째 인상이었습니다. NAHB 수석 이코노미스트는 이 인상이 이미 약한 주택 부문의 금융 여건을 더 조일 수 있어 정책 실수가 될 수 있다고 밝혔습니다.",
+    "같은 시기 신규주택 판매는 2022년 9월 이후 최저로, 단독주택 착공은 6년 만의 최저로 줄었습니다."
+   ],
+   "src": [
+    {
+     "t": "NAHB 블로그",
+     "u": "https://www.nahb.org/blog/2026/12/fed-rate-hike"
+    },
+    {
+     "t": "NAHB Eye on Housing",
+     "u": "https://eyeonhousing.org/2026/12/fed-raises-rates-signals-tightening-in-2027-and-cuts-in-2028/"
+    },
+    {
+     "t": "Trefis 주택건설",
+     "u": "https://www.trefis.com/stock/dhi/articles/630750/can-a-fed-hike-still-break-home-building/2026-12-08"
+    }
+   ],
+   "kick": "연준 금리 인상 부담"
+  },
+  "XLP": {
+   "text": [
+    "WMT는 12/14에 5주 최저가로 내려갔고, 12/21에는 회사 소식 없이 투자자들이 기술주로 옮겨 가면서 다우 구성종목 중 가장 약했습니다. Morgan Stanley는 12/18에 WMT 목표가를 135달러로 올렸지만 주가에는 반영되지 않았습니다.",
+    "COST는 12/10에 분기 순매출이 12.7% 늘었다고 발표했는데도 다음 거래일부터 주가가 밀렸습니다."
+   ],
+   "src": [
+    {
+     "t": "Aktiencheck WMT 12/21",
+     "u": "https://aktiencheck.de/en/artikel/warum-faellt-walmart-aktie-heute-21-dezember-2026"
+    },
+    {
+     "t": "Trading Economics WMT",
+     "u": "https://tradingeconomics.com/wmt:us/news/609519"
+    },
+    {
+     "t": "Finviz COST",
+     "u": "https://finviz.com/news/432791/costco-stock-slips-despite-earnings-beat"
+    }
+   ],
+   "kick": "월마트·코스트코 약세"
   }
  },
  "stocks": {
   "META": {
    "text": [
-    "12/11에 META는 5.85% 올라 687.34달러로 마감했고 한 주 상승폭은 약 10%였습니다. 같은 날 JPMorgan의 Doug Anmuth가 2027년 인터넷 업종 최선호주로 META를 꼽으며 목표가 775달러를 유지했고, AI 비서 Muse는 가입자 1,000만 명 이상으로 순조롭게 출발했다고 평가했습니다.",
-    "Muse가 12/11 전후 EU에서 출시되기도 했으나, 이 두 사건이 주가 상승의 원인이었다고 확인된 것은 아닙니다. 12/8에는 임원 지정 검토에 관한 8-K가 공시됐습니다."
+    "META는 12월 들어 12/23까지 15% 올랐고, 12/7 Muse AI 에이전트의 EU 출시와 12/16 인도 출시, 12/11 JPMorgan의 2027년 선호주 선정이 상승을 이끌었습니다. 12/14에는 4% 내렸고, 12/17에는 개별 호재 없이 AI 업종 전반 반등으로 3.8% 올랐습니다.",
+    "12/22에 KeyBanc가 목표가를 905달러에서 880달러로 낮추면서 2027년 비용 부담을 지적했습니다. 4분기 실적과 2027년 예산은 1/27 전후에 나올 예정입니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St 12/12",
-     "u": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/"
+     "t": "24/7 Wall St. META",
+     "u": "https://247wallst.com/investing/2026/12/24/meta-stock-is-having-its-best-december-since-2013/"
+    },
+    {
+     "t": "FinanceFeeds META",
+     "u": "https://financefeeds.com/why-meta-stock-keeps-rising-into-christmas/"
     }
    ],
-   "asof": "2026-12-18",
-   "at": "12/19 10:18 KST"
+   "asof": "2026-12-28",
+   "at": "12/29 10:19 KST"
   },
   "FTNT": {
    "text": [
@@ -146,28 +166,6 @@
    ],
    "asof": "2026-12-24",
    "at": "12/26 10:22 KST"
-  },
-  "LLY": {
-   "text": [
-    "12/7 Lilly는 retatrutide를 Zepbound와 직접 비교한 3상 TRIUMPH-5에서 80주 체중 감소율 25.7% 대 20.3%로 우월성을 확인했다고 발표했습니다. 다만 이상반응에 따른 중단율이 7.9% 대 3.9%로 높았고 일부 애널리스트는 이상반응을 우려해 12/7 주 주가는 −3.5%였습니다.",
-    "Lilly는 2027년 1분기까지 FDA에 허가 신청을 낼 계획입니다. 12/17에는 PeptiDream이 확대된 펩타이드 발굴 계약에서 Lilly로부터 선급금 6,500만 달러를 받는다고 밝혔습니다."
-   ],
-   "src": [
-    {
-     "t": "Clinical Trials Arena, TRIUMPH-5",
-     "u": "https://www.clinicaltrialsarena.com/news/lillys-retatrutide-beats-zepbound-in-head-to-head-trial"
-    },
-    {
-     "t": "Healio, retatrutide TRIUMPH-5",
-     "u": "https://www.healio.com/news/endocrinology/20261207/retatrutide-bests-zepbound-for-weight-loss"
-    },
-    {
-     "t": "Yahoo Finance, 3상 결과와 이상반응",
-     "u": "https://finance.yahoo.com/sectors/healthcare/articles/lilly-triple-g-agonist-triumphs-113219547.html"
-    }
-   ],
-   "asof": "2026-12-17",
-   "at": "12/18 10:19 KST"
   },
   "NVDA": {
    "text": [
@@ -242,28 +240,6 @@
    "asof": "2026-12-18",
    "at": "12/19 10:18 KST"
   },
-  "MOD": {
-   "text": [
-    "12/4 Bloomberg가 Samsung이 Modexus 인수를 150억 달러 안팎에 추진한다고 보도했고, 12/8 Samsung이 주당 267.35달러 현금, 지분가치 약 145억 달러에 인수하기로 합병 계약을 맺었습니다. 이 거래는 Samsung 역대 최대 규모이며 12/7 주에 +77.4%가 반영됐습니다.",
-    "인수는 2027년 중반에 완료될 예정이고 주주와 규제 당국의 승인이 필요합니다. 12/14 주에는 인수가 근처에 고정돼 +0.1%로 거의 움직이지 않았습니다."
-   ],
-   "src": [
-    {
-     "t": "Korea Times, Samsung Modexus 인수",
-     "u": "https://koreatimes.co.kr/business/companies/20261209/samsung-to-acquire-data-center-cooling-system-firm-modexus-in-largest-deal"
-    },
-    {
-     "t": "Network World, Samsung Modexus 인수",
-     "u": "https://networkworld.com/article/4259391/samsung-lays-out-for-14-5b-for-data-center-cooling-specialists-modexus.html"
-    },
-    {
-     "t": "StockAnalysis, 145억 달러 현금 인수",
-     "u": "https://stockanalysis.com/news/samsung-to-buy-modexus-14-5b/"
-    }
-   ],
-   "asof": "2026-12-17",
-   "at": "12/18 10:19 KST"
-  },
   "CCJ": {
    "text": [
     "12/17에 Cameco는 2027년 1월 1일자 경영진 개편을 6-K로 공시했습니다. Grant Isaac은 사장 겸 COO에서 사장으로, Dale Clark은 COO로, Lloyd Rowson은 최고 프로젝트 책임자로 각각 보직이 바뀝니다.",
@@ -277,24 +253,6 @@
    ],
    "asof": "2026-12-18",
    "at": "12/19 10:18 KST"
-  },
-  "TWST": {
-   "text": [
-    "12/14에 TWST가 약 7% 올랐고 일부 매체는 Russell 지수 편입 변경을 이유로 꼽았지만 확인되지 않았습니다. 12/16에는 별다른 회사 발표 없이 TWST가 약 12~13% 올랐고, TXG와 Bruker도 함께 오르는 생명과학 도구주 반등이었습니다.",
-    "12/11 종가 98.44달러가 최소 60거래일 만의 최저가였고 공매도 잔량이 유통주식의 약 21%였던 점이 반등 폭을 키웠다는 해석이 있습니다. 12/14 주 +24.2%를 설명할 회사 고유의 공시는 찾지 못했습니다."
-   ],
-   "src": [
-    {
-     "t": "GuruFocus, TWST 12/16 급등",
-     "u": "https://www.gurufocus.com/news/9260157/twist-bioscience-twst-stock-jumps-132-today"
-    },
-    {
-     "t": "Yahoo Finance, 생명과학 도구주 반등",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/10x-genomics-soars-15-life-192540435.html"
-    }
-   ],
-   "asof": "2026-12-17",
-   "at": "12/18 10:19 KST"
   },
   "APP": {
    "text": [
@@ -339,64 +297,6 @@
    ],
    "asof": "2026-12-22",
    "at": "12/23 10:19 KST"
-  },
-  "CSCO": {
-   "text": [
-    "Cisco는 11/12 회계연도 1분기 실적에서 매출 약 185억 달러(전년 대비 24% 증가)와 비GAAP 주당순이익 1.40달러를 내 예상을 웃돌았습니다. 회계연도 2027 하이퍼스케일러 AI 인프라 매출 전망도 75억 달러에서 90억 달러로 올렸습니다.",
-    "연간 매출 가이던스를 748억~758억 달러로 올렸고 AI 용도 Nexus 스위치 주문이 47% 늘었습니다. 11/23 주부터 이어진 주간 상승은 이 실적과 가이던스 상향의 연장선으로 읽을 수 있습니다."
-   ],
-   "src": [
-    {
-     "t": "Futurum, Cisco 1분기 FY27",
-     "u": "https://futurumgroup.com/insights/cisco-q1-fy-2027-silicon-one-wins-expand-ai-networking-reach/"
-    },
-    {
-     "t": "Fierce Network",
-     "u": "https://www.fierce-network.com/broadband/cisco-posts-strongest-revenue-growth-15-years-ai-demand-fuels-networking-rebound"
-    },
-    {
-     "t": "Constellation Research",
-     "u": "https://www.constellationr.com/insights/news/cisco-delivers-strong-q1-raises-outlook-fiscal-2027"
-    }
-   ],
-   "asof": "2026-12-14",
-   "at": "12/15 10:19 KST"
-  },
-  "RTX": {
-   "text": [
-    "RTX의 Raytheon은 11/24 미 해군으로부터 차세대 잠수함 발사 핵 순항미사일(SLCM-N) 개발을 위한 OTA 계약을 받았습니다. 이 소식은 11/23 주 +4.4%의 상승과 시기가 겹칩니다.",
-    "올해 8월부터 10월까지 Tomahawk 229억 달러, AMRAAM 207억 달러, SM-6 244억 달러, SM-3 IB 63억 달러 규모의 다년 계약이 이어졌고, 이후 12월 들어 주가는 보합권에 머물렀습니다."
-   ],
-   "src": [
-    {
-     "t": "RTX 보도자료, SLCM-N (11/24)",
-     "u": "https://www.rtx.com/news/news-center/2026/11/24/rtxs-raytheon-selected-to-advance-development-of-new-submarine-launched-missile"
-    },
-    {
-     "t": "RTX 보도자료, SM-6 계약 (10/1)",
-     "u": "https://www.rtx.com/news/news-center/2026/10/01/rtxs-raytheon-awarded-24-4-billion-multi-year-contract-for-sm-6-interceptors"
-    }
-   ],
-   "asof": "2026-12-14",
-   "at": "12/15 10:19 KST"
-  },
-  "TTWO": {
-   "text": [
-    "Take-Two는 11/19 Grand Theft Auto VI를 출시했고 주요 매체가 만점 평가를 했지만 주가는 그날 4% 가까이 내렸습니다. 이후 11/23 주에는 9.6% 반등했습니다.",
-    "12/10에는 6.1% 떨어졌는데 같은 날 S&P 500이 2.9% 내린 시장 전반의 매도 영향이 컸고, 회사 고유 공시는 없었다고 Trefis는 전했습니다. 회사는 12월 분기 순예약액을 33억 5천만~35억 달러로 제시했고 실적 발표는 2027년 2월로 예상됩니다."
-   ],
-   "src": [
-    {
-     "t": "Trefis, Take-Two 12/11",
-     "u": "https://www.trefis.com/stock/ttwo/articles/634268/what-explains-the-move-in-take-two-stock/2026-12-11"
-    },
-    {
-     "t": "24/7 Wall St, GTA VI 출시일",
-     "u": "https://247wallst.com/investing/2026/11/19/take-two-stock-just-sank-almost-4-on-the-day-gta-vi-launched-with-a-99-score/"
-    }
-   ],
-   "asof": "2026-12-14",
-   "at": "12/15 10:19 KST"
   },
   "PRAX": {
    "text": [
@@ -485,28 +385,6 @@
    "asof": "2026-12-24",
    "at": "12/26 10:22 KST"
   },
-  "ORCL": {
-   "text": [
-    "Oracle은 12/4에 OpenAI의 매출 부진 보도로 약 8% 내렸는데, 클라우드 수주잔고의 상당 부분이 OpenAI에서 나온다고 알려졌기 때문입니다. 이 하락이 11/30 주의 −9.0%에 반영되었습니다.",
-    "12/14 장 마감 후 낸 2분기 실적에서 클라우드 매출이 80% 늘어 143억 달러였고 매출은 221억 달러로 예상을 웃돌았으며, 다음 분기 클라우드 매출 성장률을 75~81%로 제시했습니다. 잔여 이행 의무는 6380억 달러였고 신규 클라우드 인프라 계약이 420억 달러였으며, 이 실적이 12/14 주의 반등으로 이어졌습니다."
-   ],
-   "src": [
-    {
-     "t": "CNBC",
-     "u": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
-    },
-    {
-     "t": "Oracle 2분기 보도자료",
-     "u": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
-    },
-    {
-     "t": "Webull(Barchart), 12/4 OpenAI 보도",
-     "u": "https://www.webull.com/news/16036310758220800"
-    }
-   ],
-   "asof": "2026-12-15",
-   "at": "12/16 10:20 KST"
-  },
   "PLTR": {
    "text": [
     "PLTR은 12/1 Bernstein이 아웃퍼폼 의견과 목표가 $274로 분석을 시작하고 Stifel도 매수 의견으로 개시하면서 약 5~7% 올랐습니다.",
@@ -529,24 +407,6 @@
    "asof": "2026-12-24",
    "at": "12/25 10:20 KST"
   },
-  "CEG": {
-   "text": [
-    "Constellation은 11/17에 Bernstein이 목표가를 293달러로 낮췄고, 중간선거 뒤 민주당이 데이터센터 건설을 허용하지 않을지 우려해 주가가 내렸습니다. CEO 조 도밍게스는 이 반응을 '다소 과민했다'고 말했습니다.",
-    "12/9에는 대니얼 에거스를 2027년 1/1부터 사장 겸 COO로 선임한다고 발표했고, KeyBanc는 같은 날 유틸리티 업종 보고서에서 목표가를 321달러에서 308달러로 낮추되 비중확대 의견은 유지했습니다. 12/7 주의 −8.9%는 이런 약세 흐름 안에 있었고, 새 데이터센터 계약 매출은 2028년부터 본격화한다고 회사가 밝혀 왔습니다."
-   ],
-   "src": [
-    {
-     "t": "TIKR",
-     "u": "https://www.tikr.com/blog/constellation-energy-keeps-sliding-why-keybanc-still-sees-27-upside"
-    },
-    {
-     "t": "Constellation 보도자료, 에거스 선임",
-     "u": "https://www.constellationenergy.com/news/2026/12/constellation-appoints-daniel-l-eggers-as-president-and-chief-operating-officer.html"
-    }
-   ],
-   "asof": "2026-12-15",
-   "at": "12/16 10:20 KST"
-  },
   "TXG": {
    "text": [
     "10x Genomics는 12/16에 UC샌디에이고 무어스 암센터와 췌장암, 신장암, 전립선암의 진단 응용 연구를 위한 단일세포·공간 기술 협력을 발표했습니다.",
@@ -565,108 +425,6 @@
    ],
    "asof": "2026-12-24",
    "at": "12/26 10:22 KST"
-  },
-  "AAPL": {
-   "text": [
-    "12/10에는 물가 지표 이후 국채 금리가 오르며 대형 기술주가 함께 밀려 AAPL이 3.1% 내렸고, 같은 날 EU 법원에서 약 20억 달러 규모 반독점 과징금 항소 심리가 열렸습니다. 이 하락은 12/7 주와 12/14 주의 약세와 이어집니다.",
-    "12/16 Apple은 Micron과 약 85억 달러 규모의 미국산 메모리 구매 약정을 발표했습니다. Manassas 공장에서 자체 5G 모뎀용 LPDDR5X를 2028년부터 생산하는 내용이며, Apple의 미국 제조 프로그램에 Micron이 합류했습니다."
-   ],
-   "src": [
-    {
-     "t": "Apple Newsroom",
-     "u": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
-    },
-    {
-     "t": "9to5Mac",
-     "u": "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/"
-    },
-    {
-     "t": "HeyGoTrade",
-     "u": "https://www.heygotrade.com/en/news/apple-aapl-stock-news-december-11-2026/"
-    }
-   ],
-   "asof": "2026-12-16",
-   "at": "12/17 10:18 KST"
-  },
-  "NTRA": {
-   "text": [
-    "12/9 Wells Fargo가 Natera 분석을 Equal-Weight, 목표가 320달러로 시작했고, 12/10부터 12/12 사이에는 Colorectal Cancer Alliance의 KLEOS 임상시험 플랫폼이 Signatera를 기본 MRD 검사로 지정했다고 알렸습니다.",
-    "12/15와 12/16에는 ASH 연례회의에서 구두 발표 2건을 포함해 12개 초록을 발표했고, 말초 T세포 림프종에서 Signatera MRD 음성이 더 나은 무사건 생존과 연관된다는 결과를 소개했습니다. 12/16에는 KSQ Therapeutics의 임상 1/2상에서 Signatera를 치료 반응 모니터링에 쓴다는 소식도 나왔고 주가는 6~7% 올랐습니다."
-   ],
-   "src": [
-    {
-     "t": "Benzinga",
-     "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64217760/nateras-signatera-poised-to-become-new-gatekeeper-for-blood-cancer-drug-trials"
-    },
-    {
-     "t": "MarketBeat",
-     "u": "https://www.marketbeat.com/instant-alerts/price-natera-nasdaq-ntra-stock-price-up-63-still-a-buy-2026-12-16/"
-    },
-    {
-     "t": "Ad-hoc-news",
-     "u": "https://www.ad-hoc-news.de/boerse/news/corporate-news/natera-stock-highlights-lymphoma-mrd-results-from-ash-meeting/70678312"
-    }
-   ],
-   "asof": "2026-12-16",
-   "at": "12/17 10:18 KST"
-  },
-  "WDC": {
-   "text": [
-    "12/16 중국 국영 매체가 트럼프와 시진핑이 G20 이후 비공개 만찬에서 반도체 분야 협력에 합의했다고 전하자 WDC가 약 7% 올랐고 Seagate와 Sandisk도 함께 올랐습니다. 백악관은 이에 대한 별도 설명을 내놓지 않았습니다.",
-    "앞선 주들의 상승은 저장장치 수요가 이어진다는 시장 평가와 맞물렸으며, 12/14 주 상승은 이 사건이 이끈 부분이 큽니다."
-   ],
-   "src": [
-    {
-     "t": "Yahoo Finance",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/western-digital-soars-7-trump-170002891.html"
-    },
-    {
-     "t": "The Inference",
-     "u": "https://theinference.org/article/chip-stocks-rallied-on-a-chip-deal-only-beijing-has-described"
-    }
-   ],
-   "asof": "2026-12-16",
-   "at": "12/17 10:18 KST"
-  },
-  "TEM": {
-   "text": [
-    "11/25 AstraZeneca와 기존 서비스 계약을 2031년 말까지 5년 연장했고, 2027년 1월부터 5년간 2억 달러 이용을 약정받았습니다. 12/1 Stifel이 투자의견을 매수로 올렸고 12/9 Wells Fargo가 중립 의견으로 커버리지를 시작했습니다.",
-    "12/10 11월 물가 발표 뒤 시장이 급락하면서 TEM도 내려 12/7 주 −12.7%를 기록했습니다. 12/14 주 +19.5% 반등에는 회사 고유의 공시나 발표를 찾지 못했습니다."
-   ],
-   "src": [
-    {
-     "t": "TIKR, Tempus AI 한 달 하락과 애널리스트 의견",
-     "u": "https://www.tikr.com/blog/tempus-ai-lost-23-in-a-month-cantor-fitzgerald-sees-66-upside-from-here"
-    },
-    {
-     "t": "Benzinga, AstraZeneca 5년 연장",
-     "u": "https://www.benzinga.com/node/63444528"
-    }
-   ],
-   "asof": "2026-12-17",
-   "at": "12/18 10:19 KST"
-  },
-  "AMD": {
-   "text": [
-    "12/8 AMD는 8-K로 Mark Papermaster를 CTO 겸 사장으로 선임하고 데이터센터 사업부를 둘로 나누는 조직 개편을 알렸습니다. Forrest Norrod는 2027년 9월 퇴임 예정이고, 12/8 종가 418.96달러는 12/3 종가보다 14.6% 낮은 수준이었습니다.",
-    "12/9 오전에는 이 발표 이후 주가가 올랐지만 12/10 시장 급락으로 12/7 주는 −6.8%로 마감했습니다. 12/14 주 +20.7% 반등은 반도체주 동반 반등과 함께 나타났으며 AMD 고유 발표는 찾지 못했습니다."
-   ],
-   "src": [
-    {
-     "t": "24/7 Wall St., AMD 경영진 개편",
-     "u": "https://247wallst.com/investing/2026/12/09/amd-shakes-up-its-leadership-in-the-middle-of-the-ai-chip-race/"
-    },
-    {
-     "t": "AMD 보도자료, 임원 인사",
-     "u": "https://newsroom.amd.com/news/amd-executive-appointments-leadership-transitions/"
-    },
-    {
-     "t": "Unusual Whales, 12/9 AMD 주가",
-     "u": "https://unusualwhales.com/news/amd-stock-rises-leadership-reshuffle-papermaster-president-2026-12-09"
-    }
-   ],
-   "asof": "2026-12-17",
-   "at": "12/18 10:19 KST"
   },
   "MAS": {
    "text": [
@@ -1074,22 +832,119 @@
    ],
    "asof": "2026-12-24",
    "at": "12/25 10:20 KST"
+  },
+  "MRNA": {
+   "text": [
+    "Moderna와 Merck는 12/17에 개인맞춤 mRNA 암 백신 intismeran과 Keytruda 병용이 방광암 INTerpath-005 시험의 중간 분석에서 무질병생존 1차 평가변수의 효능 기준을 넘었다고 발표했습니다. 이날 MRNA는 장중 24% 넘게 올랐다가 242.05달러로 9.6% 오른 채 마감했습니다.",
+    "12/21 주까지 오른 뒤 12/28 주에는 6.4% 내렸지만, 이 하락을 설명하는 회사 발표는 찾지 못했습니다."
+   ],
+   "src": [
+    {
+     "t": "BioPharma Dive",
+     "u": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/"
+    },
+    {
+     "t": "StockAnalysis",
+     "u": "https://stockanalysis.com/news/moderna-merck-cancer-vaccine-bladder-cancer-trial/"
+    },
+    {
+     "t": "STAT",
+     "u": "https://statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna"
+    }
+   ],
+   "asof": "2026-12-28",
+   "at": "12/29 10:19 KST"
+  },
+  "1548": {
+   "text": [
+    "Genscript는 11/25에 자회사 Bestzyme(蓬勃生物)의 우선주를 2억 5,400만 달러에 되사겠다고 공시한 뒤 10% 넘게 내렸습니다. 12/14에는 관계사 Legend Biotech가 ASH 학회에서 새 임상 데이터를 발표했고, 12/15에는 Ribo Bio가 Bayer와 심장 표적 siRNA 접합 약물 공동개발·라이선스 계약(선급금 3,400만 유로)을 맺었습니다.",
+    "12/16과 12/17에는 장중 각각 5%와 8% 넘게 올랐습니다."
+   ],
+   "src": [
+    {
+     "t": "財問 12/17 금스서",
+     "u": "https://www.caiwennews.com/article/1753044.shtml"
+    },
+    {
+     "t": "同花顺 11/25 우선주 환매",
+     "u": "https://news.10jqka.com.cn/20261125/c682220361.shtml"
+    },
+    {
+     "t": "StockStory Legend",
+     "u": "https://stockstory.org/us/stocks/nasdaq/legn/news/why-up-down/why-are-legend-biotech-shares-soaring-today"
+    }
+   ],
+   "asof": "2026-12-28",
+   "at": "12/29 10:19 KST"
+  },
+  "AA": {
+   "text": [
+    "Wells Fargo는 12/14에 Alcoa 투자의견을 비중확대에서 중립(Equal Weight)으로 내렸고, 이 변경은 지분 보도에 목표가 38달러와 함께 전해졌습니다. 12/10에는 Alcoa가 회사채 일부를 현금으로 매입하겠다는 공개매수를 발표했습니다.",
+    "Alcoa는 12/17에 4분기 실적 발표 일정을 공지했고, 다음 실적일은 1/21로 알려져 있습니다."
+   ],
+   "src": [
+    {
+     "t": "Cerbat Gem 12/14 Wells Fargo",
+     "u": "https://www.thecerbatgem.com/2026/12/14/alcoa-nyseaa-cut-to-equal-weight-at-wells-fargo-company.html"
+    },
+    {
+     "t": "Defense World",
+     "u": "https://www.defenseworld.net/2026/12/15/alcoa-nyseaa-stock-moved-down-to-equal-weight-by-wells-fargo-company.html"
+    },
+    {
+     "t": "Trefis AA",
+     "u": "https://www.trefis.com/stock/aa/articles/631351/can-alcoa-stock-hit-55-on-its-cash/2026-12-04"
+    }
+   ],
+   "asof": "2026-12-28",
+   "at": "12/29 10:19 KST"
+  },
+  "COP": {
+   "text": [
+    "COP가 속한 유가는 12/11 주에 Brent가 7.5% 내려 84.77달러가 됐고, 이란과의 긴장 완화 기대로 전쟁 위험 프리미엄이 빠진 것이 이유로 꼽혔습니다. 이후 12/16에 이라크 바스라 인근에서 유조선 두 척이 드론 공격을 받아 12/17에 Brent가 4% 올랐고, 12/18까지 한 주 동안 6.2% 올라 90.02달러에 마감했습니다.",
+    "이 흐름이 COP의 12/7 주 하락과 12/21 주 상승과 같은 방향입니다."
+   ],
+   "src": [
+    {
+     "t": "FinanceFeeds 유가",
+     "u": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/"
+    },
+    {
+     "t": "Nation Thailand 12/17",
+     "u": "https://www.nationthailand.com/news/40074764"
+    },
+    {
+     "t": "Nation Thailand 12/18 주간",
+     "u": "https://nationthailand.com/news/world/40074805"
+    }
+   ],
+   "asof": "2026-12-28",
+   "at": "12/29 10:19 KST"
+  },
+  "UNH": {
+   "text": [
+    "UnitedHealth는 12/15 8-K에서 2027년 조정 EPS 23.50달러 이상, 매출 4,570억 달러 이상 전망을 내놨습니다. 이익 전망은 시장 예상을 근소하게 웃돌았고 매출 전망은 예상(4,633억 달러)에 못 미쳤으며, 주가 반응은 크지 않았습니다. PBM 사업은 독립 사업부로 재편한다고 밝혔습니다.",
+    "Surgery Partners는 12/22에 UnitedHealth로부터 주당 현금 28달러(2027/3/1부터 최대 2달러 가산)의 제안을 받았다고 공시했고, 12/28 특별위원회가 이 제안이 우월한 제안이 될 가능성이 있다고 판단했다고 알려졌습니다."
+   ],
+   "src": [
+    {
+     "t": "StockAnalysis 2027 전망",
+     "u": "https://stockanalysis.com/news/unitedhealth-2027-outlook-profit-beats-revenue-trails/"
+    },
+    {
+     "t": "Becker's 사업 재편",
+     "u": "https://www.beckershospitalreview.com/pharmacy/unitedhealth-to-reorganize-optum-pharmacy-business-projects-no-medicare-advantage-growth-in-2027/"
+    },
+    {
+     "t": "Surgery Partners 8-K",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001638833/000110465926140804/tm2632781d1_ex99-1.htm"
+    }
+   ],
+   "asof": "2026-12-28",
+   "at": "12/29 10:19 KST"
   }
  },
  "runs": [
-  [
-   "12/03 07:54 KST",
-   6,
-   4,
-   6,
-   4,
-   "ok",
-   42,
-   1,
-   45,
-   "claude-sonnet-5-5",
-   1.005
-  ],
   [
    "12/03 10:20 KST",
    0,
@@ -1336,6 +1191,19 @@
    14,
    "claude-sonnet-5-5",
    0.323
+  ],
+  [
+   "12/29 10:19 KST",
+   6,
+   6,
+   6,
+   6,
+   "ok",
+   23,
+   7,
+   32,
+   "claude-sonnet-5-5",
+   0.669
   ]
  ]
 }

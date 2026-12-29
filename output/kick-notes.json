@@ -308,21 +308,6 @@
    "at": "10/29 11:34 KST",
    "why": "10/22 하락 원인을 확인하지 못함"
   },
-  "S:OKLO:2026-10-16": {
-   "none": 1,
-   "at": "10/29 11:34 KST",
-   "why": "당일 개별 원인 없음, 원자력주 약세 정도만 확인"
-  },
-  "S:000660:2026-10-15": {
-   "none": 1,
-   "at": "10/29 11:34 KST",
-   "why": "원인 기사 날짜와 출처 확인 불충분"
-  },
-  "S:LLY:2026-10-15": {
-   "none": 1,
-   "at": "10/29 11:34 KST",
-   "why": "원인 불분명"
-  },
   "S:MU:2026-10-27": {
    "none": 1,
    "at": "10/29 11:34 KST",
@@ -8886,21 +8871,133 @@
    ],
    "by": "claude",
    "at": "12/26 10:22 KST"
+  },
+  "S:UNH:2026-12-28": {
+   "k": "Surgery Partners 인수 제안",
+   "ev": "UnitedHealth가 Surgery Partners에 주당 현금 28달러(최대 30달러)의 인수 제안을 낸 것이 부각됨",
+   "src": [
+    {
+     "t": "Becker's ASC: Surgery Partners rejected ",
+     "u": "https://www.beckersasc.com/asc-transactions-and-valuation-issues/surgery-partners-rejected-unitedhealths-28-a-share-bid-bloomberg/"
+    },
+    {
+     "t": "Surgery Partners 8-K",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001638833/000110465926140804/tm2632781d1_ex99-1.htm"
+    }
+   ],
+   "by": "claude",
+   "at": "12/29 10:19 KST"
+  },
+  "S:PANW:2026-12-03": {
+   "k": "양자내성암호 촉구",
+   "ev": "NSA의 양자내성암호 전환 촉구로 보안주가 급등하고 PANW가 14.2% 오름",
+   "src": [
+    {
+     "t": "Kalkine: Palo Alto Networks one-month ri",
+     "u": "https://kalkine.com.au/news/technology/which-developments-lifted-palo-alto-networks-nasdaqpanw-by-4272-in-one-month"
+    }
+   ],
+   "by": "claude",
+   "at": "12/29 10:19 KST"
+  },
+  "E:GNOM:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/29 10:19 KST",
+   "why": "GNOM, 바이오 업종 12/28 기사를 검색했으나 해당 일자 기사 없음"
+  },
+  "E:URA:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/29 10:19 KST",
+   "why": "우라늄주 12/28 검색에서 그날 기사 없음"
+  },
+  "E:ARKG:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/29 10:19 KST",
+   "why": "유전체 ETF 12/28 기사 없음, 바이오 업종 검색도 실패"
+  },
+  "E:XBI:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/29 10:19 KST",
+   "why": "XBI 12/28 검색에서 그날 기사 없음"
+  },
+  "S:MRNA:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/29 10:19 KST",
+   "why": "MRNA 12/28 하락 검색에서 그날 기사 없음, 제목은 대부분 긍정적 내용"
+  },
+  "S:1548:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/29 10:19 KST",
+   "why": "Genscript 12/28 검색에서 그날 기사 없음"
+  },
+  "S:ABSI:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/29 10:19 KST",
+   "why": "ABSI 12/28 검색에서 12/15 임상 자료 외 그날 원인 없음"
+  },
+  "S:ASML:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/29 10:19 KST",
+   "why": "ASML 12/28 상승 검색 두 번에도 그날 원인 기사 없음"
+  },
+  "S:TGT:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/29 10:19 KST",
+   "why": "Target 12/28 검색 두 번에도 그날 원인 기사 없음"
+  },
+  "S:CVX:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/29 10:19 KST",
+   "why": "Chevron과 유가 12/28 검색에서 그날 기사 없음"
+  },
+  "S:AA:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/29 10:19 KST",
+   "why": "Alcoa 12/28 검색에서 그날 기사 없음"
+  },
+  "S:CEG:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/29 10:19 KST",
+   "why": "Constellation 12/28 검색에서 그날 기사 없음"
+  },
+  "S:688825:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/29 10:19 KST",
+   "why": "CXMT 12/28 검색에서 그날 기사 없음"
+  },
+  "S:TXG:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/29 10:19 KST",
+   "why": "TXG 12/28 검색에서 그날 기사 없음"
+  },
+  "S:AVGO:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/29 10:19 KST",
+   "why": "Broadcom 제목에 그날 원인이 분명치 않고 별도 검색 기사 없음"
+  },
+  "S:BMRN:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/29 10:19 KST",
+   "why": "BMRN 12/28 검색에서 그날 기사 없음"
   }
  },
  "runs": [
-  [
-   "12/03 07:54 KST",
-   24,
-   0,
-   17,
-   "ok",
-   24,
-   0,
-   26,
-   "claude-sonnet-5-5",
-   0.601
-  ],
   [
    "12/03 10:20 KST",
    24,
@@ -9128,6 +9225,18 @@
    18,
    "claude-sonnet-5-5",
    0.485
+  ],
+  [
+   "12/29 10:19 KST",
+   24,
+   2,
+   16,
+   "ok",
+   25,
+   0,
+   27,
+   "claude-sonnet-5-5",
+   0.606
   ]
  ]
 }

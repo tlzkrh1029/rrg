@@ -24,6 +24,7 @@ io:SOXS,io,EntropyIO,SOXS,SOXS,stocks,US: SOXS,etf,nasdaq (displayName),True,Dir
 io:TCNT,io,EntropyIO,TCNT,TENCENT,stocks,,unknown,,False,,,10,0,False,
 io:TSLA,io,EntropyIO,TSLA,TSLA,stocks,US: TSLA,stock,nasdaq (displayName),False,"Tesla, Inc.  - Common Stock",stock,25,0,False,
 io:U,io,EntropyIO,U,UNITY,stocks,US: U,stock,nasdaq (coin name),False,Unity Software Inc. Common Stock,stock,10,0,False,
+io:UVXY,io,EntropyIO,UVXY,,(none),,unknown,uncategorized; coin name matches US etf UVXY (ProShares Ultra VIX Short Term Futures ETF),False,,,3,0,False,
 io:XIAOMI,io,EntropyIO,XIAOMI,XIAOMI,stocks,,unknown,,False,,,10,0,False,
 para:AAOI,para,Paragon,AAOI,,stocks,US: AAOI,stock,nasdaq (coin name),False,"Applied Optoelectronics, Inc. - Common Stock",stock,10,0,False,"AAOI tracks the value of one share of Applied Optoelectronics. Applied Optoelectronics designs and manufactures lasers, optical transceivers, and networking equipment used across AI data centers, cloud networks, cable broadband, telecom, and fiber access systems worldwide."
 para:ANTH,para,Paragon,ANTH,ANT,stocks,US: ANT,stock,nasdaq (displayName),False,"Anthropic, PBC - Class A Common Stock",stock,10,0,False,"ANT tracks the value of one share of Anthropic. Anthropic develops artificial intelligence models and platforms, including the Claude family of AI systems, used by consumers and businesses for coding, research, analysis, automation, and other knowledge-work applications."

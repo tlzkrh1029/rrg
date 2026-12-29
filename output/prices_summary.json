@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:07:11Z",
+  "generated_at": "2026-12-29T01:07:15Z",
   "source_order": [
     "stooq",
     "yahoo"
@@ -9,399 +9,399 @@
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "URLError(TimeoutError('timed out'))"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "QQQ": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "URLError(TimeoutError('timed out'))"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "XLK": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "URLError(TimeoutError('timed out'))"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "XLF": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "XLV": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "XLY": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "XLC": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "XLI": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "XLP": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "XLE": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "XLU": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "XLB": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "XLRE": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "SMH": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "IGV": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "XBI": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "GNOM": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "ARKG": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "KRE": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "XHB": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "XME": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "URA": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "ITA": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "PAVE": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "DRAM": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
+      "last_bar_from_quote": "2026-12-28",
       "first_date": "2026-04-02",
-      "last_date": "2026-12-24",
+      "last_date": "2026-12-28",
       "gap_days": 0,
-      "rows": 185,
-      "missing_days": 315,
+      "rows": 186,
+      "missing_days": 314,
       "off_axis_dates": [],
       "rows_before_axis": 0
     },
@@ -409,103 +409,103 @@
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 432
+      "rows_before_axis": 433
     },
     "GDX": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "GRID": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "XOP": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "TAN": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     },
     "JETS": {
       "source": "yahoo",
       "adj_close_available": true,
       "attempts": {
-        "stooq": "skipped: unreachable for the previous tickers"
+        "stooq": "ValueError('unexpected response: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no')"
       },
       "partial_bar_dropped": null,
-      "last_bar_from_quote": null,
-      "first_date": "2024-12-27",
-      "last_date": "2026-12-24",
+      "last_bar_from_quote": "2026-12-28",
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-28",
       "gap_days": 0,
       "rows": 500,
       "missing_days": 0,
       "off_axis_dates": [],
-      "rows_before_axis": 755
+      "rows_before_axis": 754
     }
   },
   "base_axis": {
     "ticker": "SPY",
-    "first_date": "2024-12-27",
-    "last_date": "2026-12-24",
+    "first_date": "2024-12-30",
+    "last_date": "2026-12-28",
     "days": 500
   },
   "failed_tickers": [],
@@ -568,10 +568,10 @@
     ]
   },
   "holdings": {
-    "file": "holdings/2026-12-26.csv",
+    "file": "holdings/2026-12-29.csv",
     "source": "stockanalysis.com",
-    "fetched_at": "2026-12-26T01:13:53Z",
-    "roundhill_file": "2026-12-24",
+    "fetched_at": "2026-12-29T01:08:10Z",
+    "roundhill_file": "2026-12-28",
     "sources": {
       "SPY": "stockanalysis.com",
       "QQQ": "stockanalysis.com",
@@ -597,8 +597,8 @@
       "URA": "stockanalysis.com",
       "ITA": "stockanalysis.com",
       "PAVE": "stockanalysis.com",
-      "DRAM": "roundhill 2026-12-24",
-      "MAGS": "roundhill 2026-12-24",
+      "DRAM": "roundhill 2026-12-28",
+      "MAGS": "roundhill 2026-12-28",
       "GDX": "stockanalysis.com",
       "GRID": "stockanalysis.com",
       "XOP": "stockanalysis.com",
