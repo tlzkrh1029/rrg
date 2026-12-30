@@ -1,128 +1,128 @@
 {
- "asof": "2026-12-28",
- "at": "12/29 10:19 KST",
+ "asof": "2026-12-29",
+ "at": "12/30 10:18 KST",
  "etfs": {
   "ARKG": {
    "text": [
-    "ARKG 최대 기여 종목인 TXG는 12/16에 약 15% 올랐고, 같은 날 TWST(+12%)와 BRKR(+6%) 등 생명과학 도구주가 함께 오르는 업종 단위 반등이었습니다. 이 보도는 TXG에 뚜렷한 개별 호재가 없었다고 전하며, TXG가 낸 발표는 UC 샌디에이고 암센터와의 임상 연구 협력 계약뿐이었습니다.",
-    "TEM은 12/1에 Personalis 인수를 마무리했고, 12/17에는 회사 발표 없이 약 12% 올랐습니다."
+    "12/16에 10x Genomics(TXG)가 생명과학 도구주 동반 상승 속에 하루 15~17% 올랐고, 11/30에는 Tempus AI(TEM)가 Personalis 인수를 마무리했습니다.",
+    "반면 Absci(ABSI)는 12/15 탈모 치료제 ABS-201의 1·2a상 중간 결과가 긍정적이었는데도 투자자 기대에 못 미쳐 주가가 크게 떨어졌습니다."
    ],
    "src": [
     {
-     "t": "TIKR 생명과학 도구주 반등",
+     "t": "TIKR, 10x Genomics 급등",
      "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
     },
     {
-     "t": "Trefis TXG",
-     "u": "https://www.trefis.com/stock/txg/articles/635862/what-next-for-10x-genomics-stock-after-the-jump/2026-12-17"
+     "t": "RTTNews, Absci 중간 결과",
+     "u": "https://www.rttnews.com/3723394/absci-reports-positive-interim-phase-1-2a-data-for-abs-201-in-pattern-hair-loss-stock-plunges.aspx"
     },
     {
-     "t": "Kalkine TEM",
-     "u": "https://www.kalkine.com/news/healthcare/why-is-tempus-ai-nasdaqtem-up-1222-thursday-with-no-new-company-announcement"
+     "t": "Business Wire, Tempus Personalis 인수 완료",
+     "u": "https://www.morningstar.com/news/business-wire/20261130941224/tempus-completes-acquisition-of-personalis"
     }
    ],
-   "kick": "생명과학 도구주 반등"
-  },
-  "XME": {
-   "text": [
-    "CLF는 12/16에 Goldman Sachs가 투자의견을 매수로 올렸고, 12/18에는 43억 2,500만 달러 규모 신용한도 만기를 2031년 12월로 연장했습니다. 미국철강노조 조합원 약 1만 2천 명이 4년 단협을 비준했고, 열연강판 가격이 올해 50% 넘게 올랐다는 점도 함께 거론됐습니다.",
-    "MP는 12/22 주에 미중 갈등으로 미국 내 희토류 생산이 부각되며 크게 올랐습니다. 다만 12/24에는 Bessent 재무장관이 중국의 희토류 수출통제 유예와 미국 관세 인하를 묶은 합의를 언급하면서 하락했습니다."
-   ],
-   "src": [
-    {
-     "t": "Motley Fool CLF",
-     "u": "https://www.fool.com/coverage/market-movers/2026/12/25/why-cleveland-cliffs-stock-surged-this-week/"
-    },
-    {
-     "t": "Motley Fool MP",
-     "u": "https://www.fool.com/coverage/market-movers/2026/12/26/why-mp-materials-stock-soared-nearly-20-this-week/"
-    },
-    {
-     "t": "Trefis NUE",
-     "u": "https://www.trefis.com/stock/nue/articles/637317/why-is-nucor-stock-going-up/2026-12-21"
-    }
-   ],
-   "kick": "철강 호조와 희토류 급등"
+   "kick": "생명과학 도구주 급등"
   },
   "XLC": {
    "text": [
-    "META는 Muse AI 에이전트가 12/7에 EU에서, 12/16에 인도에서 출시되면서 올랐고, 12/10에는 EU 27개국 무료 iPhone 앱 1위에 올랐습니다. 12/11에는 JPMorgan이 META를 2027년 인터넷 업종 선호주로 꼽아 5.85% 올랐습니다.",
-    "KeyBanc는 12/22에 목표가를 낮추면서 2027년 비용을 2,290억 달러로 추정해 지출 부담을 지적했습니다."
+    "META는 12/7 유럽에서 AI 에이전트 Muse를 내놓은 뒤 올랐고, 12/11에는 JPMorgan이 META·AMZN·GOOGL을 2027년 인터넷 업종 최선호주로 꼽으면서 약 5.9% 뛰었습니다. 12월 상승률은 2013년 이후 가장 높은 12월 수준으로 보도되었습니다.",
+    "APP는 12/8에 하루 11.4% 올랐고 12/18에도 약 9% 올라 11월 급락 뒤 반등했습니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St. META",
+     "t": "24/7 Wall St., 메타 12월 상승",
      "u": "https://247wallst.com/investing/2026/12/24/meta-stock-is-having-its-best-december-since-2013/"
     },
     {
-     "t": "FinanceFeeds META",
-     "u": "https://financefeeds.com/why-meta-stock-keeps-rising-into-christmas/"
+     "t": "24/7 Wall St., 메타 주간 상승",
+     "u": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/"
+    },
+    {
+     "t": "Trefis, AppLovin 12/8 상승",
+     "u": "https://www.trefis.com/stock/app/articles/632570/what-just-happened-to-applovin-stock-2/2026-12-09"
     }
    ],
-   "kick": "Meta Muse AI 에이전트"
+   "kick": "메타 AI 기대 반등"
+  },
+  "XME": {
+   "text": [
+    "CLF는 12/18에 자산담보 신용한도를 2031년 12월까지 연장하고 약 1만 2천 명 규모 철강노조(USW) 노동계약을 맺어 12/24로 끝난 주에 14.6% 올랐습니다. 올해 열연강판 가격이 50% 넘게 오른 점도 함께 언급되었습니다.",
+    "MP는 12/22에 AI 수출통제를 강화하는 법안 소식으로 희토류 광산주가 동반 상승할 때 약 9% 올랐습니다. STLD는 12/16에 4분기 이익이 3분기보다 크게 늘 것이라는 가이던스를 냈습니다."
+   ],
+   "src": [
+    {
+     "t": "Motley Fool, CLF 주간 상승",
+     "u": "https://www.fool.com/coverage/market-movers/2026/12/25/why-cleveland-cliffs-stock-surged-this-week/"
+    },
+    {
+     "t": "Unusual Whales, 희토류주 상승",
+     "u": "https://unusualwhales.com/news/mp-materials-stock-rises-rare-earths-ai-export-controls-2026-12-22"
+    },
+    {
+     "t": "Steel Dynamics 보도자료",
+     "u": "https://www.morningstar.com/news/pr-newswire/20261216de22553/steel-dynamics-provides-fourth-quarter-2026-earnings-guidance"
+    }
+   ],
+   "kick": "철강·희토류 강세"
   },
   "KRE": {
    "text": [
-    "KRE는 12/15까지 12거래일 연속 하락해 70.35달러에서 60.24달러로 떨어졌고, 이는 상장 이후 가장 긴 연속 하락이었습니다. 연준이 12월에 기준금리를 0.25%p 올렸고 시장이 2027년 추가 인상 두 번 이상을 반영했으며, 12/16 장단기 금리차는 2년 만에 가장 평탄한 19bp였습니다.",
-    "11/27에는 아파트 대출 비중이 89%였던 United Fidelity Bank가 올해 일곱 번째 미국 은행 파산으로 폐쇄되어 신용 우려도 겹쳤습니다."
+    "Fed가 12/9에 금리를 올리고 2027년에 두 차례 더 올릴 것으로 내다보면서 2년·10년 국채 금리 차가 0.18%p까지 좁아졌고, 은행의 순이자마진 압박 우려가 커졌습니다. 여기에 기술 장애가 늘며 사이버 보안 비용 부담이 커졌다는 점도 소형 은행에 더 불리하게 작용했습니다.",
+    "은행주는 12/15까지 기록적인 12거래일 연속 하락으로 약세장에 들어갔고, KRE의 12월 낙폭은 2023년 3월 이후 가장 큰 수준으로 보도되었습니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St. KRE",
+     "t": "StockAnalysis(CNBC 인용), 은행주 약세장",
+     "u": "https://stockanalysis.com/news/bank-stocks-bear-market-record-losing-streak/"
+    },
+    {
+     "t": "24/7 Wall St., KRE 상대 약세",
      "u": "https://247wallst.com/investing/2026/12/26/regional-bank-stocks-just-hit-their-weakest-point-vs-the-sp-500-in-kres-20-year-history/"
     },
     {
-     "t": "Wealth Professional",
-     "u": "https://www.wealthprofessional.ca/investments/equity-markets/a-record-12-day-losing-streak-drags-us-bank-stocks-into-a-bear-market/394278"
-    },
-    {
-     "t": "Trefis KRE",
-     "u": "https://www.trefis.com/stock/kre/articles/632619/kre-down-16-from-high-what-past-drops-show/2026-12-10"
+     "t": "24/7 Wall St., 지역은행 7일 연속 하락",
+     "u": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/"
     }
    ],
-   "kick": "연준 인상과 은행주 투매"
+   "kick": "일드커브 평탄화·Fed 인상"
   },
   "XHB": {
    "text": [
-    "연준이 12월 회의에서 만장일치로 기준금리를 0.25%p 올렸고, 이는 올해 두 번째 인상이었습니다. NAHB 수석 이코노미스트는 이 인상이 이미 약한 주택 부문의 금융 여건을 더 조일 수 있어 정책 실수가 될 수 있다고 밝혔습니다.",
-    "같은 시기 신규주택 판매는 2022년 9월 이후 최저로, 단독주택 착공은 6년 만의 최저로 줄었습니다."
+    "12월 NAHB 주택건설업 지수가 24로 떨어져 15년 내 최저 수준과 같아졌고, NAHB는 높은 모기지 금리와 경제 불확실성, 주거비 부담 때문에 구매자가 관망한다고 설명했습니다. 건설업체들이 평균 7% 가격 인하에 나섰지만 수요 회복에는 이어지지 못했습니다.",
+    "Fed가 12/9에 금리를 올린 점도 금리 부담을 키웠습니다. 한편 12/8 Samsung의 인수 발표로 MOD가 급등한 것이 XHB 하락폭을 줄였습니다."
    ],
    "src": [
     {
-     "t": "NAHB 블로그",
-     "u": "https://www.nahb.org/blog/2026/12/fed-rate-hike"
+     "t": "CRE Daily, 건설업 지수 24",
+     "u": "https://www.credaily.com/briefs/homebuilder-sentiment-falls-to-24-matching-a-15-year-low/"
     },
     {
-     "t": "NAHB Eye on Housing",
-     "u": "https://eyeonhousing.org/2026/12/fed-raises-rates-signals-tightening-in-2027-and-cuts-in-2028/"
+     "t": "MPA, 건설업체 가격 인하",
+     "u": "https://mpamag.com/us/mortgage-industry/industry-trends/builder-confidence-hits-15-year-low-as-price-cuts-fail-to-work/601350"
     },
     {
-     "t": "Trefis 주택건설",
-     "u": "https://www.trefis.com/stock/dhi/articles/630750/can-a-fed-hike-still-break-home-building/2026-12-08"
+     "t": "Bloomberg Government, Samsung의 Modexus 인",
+     "u": "https://news.bgov.com/mergers-and-acquisitions/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push"
     }
    ],
-   "kick": "연준 금리 인상 부담"
+   "kick": "주택시장 심리 악화"
   },
-  "XLP": {
+  "XLB": {
    "text": [
-    "WMT는 12/14에 5주 최저가로 내려갔고, 12/21에는 회사 소식 없이 투자자들이 기술주로 옮겨 가면서 다우 구성종목 중 가장 약했습니다. Morgan Stanley는 12/18에 WMT 목표가를 135달러로 올렸지만 주가에는 반영되지 않았습니다.",
-    "COST는 12/10에 분기 순매출이 12.7% 늘었다고 발표했는데도 다음 거래일부터 주가가 밀렸습니다."
+    "APD는 12/8~9에 Yara와 수소 대형 프로젝트 협상을 발표한 뒤 하루 9~11% 급락했고, Bernstein은 이 반응이 과도하다며 Outperform 의견과 목표가 320달러를 유지했습니다.",
+    "같은 기간 NUE와 STLD 같은 철강주는 12/16 STLD의 4분기 실적 가이던스 등으로 강세를 보였지만, XLB 안에서 비중이 큰 LIN과 APD의 부진을 상쇄하지는 못했습니다."
    ],
    "src": [
     {
-     "t": "Aktiencheck WMT 12/21",
-     "u": "https://aktiencheck.de/en/artikel/warum-faellt-walmart-aktie-heute-21-dezember-2026"
+     "t": "Yahoo Finance, Bernstein의 APD 의견 유지",
+     "u": "https://finance.yahoo.com/news/bernstein-maintains-outperform-air-products-155025786.html"
     },
     {
-     "t": "Trading Economics WMT",
-     "u": "https://tradingeconomics.com/wmt:us/news/609519"
-    },
-    {
-     "t": "Finviz COST",
-     "u": "https://finviz.com/news/432791/costco-stock-slips-despite-earnings-beat"
+     "t": "Steel Dynamics 보도자료",
+     "u": "https://www.morningstar.com/news/pr-newswire/20261216de22553/steel-dynamics-provides-fourth-quarter-2026-earnings-guidance"
     }
    ],
-   "kick": "월마트·코스트코 약세"
+   "kick": "APD 수소 사업 충격"
   }
  },
  "stocks": {
@@ -216,65 +216,44 @@
   },
   "TSLA": {
    "text": [
-    "12/3 주주총회 결과가 12/4에 8-K로 공시됐고, 12/7에는 SpaceX와의 결합을 검토하던 이사회 특별위원회가 조건에 합의하지 못해 해산됐다는 8-K가 나왔습니다. 이 소식 뒤 TSLA는 시간외에서 약 8% 내렸고, 12/7 주 −15.0%로 이어졌습니다.",
-    "12/15에는 EU 회원국들이 'Tesla Assisted Driving'(구 FSD Supervised)을 지지하는 투표를 했고, 최종 결정은 1월로 예정돼 있습니다. 12/14 주에는 +12.6% 반등했고 12/15 당일 상승폭은 1~2%로 보도됐습니다."
+    "12/7 8-K로 SpaceX와의 관계 심화를 검토하던 특별위원회 관련 내용을 공시했고, 보도에 따르면 양사는 합병 논의를 종료하고 위원회를 해산했습니다. 이 소식이 있던 12/7 주에 주가는 15.0% 내렸습니다.",
+    "12/23에는 첫 Cybercab을 외부 고객에게 인도했고, 미국 도로교통안전청(NHTSA)이 Cybercab의 연방 안전기준 적합 인증 결정을 조사 중이라는 점이 함께 보도되었습니다.",
+    "12/29에는 NHTSA의 문 결함 조사가 370만 대로 확대되었다는 보도도 나왔습니다."
    ],
    "src": [
     {
-     "t": "AI Chat Daily",
-     "u": "https://www.aichatdaily.com/ai-business/tesla-spacex-end-merger-talks-combined-robotics-xai"
+     "t": "The Star(Reuters 계열), Cybercab 첫 인도",
+     "u": "https://www.thestar.com.my/tech/tech-news/2026/12/24/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny"
     },
     {
-     "t": "Fourweekmba",
-     "u": "https://fourweekmba.com/ai-what-teslas-dissolved-special-committee-means-for-spacex/"
-    },
-    {
-     "t": "InvestingLive 12/15",
-     "u": "https://investinglive.com/stocks/tesla-wins-eu-vote-on-assisted-driving-after-three-concessions-final-nod-due-in-january/"
-    },
-    {
-     "t": "Finviz 12/15 EU 지지",
-     "u": "https://finviz.com/news/433486/tesla-gains-eu-member-state-backing-for-wider-rollout-of-assisted-driving-technology"
+     "t": "Stocktwits, Cybercab 인도와 SpaceX 합병 논의",
+     "u": "https://stocktwits.com/news-articles/markets/equity/tesla-cybercab-delivery-lead-over-rivals-gary-black-sees-spacex-merger-talks-resuming-after-new-year/cNdkzCGRaJk"
     }
    ],
-   "asof": "2026-12-18",
-   "at": "12/19 10:18 KST"
+   "asof": "2026-12-29",
+   "at": "12/30 10:18 KST"
   },
   "CCJ": {
    "text": [
-    "12/17에 Cameco는 2027년 1월 1일자 경영진 개편을 6-K로 공시했습니다. Grant Isaac은 사장 겸 COO에서 사장으로, Dale Clark은 COO로, Lloyd Rowson은 최고 프로젝트 책임자로 각각 보직이 바뀝니다.",
-    "CEO Tim Gitzel은 후계 승계 계획의 일환이라고 설명했습니다. 이번 주 +6.7% 상승의 원인으로 이 발표를 직접 연결한 보도는 찾지 못했습니다."
+    "12/16~17에 2027년 1/1부터 적용되는 경영진 개편을 발표했습니다. Grant Isaac이 사장으로, Dale Clark이 COO로, Lloyd Rowson이 대형 프로젝트를 맡는 최고프로젝트책임자로 옮깁니다. 12/17에는 6-K도 제출했습니다.",
+    "우라늄 현물가는 12월 들어 파운드당 89.5~90달러의 좁은 범위에 머물렀고 장기 가격 지표는 99달러였습니다. 이번 주 하락(−2.0%)에 직접 연결되는 회사 공시는 확인하지 못했습니다."
    ],
    "src": [
     {
-     "t": "Cameco 6-K 12/17",
-     "u": "https://www.sec.gov/Archives/edgar/data/0001009001/000119312526501004/d39882dex991.htm"
-    }
-   ],
-   "asof": "2026-12-18",
-   "at": "12/19 10:18 KST"
-  },
-  "APP": {
-   "text": [
-    "12/16에 APP는 Criteo를 주당 27.50달러 현금, 지분가치 약 15억 달러에 인수하겠다는 구속력 있는 제안을 냈고, Criteo와 풋옵션 계약을 체결했습니다(8-K). Criteo가 풋옵션을 행사하면 APP가 합병 계약을 맺어야 합니다.",
-    "APP는 소비자 광고 사업을 넓히려는 목적이라고 밝혔고, Wedbush는 2027년 조정 EBITDA 마진이 일시적으로 낮아질 수 있다고 언급했습니다. 12/18에는 델라웨어 법인 전환 관련 8-K도 공시됐습니다."
-   ],
-   "src": [
-    {
-     "t": "Digiday",
-     "u": "https://digiday.com/media-buying/applovin-makes-formal-1-5-billion-offer-for-criteo-after-years-of-takeover-specluation/"
+     "t": "Cameco 보도자료(Business Wire)",
+     "u": "https://www.morningstar.com/news/business-wire/20261216637036/cameco-announces-changes-to-senior-executive-team"
     },
     {
-     "t": "AppLovin 8-K 보도자료",
-     "u": "https://www.sec.gov/Archives/edgar/data/0001751008/000119312526498548/d175026dex991.htm"
+     "t": "RTTNews, 경영진 개편",
+     "u": "https://www.rttnews.com/3724181/cameco-announces-senior-leadership-changes-effective-january-2027.aspx?type=cn"
     },
     {
-     "t": "Adweek",
-     "u": "https://www.adweek.com/commerce/applovin-makes-15b-binding-cash-offer-for-criteo/"
+     "t": "Kalkine(FNArena 인용), 우라늄 가격",
+     "u": "https://kalkine.ca/news/energy/what-do-camecos-january-1-executive-changes-signal-about-its-plans-for-2027"
     }
    ],
-   "asof": "2026-12-18",
-   "at": "12/19 10:18 KST"
+   "asof": "2026-12-29",
+   "at": "12/30 10:18 KST"
   },
   "PANW": {
    "text": [
@@ -425,28 +404,6 @@
    ],
    "asof": "2026-12-24",
    "at": "12/26 10:22 KST"
-  },
-  "MAS": {
-   "text": [
-    "12/9에 Truist가 MAS의 투자의견을 Buy에서 Hold로 낮추고 목표가를 90달러에서 80달러로 내렸습니다.",
-    "같은 날 Wells Fargo는 Overweight를 유지하며 목표가를 98달러로 올렸지만, 12/7 주(−5.5%)에 이어 12/14 주에도 주가는 하락했습니다. 12/9에는 연준이 금리를 0.25%p 올려 주택 관련주 전반에 부담이 있었습니다."
-   ],
-   "src": [
-    {
-     "t": "Defense World 12/10",
-     "u": "https://www.defenseworld.net/2026/12/10/masco-nysemas-stock-moved-down-to-hold-by-truist-financial.html"
-    },
-    {
-     "t": "Daily Political 12/11",
-     "u": "https://www.dailypolitical.com/2026/12/11/masco-nysemas-cut-to-hold-at-truist-financial.html"
-    },
-    {
-     "t": "NAHB",
-     "u": "https://www.nahb.org/blog/2026/12/fed-rate-hike"
-    }
-   ],
-   "asof": "2026-12-18",
-   "at": "12/19 10:18 KST"
   },
   "CRM": {
    "text": [
@@ -942,22 +899,55 @@
    ],
    "asof": "2026-12-28",
    "at": "12/29 10:19 KST"
+  },
+  "MOD": {
+   "text": [
+    "12/7에 Samsung이 Modexus 인수를 협의 중이라는 보도가 나오며 주가가 급등했습니다. 12/8에 Samsung이 주당 267.35달러 현금, 지분 가치 약 145억 달러로 인수하는 합병계약을 체결했고 12/9 8-K로 공시되었습니다.",
+    "종결은 2027년 중반으로 예상되며 주주 승인(발행주식 3분의 2 이상)과 규제 당국 승인이 필요합니다. 인수가에 주가가 고정되면서 이후 3주간 주간 수익률은 ±0.5% 안팎에 머물렀습니다.",
+    "12/18에는 임원 사임·퇴임과 보상 관련 8-K 5.02 공시가 있었습니다."
+   ],
+   "src": [
+    {
+     "t": "Bloomberg Government, 인수 보도",
+     "u": "https://news.bgov.com/mergers-and-acquisitions/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push"
+    },
+    {
+     "t": "Khaleej Times(Reuters), 인수 보도",
+     "u": "https://www.khaleejtimes.com/samsung-to-buy-modexus-in-record-145-billion-deal-its-latest-bet-on-data-centre-cooling"
+    },
+    {
+     "t": "SEC 8-K 보도자료",
+     "u": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm"
+    }
+   ],
+   "asof": "2026-12-29",
+   "at": "12/30 10:18 KST"
+  },
+  "STLD": {
+   "text": [
+    "12/16에 4분기 희석 주당순이익 가이던스를 5.51~5.55달러로 내놓았습니다. 3분기 5.26달러보다 늘어나는 수치이고, 철강 부문 마진 확대가 이를 이끌었습니다.",
+    "알루미늄 부문은 판매가 하락으로 3분기보다 이익이 줄 것으로 제시되었고, 가이던스가 시장 컨센서스 5.93달러보다 낮다는 점이 보도되었습니다. 4분기 들어 3억 5,100만 달러어치 자사주를 매입했다고도 밝혔습니다.",
+    "12/14에는 이사회가 임원 선임을 의결한 8-K 5.02 공시가 있었고, 실적 발표는 1/27입니다."
+   ],
+   "src": [
+    {
+     "t": "Steel Dynamics 보도자료",
+     "u": "https://www.morningstar.com/news/pr-newswire/20261216de22553/steel-dynamics-provides-fourth-quarter-2026-earnings-guidance"
+    },
+    {
+     "t": "Proactive Investors, 가이던스 반응",
+     "u": "https://www.proactiveinvestors.com/companies/news/1103788/steel-dynamics-faces-aluminum-headwinds-as-steel-margins-improve-1103788.html"
+    },
+    {
+     "t": "Nasdaq(Zacks), 4분기 가이던스",
+     "u": "https://www.nasdaq.com/articles/steel-dynamics-issues-q4-earnings-guidance"
+    }
+   ],
+   "asof": "2026-12-29",
+   "at": "12/30 10:18 KST"
   }
  },
  "runs": [
-  [
-   "12/03 10:20 KST",
-   0,
-   0,
-   6,
-   6,
-   "ok",
-   16,
-   1,
-   19,
-   "claude-sonnet-5-5",
-   0.424
-  ],
   [
    "12/04 10:23 KST",
    6,
@@ -1204,6 +1194,19 @@
    32,
    "claude-sonnet-5-5",
    0.669
+  ],
+  [
+   "12/30 10:18 KST",
+   6,
+   6,
+   6,
+   4,
+   "ok",
+   24,
+   1,
+   27,
+   "claude-sonnet-5-5",
+   0.639
   ]
  ]
 }

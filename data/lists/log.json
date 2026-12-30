@@ -1,4 +1,4 @@
-{"version":1,"updated":"2026-12-29T01:06:18Z","prev":"2026-12-26T01:06:24Z","counts":{"b":131,"p":256,"h":174},
+{"version":1,"updated":"2026-12-30T01:06:18Z","prev":"2026-12-29T01:06:18Z","counts":{"b":131,"p":255,"h":174},
 "state":{
 "b":{
 "AAOIBUSDT":{"u":"AAOI","lk":"AAOI","n":"Applied Optoelectronics","c":"stock","m":"US"},
@@ -210,7 +210,6 @@
 "EWYUSDT":{"u":"EWY","lk":"EWY","n":"iShares MSCI South Korea ETF","c":"etf","m":"US","od":"2026-03-16"},
 "EWZSUSDT":{"u":"EWZS","lk":"EWZS","n":"iShares MSCI Brazil Small-Cap ETF","c":"etf","m":"US","od":"2026-10-29"},
 "EWZUSDT":{"u":"EWZ","lk":"EWZ","n":"iShares MSCI Brazil ETF","c":"etf","m":"US","od":"2026-06-10"},
-"FLEXUSDT":{"u":"FLEX","lk":"FLEX","n":"Flex Ltd.","c":"stock","m":"US","od":"2026-07-02"},
 "FLNCUSDT":{"u":"FLNC","lk":"FLNC","n":"Fluence Energy, Inc.","c":"stock","m":"US","od":"2026-05-18"},
 "FOXCONNUSDT":{"u":"FOXCONN","lk":"FOXCONN","n":"","c":"unknown","m":"","od":"2026-12-03"},
 "FRHCUSDT":{"u":"FRHC","lk":"FRHC","n":"Freedom Holding Corp.","c":"stock","m":"US","od":"2026-11-12"},
@@ -569,6 +568,7 @@
 }
 },
 "events":[
+{"v":"p","e":"del","s":"FLEXUSDT","u":"FLEX","lk":"FLEX","n":"Flex Ltd.","c":"stock","m":"US","d":"2026-12-30","x":0,"t0":"2026-12-29T01:06:18Z","t1":"2026-12-30T01:06:18Z"},
 {"v":"h","e":"add","s":"io:UVXY","u":"UVXY","lk":"UVXY","n":"","c":"unknown","m":"","d":"2026-12-29","x":0,"t0":"2026-12-26T01:06:24Z","t1":"2026-12-29T01:06:18Z","dex":"io"},
 {"v":"h","e":"add","s":"io:LMT","u":"LMT","lk":"LMT","n":"Lockheed Martin Corporation","c":"stock","m":"US","d":"2026-12-24","x":0,"t0":"2026-12-23T01:05:58Z","t1":"2026-12-24T01:06:27Z","dex":"io"},
 {"v":"h","e":"add","s":"io:BA","u":"BA","lk":"BA","n":"Boeing Company (The)","c":"stock","m":"US","d":"2026-12-24","x":0,"t0":"2026-12-23T01:05:58Z","t1":"2026-12-24T01:06:27Z","dex":"io"},

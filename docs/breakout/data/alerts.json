@@ -1,90 +1,92 @@
 {
- "asof": "2026-12-28",
- "prev_asof": "2026-12-24",
+ "asof": "2026-12-29",
+ "prev_asof": "2026-12-28",
  "alerts": [
   {
    "type": "up",
-   "H": "55",
-   "key": "CMCSA",
-   "name": "Comcast Corporation",
+   "H": "ath",
+   "key": "TRGP",
+   "name": "Targa Resources Corp.",
    "etfs": [
-    "XLC"
+    "XLE"
    ],
-   "over": 0.00806,
-   "spy": "none",
+   "over": 0.01635,
+   "spy": "near",
    "qqq": "none"
   },
   {
    "type": "up",
-   "H": "55",
-   "key": "PLD",
-   "name": "Prologis, Inc.",
+   "H": "ath",
+   "key": "NUE",
+   "name": "Nucor Corporation",
    "etfs": [
-    "XLRE"
+    "XLB",
+    "XME",
+    "PAVE"
    ],
-   "over": 0.00591,
+   "over": 0.02233,
    "spy": "lit",
    "qqq": "none"
   },
   {
    "type": "up",
-   "H": "20",
-   "key": "MP",
-   "name": "MP Materials Corp.",
+   "H": "55",
+   "key": "MCD",
+   "name": "McDonald's Corporation",
    "etfs": [
-    "XME"
+    "XLY"
    ],
-   "over": 0.00646,
+   "over": 0.00911,
    "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "ABBV",
+   "name": "AbbVie Inc.",
+   "etfs": [
+    "XLV",
+    "XBI"
+   ],
+   "over": 0.00683,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "PSX",
+   "name": "Phillips 66",
+   "etfs": [
+    "XLE",
+    "XOP"
+   ],
+   "over": 0.03584,
+   "spy": "lit",
    "qqq": "near"
   },
   {
    "type": "up",
    "H": "20",
-   "key": "TPL",
-   "name": "Texas Pacific Land Corporation",
+   "key": "PBF",
+   "name": "PBF Energy Inc.",
    "etfs": [
     "XOP"
    ],
-   "over": 0.00869,
-   "spy": "near",
-   "qqq": "none"
-  },
-  {
-   "type": "down",
-   "H": "55",
-   "key": "603986",
-   "name": "GigaDevice Semiconductor Inc",
-   "etfs": [
-    "DRAM"
-   ],
-   "over": -0.01049
+   "over": 0.04601,
+   "spy": "lit",
+   "qqq": "lit"
   },
   {
    "type": "down",
    "H": "20",
-   "key": "BNTX",
-   "name": "BioNTech SE",
+   "key": "ALGT",
+   "name": "Allegiant Travel Company",
    "etfs": [
-    "GNOM"
+    "JETS"
    ],
-   "over": -0.01731
-  },
-  {
-   "type": "down",
-   "H": "20",
-   "key": "688825",
-   "name": "CXMT Corp",
-   "etfs": [
-    "DRAM"
-   ],
-   "over": -0.01327
-  },
-  {
-   "type": "block_on",
-   "etf": "XLC",
-   "lit": 5,
-   "n": 10
+   "over": -0.00865
   }
  ]
 }
