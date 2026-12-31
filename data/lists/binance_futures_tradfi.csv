@@ -22,7 +22,7 @@ ANUUUSDT,ANUU,USDT,EQUITY,TradFi,US,ANUU,constituents,etf,ANUU,Leverage Shares 2
 APLDUSDT,APLD,USDT,EQUITY,TradFi,US,APLD,constituents,stock,APLD,Applied Digital Corporation - Common Stock,stock,TRADING,2026-09-18
 APPUSDT,APP,USDT,EQUITY,TradFi,US,APP,constituents,stock,APP,Applovin Corporation - Class A Common Stock,stock,TRADING,2026-07-10
 ARMUSDT,ARM,USDT,EQUITY,TradFi,US,ARM,constituents,stock,ARM,Arm Holdings plc - American Depositary Shares,stock,TRADING,2026-05-26
-ARTYUSDT,ARTY,USDT,EQUITY,TradFi,US,ARTY,constituents,etf,ARTY,iShares Future AI & Tech ETF,etf,TRADING,2026-11-18
+ARTYUSDT,ARTY,USDT,EQUITY,TradFi,US,ARTY,baseAsset,etf,ARTY,iShares Future AI & Tech ETF,etf,TRADING,2026-11-18
 ASMLUSDT,ASML,USDT,EQUITY,TradFi,US,ASML,constituents,stock,ASML,ASML Holding N.V. - New York Registry Shares,stock,TRADING,2026-06-11
 ASTSUSDT,ASTS,USDT,EQUITY,TradFi,US,ASTS,constituents,stock,ASTS,"AST SpaceMobile, Inc. - Class A Common Stock",stock,TRADING,2026-06-01
 AVGOUSDT,AVGO,USDT,EQUITY,TradFi,US,AVGO,constituents,stock,AVGO,Broadcom Inc. - Common Stock,stock,TRADING,2026-04-20
@@ -36,7 +36,7 @@ BMNRUSDT,BMNR,USDT,EQUITY,TradFi,US,BMNR,constituents,stock,BMNR,"BitMine Immers
 BNCUSDT,BNC,USDT,EQUITY,TradFi,US,BNC,constituents,stock,BNC,BNB Standard Corporation - Common Stock,stock,TRADING,2026-07-09
 BOTUSDT,BOT,USDT,EQUITY,TradFi,US,BOT,constituents,stock,BOT,"RoboStrategy, Inc. - Common Stock",stock,TRADING,2026-07-09
 BRKBUSDT,BRKB,USDT,EQUITY,TradFi,US,BRK.B,constituents,stock,BRK.B,Berkshire Hathaway Inc. New Common Stock,stock,TRADING,2026-05-18
-BSPUSDT,BSP,USDT,EQUITY,TradFi,US,BSP,constituents,stock,BSP,Bending Spoons S.p.A. - Ordinary Shares,stock,TRADING,2026-07-02
+BSPUSDT,BSP,USDT,EQUITY,TradFi,US,BSP,baseAsset,stock,BSP,Bending Spoons S.p.A. - Ordinary Shares,stock,TRADING,2026-07-02
 BWETUSDT,BWET,USDT,EQUITY,TradFi,US,BWET,constituents,etf,BWET,Breakwave Tanker Shipping ETF,,TRADING,2026-09-29
 BXUSDT,BX,USDT,EQUITY,TradFi,US,BX,constituents,stock,BX,Blackstone Inc. Common Stock,stock,TRADING,2026-06-08
 CATUSDT,CAT,USDT,EQUITY,TradFi,US,CAT,constituents,stock,CAT,"Caterpillar, Inc. Common Stock",stock,TRADING,2026-07-02
@@ -73,7 +73,7 @@ EWYUSDT,EWY,USDT,EQUITY,TradFi,US,EWY,constituents,etf,EWY,iShares MSCI South Ko
 EWZSUSDT,EWZS,USDT,EQUITY,TradFi,US,EWZS,baseAsset,etf,EWZS,iShares MSCI Brazil Small-Cap ETF,etf,TRADING,2026-10-29
 EWZUSDT,EWZ,USDT,EQUITY,TradFi,US,EWZ,constituents,etf,EWZ,iShares MSCI Brazil ETF,etf,TRADING,2026-06-10
 FLNCUSDT,FLNC,USDT,EQUITY,TradFi,US,FLNC,constituents,stock,FLNC,"Fluence Energy, Inc. - Class A Common Stock",stock,TRADING,2026-05-18
-FRHCUSDT,FRHC,USDT,EQUITY,TradFi,US,FRHC,constituents,stock,FRHC,Freedom Holding Corp. - Common Stock,stock,TRADING,2026-11-12
+FRHCUSDT,FRHC,USDT,EQUITY,TradFi,US,FRHC,baseAsset,stock,FRHC,Freedom Holding Corp. - Common Stock,stock,TRADING,2026-11-12
 FTNTUSDT,FTNT,USDT,EQUITY,TradFi,US,FTNT,constituents,stock,FTNT,"Fortinet, Inc. - Common Stock",stock,TRADING,2026-12-17
 FWDIUSDT,FWDI,USDT,EQUITY,TradFi,US,FWDI,constituents,stock,FWDI,"Forward Industries, Inc. - Common Stock",stock,TRADING,2026-07-09
 GDXUSDT,GDX,USDT,EQUITY,TradFi,US,GDX,constituents,etf,GDX,VanEck Gold Miners ETF,etf,TRADING,2026-08-17

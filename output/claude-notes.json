@@ -1,128 +1,107 @@
 {
- "asof": "2026-12-29",
- "at": "12/30 10:18 KST",
+ "asof": "2026-12-30",
+ "at": "12/31 10:24 KST",
  "etfs": {
-  "ARKG": {
-   "text": [
-    "12/16에 10x Genomics(TXG)가 생명과학 도구주 동반 상승 속에 하루 15~17% 올랐고, 11/30에는 Tempus AI(TEM)가 Personalis 인수를 마무리했습니다.",
-    "반면 Absci(ABSI)는 12/15 탈모 치료제 ABS-201의 1·2a상 중간 결과가 긍정적이었는데도 투자자 기대에 못 미쳐 주가가 크게 떨어졌습니다."
-   ],
-   "src": [
-    {
-     "t": "TIKR, 10x Genomics 급등",
-     "u": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
-    },
-    {
-     "t": "RTTNews, Absci 중간 결과",
-     "u": "https://www.rttnews.com/3723394/absci-reports-positive-interim-phase-1-2a-data-for-abs-201-in-pattern-hair-loss-stock-plunges.aspx"
-    },
-    {
-     "t": "Business Wire, Tempus Personalis 인수 완료",
-     "u": "https://www.morningstar.com/news/business-wire/20261130941224/tempus-completes-acquisition-of-personalis"
-    }
-   ],
-   "kick": "생명과학 도구주 급등"
-  },
   "XLC": {
    "text": [
-    "META는 12/7 유럽에서 AI 에이전트 Muse를 내놓은 뒤 올랐고, 12/11에는 JPMorgan이 META·AMZN·GOOGL을 2027년 인터넷 업종 최선호주로 꼽으면서 약 5.9% 뛰었습니다. 12월 상승률은 2013년 이후 가장 높은 12월 수준으로 보도되었습니다.",
-    "APP는 12/8에 하루 11.4% 올랐고 12/18에도 약 9% 올라 11월 급락 뒤 반등했습니다."
+    "11월 20일 저점 이후 AI 관련주가 반등했고, 12/17~12/18 이틀 동안 나스닥100이 약 6.5% 오르는 장세에서 META가 이를 주도했습니다. META는 3분기 실적 발표에서 AI 광고 추천 모델 확대로 앱 광고 전환율이 9.6% 올랐다고 밝혔습니다.",
+    "APP는 e-커머스 광고 확장이 부각됐고, JPMorgan의 투자의견 상향(매수)과 Wedbush의 베스트 아이디어 편입이 보도됐습니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St., 메타 12월 상승",
-     "u": "https://247wallst.com/investing/2026/12/24/meta-stock-is-having-its-best-december-since-2013/"
+     "t": "Zacks 12/18 AI주 반등 분석",
+     "u": "https://finviz.com/news/435320/3-ai-stocks-leading-the-market-rebound-meta-app-anet"
     },
     {
-     "t": "24/7 Wall St., 메타 주간 상승",
-     "u": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/"
-    },
-    {
-     "t": "Trefis, AppLovin 12/8 상승",
-     "u": "https://www.trefis.com/stock/app/articles/632570/what-just-happened-to-applovin-stock-2/2026-12-09"
+     "t": "ETF Trends 12월 섹터 ETF 결산",
+     "u": "https://etftrends.com/sector-investing-content-hub/meta-cybersecurity-power-december-2026-top-sector-etfs"
     }
    ],
-   "kick": "메타 AI 기대 반등"
+   "kick": "AI 광고 반등"
   },
-  "XME": {
+  "IGV": {
    "text": [
-    "CLF는 12/18에 자산담보 신용한도를 2031년 12월까지 연장하고 약 1만 2천 명 규모 철강노조(USW) 노동계약을 맺어 12/24로 끝난 주에 14.6% 올랐습니다. 올해 열연강판 가격이 50% 넘게 오른 점도 함께 언급되었습니다.",
-    "MP는 12/22에 AI 수출통제를 강화하는 법안 소식으로 희토류 광산주가 동반 상승할 때 약 9% 올랐습니다. STLD는 12/16에 4분기 이익이 3분기보다 크게 늘 것이라는 가이던스를 냈습니다."
+    "12/3 양자컴퓨팅이 암호를 위협한다는 경고와 미국 국가안보국의 보안 시스템 업그레이드 촉구가 나오면서 보안 소프트웨어 주가가 급등했고, 이후 PANW와 FTNT가 사상 최고가를 새로 썼습니다. 12/18에는 Wells Fargo가 2027년 선호 보안주를 제시하면서 한 번 더 올랐습니다.",
+    "PLTR은 12/17 AI·기술주 반등 때 약 5% 올랐고 별도 공시나 실적 이벤트는 없었습니다. 반면 CRM은 12/16~12/17 KeyBanc의 투자의견 하향(비중축소, 목표가 145달러)과 BofA의 언더퍼폼 제시가 이어지면서 약세였습니다."
    ],
    "src": [
     {
-     "t": "Motley Fool, CLF 주간 상승",
-     "u": "https://www.fool.com/coverage/market-movers/2026/12/25/why-cleveland-cliffs-stock-surged-this-week/"
+     "t": "24/7 Wall St. 12/22 PANW·FTNT 사상 최고 보도",
+     "u": "https://247wallst.com/investing/2026/12/22/palo-alto-okta-and-fortinet-stocks-are-all-on-pace-for-their-best-years-ever/"
     },
     {
-     "t": "Unusual Whales, 희토류주 상승",
-     "u": "https://unusualwhales.com/news/mp-materials-stock-rises-rare-earths-ai-export-controls-2026-12-22"
+     "t": "StockStory PLTR 12/17 상승 이유",
+     "u": "https://stockstory.org/us/stocks/nasdaq/pltr/news/why-up-down/palantir-technologies-shares-skyrocket-what-you-need-to-know"
     },
     {
-     "t": "Steel Dynamics 보도자료",
-     "u": "https://www.morningstar.com/news/pr-newswire/20261216de22553/steel-dynamics-provides-fourth-quarter-2026-earnings-guidance"
+     "t": "24/7 Wall St. 12/17 CRM 매도 의견",
+     "u": "https://247wallst.com/investing/2026/12/17/salesforce-stock-is-down-57-and-just-got-a-sell-rating/"
     }
    ],
-   "kick": "철강·희토류 강세"
+   "kick": "사이버보안 급등"
   },
   "KRE": {
    "text": [
-    "Fed가 12/9에 금리를 올리고 2027년에 두 차례 더 올릴 것으로 내다보면서 2년·10년 국채 금리 차가 0.18%p까지 좁아졌고, 은행의 순이자마진 압박 우려가 커졌습니다. 여기에 기술 장애가 늘며 사이버 보안 비용 부담이 커졌다는 점도 소형 은행에 더 불리하게 작용했습니다.",
-    "은행주는 12/15까지 기록적인 12거래일 연속 하락으로 약세장에 들어갔고, KRE의 12월 낙폭은 2023년 3월 이후 가장 큰 수준으로 보도되었습니다."
+    "지역은행주는 12/15까지 12거래일 연속 하락하는 기록을 세우며 약세장에 진입했습니다. 연준의 추가 금리 인상 전망이 커졌고 장단기 금리차가 좁혀지면서 은행의 수익성 우려가 커진 영향입니다.",
+    "12/17에 연속 하락은 멈췄지만 고점 대비 20% 넘는 하락은 이어졌습니다."
    ],
    "src": [
     {
-     "t": "StockAnalysis(CNBC 인용), 은행주 약세장",
-     "u": "https://stockanalysis.com/news/bank-stocks-bear-market-record-losing-streak/"
-    },
-    {
-     "t": "24/7 Wall St., KRE 상대 약세",
-     "u": "https://247wallst.com/investing/2026/12/26/regional-bank-stocks-just-hit-their-weakest-point-vs-the-sp-500-in-kres-20-year-history/"
-    },
-    {
-     "t": "24/7 Wall St., 지역은행 7일 연속 하락",
+     "t": "24/7 Wall St. 12/9 지역은행 7일 연속 하락",
      "u": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/"
+    },
+    {
+     "t": "CNBC 인용 보도, 은행주 12일 연속 하락",
+     "u": "https://www.wealthprofessional.ca/investments/equity-markets/a-record-12-day-losing-streak-drags-us-bank-stocks-into-a-bear-market/394278"
+    },
+    {
+     "t": "StockAnalysis 은행주 약세장 진입",
+     "u": "https://stockanalysis.com/news/bank-stocks-bear-market-record-losing-streak/"
     }
    ],
-   "kick": "일드커브 평탄화·Fed 인상"
+   "kick": "금리 인상 우려"
+  },
+  "DRAM": {
+   "text": [
+    "MU가 12/17 실적에서 분기 최고 매출을 냈지만 마진이 더 오르지 않는다는 전망과 신규 공장 가동 비용, 수출 통제 우려가 겹치면서 12/18에 약 7.6% 내렸습니다. 이 영향이 메모리 업종 전반으로 번졌습니다.",
+    "한국 쪽에서는 12/11 AI 투자 부채 우려로 SK hynix가 약 6%, 삼성전자가 약 4% 내렸고, 12/28에는 HBM 공급과잉 우려 속에 SK hynix가 HBM4E 양산 개시에도 약 4% 하락했습니다."
+   ],
+   "src": [
+    {
+     "t": "Motley Fool 12/18 Micron 하락 이유",
+     "u": "https://www.fool.com/investing/2026/12/18/why-micron-stock-is-down-today/"
+    },
+    {
+     "t": "24/7 Wall St. 12/28 SK hynix 하락",
+     "u": "https://247wallst.com/investing/2026/12/28/sk-hynix-falls-4-despite-starting-mass-production-of-its-next-generation-hbm4e-memory-chip-ahead-of-schedule-as-chip-stocks-slide/"
+    },
+    {
+     "t": "SBS 12/13 삼성·SK hynix 시총 7개월 저점",
+     "u": "https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008890361"
+    }
+   ],
+   "kick": "메모리 정점 우려"
   },
   "XHB": {
    "text": [
-    "12월 NAHB 주택건설업 지수가 24로 떨어져 15년 내 최저 수준과 같아졌고, NAHB는 높은 모기지 금리와 경제 불확실성, 주거비 부담 때문에 구매자가 관망한다고 설명했습니다. 건설업체들이 평균 7% 가격 인하에 나섰지만 수요 회복에는 이어지지 못했습니다.",
-    "Fed가 12/9에 금리를 올린 점도 금리 부담을 키웠습니다. 한편 12/8 Samsung의 인수 발표로 MOD가 급등한 것이 XHB 하락폭을 줄였습니다."
+    "12/16 NAHB 주택시장지수가 24로 2012년 4월 이후 최저로 발표됐고, 11월 신규주택 판매는 전월보다 11.1%, 전년 동월보다 25.8% 줄어 연율 56만 2천 채로 4년 만에 가장 적었습니다.",
+    "30년 모기지 금리가 12/23 기준 7.42%로 오르고 1월 금리 인상 가능성이 85%로 반영되면서 건설업체의 재고 부담과 수요 위축 우려가 커졌습니다. Lennar는 판매 인센티브의 효과가 떨어지고 있다고 밝혔습니다."
    ],
    "src": [
     {
-     "t": "CRE Daily, 건설업 지수 24",
-     "u": "https://www.credaily.com/briefs/homebuilder-sentiment-falls-to-24-matching-a-15-year-low/"
+     "t": "Real Estate News 12/23 신규주택 판매",
+     "u": "https://www.realestatenews.com/2026/12/23/new-home-sales-took-a-tumble-in-november-despite-builder-push"
     },
     {
-     "t": "MPA, 건설업체 가격 인하",
-     "u": "https://mpamag.com/us/mortgage-industry/industry-trends/builder-confidence-hits-15-year-low-as-price-cuts-fail-to-work/601350"
+     "t": "StockAnalysis 12월 주택건설업체 신뢰지수",
+     "u": "https://stockanalysis.com/news/home-builder-sentiment-december-2026/"
     },
     {
-     "t": "Bloomberg Government, Samsung의 Modexus 인",
-     "u": "https://news.bgov.com/mergers-and-acquisitions/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push"
+     "t": "TheStreet 12/24 주택건설주 부진",
+     "u": "https://pro.thestreet.com/market-commentary/homebuilder-investors-get-a-lump-of-coal-and-2-stocks-have-had-the-worst-of-it"
     }
    ],
-   "kick": "주택시장 심리 악화"
-  },
-  "XLB": {
-   "text": [
-    "APD는 12/8~9에 Yara와 수소 대형 프로젝트 협상을 발표한 뒤 하루 9~11% 급락했고, Bernstein은 이 반응이 과도하다며 Outperform 의견과 목표가 320달러를 유지했습니다.",
-    "같은 기간 NUE와 STLD 같은 철강주는 12/16 STLD의 4분기 실적 가이던스 등으로 강세를 보였지만, XLB 안에서 비중이 큰 LIN과 APD의 부진을 상쇄하지는 못했습니다."
-   ],
-   "src": [
-    {
-     "t": "Yahoo Finance, Bernstein의 APD 의견 유지",
-     "u": "https://finance.yahoo.com/news/bernstein-maintains-outperform-air-products-155025786.html"
-    },
-    {
-     "t": "Steel Dynamics 보도자료",
-     "u": "https://www.morningstar.com/news/pr-newswire/20261216de22553/steel-dynamics-provides-fourth-quarter-2026-earnings-guidance"
-    }
-   ],
-   "kick": "APD 수소 사업 충격"
+   "kick": "주택 수요 부진"
   }
  },
  "stocks": {
@@ -257,25 +236,25 @@
   },
   "PANW": {
    "text": [
-    "Palo Alto Networks 는 12/17 에 AI 에이전트 신원 보안 스타트업 Clutch Security 인수 계약을 발표했습니다. 가격은 공개하지 않았고 언론은 약 5억 달러로 보도했으며, 올해 아홉 번째 인수로 2027 회계연도 3분기 종료를 예상합니다.",
-    "12/4 에 BTIG 가 매수 의견을 유지하며 목표가를 517달러로 올렸고, 12/5 에는 사이버보안주 반등 속에 14% 올랐다는 보도가 나왔습니다. 12/9 에는 Arora CEO 가 양자 암호 전환을 Y2K 에 비유했습니다. 이 일들이 11/30 주 +27.2%와 이후 주들과 이어집니다."
+    "PANW는 12/3 양자 암호 위협 경고로 보안주가 급등할 때 함께 올랐고, 12/17에는 AI 에이전트 신원 보안 업체 Clutch Security를 인수한다고 발표했습니다. 인수 금액은 공개되지 않았고 PANW 회계연도 3분기(2027년) 중 마무리될 예정입니다.",
+    "12/21에는 종가 기준 사상 최고가를 새로 썼고 올해 상승률이 상장 이후 가장 컸습니다. 이 흐름이 12/14 주 +10.8%, 12/21 주 +2.8%, 12/28 주 +4.4%와 이어집니다."
    ],
    "src": [
     {
-     "t": "SecurityWeek, Clutch 인수 확인",
+     "t": "Clutch Security 인수 보도자료",
+     "u": "https://www.morningstar.com/news/pr-newswire/20261217sf22944/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise"
+    },
+    {
+     "t": "24/7 Wall St. 12/22 PANW 사상 최고가",
+     "u": "https://247wallst.com/investing/2026/12/22/palo-alto-okta-and-fortinet-stocks-are-all-on-pace-for-their-best-years-ever/"
+    },
+    {
+     "t": "SecurityWeek Clutch 인수 확인",
      "u": "https://securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks"
-    },
-    {
-     "t": "Palo Alto Networks 보도자료(Finviz)",
-     "u": "https://finviz.com/news/434764/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise"
-    },
-    {
-     "t": "TNW, Clutch 인수",
-     "u": "https://thenextweb.com/news/palo-alto-networks-clutch-security-ai-agent-identities"
     }
    ],
-   "asof": "2026-12-22",
-   "at": "12/23 10:19 KST"
+   "asof": "2026-12-30",
+   "at": "12/31 10:24 KST"
   },
   "PRAX": {
    "text": [
@@ -407,25 +386,25 @@
   },
   "CRM": {
    "text": [
-    "Salesforce는 12/2 장 마감 후 3분기 실적을 발표했고, 매출은 116억 3천만 달러로 13% 늘었지만 4분기 cRPO 성장률을 3분기 15%에서 약 10%로 낮춰 제시했습니다. 다음 거래일 주가가 4.9% 내려 11/30 주와 12/7 주의 큰 하락으로 이어졌습니다.",
-    "12/16에는 KeyBanc의 Jackson Ader가 투자의견을 Underweight로 내리고 목표가를 145달러로 제시했으며, 그날 주가가 2.7% 내렸습니다. KeyBanc의 CIO 설문에서 Salesforce와 ServiceNow가 예산 삭감 1순위로 함께 꼽혔고, 에이전트가 시트 수를 줄일 가능성과 AI·보안 투자와의 예산 경쟁이 하향 이유로 제시됐습니다."
+    "CRM은 12/16 KeyBanc가 투자의견을 비중축소로 내리고 목표가를 145달러로 제시했고, 이날 주가는 약 2.7% 내렸습니다. KeyBanc 설문에서는 CIO의 38%가 기존 소프트웨어 지출을 줄이겠다고 답했습니다.",
+    "12/17에는 BofA가 언더퍼폼 의견과 목표가 160달러로 평가를 시작했고, Morgan Stanley도 목표주가를 낮췄습니다. AI가 기존 소프트웨어를 대체한다는 우려가 이어지면서 12/7 주 −8.7%에 이어 12월 내내 약세였습니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St. 12/17",
+     "t": "TechNews 12/17 Salesforce 투자의견 하향",
+     "u": "https://finance.technews.tw/2026/12/17/salesforce-downgraded/"
+    },
+    {
+     "t": "24/7 Wall St. 12/17 Salesforce 매도 의견",
      "u": "https://247wallst.com/investing/2026/12/17/salesforce-stock-is-down-57-and-just-got-a-sell-rating/"
     },
     {
-     "t": "InsiderFinance KeyBanc",
-     "u": "https://www.insiderfinance.io/news/keybanc-downgrades-salesforce-to-underweight-145-target"
-    },
-    {
-     "t": "Stocktwits KeyBanc 하향",
-     "u": "https://stocktwits.com/news-articles/markets/equity/salesforce-can-t-catch-a-break-analyst-downgrades-crm-stock-and-finds-little-proof-agentforce-is-gaining-speed/cZmo1d2R7Vh"
+     "t": "Yahoo Finance BofA 언더퍼폼",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/bofa-slaps-salesforce-underperform-rating-153256535.html"
     }
    ],
-   "asof": "2026-12-21",
-   "at": "12/22 10:19 KST"
+   "asof": "2026-12-30",
+   "at": "12/31 10:24 KST"
   },
   "WMT": {
    "text": [
@@ -520,39 +499,43 @@
   },
   "688825": {
    "text": [
-    "CXMT(长鑫科技)는 12/9 임시 주주총회에서 자사주 매입 금액 상한을 20억 위안에서 50억 위안으로 올리는 안을 통과시켰습니다. 12/15 저녁에는 25억~50억 위안을 집중매매로 사들이고 가격 상한을 주당 63.78위안으로 두는 매입 보고서를 공시했습니다.",
-    "회사는 11/6 종가 40.41위안까지 20거래일 연속 누적 20% 하락해 기업가치와 주주 권익 보호가 필요하다고 밝혔고, 12월 주가는 39~41위안대에서 움직였습니다. 12/14 주 +4.0%에 이은 12/21 주 −2.1%의 하락을 설명하는 별도 사건은 확인되지 않았습니다."
+    "688825는 12/22 종가가 연중 고점보다 38.2% 낮았고, 같은 날 메모리 반도체 관련주가 4.17% 내렸다고 보도됐습니다. 메모리 현물 가격이 내리면서 시장이 메모리 사이클 정점을 다시 따지기 시작한 영향입니다.",
+    "12/21 주 −9.6%는 12/18 Micron이 최고 실적에도 7.6% 하락한 데 이어진 업종 약세와 겹칩니다."
    ],
    "src": [
     {
-     "t": "Eastmoney 12/15 공시",
-     "u": "https://wap.eastmoney.com/a/202612153956138624.html"
+     "t": "第一财经 12/22 长鑫科技 보도",
+     "u": "https://www.yicai.com/news/103501894.html"
     },
     {
-     "t": "Jiemian",
-     "u": "https://m.jiemian.com/article/15451171.html"
-    },
-    {
-     "t": "Caiwen News",
-     "u": "https://www.caiwennews.com/article/1751028"
+     "t": "Motley Fool 12/18 Micron 하락 이유",
+     "u": "https://www.fool.com/investing/2026/12/18/why-micron-stock-is-down-today/"
     }
    ],
-   "asof": "2026-12-21",
-   "at": "12/22 10:19 KST"
+   "asof": "2026-12-30",
+   "at": "12/31 10:24 KST"
   },
   "000660": {
    "text": [
-    "12/11에 SK hynix 주가가 8.12% 내렸고 외국인이 9,000억 원 넘게 순매도했습니다. 자사주 매입 지지력이 끝나간다는 우려가 있었던 것으로 보도됐습니다.",
-    "12/15에는 자사주 매입이 목표 수량의 99.2%까지 진행돼 조기 종료가 예상되었고, 같은 날 KOSPI가 3.76% 내리는 가운데 주가가 5.29% 내렸습니다. 12/14 주 +2.6%에서 12/21 주 −3.6%로 이어진 흐름과 맞물립니다."
+    "000660은 12/11 AI 투자 부채 우려로 필라델피아 반도체지수가 밀리자 약 6% 내렸고, 외국인 매도가 집중되면서 삼성전자와 합친 시가총액이 7개월 저점까지 떨어졌습니다. 12/17에는 Micron 실적 발표 다음 날 메모리 업종이 약세를 보였습니다.",
+    "12/27에 8단 32GB HBM4E 양산을 시작했다고 발표했지만 12/28에는 HBM 공급과잉 우려로 약 4% 내렸습니다. 이 흐름이 12/21 주 −3.8%, 12/28 주 −4.6%와 이어집니다."
    ],
    "src": [
     {
-     "t": "KuCoin SK hynix 자사주 매입 종료 임박",
-     "u": "https://www.kucoin.com/blog/en-sk-hynix-buyback-nears-end-krw-20-trillion-plan-99-complete"
+     "t": "24/7 Wall St. 12/28 SK hynix 하락",
+     "u": "https://247wallst.com/investing/2026/12/28/sk-hynix-falls-4-despite-starting-mass-production-of-its-next-generation-hbm4e-memory-chip-ahead-of-schedule-as-chip-stocks-slide/"
+    },
+    {
+     "t": "SBS 12/13 삼성·SK hynix 시총 7개월 저점",
+     "u": "https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008890361"
+    },
+    {
+     "t": "Motley Fool 12/18 Micron 하락 이유",
+     "u": "https://www.fool.com/investing/2026/12/18/why-micron-stock-is-down-today/"
     }
    ],
-   "asof": "2026-12-23",
-   "at": "12/24 10:18 KST"
+   "asof": "2026-12-30",
+   "at": "12/31 10:24 KST"
   },
   "CLF": {
    "text": [
@@ -614,25 +597,25 @@
   },
   "AVGO": {
    "text": [
-    "12/9 장 마감 후 4분기(10/31 마감 분기) 실적에서 매출 354억 달러(+97%), AI 반도체 매출 223억 달러(+245%)를 발표했습니다. 다음 분기 매출 가이던스는 약 387억 달러, AI 반도체 매출은 260억 달러였고 분기 배당도 11% 올렸습니다.",
-    "경영진은 AI 비중 확대와 메모리 함량 증가로 다음 분기 총이익률이 약 71%로 내려갈 것이라고 밝혔습니다. 12/7 주 +10.6%, 12/14 주 +11.5%의 상승이 이 발표 전후에 이어졌고, 12/16에는 10-K를 제출했습니다."
+    "AVGO는 12/9 장 마감 후 4분기 매출 354억 4천만 달러와 AI 반도체 매출 223억 달러(전년 대비 245% 증가)를 발표했고, 다음 분기 AI 반도체 매출을 260억 달러로 제시했습니다. 분기 배당도 11% 올려 주당 0.72달러로 정했고, 다음 거래일 주가는 2.0% 올랐습니다.",
+    "12/14 주 +11.5%는 12/17~12/18 나스닥100이 이틀 동안 약 6.5% 오른 AI 관련주 반등과 겹칩니다."
    ],
    "src": [
     {
-     "t": "StockAnalysis 브로드컴 4분기 실적",
+     "t": "StockAnalysis 4분기 실적",
      "u": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
     },
     {
-     "t": "SDxCentral 브로드컴 4분기 실적",
-     "u": "https://www.sdxcentral.com/news/broadcom-posts-record-q4-revenue-driven-by-booming-ai-chip-and-software-demand/"
+     "t": "Benzinga 4분기 실적",
+     "u": "https://www.benzinga.com/node/64023583"
     },
     {
-     "t": "Broadcom 8-K 실적 보도자료",
-     "u": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+     "t": "Zacks 12/18 AI주 반등",
+     "u": "https://finviz.com/news/435320/3-ai-stocks-leading-the-market-rebound-meta-app-anet"
     }
    ],
-   "asof": "2026-12-23",
-   "at": "12/24 10:18 KST"
+   "asof": "2026-12-30",
+   "at": "12/31 10:24 KST"
   },
   "SKHY": {
    "text": [
@@ -945,22 +928,31 @@
    ],
    "asof": "2026-12-29",
    "at": "12/30 10:18 KST"
+  },
+  "CRWD": {
+   "text": [
+    "CRWD는 12/3 양자컴퓨팅의 암호 위협 경고와 미국 국가안보국의 보안 강화 촉구로 13.53% 급등했고, 12/8에는 월가의 긍정적 논평과 목표주가 상향이 뒤늦게 반영되며 오름세를 보였습니다. 12/16에는 Stifel이 매수 의견을 유지하며 목표가를 275달러로 올렸습니다.",
+    "12/18에는 Wells Fargo가 CRWD를 2027년 선호 보안주로 꼽으면서 장중 약 5.9% 올랐고, 12/21에는 정부와 기업 사이트 공격 소식 속에 시간외에서 4.3% 올랐습니다. 이런 흐름이 12/14 주 +10.3%와 12/28 주 +4.8%로 이어졌습니다."
+   ],
+   "src": [
+    {
+     "t": "Motley Fool 12/8 CRWD 상승",
+     "u": "https://fool.com/investing/2026/12/08/why-crowdstrike-stock-rallied-on-tuesday"
+    },
+    {
+     "t": "Stocks Down Under CRWD 상승과 Wells Fargo",
+     "u": "https://stocksdownunder.com/crowdstrike-stock-rally-fargo-price-target/"
+    },
+    {
+     "t": "Journal Arta 12/21 사이버주 상승",
+     "u": "https://journalarta.com/en/2026/12/21/crowdstrike-and-onespan-lead-overnight-cyber-rally-as-security-fears-mount/"
+    }
+   ],
+   "asof": "2026-12-30",
+   "at": "12/31 10:24 KST"
   }
  },
  "runs": [
-  [
-   "12/04 10:23 KST",
-   6,
-   5,
-   6,
-   3,
-   "ok",
-   29,
-   2,
-   33,
-   "claude-sonnet-5-5",
-   0.763
-  ],
   [
    "12/05 18:08 KST",
    6,
@@ -1207,6 +1199,19 @@
    27,
    "claude-sonnet-5-5",
    0.639
+  ],
+  [
+   "12/31 10:24 KST",
+   6,
+   5,
+   6,
+   6,
+   "ok",
+   26,
+   6,
+   34,
+   "claude-sonnet-5-5",
+   0.725
   ]
  ]
 }

@@ -1,92 +1,138 @@
 {
- "asof": "2026-12-29",
- "prev_asof": "2026-12-28",
+ "asof": "2026-12-30",
+ "prev_asof": "2026-12-29",
  "alerts": [
   {
    "type": "up",
    "H": "ath",
-   "key": "TRGP",
-   "name": "Targa Resources Corp.",
+   "key": "PLTR",
+   "name": "Palantir Technologies Inc.",
    "etfs": [
-    "XLE"
+    "XLK",
+    "IGV"
    ],
-   "over": 0.01635,
+   "over": 0.01851,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "ABT",
+   "name": "Abbott Laboratories",
+   "etfs": [
+    "XLV"
+   ],
+   "over": 0.03501,
+   "spy": "lit",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "LMT",
+   "name": "Lockheed Martin Corporation",
+   "etfs": [
+    "XLI",
+    "ITA"
+   ],
+   "over": 0.01148,
+   "spy": "none",
+   "qqq": "none"
+  },
+  {
+   "type": "up",
+   "H": "20",
+   "key": "MRNA",
+   "name": "Moderna, Inc.",
+   "etfs": [
+    "GNOM"
+   ],
+   "over": 0.00577,
    "spy": "near",
    "qqq": "none"
   },
   {
    "type": "up",
-   "H": "ath",
-   "key": "NUE",
-   "name": "Nucor Corporation",
-   "etfs": [
-    "XLB",
-    "XME",
-    "PAVE"
-   ],
-   "over": 0.02233,
-   "spy": "lit",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "55",
-   "key": "MCD",
-   "name": "McDonald's Corporation",
-   "etfs": [
-    "XLY"
-   ],
-   "over": 0.00911,
-   "spy": "none",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
    "H": "20",
-   "key": "ABBV",
-   "name": "AbbVie Inc.",
+   "key": "8001",
+   "name": "ITOCHU Corporation",
    "etfs": [
-    "XLV",
-    "XBI"
+    "URA"
    ],
-   "over": 0.00683,
-   "spy": "none",
+   "over": 0.01377,
+   "spy": "near",
    "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "PSX",
-   "name": "Phillips 66",
-   "etfs": [
-    "XLE",
-    "XOP"
-   ],
-   "over": 0.03584,
-   "spy": "lit",
-   "qqq": "near"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "PBF",
-   "name": "PBF Energy Inc.",
-   "etfs": [
-    "XOP"
-   ],
-   "over": 0.04601,
-   "spy": "lit",
-   "qqq": "lit"
   },
   {
    "type": "down",
    "H": "20",
-   "key": "ALGT",
-   "name": "Allegiant Travel Company",
+   "key": "HD",
+   "name": "The Home Depot, Inc.",
    "etfs": [
-    "JETS"
+    "XLY"
    ],
-   "over": -0.00865
+   "over": -0.00937
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "VRTX",
+   "name": "Vertex Pharmaceuticals Incorporated",
+   "etfs": [
+    "GNOM"
+   ],
+   "over": -0.00598
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "AEM",
+   "name": "Agnico Eagle Mines Limited",
+   "etfs": [
+    "GDX"
+   ],
+   "over": -0.01051
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "AU",
+   "name": "AngloGold Ashanti plc",
+   "etfs": [
+    "GDX"
+   ],
+   "over": -0.01181
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "K",
+   "name": "Kinross Gold Corporation",
+   "etfs": [
+    "GDX"
+   ],
+   "over": -0.01835
+  },
+  {
+   "type": "failed",
+   "H": "55",
+   "key": "PLD",
+   "name": "Prologis, Inc.",
+   "etfs": [
+    "XLRE"
+   ],
+   "over": -0.0215
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "HONA",
+   "name": "Honeywell Aerospace Inc.",
+   "etfs": [
+    "ITA"
+   ],
+   "over": -0.01202
   }
  ]
 }

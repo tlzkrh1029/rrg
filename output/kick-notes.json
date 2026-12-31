@@ -9010,9 +9010,9 @@
   },
   "E:URA:2026-12-29": {
    "none": 1,
-   "tries": 1,
-   "at": "12/30 10:18 KST",
-   "why": "우라늄주 하락과 12/29 시장 마감 기사를 검색했으나 그날 원인을 찾지 못함"
+   "tries": 2,
+   "at": "12/31 10:24 KST",
+   "why": "우라늄 업종 12/29 시황을 두 번 검색했으나 그날 기사 없음"
   },
   "E:DRAM:2026-12-29": {
    "none": 1,
@@ -9022,9 +9022,9 @@
   },
   "E:XLE:2026-12-29": {
    "none": 1,
-   "tries": 1,
-   "at": "12/30 10:18 KST",
-   "why": "12/29 시장 마감과 유가 검색에서 해당일 기사를 찾지 못함"
+   "tries": 2,
+   "at": "12/31 10:24 KST",
+   "why": "12/29 에너지주 강세와 정제주 급등 원인을 담은 기사 못 찾음(유가는 12/28 하락이라는 보도뿐)"
   },
   "S:PSX:2026-12-29": {
    "none": 1,
@@ -9046,21 +9046,21 @@
   },
   "S:TXG:2026-12-29": {
    "none": 1,
-   "tries": 1,
-   "at": "12/30 10:18 KST",
-   "why": "제공된 제목에 원인이 없고 별도 검색에서도 해당일 기사를 찾지 못함"
+   "tries": 2,
+   "at": "12/31 10:24 KST",
+   "why": "제공된 기사에 원인 없고 별도 검색에서도 12/29 소식 못 찾음"
   },
   "S:005930:2026-12-29": {
    "none": 1,
-   "tries": 1,
-   "at": "12/30 10:18 KST",
-   "why": "KOSPI 12/29 검색은 2025년 기사뿐이고 2026년 해당일 기사를 찾지 못함"
+   "tries": 2,
+   "at": "12/31 10:24 KST",
+   "why": "12/29 삼성전자 상승 원인을 담은 기사 못 찾음"
   },
   "S:000660:2026-12-29": {
    "none": 1,
-   "tries": 1,
-   "at": "12/30 10:18 KST",
-   "why": "KOSPI 12/29 검색은 2025년 기사뿐이고 2026년 해당일 기사를 찾지 못함"
+   "tries": 2,
+   "at": "12/31 10:24 KST",
+   "why": "12/29 SK hynix 상승 원인을 담은 기사 못 찾음"
   },
   "S:BEAM:2026-12-29": {
    "none": 1,
@@ -9079,21 +9079,147 @@
    "tries": 1,
    "at": "12/30 10:18 KST",
    "why": "철강주 12/29 검색은 12/18 가이던스 기사뿐이고 해당일 원인은 찾지 못함"
+  },
+  "E:DRAM:2026-12-30": {
+   "k": "중국 칩 제한법 시행 임박",
+   "ev": "미국의 중국 첨단칩 제한법 시행을 앞두고 Micron 2%, Nvidia 2.5% 하락함",
+   "src": [
+    {
+     "t": "AP 12/30 마감 시황",
+     "u": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/31 10:24 KST"
+  },
+  "E:IGV:2026-12-30": {
+   "k": "사이버보안주 강세",
+   "ev": "Google의 Gemini 4 코드 유출 해킹 공개 뒤 CrowdStrike, Palo Alto, Fortinet이 올랐음",
+   "src": [
+    {
+     "t": "AP 12/30 마감 시황",
+     "u": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/31 10:24 KST"
+  },
+  "E:XHB:2026-12-30": {
+   "k": "금리 인상 우려",
+   "ev": "Fed 12월 의사록에서 추가 인상 기대가 커지고 10년물 금리가 5.07%에 머문 날임",
+   "src": [
+    {
+     "t": "AP 12/30 마감 시황",
+     "u": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/31 10:24 KST"
+  },
+  "S:FTNT:2026-12-30": {
+   "k": "사이버보안주 강세",
+   "ev": "Google의 Gemini 4 코드 유출 해킹 공개 뒤 Fortinet이 3.3% 올랐음",
+   "src": [
+    {
+     "t": "AP 12/30 마감 시황",
+     "u": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/31 10:24 KST"
+  },
+  "S:CRWD:2026-12-30": {
+   "k": "사이버보안주 강세",
+   "ev": "Google의 Gemini 4 코드 유출 해킹 공개 뒤 CrowdStrike가 3.4% 올랐음",
+   "src": [
+    {
+     "t": "AP 12/30 마감 시황",
+     "u": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/31 10:24 KST"
+  },
+  "S:PANW:2026-12-30": {
+   "k": "사이버보안주 강세",
+   "ev": "Google의 Gemini 4 코드 유출 해킹 공개 뒤 Palo Alto가 3% 올랐음",
+   "src": [
+    {
+     "t": "AP 12/30 마감 시황",
+     "u": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/31 10:24 KST"
+  },
+  "S:PLTR:2026-12-30": {
+   "k": "AI 보안 위협 부각",
+   "ev": "AI 사이버 위협 경고와 보안주 강세 속에 Palantir가 2.1% 올랐음",
+   "src": [
+    {
+     "t": "AP 12/30 마감 시황",
+     "u": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/31 10:24 KST"
+  },
+  "S:NVDA:2026-12-30": {
+   "k": "중국 칩 제한법 임박",
+   "ev": "중국 첨단칩 제한법 시행을 앞두고 Nvidia가 2.5% 내렸고 Fed 의사록도 부담이었음",
+   "src": [
+    {
+     "t": "AP 12/30 마감 시황",
+     "u": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+    }
+   ],
+   "by": "claude",
+   "at": "12/31 10:24 KST"
+  },
+  "E:XME:2026-12-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/31 10:24 KST",
+   "why": "철강·금속 12/30 기사를 검색했으나 그날 원인 없음(시장 전반 약세만 확인)"
+  },
+  "E:PAVE:2026-12-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/31 10:24 KST",
+   "why": "인프라 업종 12/30 별도 원인 기사 없음(시장 전반 약세만 확인)"
+  },
+  "S:META:2026-12-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/31 10:24 KST",
+   "why": "Meta 12/30 검색에서 그날 기사 없음. 빅테크 동반 약세 외 고유 원인 불명"
+  },
+  "S:AMZN:2026-12-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/31 10:24 KST",
+   "why": "Amazon 고유 소식 없음. MAGS 대비 차이는 다른 종목 낙폭 때문으로 보이나 근거 못 찾음"
+  },
+  "S:STX:2026-12-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/31 10:24 KST",
+   "why": "Seagate 12/30 고유 원인 기사 못 찾음"
+  },
+  "S:MSFT:2026-12-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/31 10:24 KST",
+   "why": "Microsoft 12/30 고유 원인 기사 못 찾음"
+  },
+  "S:BRK.B:2026-12-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "12/31 10:24 KST",
+   "why": "Berkshire 12/30 고유 원인 기사 못 찾음"
   }
  },
  "runs": [
-  [
-   "12/04 10:23 KST",
-   24,
-   9,
-   14,
-   "ok",
-   34,
-   5,
-   41,
-   "claude-sonnet-5-5",
-   0.871
-  ],
   [
    "12/05 18:08 KST",
    40,
@@ -9321,6 +9447,18 @@
    22,
    "claude-sonnet-5-5",
    0.517
+  ],
+  [
+   "12/31 10:24 KST",
+   24,
+   8,
+   12,
+   "ok",
+   20,
+   2,
+   24,
+   "claude-sonnet-5-5",
+   0.547
   ]
  ]
 }

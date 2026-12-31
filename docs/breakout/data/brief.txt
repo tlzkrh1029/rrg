@@ -1,27 +1,27 @@
-돌파 지도 주간 브리핑 · 종가 2026-12-29 · 구성종목 2026-12-30
+돌파 지도 주간 브리핑 · 종가 2026-12-30 · 구성종목 2026-12-31
 
 켜진 칸 (지평별)
-  USD: 20일 68/279 (24%) · 55일 35 · 52주 17 · 사상 최고 13 · 이탈 10 · 실패 5
-  QQQ 대비: 20일 22/279 (8%) · 55일 7 · 52주 3 · 사상 최고 3 · 이탈 52 · 실패 1
-  SPY 대비: 20일 28/279 (10%) · 55일 15 · 52주 8 · 사상 최고 7 · 이탈 41 · 실패 3
+  USD: 20일 72/279 (26%) · 55일 36 · 52주 19 · 사상 최고 15 · 이탈 9 · 실패 1
+  QQQ 대비: 20일 20/279 (7%) · 55일 6 · 52주 5 · 사상 최고 3 · 이탈 54 · 실패 2
+  SPY 대비: 20일 30/279 (11%) · 55일 15 · 52주 11 · 사상 최고 8 · 이탈 44 · 실패 2
 
 켜진 비율이 높은 블록 (USD 20일)
-  ITA 항공우주·방산 6/10 · SPY 대비 0/10
+  ITA 항공우주·방산 6/10 ×1 · SPY 대비 0/10
   XLC 커뮤니케이션 5/10 · SPY 대비 2/10
-  XLRE 부동산 5/10 · SPY 대비 1/10
-  XLK 기술 4/10 · SPY 대비 2/10
+  XLRE 부동산 5/10 · SPY 대비 0/10
+  XLK 기술 4/10 · SPY 대비 3/10
   XLE 에너지 4/10 · SPY 대비 2/10
-  IGV 소프트웨어 4/10 ×1 · SPY 대비 3/10
-이탈이 몰린 블록 (USD 20일): XLY ▼4/10 · XLV ▼2/10 · GNOM ▼1/10 · ARKG ▼1/10
+  IGV 소프트웨어 4/10 · SPY 대비 4/10
+이탈이 몰린 블록 (USD 20일): GDX ▼3/10 · GNOM ▼2/10 · XLV ▼1/10 · XLY ▼1/10
 
 켜진 칸 (USD, 가장 높은 지평; * 는 SPY 대비로도 켜짐)
-  사상 최고 10: NUE(XLB·XME·PAVE) 1일*, TRGP(XLE) 1일, V(XLF) 3일, VZ(XLC) 3일, TMO(XLV) 3일, MA(XLF) 3일, FTNT(IGV) 5일*, WELL(XLRE) 5일, PANW(XLK·IGV) 7일*, CSCO(XLK) 7일*
-  52주 4: DIS(XLC) 4일, AMT(XLRE) 8일, ALKS(XBI) 9일, ORKA(XBI) 9일
-  55일 16: MCD(XLY) 1일, CMCSA(XLC) 2일, PLD(XLRE) 2일, MLM(XLB) 3일, EQIX(XLRE) 3일*, GD(ITA) 3일, WMB(XLE) 3일, VMRK(XLRE) 4일, VTR(XLRE) 4일, RTX(XLI·ITA) 4일, TDG(ITA) 4일, AMZN(XLY) 5일*, GE(XLI·ITA) 6일, AVGO(XLK·SMH) 8일, DORL(TAN) 8일, ENLT(TAN) 9일
-  20일 27: PBF(XOP) 1일*, PSX(XLE·XOP) 1일*, ABBV(XLV·XBI) 1일, MP(XME) 2일*, TPL(XOP) 2일, BRK.B(XLF) 4일, HONA(ITA) 4일, CLF(XME) 5일*, HCC(XME) 5일*, VLO(XLE·XOP) 6일*, NFLX(XLC) 6일, LHX(ITA) 6일, 028260(URA) 6일, VST(XLU) 7일*, T(XLC) 7일*, RUN(TAN) 8일, 1548(GNOM) 8일*, PLTR(XLK·IGV) 8일, CEG(XLU) 8일, TWST(XBI·ARKG) 8일*, STX(DRAM) 8일*, ORCL(IGV) 8일*, TEM(ARKG) 8일*, NVT(GRID) 8일*, ILMN(GNOM·ARKG) 9일, WDC(DRAM) 9일*, GH(GNOM·ARKG) 9일
+  사상 최고 11: PLTR(XLK·IGV) 1일, TRGP(XLE) 2일, NUE(XLB·XME·PAVE) 2일*, VZ(XLC) 4일, V(XLF) 4일, TMO(XLV) 4일, MA(XLF) 4일, FTNT(IGV) 6일*, WELL(XLRE) 6일, PANW(XLK·IGV) 8일*, CSCO(XLK) 8일*
+  52주 4: DIS(XLC) 5일, AMT(XLRE) 9일, ALKS(XBI) 10일, ORKA(XBI) 10일
+  55일 15: MCD(XLY) 2일, CMCSA(XLC) 3일, GD(ITA) 4일, EQIX(XLRE) 4일, WMB(XLE) 4일, MLM(XLB) 4일, RTX(XLI·ITA) 5일, VMRK(XLRE) 5일, TDG(ITA) 5일, VTR(XLRE) 5일, AMZN(XLY) 6일*, GE(XLI·ITA) 7일, AVGO(XLK·SMH) 9일, DORL(TAN) 9일, ENLT(TAN) 10일
+  20일 30: ABT(XLV) 1일*, 8001(URA) 1일, LMT(XLI·ITA) 1일, MRNA(GNOM) 1일, PSX(XLE·XOP) 2일*, PBF(XOP) 2일*, ABBV(XLV·XBI) 2일, MP(XME) 3일*, TPL(XOP) 3일, HALO(XBI) 4일, BRK.B(XLF) 5일, CLF(XME) 6일*, HCC(XME) 6일*, VLO(XLE·XOP) 7일*, LHX(ITA) 7일, NFLX(XLC) 7일, T(XLC) 8일*, VST(XLU) 8일*, 1548(GNOM) 9일*, RUN(TAN) 9일, CEG(XLU) 9일, STX(DRAM) 9일*, PLD(XLRE) 9일, TWST(XBI·ARKG) 9일*, TEM(ARKG) 9일*, NVT(GRID) 9일*, ORCL(IGV) 9일, ILMN(GNOM·ARKG) 10일, WDC(DRAM) 10일*, GH(GNOM·ARKG) 10일
 
-약세 신호 15: LLY(XLV·ARKG) 20일 이탈 9일, PFE(XLV) 55일 이탈 10일, HD(XLY) 20일 이탈 10일, LOW(XLY) 20일 이탈 10일, MAR(XLY) 20일 이탈 10일, HLT(XLY) 20일 이탈 10일, TXN(SMH) 실패, SNPS(IGV) 실패, SYRE(XBI) 실패, ERAS(XBI) 실패, BNTX(GNOM) 20일 이탈 2일, ARE(URA) 실패, 688825(DRAM) 20일 이탈 2일, 603986(DRAM) 55일 이탈 2일, ALGT(JETS) 20일 이탈 1일
+약세 신호 11: LLY(XLV·ARKG) 20일 이탈 10일, HD(XLY) 20일 이탈 1일, PLD(XLRE) 실패, VRTX(GNOM) 20일 이탈 1일, BNTX(GNOM) 20일 이탈 3일, HONA(ITA) 실패, 688825(DRAM) 20일 이탈 3일, 603986(DRAM) 55일 이탈 3일, AEM(GDX) 20일 이탈 1일, AU(GDX) 20일 이탈 1일, K(GDX) 20일 이탈 1일
 
-켜진 종목 57 중 크립토 거래소 상장 20 (목록 2026-12-30)
+켜진 종목 60 중 크립토 거래소 상장 22 (목록 2026-12-31)
 
 https://tlzkrh1029.github.io/rrg/breakout/
