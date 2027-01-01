@@ -1,12 +1,9 @@
-돌파 지도 2026-12-30 (USD 기준, 직전 종가)
-켜진 칸 20일 72/279 (26%) · 55일 36 · 52주 19 · 사상 최고 15 · 이탈 9 · 실패 1
+돌파 지도 2026-12-31 (USD 기준, 직전 종가)
+켜진 칸 20일 52/279 (19%) · 55일 21 · 52주 11 · 사상 최고 9 · 이탈 17 · 실패 10
 
-새 돌파 (1일째)
-  사상 최고: PLTR(XLK·IGV)
-  20일: ABT(XLV)*, LMT(XLI·ITA), MRNA(GNOM), 8001(URA)
-  * SPY 대비로도 켜진 칸
 새 이탈 (1일째)
-  20일 바닥: HD(XLY), VRTX(GNOM), AEM(GDX), AU(GDX), K(GDX)
-오늘 실패한 돌파: PLD(XLRE, 55일), HONA(ITA, 20일)
+  55일 바닥: TT(XHB)
+  20일 바닥: LOW(XLY), BKNG(XLY), TGT(XLP), SHW(XLB), O(XLRE), CVCO(XHB), FAST(PAVE), SHLS(TAN), JBLU(JETS)
+오늘 실패한 돌파: V(XLF, 사상 최고), MA(XLF, 사상 최고), TRGP(XLE, 사상 최고), NUE(XLB·XME·PAVE, 사상 최고), V(XLF, 52주), MA(XLF, 52주), TRGP(XLE, 52주), NUE(XLB·XME·PAVE, 52주), V(XLF, 55일), MA(XLF, 55일), WMB(XLE, 55일), TRGP(XLE, 55일), NUE(XLB·XME·PAVE, 55일), MLM(XLB, 55일), EQIX(XLRE, 55일), VTR(XLRE, 55일), TDG(ITA, 55일), V(XLF, 20일), MA(XLF, 20일), TRGP(XLE, 20일), MLM(XLB, 20일), VTR(XLRE, 20일), MRNA(XBI·GNOM, 20일), TDG(ITA, 20일), TPL(XOP, 20일)
 
 https://tlzkrh1029.github.io/rrg/breakout/

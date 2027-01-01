@@ -1,107 +1,111 @@
 {
- "asof": "2026-12-30",
- "at": "12/31 10:24 KST",
+ "asof": "2026-12-31",
+ "at": "01/01 10:19 KST",
  "etfs": {
-  "XLC": {
-   "text": [
-    "11월 20일 저점 이후 AI 관련주가 반등했고, 12/17~12/18 이틀 동안 나스닥100이 약 6.5% 오르는 장세에서 META가 이를 주도했습니다. META는 3분기 실적 발표에서 AI 광고 추천 모델 확대로 앱 광고 전환율이 9.6% 올랐다고 밝혔습니다.",
-    "APP는 e-커머스 광고 확장이 부각됐고, JPMorgan의 투자의견 상향(매수)과 Wedbush의 베스트 아이디어 편입이 보도됐습니다."
-   ],
-   "src": [
-    {
-     "t": "Zacks 12/18 AI주 반등 분석",
-     "u": "https://finviz.com/news/435320/3-ai-stocks-leading-the-market-rebound-meta-app-anet"
-    },
-    {
-     "t": "ETF Trends 12월 섹터 ETF 결산",
-     "u": "https://etftrends.com/sector-investing-content-hub/meta-cybersecurity-power-december-2026-top-sector-etfs"
-    }
-   ],
-   "kick": "AI 광고 반등"
-  },
   "IGV": {
    "text": [
-    "12/3 양자컴퓨팅이 암호를 위협한다는 경고와 미국 국가안보국의 보안 시스템 업그레이드 촉구가 나오면서 보안 소프트웨어 주가가 급등했고, 이후 PANW와 FTNT가 사상 최고가를 새로 썼습니다. 12/18에는 Wells Fargo가 2027년 선호 보안주를 제시하면서 한 번 더 올랐습니다.",
-    "PLTR은 12/17 AI·기술주 반등 때 약 5% 올랐고 별도 공시나 실적 이벤트는 없었습니다. 반면 CRM은 12/16~12/17 KeyBanc의 투자의견 하향(비중축소, 목표가 145달러)과 BofA의 언더퍼폼 제시가 이어지면서 약세였습니다."
+    "12월 들어 사이버보안 종목이 AI로 커진 보안 위협 우려와 보안 수요 기대 속에 급등했고, 월초에는 NSA가 기업에 암호화 업그레이드를 촉구한 일도 랠리를 거들었습니다.",
+    "12/18에는 메모리 반도체에서 보안 소프트웨어로 자금이 옮겨가며 FTNT가 7.2%, PANW가 6% 올랐다고 보도되었고, PANW는 같은 날 사상 최고가를 기록했습니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St. 12/22 PANW·FTNT 사상 최고 보도",
+     "t": "24/7 Wall St. 12/22",
      "u": "https://247wallst.com/investing/2026/12/22/palo-alto-okta-and-fortinet-stocks-are-all-on-pace-for-their-best-years-ever/"
     },
     {
-     "t": "StockStory PLTR 12/17 상승 이유",
-     "u": "https://stockstory.org/us/stocks/nasdaq/pltr/news/why-up-down/palantir-technologies-shares-skyrocket-what-you-need-to-know"
+     "t": "AIWeekly",
+     "u": "https://aiweekly.co/alerts/palo-alto-crowdstrike-fortinet-each-double-on-ai-cyber-fears"
     },
     {
-     "t": "24/7 Wall St. 12/17 CRM 매도 의견",
-     "u": "https://247wallst.com/investing/2026/12/17/salesforce-stock-is-down-57-and-just-got-a-sell-rating/"
+     "t": "FourWeekMBA",
+     "u": "https://fourweekmba.com/ai-15-cyber-stocks-added-196b-while-the-nasdaq-100-fell-2-6/"
     }
    ],
-   "kick": "사이버보안 급등"
+   "kick": "AI 보안위협 우려"
   },
-  "KRE": {
+  "XLC": {
    "text": [
-    "지역은행주는 12/15까지 12거래일 연속 하락하는 기록을 세우며 약세장에 진입했습니다. 연준의 추가 금리 인상 전망이 커졌고 장단기 금리차가 좁혀지면서 은행의 수익성 우려가 커진 영향입니다.",
-    "12/17에 연속 하락은 멈췄지만 고점 대비 20% 넘는 하락은 이어졌습니다."
+    "META는 12/7에 AI 에이전트 Muse를 EU에 출시해 12/10에 EU 27개국 아이폰 무료 앱 1위에 올랐고, 12/11에는 JPMorgan이 META를 2027년 인터넷 업종 최선호주로 꼽았습니다. AI 종목이 반등한 흐름 속에서 META는 12/22까지 5거래일 동안 약 11% 올랐습니다.",
+    "이번 주 약세는 12/24쯤 네덜란드 법원이 META에 스마트 안경 판매 중단을 명령한 일이 겹친 가운데 12/28에 커뮤니케이션 업종이 S&P 500 업종 가운데 가장 약했던 흐름과 이어집니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St. 12/9 지역은행 7일 연속 하락",
-     "u": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/"
+     "t": "TIKR",
+     "u": "https://www.tikr.com/blog/meta-just-gained-11-in-a-week-as-ai-stocks-bounced-take-profits-or-buy-more"
     },
     {
-     "t": "CNBC 인용 보도, 은행주 12일 연속 하락",
-     "u": "https://www.wealthprofessional.ca/investments/equity-markets/a-record-12-day-losing-streak-drags-us-bank-stocks-into-a-bear-market/394278"
+     "t": "24/7 Wall St. 12/12",
+     "u": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/"
     },
     {
-     "t": "StockAnalysis 은행주 약세장 진입",
-     "u": "https://stockanalysis.com/news/bank-stocks-bear-market-record-losing-streak/"
+     "t": "Kalkine 12/28",
+     "u": "https://kalkine.com.au/news/technology/why-was-communication-services-mondays-weakest-sector-and-how-much-did-meta-platforms-matter-as-big-tech-lost-about-1-nasdaqmeta"
     }
    ],
-   "kick": "금리 인상 우려"
+   "kick": "Meta AI 앱 기대"
   },
   "DRAM": {
    "text": [
-    "MU가 12/17 실적에서 분기 최고 매출을 냈지만 마진이 더 오르지 않는다는 전망과 신규 공장 가동 비용, 수출 통제 우려가 겹치면서 12/18에 약 7.6% 내렸습니다. 이 영향이 메모리 업종 전반으로 번졌습니다.",
-    "한국 쪽에서는 12/11 AI 투자 부채 우려로 SK hynix가 약 6%, 삼성전자가 약 4% 내렸고, 12/28에는 HBM 공급과잉 우려 속에 SK hynix가 HBM4E 양산 개시에도 약 4% 하락했습니다."
+    "MU는 12/17 실적에서 다음 분기 매출 가이던스가 665억~695억 달러로 시장 예상과 비슷한 수준이었고, 올해 3배 넘게 오른 주가에 기대가 이미 반영되어 시간외에서 최대 9% 내렸습니다.",
+    "한국 메모리 업체에 대해서는 DRAM 현물가가 한 달간 5%, NAND 현물가가 20% 내렸다는 KB증권의 지적이 있었고, 12월 마지막 거래일에 삼성전자와 SK하이닉스는 6월 장중 고점보다 각각 53%, 62.4% 낮게 마감했습니다."
    ],
    "src": [
     {
-     "t": "Motley Fool 12/18 Micron 하락 이유",
-     "u": "https://www.fool.com/investing/2026/12/18/why-micron-stock-is-down-today/"
+     "t": "Axios 12/18",
+     "u": "https://axios.com/2026/12/18/micron-ai-stocks-buyback"
     },
     {
-     "t": "24/7 Wall St. 12/28 SK hynix 하락",
-     "u": "https://247wallst.com/investing/2026/12/28/sk-hynix-falls-4-despite-starting-mass-production-of-its-next-generation-hbm4e-memory-chip-ahead-of-schedule-as-chip-stocks-slide/"
+     "t": "SBS 뉴스(KB증권 전망)",
+     "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008855062"
     },
     {
-     "t": "SBS 12/13 삼성·SK hynix 시총 7개월 저점",
-     "u": "https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008890361"
+     "t": "JKN",
+     "u": "https://news.jkn.co.kr/editions/english/post/1214139"
     }
    ],
-   "kick": "메모리 정점 우려"
+   "kick": "마이크론 실적 후 매물"
+  },
+  "KRE": {
+   "text": [
+    "KRE는 12/15까지 12거래일 연속 하락해 70.35달러에서 60.24달러로 14.4% 내렸고, 12/9 연준의 25bp 금리 인상과 2027년 추가 인상 전망 속에서 2년·10년 금리차가 12/16에 19bp로 2년 만에 가장 평탄해지며 마진 압박 우려가 커졌습니다.",
+    "11/27에 폐쇄된 United Fidelity Bank의 아파트 대출 부실과 금융사 사이버 공격에 따른 보안 비용 우려도 은행주 전반에 부담이 되었습니다."
+   ],
+   "src": [
+    {
+     "t": "24/7 Wall St. 12/26",
+     "u": "https://247wallst.com/investing/2026/12/26/regional-bank-stocks-just-hit-their-weakest-point-vs-the-sp-500-in-kres-20-year-history/"
+    },
+    {
+     "t": "24/7 Wall St. 12/9",
+     "u": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/"
+    },
+    {
+     "t": "ABA Banking Journal",
+     "u": "https://bankingjournal.aba.com/2026/12/fomc-raises-rates-by-25-basis-points-5/"
+    }
+   ],
+   "kick": "금리 인상·평탄 곡선"
   },
   "XHB": {
    "text": [
-    "12/16 NAHB 주택시장지수가 24로 2012년 4월 이후 최저로 발표됐고, 11월 신규주택 판매는 전월보다 11.1%, 전년 동월보다 25.8% 줄어 연율 56만 2천 채로 4년 만에 가장 적었습니다.",
-    "30년 모기지 금리가 12/23 기준 7.42%로 오르고 1월 금리 인상 가능성이 85%로 반영되면서 건설업체의 재고 부담과 수요 위축 우려가 커졌습니다. Lennar는 판매 인센티브의 효과가 떨어지고 있다고 밝혔습니다."
+    "12월 NAHB 주택시장지수는 24로 2012년 4월 이후 가장 낮았고, 구매자 방문 지수는 16으로 15년 사이 최저 수준이었습니다. NAHB는 높은 금리, 가격 대비 소득 비율, 건설비 상승이 수요를 얼어붙게 했다고 설명했고 2027년 단독주택 착공도 더 줄어들 것으로 내다봤습니다.",
+    "연준이 12/9에 기준금리를 25bp 올린 일도 금리에 민감한 주택 관련주에 부담이었습니다."
    ],
    "src": [
     {
-     "t": "Real Estate News 12/23 신규주택 판매",
-     "u": "https://www.realestatenews.com/2026/12/23/new-home-sales-took-a-tumble-in-november-despite-builder-push"
-    },
-    {
-     "t": "StockAnalysis 12월 주택건설업체 신뢰지수",
+     "t": "StockAnalysis NAHB 12월",
      "u": "https://stockanalysis.com/news/home-builder-sentiment-december-2026/"
     },
     {
-     "t": "TheStreet 12/24 주택건설주 부진",
-     "u": "https://pro.thestreet.com/market-commentary/homebuilder-investors-get-a-lump-of-coal-and-2-stocks-have-had-the-worst-of-it"
+     "t": "NAHB 보도자료",
+     "u": "https://nahb.org/news-and-economics/press-releases/2026/12/housing-market-in-deep-freeze-as-2027-approaches"
+    },
+    {
+     "t": "ABA Banking Journal",
+     "u": "https://bankingjournal.aba.com/2026/12/fomc-raises-rates-by-25-basis-points-5/"
     }
    ],
-   "kick": "주택 수요 부진"
+   "kick": "건설업체 심리 저점"
   }
  },
  "stocks": {
@@ -575,25 +579,25 @@
   },
   "GE": {
    "text": [
-    "12/14에 GE Aerospace가 보잉 777X용 GE9X 엔진의 mid-seal 내구성 수정안이 검증 시험을 통과하지 못했다고 보잉에 알렸고, 보잉과 GE 주가가 함께 내렸습니다. 12/14 주 −1.9%와 이어 읽을 수 있습니다.",
-    "12/15에 Larry Culp CEO는 병행해 개발하던 재설계안으로 전환하고 200명 넘는 인력을 투입했다고 밝혔습니다. 12/21 주의 반등(+4.9%)에 해당하는 뚜렷한 개별 사건은 찾지 못했습니다."
+    "GE는 12/13~14 사이 GE9X 엔진의 mid-seal 내구성 문제에 대한 첫 수정안이 검증 시험에서 확인되지 않았다고 알려졌고, Boeing이 이를 확인했습니다. 12/14에 Boeing은 5.4% 내린 151.17달러로 20개월 저점을 냈고 GE도 1.7% 내렸습니다.",
+    "GE는 다른 mid-seal 설계를 개발하겠다고 밝혔고, 777-9의 2027년 인도 시점이 불투명해졌다는 분석이 나왔습니다."
    ],
    "src": [
     {
-     "t": "AviationPros GE 엔진 수정안 검증 실패",
+     "t": "AviationPros",
      "u": "https://www.aviationpros.com/aircraft-maintenance-technology/engines-parts/news/55425619/ge-aerospace-engine-fix-for-boeing-777x-fails-validation-testing"
     },
     {
-     "t": "Bloomberg Government GE 200명 투입",
-     "u": "https://news.bgov.com/safety/ge-says-over-200-people-working-to-fix-777x-engine-seal-issue"
+     "t": "Motley Fool 12/14",
+     "u": "https://fool.com/investing/2026/12/14/why-boeing-stock-dropped-on-monday"
     },
     {
-     "t": "Air Cargo Week 보잉 주가 하락",
+     "t": "Air Cargo Week",
      "u": "https://aircargoweek.com/boeing-shares-fall-777x-engine-fix-fails-test/"
     }
    ],
-   "asof": "2026-12-23",
-   "at": "12/24 10:18 KST"
+   "asof": "2026-12-31",
+   "at": "01/01 10:19 KST"
   },
   "AVGO": {
    "text": [
@@ -633,21 +637,25 @@
   },
   "MSFT": {
    "text": [
-    "12/9에 MSFT가 4.0% 내려 6/2 이후 가장 큰 하루 낙폭을 기록했습니다. 유럽위원회가 Azure를 디지털시장법상 게이트키퍼로 지정했고, Brad Smith 사장이 AI 기반 사이버 공격 급증을 들어 의회에 AI 안전법 제정을 촉구한 직후였습니다.",
-    "11/30 주에는 −8.7%로 2020년 3월 이후 가장 나쁜 한 주였다는 보도가 있었습니다. 이후 12/14 주와 12/21 주에는 반등했습니다."
+    "MSFT는 12/3 WSJ가 OpenAI의 연 환산 매출이 11월 말 기준 약 500억 달러에서 정체되었다고 보도한 뒤 12/4에 3.66% 내린 450.00달러로 마감했습니다. MSFT는 OpenAI 지분 약 24%를 보유하고 있어, 한 애널리스트는 OpenAI 성장 둔화가 12월 분기 Azure 성장률을 최대 2%p 깎을 수 있다고 추정했습니다.",
+    "12/8에 연례 주주총회가 열렸고, 12/28에는 한 투자자가 Google Cloud와 Azure의 4분기 매출이 각각 약 370억 달러로 비슷해질 수 있다는 추정 그래프를 내놓아 화제가 되었습니다. 다만 이는 회사 가이던스가 아닌 개인 추정이며 Google 쪽 수치에 Workspace 등이 포함되어 단순 비교는 어렵습니다."
    ],
    "src": [
     {
-     "t": "StockAnalysis MSFT 4% 하락",
-     "u": "https://stockanalysis.com/news/microsoft-stock-falls-cybersecurity-eu-cloud-rules/"
+     "t": "FinanceFeeds",
+     "u": "https://financefeeds.com/msft-stock-falls-3-7-as-openai-revenue-report-raises-questions-over-microsofts-24-stake"
     },
     {
-     "t": "24/7 Wall St. MSFT 최악의 주간",
-     "u": "https://247wallst.com/investing/2026/12/05/microsoft-stock-just-had-its-worst-week-since-march-2020/"
+     "t": "AskTraders",
+     "u": "https://www.asktraders.com/analysis/microsoft-shares-rebound-1-9-after-openai-revenue-report/"
+    },
+    {
+     "t": "Tech Insider",
+     "u": "https://tech-insider.org/google-cloud-market-share-37-billion-q4-projection-azure-synergy-16-percent/"
     }
    ],
-   "asof": "2026-12-23",
-   "at": "12/24 10:18 KST"
+   "asof": "2026-12-31",
+   "at": "01/01 10:19 KST"
   },
   "XOM": {
    "text": [
@@ -673,25 +681,25 @@
   },
   "CVX": {
    "text": [
-    "12/11에 유가가 5% 넘게 급락해 CVX도 XOM과 함께 4월 이후 가장 큰 하루 낙폭을 보였고, 12/7 주 −6.5%의 주된 원인이었습니다. 같은 날 Lukoil 공동 창업자는 이라크 West Qurna-2 지분을 Chevron에 팔았다고 밝혔고, Chevron은 확인하지 않은 채 관련 계약을 앞으로 몇 달 안에 마무리하겠다고 했습니다.",
-    "12/21 주에는 유가 반등과 함께 +4.0% 올랐습니다. 12/23에는 카자흐스탄과 가스 탐사 계약을 체결했다는 기사가 있었으나 그 내용은 확인하지 못했습니다."
+    "CVX는 12/2에 2027년 자본지출 예산을 185억~195억 달러로 발표했고, 제휴사 투자는 24억~28억 달러로 늘렸습니다. 미국 셰일 투자는 효율화로 2026년보다 15% 줄이는 반면 아르헨티나, 가이아나, 서아프리카, 동지중해 성장 사업에 자금을 배정했습니다.",
+    "CVX는 미국 생산량을 2년 연속 하루 200만 boe 이상으로 유지하겠다는 목표도 밝혔습니다. 마이크로소프트의 텍사스 데이터센터에 전력을 공급하는 20년 가스발전 계약은 6/22에 발표된 것이며, 이번 기간에 관련 승인 보도가 있었습니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St. 엑슨·셰브론 낙폭",
-     "u": "https://247wallst.com/investing/2026/12/12/exxon-and-chevron-stock-just-had-their-worst-day-since-the-tariff-crash/"
+     "t": "Chevron 보도자료(Morningstar/Business Wire)",
+     "u": "https://www.morningstar.com/news/business-wire/20261202252217/chevron-announces-2027-capex-budget-of-185-to-195-billion"
     },
     {
-     "t": "The National Lukoil의 West Qurna-2 지분 매각",
-     "u": "https://www.thenationalnews.com/business/energy/2026/12/11/lukoil-says-it-has-sold-iraqs-west-qurna-2-stake-to-chevron/"
+     "t": "S&P Global",
+     "u": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/120326-chevron-raises-2027-capex-by-500m-sees-us-oil-output-at-over-2m-boed"
     },
     {
-     "t": "Bloomberg Government 유가 4개월 저점",
-     "u": "https://news.bgov.com/international-trade/oil-near-four-month-low-as-glut-outlook-outweighs-hormuz-risks"
+     "t": "Bloomberg Law(MSFT 전력 계약)",
+     "u": "https://news.bloomberglaw.com/texas-brief/microsoft-chevron-sign-20-year-power-deal-for-texas-data-center"
     }
    ],
-   "asof": "2026-12-23",
-   "at": "12/24 10:18 KST"
+   "asof": "2026-12-31",
+   "at": "01/01 10:19 KST"
   },
   "MP": {
    "text": [
@@ -950,22 +958,71 @@
    ],
    "asof": "2026-12-30",
    "at": "12/31 10:24 KST"
+  },
+  "ORCL": {
+   "text": [
+    "ORCL은 12/14 장 마감 후 2분기(회계연도 2027) 실적에서 매출이 38% 늘어난 221억 달러로 예상을 웃돌았고 클라우드 인프라 매출은 146% 늘었으며, 다음 거래일인 12/15에 주가가 9.86% 올랐습니다. 다만 잔여 수행의무(RPO)는 8월 말 6,640억 달러에서 6,380억 달러로 줄었고, 분기 설비투자는 약 310억 달러, 잉여현금흐름은 마이너스 244억 달러였습니다.",
+    "ORCL은 분기 중 주식과 선순위채로 200억 달러를 조달했고 회계연도 설비투자 가이던스 900억~950억 달러를 유지했습니다. 12/4에는 WSJ가 OpenAI의 연 환산 매출이 내부 4분기 목표에 20% 가까이 못 미친다고 보도하자 ORCL이 9.44% 내린 적이 있어, 마지막 주의 약세도 OpenAI 의존도에 대한 우려와 이어 읽을 수 있습니다."
+   ],
+   "src": [
+    {
+     "t": "Oracle 보도자료",
+     "u": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion"
+    },
+    {
+     "t": "StockAnalysis",
+     "u": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/"
+    },
+    {
+     "t": "Motley Fool 12/4",
+     "u": "https://www.fool.com/investing/2026/12/04/why-oracle-stock-is-falling-today/"
+    }
+   ],
+   "asof": "2026-12-31",
+   "at": "01/01 10:19 KST"
+  },
+  "VLO": {
+   "text": [
+    "VLO는 12/4에 LyondellBasell의 휴스턴 정유소를 3억 2,050만 달러에 인수하는 거래를 마무리했습니다. 이 정유소는 약 700에이커 부지에 1,350만 배럴 저장시설을 갖추었고, VLO는 2027년 말까지 하루 16만 5천 배럴의 경질 저유황 원유 처리를 재개할 계획입니다.",
+    "정제마진은 올해 중동 분쟁으로 석유제품 공급이 빠듯해지며 경유를 중심으로 크게 오른 상태라는 것이 Morningstar의 진단입니다."
+   ],
+   "src": [
+    {
+     "t": "OGJ",
+     "u": "https://ogj.com/refining-processing/news/55423719/valero-closes-deal-for-former-lyondellbasell-houston-refinery"
+    },
+    {
+     "t": "OPIS",
+     "u": "https://www.opis.com/resources/energy-market-news-from-opis/valero-says-it-has-completed-purchase-of-lyondellbasell-houston-refinery/"
+    },
+    {
+     "t": "Morningstar 정유업 동향",
+     "u": "https://www.morningstar.com/business/insights/blog/us-refining-industry-trends"
+    }
+   ],
+   "asof": "2026-12-31",
+   "at": "01/01 10:19 KST"
+  },
+  "MPC": {
+   "text": [
+    "MPC와 MPLX는 12/15에 미네소타 St. Paul Park와 노스다코타 Mandan 정유소 및 관련 midstream 자산을 CVR Energy에 매각하는 거래를 마쳤습니다. MPC가 정유 자산 대금으로 41억 달러를, MPLX가 midstream 자산 대금으로 7억 4,800만 달러를 받았습니다.",
+    "MPC는 매각 뒤에도 하루 약 280만 배럴의 원유 처리 능력을 가진 미국 최대급 정제 체계를 유지한다고 밝혔습니다. 이 거래는 11/3에 처음 발표되었습니다."
+   ],
+   "src": [
+    {
+     "t": "Finviz(보도자료)",
+     "u": "https://finviz.com/news/433901/marathon-petroleum-corp-mplx-lp-complete-divestiture-of-minnesota-and-north-dakota-refineries-and-related-midstream-assets"
+    },
+    {
+     "t": "HeyGoTrade",
+     "u": "https://www.heygotrade.com/en/news/marathon-petroleum-completes-refinery-sale-to-cvr-energy/"
+    }
+   ],
+   "asof": "2026-12-31",
+   "at": "01/01 10:19 KST"
   }
  },
  "runs": [
-  [
-   "12/05 18:08 KST",
-   6,
-   0,
-   6,
-   0,
-   "no output (failure)",
-   0,
-   0,
-   1,
-   "claude-sonnet-5-5",
-   0
-  ],
   [
    "12/08 10:19 KST",
    6,
@@ -1212,6 +1269,19 @@
    34,
    "claude-sonnet-5-5",
    0.725
+  ],
+  [
+   "01/01 10:19 KST",
+   6,
+   5,
+   6,
+   6,
+   "ok",
+   31,
+   6,
+   39,
+   "claude-sonnet-5-5",
+   0.876
   ]
  ]
 }

@@ -1,138 +1,363 @@
 {
- "asof": "2026-12-30",
- "prev_asof": "2026-12-29",
+ "asof": "2026-12-31",
+ "prev_asof": "2026-12-30",
  "alerts": [
   {
-   "type": "up",
-   "H": "ath",
-   "key": "PLTR",
-   "name": "Palantir Technologies Inc.",
+   "type": "down",
+   "H": "55",
+   "key": "TT",
+   "name": "Trane Technologies plc",
    "etfs": [
-    "XLK",
-    "IGV"
+    "XHB"
    ],
-   "over": 0.01851,
-   "spy": "none",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "ABT",
-   "name": "Abbott Laboratories",
-   "etfs": [
-    "XLV"
-   ],
-   "over": 0.03501,
-   "spy": "lit",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "LMT",
-   "name": "Lockheed Martin Corporation",
-   "etfs": [
-    "XLI",
-    "ITA"
-   ],
-   "over": 0.01148,
-   "spy": "none",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "MRNA",
-   "name": "Moderna, Inc.",
-   "etfs": [
-    "GNOM"
-   ],
-   "over": 0.00577,
-   "spy": "near",
-   "qqq": "none"
-  },
-  {
-   "type": "up",
-   "H": "20",
-   "key": "8001",
-   "name": "ITOCHU Corporation",
-   "etfs": [
-    "URA"
-   ],
-   "over": 0.01377,
-   "spy": "near",
-   "qqq": "none"
+   "over": -0.01278
   },
   {
    "type": "down",
    "H": "20",
-   "key": "HD",
-   "name": "The Home Depot, Inc.",
+   "key": "LOW",
+   "name": "Lowe's Companies, Inc.",
    "etfs": [
     "XLY"
    ],
-   "over": -0.00937
+   "over": -0.01299
   },
   {
    "type": "down",
    "H": "20",
-   "key": "VRTX",
-   "name": "Vertex Pharmaceuticals Incorporated",
+   "key": "BKNG",
+   "name": "Booking Holdings Inc.",
    "etfs": [
-    "GNOM"
+    "XLY"
    ],
-   "over": -0.00598
+   "over": -0.0052
   },
   {
    "type": "down",
    "H": "20",
-   "key": "AEM",
-   "name": "Agnico Eagle Mines Limited",
+   "key": "TGT",
+   "name": "Target Corporation",
    "etfs": [
-    "GDX"
+    "XLP"
    ],
-   "over": -0.01051
+   "over": -0.01047
   },
   {
    "type": "down",
    "H": "20",
-   "key": "AU",
-   "name": "AngloGold Ashanti plc",
+   "key": "SHW",
+   "name": "The Sherwin-Williams Company",
    "etfs": [
-    "GDX"
+    "XLB"
    ],
-   "over": -0.01181
+   "over": -0.00573
   },
   {
    "type": "down",
    "H": "20",
-   "key": "K",
-   "name": "Kinross Gold Corporation",
+   "key": "O",
+   "name": "Realty Income Corporation",
    "etfs": [
-    "GDX"
+    "XLRE"
    ],
-   "over": -0.01835
+   "over": -0.00517
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "CVCO",
+   "name": "Cavco Industries, Inc.",
+   "etfs": [
+    "XHB"
+   ],
+   "over": -0.02289
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "FAST",
+   "name": "Fastenal Company",
+   "etfs": [
+    "PAVE"
+   ],
+   "over": -0.00761
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "SHLS",
+   "name": "Shoals Technologies Group, Inc.",
+   "etfs": [
+    "TAN"
+   ],
+   "over": -0.01218
+  },
+  {
+   "type": "down",
+   "H": "20",
+   "key": "JBLU",
+   "name": "JetBlue Airways Corporation",
+   "etfs": [
+    "JETS"
+   ],
+   "over": -0.09062
+  },
+  {
+   "type": "failed",
+   "H": "ath",
+   "key": "V",
+   "name": "Visa Inc.",
+   "etfs": [
+    "XLF"
+   ],
+   "over": -0.01246
+  },
+  {
+   "type": "failed",
+   "H": "ath",
+   "key": "MA",
+   "name": "Mastercard Incorporated",
+   "etfs": [
+    "XLF"
+   ],
+   "over": -0.02042
+  },
+  {
+   "type": "failed",
+   "H": "ath",
+   "key": "TRGP",
+   "name": "Targa Resources Corp.",
+   "etfs": [
+    "XLE"
+   ],
+   "over": -0.01168
+  },
+  {
+   "type": "failed",
+   "H": "ath",
+   "key": "NUE",
+   "name": "Nucor Corporation",
+   "etfs": [
+    "XLB",
+    "XME",
+    "PAVE"
+   ],
+   "over": -0.01325
+  },
+  {
+   "type": "failed",
+   "H": "52w",
+   "key": "V",
+   "name": "Visa Inc.",
+   "etfs": [
+    "XLF"
+   ],
+   "over": -0.01246
+  },
+  {
+   "type": "failed",
+   "H": "52w",
+   "key": "MA",
+   "name": "Mastercard Incorporated",
+   "etfs": [
+    "XLF"
+   ],
+   "over": -0.02042
+  },
+  {
+   "type": "failed",
+   "H": "52w",
+   "key": "TRGP",
+   "name": "Targa Resources Corp.",
+   "etfs": [
+    "XLE"
+   ],
+   "over": -0.01168
+  },
+  {
+   "type": "failed",
+   "H": "52w",
+   "key": "NUE",
+   "name": "Nucor Corporation",
+   "etfs": [
+    "XLB",
+    "XME",
+    "PAVE"
+   ],
+   "over": -0.01325
   },
   {
    "type": "failed",
    "H": "55",
-   "key": "PLD",
-   "name": "Prologis, Inc.",
+   "key": "V",
+   "name": "Visa Inc.",
+   "etfs": [
+    "XLF"
+   ],
+   "over": -0.01246
+  },
+  {
+   "type": "failed",
+   "H": "55",
+   "key": "MA",
+   "name": "Mastercard Incorporated",
+   "etfs": [
+    "XLF"
+   ],
+   "over": -0.02042
+  },
+  {
+   "type": "failed",
+   "H": "55",
+   "key": "WMB",
+   "name": "The Williams Companies, Inc.",
+   "etfs": [
+    "XLE"
+   ],
+   "over": -0.02257
+  },
+  {
+   "type": "failed",
+   "H": "55",
+   "key": "TRGP",
+   "name": "Targa Resources Corp.",
+   "etfs": [
+    "XLE"
+   ],
+   "over": -0.01168
+  },
+  {
+   "type": "failed",
+   "H": "55",
+   "key": "NUE",
+   "name": "Nucor Corporation",
+   "etfs": [
+    "XLB",
+    "XME",
+    "PAVE"
+   ],
+   "over": -0.01325
+  },
+  {
+   "type": "failed",
+   "H": "55",
+   "key": "MLM",
+   "name": "Martin Marietta Materials, Inc.",
+   "etfs": [
+    "XLB"
+   ],
+   "over": -0.01836
+  },
+  {
+   "type": "failed",
+   "H": "55",
+   "key": "EQIX",
+   "name": "Equinix, Inc.",
    "etfs": [
     "XLRE"
    ],
-   "over": -0.0215
+   "over": -0.01705
+  },
+  {
+   "type": "failed",
+   "H": "55",
+   "key": "VTR",
+   "name": "Ventas, Inc.",
+   "etfs": [
+    "XLRE"
+   ],
+   "over": -0.01488
+  },
+  {
+   "type": "failed",
+   "H": "55",
+   "key": "TDG",
+   "name": "TransDigm Group Incorporated",
+   "etfs": [
+    "ITA"
+   ],
+   "over": -0.01735
   },
   {
    "type": "failed",
    "H": "20",
-   "key": "HONA",
-   "name": "Honeywell Aerospace Inc.",
+   "key": "V",
+   "name": "Visa Inc.",
+   "etfs": [
+    "XLF"
+   ],
+   "over": -0.01246
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "MA",
+   "name": "Mastercard Incorporated",
+   "etfs": [
+    "XLF"
+   ],
+   "over": -0.02042
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "TRGP",
+   "name": "Targa Resources Corp.",
+   "etfs": [
+    "XLE"
+   ],
+   "over": -0.01055
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "MLM",
+   "name": "Martin Marietta Materials, Inc.",
+   "etfs": [
+    "XLB"
+   ],
+   "over": -0.01836
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "VTR",
+   "name": "Ventas, Inc.",
+   "etfs": [
+    "XLRE"
+   ],
+   "over": -0.01488
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "MRNA",
+   "name": "Moderna, Inc.",
+   "etfs": [
+    "XBI",
+    "GNOM"
+   ],
+   "over": -0.01308
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "TDG",
+   "name": "TransDigm Group Incorporated",
    "etfs": [
     "ITA"
    ],
-   "over": -0.01202
+   "over": -0.01735
+  },
+  {
+   "type": "failed",
+   "H": "20",
+   "key": "TPL",
+   "name": "Texas Pacific Land Corporation",
+   "etfs": [
+    "XOP"
+   ],
+   "over": -0.01616
   }
  ]
 }
