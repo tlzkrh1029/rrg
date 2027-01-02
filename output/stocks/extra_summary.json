@@ -181,7 +181,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Winbond Electronics Corp",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "2344.TW"
   },
@@ -203,7 +203,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Applied Materials, Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "AMAT"
   },
@@ -251,17 +251,6 @@
    "source": "yahoo",
    "symbol": "CBRE"
   },
-  "CCI": {
-   "code": "CCI",
-   "etf": "XLRE",
-   "exch": "",
-   "first": "2025-01-03",
-   "last": "2026-12-31",
-   "name": "Crown Castle Inc.",
-   "seen": "2026-11-17",
-   "source": "yahoo",
-   "symbol": "CCI"
-  },
   "CDNA": {
    "code": "CDNA",
    "etf": "ARKG",
@@ -291,7 +280,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Columbia Banking System, Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "COLB"
   },
@@ -302,7 +291,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "CRH plc",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "CRH"
   },
@@ -335,7 +324,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Eastern Bankshares, Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "EBC"
   },
@@ -357,7 +346,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Exelon Corporation",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "EXC"
   },
@@ -368,7 +357,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Exelixis, Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "EXEL"
   },
@@ -390,7 +379,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Freeport-McMoRan Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "FCX"
   },
@@ -412,7 +401,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "First Interstate BancSystem, Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "FIBK"
   },
@@ -434,7 +423,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Glacier Bancorp, Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "GBCI"
   },
@@ -489,7 +478,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Intuit Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "INTU"
   },
@@ -511,7 +500,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "KLA Corporation",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "KLAC"
   },
@@ -566,7 +555,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Masco Corporation",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "MAS"
   },
@@ -588,7 +577,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Prosperity Bancshares, Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "PB"
   },
@@ -632,7 +621,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Regeneron Pharmaceuticals, Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "REGN"
   },
@@ -687,7 +676,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Simpson Manufacturing Co., Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "SSD"
   },
@@ -698,7 +687,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Sibanye Stillwater Limited",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "SSW.JO"
   },
@@ -709,7 +698,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Spyre Therapeutics, Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "SYRE"
   },
@@ -731,7 +720,7 @@
    "first": "2026-12-01",
    "last": "2026-12-31",
    "name": "Bio-Techne Corporation",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "TECH"
   },
@@ -742,7 +731,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "TG Therapeutics, Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "TGTX"
   },
@@ -764,7 +753,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Take-Two Interactive Software, Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "TTWO"
   },
@@ -775,7 +764,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Uber Technologies, Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "UBER"
   },
@@ -786,7 +775,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "United Bankshares, Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "UBSI"
   },
@@ -797,7 +786,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "United Community Banks, Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "UCB"
   },
@@ -808,7 +797,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "United Therapeutics Corporation",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "UTHR"
   },
@@ -819,7 +808,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Valley National Bancorp",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "VLY"
   },
@@ -841,7 +830,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Williams-Sonoma, Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "WSM"
   },
@@ -852,7 +841,7 @@
    "first": "2025-01-03",
    "last": "2026-12-31",
    "name": "Wintrust Financial Corporation",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "WTFC"
   },
@@ -863,7 +852,7 @@
    "first": "2026-04-24",
    "last": "2026-12-31",
    "name": "X-Energy, Inc.",
-   "seen": "2026-11-17",
+   "seen": "2026-11-18",
    "source": "yahoo",
    "symbol": "XE"
   }
@@ -929,10 +918,9 @@
   "ZAR"
  ],
  "fx_failed": {},
- "generated_at": "2027-01-01T01:09:56Z",
+ "generated_at": "2027-01-02T01:09:20Z",
  "lookback_days": 45,
  "snapshots": [
-  "2026-11-17",
   "2026-11-18",
   "2026-11-19",
   "2026-11-20",
@@ -965,6 +953,7 @@
   "2026-12-29",
   "2026-12-30",
   "2026-12-31",
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ]
 }

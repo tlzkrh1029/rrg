@@ -7831,10 +7831,20 @@
    "at": "12/19 10:18 KST"
   },
   "E:XME:2026-12-18": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/19 10:18 KST",
-   "why": "철강 급등 원인 검색 2회에서 12/18 기사 없음"
+   "k": "철강주 급등, Nucor 가이던스",
+   "ev": "Nucor 가 분기 가이던스를 낸 다음 날 NUE 가 5.1% 올랐고 Cleveland-Cliffs 도 신용한도 연장을 발표함",
+   "src": [
+    {
+     "t": "Why Is Nucor Stock Going Up? (Trefis)",
+     "u": "https://www.trefis.com/stock/nue/articles/637317/why-is-nucor-stock-going-up/2026-12-21"
+    },
+    {
+     "t": "Why Cleveland-Cliffs Stock Surged This W",
+     "u": "https://www.fool.com/coverage/market-movers/2026/12/25/why-cleveland-cliffs-stock-surged-this-week/"
+    }
+   ],
+   "by": "claude",
+   "at": "01/02 10:17 KST"
   },
   "E:MAGS:2026-12-18": {
    "k": "Micron 실적 후 AI 반등",
@@ -8818,9 +8828,9 @@
   },
   "S:SPG:2026-12-21": {
    "none": 1,
-   "tries": 1,
-   "at": "12/25 10:20 KST",
-   "why": "Simon Property 12/21 검색에서 그날 기사나 리츠 동향을 찾지 못함"
+   "tries": 2,
+   "at": "01/02 10:17 KST",
+   "why": "Simon Property 12/21 원인 자료를 찾지 못함"
   },
   "S:LII:2026-12-21": {
    "none": 1,
@@ -9051,10 +9061,16 @@
    "why": "정유주 12/29 검색 2회와 에너지 브리프 확인. 에너지 업종 강세는 확인했으나 정유 개별 원인 기사 없음."
   },
   "S:STLD:2026-12-29": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/30 10:18 KST",
-   "why": "철강주 12/29 검색은 12/18 가이던스 기사뿐이고 해당일 원인은 찾지 못함"
+   "k": "자사주 매입·배당 발표",
+   "ev": "Steel Dynamics 가 30억 달러 추가 자사주 매입 승인과 배당 확정을 발표한 직후 철강주가 올랐음",
+   "src": [
+    {
+     "t": "Nucor Has Raised Its Dividend for 54 Str",
+     "u": "https://247wallst.com/investing/2026/12/28/nucor-has-raised-its-dividend-for-54-straight-years-but-steel-dynamics-just-delivered-a-bigger-raise/"
+    }
+   ],
+   "by": "claude",
+   "at": "01/02 10:17 KST"
   },
   "S:TXG:2026-12-29": {
    "none": 1,
@@ -9087,10 +9103,20 @@
    "why": "금과 Newmont 12/29 검색에서 해당일 기사를 찾지 못함"
   },
   "S:NUE:2026-12-29": {
-   "none": 1,
-   "tries": 1,
-   "at": "12/30 10:18 KST",
-   "why": "철강주 12/29 검색은 12/18 가이던스 기사뿐이고 해당일 원인은 찾지 못함"
+   "k": "철강주 강세 지속",
+   "ev": "12/18 분기 가이던스 이후 철강주가 오르는 흐름이 이어졌고 NUE 는 시장 하락 속 1.86% 올랐음",
+   "src": [
+    {
+     "t": "Why Is Nucor Stock Going Up? (Trefis)",
+     "u": "https://www.trefis.com/stock/nue/articles/637317/why-is-nucor-stock-going-up/2026-12-21"
+    },
+    {
+     "t": "Nucor (NUE) Increases Despite Market Sli",
+     "u": "https://swingtradebot.com/news-articles/23275807-nucor-nue-increases-despite-market-slip"
+    }
+   ],
+   "by": "claude",
+   "at": "01/02 10:17 KST"
   },
   "E:DRAM:2026-12-30": {
    "k": "중국 칩 제한법 시행 임박",
@@ -9284,9 +9310,9 @@
   },
   "S:GE:2026-12-31": {
    "none": 1,
-   "tries": 1,
-   "at": "01/01 10:19 KST",
-   "why": "GE Aerospace 12/31 하락 검색 2회, 방산주 12/31 검색 1회. 그날 원인을 다룬 기사 없음."
+   "tries": 2,
+   "at": "01/02 10:17 KST",
+   "why": "12/31 종가 기사를 찾지 못함. GE 급락 원인 검색과 12/31 시황 검색을 했으나 해당일 보도가 없었음"
   },
   "S:MPC:2026-12-29": {
    "none": 1,
@@ -9296,78 +9322,262 @@
   },
   "S:XOM:2026-12-31": {
    "none": 1,
-   "tries": 1,
-   "at": "01/01 10:19 KST",
-   "why": "12/31 시장 마감과 Exxon 검색. 12/31 자료가 색인되지 않음."
+   "tries": 2,
+   "at": "01/02 10:17 KST",
+   "why": "Exxon 과 에너지주 12/31 검색에서 해당일 원인 기사를 찾지 못함"
   },
   "S:RTX:2026-12-31": {
    "none": 1,
-   "tries": 1,
-   "at": "01/01 10:19 KST",
-   "why": "방산주 12/31 검색과 제목 확인. 그날 원인 기사 없음."
+   "tries": 2,
+   "at": "01/02 10:17 KST",
+   "why": "12/31 방산주 시황 기사를 찾지 못함. 제목에 원인이 분명한 것도 없음"
   },
   "S:KAP:2026-12-30": {
    "none": 1,
-   "tries": 1,
-   "at": "01/01 10:19 KST",
-   "why": "Kazatomprom 12/30 및 우라늄주 검색. 그날 기사 없음."
+   "tries": 2,
+   "at": "01/02 10:17 KST",
+   "why": "Kazatomprom 12/30 주가 원인 검색에서 해당일 기사가 없었음"
   },
   "S:WMB:2026-12-31": {
    "none": 1,
-   "tries": 1,
-   "at": "01/01 10:19 KST",
-   "why": "Williams 12/31 검색. 원인 기사 없음."
+   "tries": 2,
+   "at": "01/02 10:17 KST",
+   "why": "Williams 와 에너지주 12/31 검색에서 해당일 기사를 찾지 못함"
   },
   "S:NOC:2026-12-31": {
    "none": 1,
-   "tries": 1,
-   "at": "01/01 10:19 KST",
-   "why": "방산주 12/31 검색. 원인 기사 없음."
+   "tries": 2,
+   "at": "01/02 10:17 KST",
+   "why": "12/31 방산주 시황 기사를 찾지 못함. 제목에 원인이 분명한 것도 없음"
   },
   "S:OKLO:2026-12-30": {
-   "none": 1,
-   "tries": 1,
-   "at": "01/01 10:19 KST",
-   "why": "우라늄·원전주 12/30 검색과 제목 확인. 원전주가 함께 내렸다는 제목뿐 계기 없음."
+   "k": "원전주 동반 약세",
+   "ev": "기술주 약세 속에 NuScale, NANO Nuclear 등 원전주가 함께 내렸고 회사 공시는 없었음",
+   "src": [
+    {
+     "t": "Oklo Is Down 5% Today and 73% This Year ",
+     "u": "https://247wallst.com/investing/2026/12/30/oklo-is-down-5-today-and-73-this-year-as-nuscale-and-other-nuclear-stocks-slide-can-oklo-stock-hit-25-by-2027/"
+    },
+    {
+     "t": "Why Did Oklo Stock Fall Today (FourWeekM",
+     "u": "https://fourweekmba.com/why-is-oklo-stock-down-today-december-30-2026/"
+    }
+   ],
+   "by": "claude",
+   "at": "01/02 10:17 KST"
   },
   "S:MOD:2026-12-30": {
    "none": 1,
-   "tries": 1,
-   "at": "01/01 10:19 KST",
-   "why": "주택 건설 12/30 검색. 원인 기사 없음."
+   "tries": 2,
+   "at": "01/02 10:17 KST",
+   "why": "Modexus 는 검색 대상 기사가 없었고 주택 건설 ETF 약세 원인도 확인하지 못함"
   },
   "S:VZ:2026-12-29": {
    "none": 1,
-   "tries": 1,
-   "at": "01/01 10:19 KST",
-   "why": "통신 업종 12/29 검색. 커뮤니케이션 업종 약세만 확인, Verizon 원인 기사 없음."
+   "tries": 2,
+   "at": "01/02 10:17 KST",
+   "why": "Verizon 12/29 원인 기사를 찾지 못함. 제목은 일반 배당 기사뿐임"
   },
   "S:VST:2026-12-31": {
    "none": 1,
-   "tries": 1,
-   "at": "01/01 10:19 KST",
-   "why": "Vistra 12/31 검색. 원인 기사 없음."
+   "tries": 2,
+   "at": "01/02 10:17 KST",
+   "why": "Vistra 12/31 검색에서 해당일 기사를 찾지 못함. 제목만으로는 원인 불명확"
   },
   "S:NXE:2026-12-31": {
    "none": 1,
+   "tries": 2,
+   "at": "01/02 10:17 KST",
+   "why": "NexGen 12/31 검색에서 12/11 까지의 자료만 나옴"
+  },
+  "S:ABT:2026-12-30": {
+   "k": "Cologuard Plus 보험수가 인상",
+   "ev": "CMS 가 2027년 Cologuard Plus 메디케어 수가를 약 26% 올려 확정했다고 알려짐",
+   "src": [
+    {
+     "t": "Abbott's Medicare Reimbursement Hike Sur",
+     "u": "https://stocktwits.com/news-articles/markets/equity/abbott-medicare-reimbursement-hike-surpasses-evercore-s-bull-case-abt-stock-tracks-best-day-in-nearly-2-months/cNdz480RaQv"
+    },
+    {
+     "t": "Abbott stiger efter höjd Medicare-ersätt",
+     "u": "https://www.placera.se/telegram/abbott-laboratories-abbott-stiger-efter-hojd-medicare-ersattning-for-cancerdiagnostest-20261230"
+    }
+   ],
+   "by": "claude",
+   "at": "01/02 10:17 KST"
+  },
+  "S:CRM:2026-12-03": {
+   "k": "실적 후 4분기 가이던스 부진",
+   "ev": "3분기 실적은 예상을 웃돌았으나 4분기 매출·EPS 전망이 시장 예상에 못 미침",
+   "src": [
+    {
+     "t": "Why Salesforce Stock Fell Today (Motley ",
+     "u": "https://fool.com/investing/2026/12/03/why-salesforce-stock-fell-today"
+    },
+    {
+     "t": "Salesforce's Q3 revenue grows 13% to $11",
+     "u": "https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/"
+    }
+   ],
+   "by": "claude",
+   "at": "01/02 10:17 KST"
+  },
+  "S:000720:2026-12-23": {
+   "k": "공공기관 이전 기대",
+   "ev": "공공기관 이전 기대로 건설주가 동반 급등했고 현대건설이 업종을 이끌었다고 보도됨",
+   "src": [
+    {
+     "t": "Money Today 시황 보도 (2026-12-23)",
+     "u": "https://www.mt.co.kr/en/stock/2026/12/23/2026122311193878762"
+    }
+   ],
+   "by": "claude",
+   "at": "01/02 10:17 KST"
+  },
+  "S:BKNG:2026-12-29": {
+   "k": "쿠바 공습 여행주 약세",
+   "ev": "미국의 쿠바 공습 이후 크루즈와 항공 등 여행주가 이틀째 약세를 보였음",
+   "src": [
+    {
+     "t": "Royal Caribbean, Carnival and Norwegian ",
+     "u": "https://stockanalysis.com/news/cruise-airline-stocks-fall-cuba-strike/"
+    },
+    {
+     "t": "Wall Street opens mostly lower as declin",
+     "u": "https://www.adn.com/business-economy/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/"
+    }
+   ],
+   "by": "claude",
+   "at": "01/02 10:17 KST"
+  },
+  "S:CMCSA:2026-12-28": {
+   "none": 1,
    "tries": 1,
-   "at": "01/01 10:19 KST",
-   "why": "NexGen 12/31 및 우라늄주 검색. 원인 기사 없음."
+   "at": "01/02 10:17 KST",
+   "why": "Comcast 12/28 원인 기사를 찾지 못함. 제목에 원인이 없음"
+  },
+  "S:TSM:2026-12-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "TSM 12/30 검색에서 해당일 기사를 찾지 못함"
+  },
+  "S:1548:2026-12-29": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "Genscript 12/29 검색에서 해당일 기사를 찾지 못함"
+  },
+  "S:HD:2026-12-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "Home Depot 12/30 검색에서 해당일 하락 원인 기사를 찾지 못함"
+  },
+  "S:ALLE:2026-12-29": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "검색하지 못했고 해당일 원인 자료가 없음"
+  },
+  "S:CLF:2026-12-31": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "Cleveland-Cliffs 12/31 하락 원인 검색에서 해당일 기사를 찾지 못함. 직전 9일 연속 상승 뒤 차익 실현일 가능성만 있음"
+  },
+  "S:LMT:2026-12-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "Lockheed 12/30 상승 원인 기사를 찾지 못함. 검색 결과는 12/28 쿠바 공습 기사뿐임"
+  },
+  "S:MO:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "Altria 12/28 검색에서 Imperial 인수 관련 보도는 12/24 까지만 확인됨. 12/28 주가 원인은 불명확"
+  },
+  "S:CSL:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "Carlisle 12/28 원인 자료를 찾지 못함"
+  },
+  "S:ORKA:2026-12-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "Oruka 12/30 원인 자료를 찾지 못함. 제목은 분석 기사뿐임"
+  },
+  "S:PWR:2026-12-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "Quanta 12/30 원인 자료를 찾지 못함"
+  },
+  "S:RYTM:2026-12-30": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "Rhythm 12/30 원인 자료를 찾지 못함"
+  },
+  "S:PPG:2026-12-31": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "PPG 12/31 원인 자료를 찾지 못함"
+  },
+  "S:URI:2026-12-31": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "United Rentals 12/31 원인 자료를 찾지 못함"
+  },
+  "S:GILD:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "Gilead 12/28 원인 자료를 찾지 못함"
+  },
+  "S:TJX:2026-12-28": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "TJX 12/28 원인 자료를 찾지 못함"
+  },
+  "S:AMZN:2026-12-22": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "Amazon 12/22 원인 자료를 찾지 못함"
+  },
+  "S:TXG:2026-12-23": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "10x Genomics 12/23 원인 자료를 찾지 못함"
+  },
+  "S:GS:2026-12-22": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "Goldman 12/22 검색에서 해당일 기사를 찾지 못함. 12월 중순 은행주 약세 흐름만 확인됨"
+  },
+  "S:VLO:2026-12-24": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "Valero 12/24 검색에서 해당일 기사를 찾지 못함. 12/29 정제마진 기사만 나옴"
+  },
+  "S:PSA:2026-12-21": {
+   "none": 1,
+   "tries": 1,
+   "at": "01/02 10:17 KST",
+   "why": "Public Storage 12/21 원인 자료를 찾지 못함. Mizuho 목표가 유지 기사만 있음"
   }
  },
  "runs": [
-  [
-   "12/08 10:19 KST",
-   24,
-   14,
-   10,
-   "ok",
-   27,
-   2,
-   31,
-   "claude-sonnet-5-5",
-   0.708
-  ],
   [
    "12/09 10:18 KST",
    24,
@@ -9595,6 +9805,18 @@
    28,
    "claude-sonnet-5-5",
    0.596
+  ],
+  [
+   "01/02 10:17 KST",
+   40,
+   8,
+   32,
+   "ok",
+   22,
+   0,
+   24,
+   "claude-sonnet-5-5",
+   0.601
   ]
  ]
 }

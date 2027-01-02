@@ -152,50 +152,56 @@
   },
   "NVDA": {
    "text": [
-    "NVDA는 12/9에 제출한 8-K에서 12/7에 보상위원회가 임원 보상 변경을 승인했다고 공시했습니다.",
-    "12/23에는 뉴욕타임스가 SpaceX가 2027년에 약 2500억 달러어치의 NVDA 칩을 살 계획이며 할인과 우선 공급을 받았다고 보도했고, NVDA 측은 보도 일부에 이의를 제기했습니다.",
-    "양사 모두 금액을 확인하지 않았으며, 12/21 주 수익률은 +0.4%였고 1개월 수익률은 −6.9%입니다."
+    "NVDA는 12/4에 분기보고서(10-Q) 제출을 늦춘 뒤 12/9에 제출했습니다. 보고서에는 Huang CEO와 전 Megaspeed 임원의 관계, 수출통제 위반 가능성이 담겨 있었고, 미 당국의 Megaspeed 관련 조사가 이어지고 있습니다. 12/15에는 Reuters가 NVDA가 중국 고객에게 수출 규정에 맞는 AI 칩 일부의 출하를 중단한다고 통보했다고 보도했고, 주가는 3.6% 내려 2025년 5월 이후 최저 종가인 119.18달러를 기록했습니다.",
+    "12/22에는 의회가 수출통제현대화법(ECMA)을 통과시켜 주가가 약 5% 내렸고, 이 법은 Blackwell 칩의 중국 판매를 막는 내용입니다. 트럼프 대통령은 서명하지 않고 법이 발효되게 두겠다고 밝혔으며 1/1 발효가 예상됩니다. 이 악재가 이번 주 −4.9%로 이어졌습니다."
    ],
    "src": [
     {
-     "t": "Tribune 12/23 보도",
-     "u": "https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report"
+     "t": "Motley Fool (12/22)",
+     "u": "https://www.fool.com/investing/2026/12/22/why-nvidia-stock-dropped-on-tuesday/"
     },
     {
-     "t": "LetsDataScience NYT 인용",
-     "u": "https://letsdatascience.com/news/nvidia-reportedly-gave-spacex-outsized-discounts-as-planned-98d3ea66"
+     "t": "Business Today (12/10)",
+     "u": "https://www.businesstoday.com.my/2026/12/10/nvidias-legal-troubles-deepen-with-grand-jury-subpoena-and-shareholder-suits/"
     },
     {
-     "t": "American Bazaar 12/23",
-     "u": "https://americanbazaaronline.com/2026/12/23/spacex-plans-250b-nvidia-chip-purchase-in-2027-report-says-495232/"
+     "t": "Crypto Briefing (10-Q)",
+     "u": "https://cryptobriefing.com/nvidia-10q-megaspeed-17-mentions/"
+    },
+    {
+     "t": "Coinpaper",
+     "u": "https://coinpaper.com/40494/nvidia-stock-hits-an-18-month-low-as-company-reportedly-halts-ai-chip-shipments-to-china"
     }
    ],
-   "asof": "2026-12-24",
-   "at": "12/26 10:22 KST"
+   "asof": "2026-12-31",
+   "at": "01/02 10:17 KST"
   },
   "MU": {
    "text": [
-    "Micron은 12/17 장 마감 후 2026 회계연도 1분기 매출 636억 달러와 조정 EPS 39.93달러를 발표해 시장 예상치를 웃돌았고, 2분기 매출 가이던스로 680억 달러를 제시했습니다.",
-    "이사회는 자사주 매입 한도도 늘렸지만 다음 거래일인 12/18에 주가는 6.2% 내렸고, 2분기 전망이 일부 애널리스트 기대에 못 미쳤다는 평가가 나왔습니다.",
-    "이 하락이 12/21 주 −5.7%의 대부분이며, 앞선 3주는 +12.4%, +4.1%, +6.6%로 올랐습니다.",
-    "12/18에는 Wells Fargo가 AMD와 Micron에 대한 시각을 바꿨다는 보도가 있었습니다."
+    "MU는 12/7에 Bernstein이 투자의견을 시장수익률(market perform)로 낮추고 목표가를 내린 날 6.7% 하락했습니다. 12/17 장 마감 후에는 분기 매출 636억 달러와 조정 EPS 39.93달러로 시장 예상을 웃도는 실적을 냈고, 다음 분기 매출 가이던스는 665억~695억 달러로 제시했습니다.",
+    "실적 발표 다음 거래일인 12/18에 주가는 6.2% 내렸습니다. 가이던스가 기대를 크게 웃돌지 못했고 저가 NAND 수요 약화 언급이 있었기 때문입니다. 같은 날 이사회는 자사주 매입 승인 한도를 360억 달러 늘렸습니다.",
+    "12/29에는 TrendForce가 1분기 NAND 계약가 하락과 범용 DRAM 가격 상승세 둔화를 전망하고, 미 국방부가 중국 CXMT를 군사기업 목록에서 제외하면서 4.5% 내렸습니다. 이로써 7거래일 연속 하락해 12/17 고점 대비 17% 낮아졌고, 이 흐름이 이번 주 −10.5%로 이어졌습니다."
    ],
    "src": [
     {
-     "t": "StockAnalysis 실적 요약",
-     "u": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+     "t": "Motley Fool (12/29)",
+     "u": "https://www.fool.com/investing/2026/12/29/why-micron-stock-keeps-falling/"
     },
     {
-     "t": "Finviz 2분기 매출 전망 보도",
-     "u": "https://finviz.com/news/435109/micron-technology-shares-fall-6-as-second-quarter-revenue-outlook-falls-short-of-some-analyst-expectations"
-    },
-    {
-     "t": "Motley Fool 12/18",
+     "t": "Motley Fool (12/18)",
      "u": "https://www.fool.com/investing/2026/12/18/why-micron-stock-is-down-today/"
+    },
+    {
+     "t": "Axios (12/18)",
+     "u": "https://axios.com/2026/12/18/micron-ai-stocks-buyback"
+    },
+    {
+     "t": "TIKR",
+     "u": "https://www.tikr.com/blog/micron-falls-5-on-softer-memory-price-outlook-as-pentagon-delists-china-rival"
     }
    ],
-   "asof": "2026-12-24",
-   "at": "12/26 10:22 KST"
+   "asof": "2026-12-31",
+   "at": "01/02 10:17 KST"
   },
   "TSLA": {
    "text": [
@@ -284,22 +290,29 @@
   },
   "005930": {
    "text": [
-    "삼성전자는 12/21에 약 4% 올라 코스피가 5300선 가까이 오르는 데 힘을 보탰고, 이 상승이 12/21 주 +3.1%의 대부분을 이룹니다.",
-    "같은 시기 외국인은 코스피에서 연속으로 순매도를 이어 갔고, 12/22 보도에서는 외국인이 판 SK하이닉스 물량이 삼성전자의 두 배를 넘는 것으로 전해졌습니다.",
-    "12/7 주의 −6.8% 하락과 1개월 −4.5%를 설명할 개별 사건은 이번 검색에서 확인하지 못했습니다."
+    "005930은 12/17에 Citi가 목표주가를 35만 원에서 30만 원으로 낮추면서 매수 의견은 유지했습니다. 12/21에는 12월 초 반도체 수출이 전년 대비 237.3% 늘었다는 관세청 자료가 나와 4.21% 올랐습니다.",
+    "12/22에는 미 의회가 대중국 반도체 수출통제 법안을 가결했다는 보도가 나와 3.6% 내린 178,900원에 마감했습니다. 12/28에는 트럼프 대통령이 이 법안에 반대하면서도 거부권을 행사하지 않기로 했다는 소식과 연말 배당락 부담이 겹쳐 장 초반부터 약세를 보였고, 이 하락이 마지막 주 −4.1%로 이어졌습니다."
    ],
    "src": [
     {
-     "t": "머니투데이 12/21 시황",
-     "u": "https://www.mt.co.kr/article/2026122117040916588"
+     "t": "Journal Arta (12/22)",
+     "u": "https://journalarta.com/en/2026/12/22/samsung-jumps-4-21-as-koreas-chip-exports-rise-237-3/"
     },
     {
-     "t": "뉴시스 12/22 외국인 매도",
-     "u": "https://www.newsis.com/view/NISX20261222_0003919375"
+     "t": "머니투데이 (12/22)",
+     "u": "https://www.mt.co.kr/stock/2026/12/22/2026122209275735100"
+    },
+    {
+     "t": "뉴시스 (12/28)",
+     "u": "https://www.newsis.com/view/NISX20261228_0003925335"
+    },
+    {
+     "t": "Korea Times (12/28)",
+     "u": "https://koreatimes.co.kr/economy/20261228/seoul-shares-down-late-monday-morning-on-year-end-dividend-cutoff"
     }
    ],
-   "asof": "2026-12-24",
-   "at": "12/26 10:22 KST"
+   "asof": "2026-12-31",
+   "at": "01/02 10:17 KST"
   },
   "GOOGL": {
    "text": [
@@ -349,25 +362,21 @@
   },
   "PLTR": {
    "text": [
-    "PLTR은 12/1 Bernstein이 아웃퍼폼 의견과 목표가 $274로 분석을 시작하고 Stifel도 매수 의견으로 개시하면서 약 5~7% 올랐습니다.",
-    "12/17에는 AI 관련주가 일제히 오르는 가운데 약 6.5% 상승했는데, Trefis는 이날 회사 공시나 일정이 없었다고 밝혔습니다. 12/14 주 +13.6%는 이 상승이 이끌었으며, 12/15에는 Zeta와의 파트너십 확대가 발표됐습니다."
+    "PLTR은 12/12에 연방 예산법이 발효되어 국방부가 Maven Smart System에 최대 5억 6,800만 달러를 배정할 수 있게 됐고, 12/16에는 FAA가 Foundry 라이선스와 지원에 대해 PLTR과 단독 수의계약을 맺을 계획이라고 밝혔습니다. 12/15에는 Zeta Global과 협력을 확대했고, 12/22에는 Surf Air Mobility가 PLTR 기반 SurfOS 소프트웨어를 Flexjet 계열사에 도입하는 계약을 발표했습니다.",
+    "주가는 AI와 반도체 반등 속에 12/17에 6.5% 올랐고 12/18에도 약 5% 올랐습니다. 이는 12/14 주 +13.6%와 이어집니다. 12/9에는 Karp CEO의 보유 지분 300만 주가 담보로 잡혀 있다는 주주총회 자료 내용이 보도되기도 했습니다."
    ],
    "src": [
     {
-     "t": "Motley Fool 12/1 PLTR 상승",
-     "u": "https://fool.com/investing/2026/12/01/why-palantir-stock-just-popped"
+     "t": "Kalkine",
+     "u": "https://kalkine.com/news/artificial-intelligence/the-government-deals-behind-palantir-technologies-nasdaqpltr-and-its-sprint-back-toward-a-record-high"
     },
     {
-     "t": "Stocktwits Bernstein·Stifel 개시",
-     "u": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-bernstein-100-billion-ai-business-stifel-price-targets/cNPCxLwR98Z"
-    },
-    {
-     "t": "Trefis PLTR 12/17 움직임",
-     "u": "https://www.trefis.com/stock/pltr/articles/636752/what-explains-the-move-in-palantir-stock/2026-12-18"
+     "t": "TIKR (Karp 지분 담보)",
+     "u": "https://www.tikr.com/blog/alex-karps-palantir-stake-has-lost-3-billion-since-october-3-million-of-his-shares-are-now-pledged"
     }
    ],
-   "asof": "2026-12-24",
-   "at": "12/25 10:20 KST"
+   "asof": "2026-12-31",
+   "at": "01/02 10:17 KST"
   },
   "TXG": {
    "text": [
@@ -659,25 +668,25 @@
   },
   "XOM": {
    "text": [
-    "12/11에 브렌트와 WTI가 5% 넘게 내려 XOM이 약 5% 하락했고, 이는 4월 이후 가장 큰 하루 낙폭이었습니다. IEA 12월 보고서가 2027년 공급 과잉을 약 하루 250만 배럴로 전망한 것이 배경으로 꼽혔고, 이는 12/7 주 −6.0%에 해당합니다.",
-    "12/17에 Papua LNG의 최종 투자 결정(약 138.5억 달러, 연 약 600만 톤, 2031년 가동 목표)을 발표했습니다. 12/21 주에는 유가가 약 4개월 저점에서 반등하며 XOM도 +3.2% 올랐습니다."
+    "XOM은 12/17에 파푸아뉴기니 Papua LNG 사업의 최종투자결정(FID)을 발표했습니다. 총 사업비는 약 138억 5천만 달러이고, 연 생산능력은 약 560만 톤이며, 첫 가스 생산 목표는 2031년입니다.",
+    "이 발표는 12/14 주에 +1.2%, 12/21 주에 +3.8%로 이어진 주가 반등 구간에 있었던 회사 측 사건입니다. 다만 기사에서 이 발표와 주가 움직임의 관계를 직접 설명한 내용은 확인하지 못했습니다."
    ],
    "src": [
     {
-     "t": "24/7 Wall St. 엑슨·셰브론 낙폭",
-     "u": "https://247wallst.com/investing/2026/12/12/exxon-and-chevron-stock-just-had-their-worst-day-since-the-tariff-crash/"
-    },
-    {
-     "t": "ExxonMobil Papua LNG 최종 투자 결정 보도자료",
+     "t": "ExxonMobil 보도자료(Papua LNG FID)",
      "u": "https://corporate.exxonmobil.com/news/news-releases/2026/1217-exxonmobil-reaches-final-investment-decision-on-papua-lng"
     },
     {
-     "t": "Bloomberg Government 유가 4개월 저점",
-     "u": "https://news.bgov.com/international-trade/oil-near-four-month-low-as-glut-outlook-outweighs-hormuz-risks"
+     "t": "World Oil",
+     "u": "https://worldoil.com/news/2026/12/17/exxonmobil-totalenergies-take-fid-on-14-billion-papua-lng-project/"
+    },
+    {
+     "t": "Upstream",
+     "u": "https://www.upstreamonline.com/field-development/exxonmobil-led-joint-venture-takes-fid-on-exxonmobil-led-13-85-billion-papua-lng-project/2-1-2090203"
     }
    ],
-   "asof": "2026-12-23",
-   "at": "12/24 10:18 KST"
+   "asof": "2026-12-31",
+   "at": "01/02 10:17 KST"
   },
   "CVX": {
    "text": [
@@ -1024,19 +1033,6 @@
  },
  "runs": [
   [
-   "12/08 10:19 KST",
-   6,
-   5,
-   6,
-   6,
-   "ok",
-   33,
-   0,
-   35,
-   "claude-sonnet-5-5",
-   0.814
-  ],
-  [
    "12/09 10:18 KST",
    6,
    5,
@@ -1282,6 +1278,19 @@
    39,
    "claude-sonnet-5-5",
    0.876
+  ],
+  [
+   "01/02 10:17 KST",
+   0,
+   0,
+   6,
+   5,
+   "ok",
+   18,
+   0,
+   20,
+   "claude-sonnet-5-5",
+   0.453
   ]
  ]
 }
